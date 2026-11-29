@@ -950,6 +950,35 @@
       "value": "$512.50"
      }
     ]
+   },
+   "brief": {
+    "written": "2026-11-29",
+    "business": "Designs custom AI accelerators and networking chips for the largest cloud companies and sells infrastructure software, VMware included. Revenue rose 86% to $29.6bn in its fiscal third quarter, to August, with GAAP earnings of $2.68 a share.",
+    "drivers": [
+     {
+      "name": "AI chips",
+      "text": "AI semiconductor revenue rose 221% to $16.7bn, 56% of the quarter's sales; a few cloud customers decide most of it."
+     },
+     {
+      "name": "Guidance",
+      "text": "Fourth-quarter revenue guided at about $34.8bn, up 93% on the year, the figure its December 9 results will be judged against."
+     },
+     {
+      "name": "Cash",
+      "text": "Free cash flow of $13.7bn in the quarter, 46% of revenue, with a $0.65 quarterly dividend."
+     },
+     {
+      "name": "AI financing",
+      "text": "Rothschild Redburn cut it to neutral on November 13, its target to $398 from $595, on the durability of AI earnings; the stock is more than 37% below its June high."
+     }
+    ],
+    "value": "36.4 times the last 12 months' earnings of $8.57 a share and 30.6 times this fiscal year's forecast, against an average analysts' target of $512.50. The catch: those forecasts assume its customers keep borrowing and spending on AI data centers at this pace.",
+    "risks": [
+     "A pause in data-center spending by its handful of custom-chip customers, which would hit the 56% of revenue that is AI.",
+     "Strain in the financing of AI building, the worry behind November's downgrade.",
+     "A Fed hike on December 9, priced at about 98%, and any signal of more weighing on high-multiple chip stocks."
+    ],
+    "change": "Its fiscal fourth-quarter results, expected December 9: revenue short of the $34.8bn guided, or AI revenue growth slowing sharply from 221%, would end the case for paying 30 times forward earnings."
    }
   },
   "ETEL": {
@@ -1658,7 +1687,7 @@
     "change": "Results on November 16: profit growth well above 30% would support the multiple."
    },
    "preview": {
-    "date": "2026-12-02",
+    "date": "2026-11-30",
     "period": "Third quarter 2026",
     "watch": [
      "Revenue growth against the 27% the company guided for the first half (from EGP 3.382bn a year earlier) and 31% for the second quarter.",
@@ -1982,7 +2011,36 @@
      "source": "Yahoo Finance (Investing.com)",
      "url": "https://finance.yahoo.com/markets/stocks/articles/apple-overtakes-nvidia-become-world-214753575.html"
     }
-   ]
+   ],
+   "brief": {
+    "written": "2026-11-29",
+    "business": "Sells iPhones, Macs, iPads and wearables, and earns a growing share from services such as the App Store, iCloud and payments. Fiscal fourth-quarter revenue, to September, rose 12% to $114.48bn and net income to $30.71bn from $27.46bn.",
+    "drivers": [
+     {
+      "name": "iPhone cycle",
+      "text": "The quarter brought the iPhone 18 Pro and the new iPhone Duo; adjusted earnings of $2.10 a share beat the $1.99 expected."
+     },
+     {
+      "name": "Services",
+      "text": "A record $31.57bn, up 9.8%, but slower than the 16.3% and 12.4% of the first two quarters of 2026, with 8%–9% guided for the December quarter."
+     },
+     {
+      "name": "Costs",
+      "text": "Rising memory-chip costs (Fortune) and oil prices, which CNBC cited as a pressure on the margin outlook."
+     },
+     {
+      "name": "Leadership",
+      "text": "John Ternus took over from Tim Cook on September 1; the November 2 report was his first."
+     }
+    ],
+    "value": "40.7 times the last 12 months' earnings of $8.81 a share and 37.9 times next fiscal year's forecast; at $358.54 it sits at analysts' average target of $360. The catch: the price already assumes the growth, so little upside is left on the analysts' own numbers.",
+    "risks": [
+     "Services growth slowing further, below the 8%–9% guided.",
+     "Memory and other component costs squeezing margins on the new iPhones.",
+     "Tax and regulatory scrutiny, after disclosures showed it saved $2.7bn in taxes by booking profits in Singapore (FT)."
+    ],
+    "change": "Its December-quarter results: services growth under 8%, or margins hit by memory costs, would turn the view to expensive for what it delivers."
+   }
   },
   "NVDA": {
    "sector": "Semiconductors",

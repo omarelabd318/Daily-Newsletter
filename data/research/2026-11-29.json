@@ -273,8 +273,27 @@
   }
  },
  "desk": {
-  "searches": [],
-  "pages": [],
+  "searches": [
+   "OPEC+ meeting November 29 2026 output decision",
+   "Misr Life Insurance IPO retail subscription coverage",
+   "Sidi Kerir Petrochemicals third quarter 2026 results",
+   "Cleopatra Hospital third quarter 2026 results",
+   "Broadcom fiscal third quarter 2026 results AI revenue guidance Reuters",
+   "Apple fiscal fourth quarter 2026 results iPhone services revenue Reuters",
+   "Broadcom third quarter results AI semiconductor revenue guidance",
+   "Apple fourth quarter results iPhone revenue services Ternus",
+   "Sidi Kerir Petrochemicals results",
+   "Sidpec nine months 2026 net profit",
+   "Cleopatra Hospital Group nine months 2026 results",
+   "MSCI Telecom Egypt inclusion November 30 Eastern Company deletion"
+  ],
+  "pages": [
+   "https://finance.yahoo.com/markets/stocks/articles/broadcom-inc-announces-third-quarter-201500781.html",
+   "https://variety.com/2026/digital/news/apple-september-2026-earnings-services-revenue-hits-new-record-1236937903/",
+   "https://siliconangle.com/2026/11/02/apples-stock-drops-as-new-ceo-john-ternus-delivers-his-first-earnings-call/",
+   "https://egyptoil-gas.com/news/sidpec-revenue-rises-34-8-in-9m-2026/",
+   "https://www.straitstimes.com/world/opec-braces-itself-for-difficult-2027-oil-output-talks"
+  ],
   "read": [
    "https://febanks.com/1358106/",
    "https://www.almasraf.news/%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9-%D9%8A%D9%86%D8%AA%D8%B2%D8%B9-%D8%B9%D8%B1%D8%B4-%D8%A7%D9%84%D9%86%D9%85%D9%88-%D9%81%D9%8A-%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D8%AB%D9%85%D8%A7%D8%B1%D8%A7/",
@@ -357,8 +376,45 @@
    "https://www.marketbeat.com/instant-alerts/consensus-intel-corporation-nasdaq-intc-stock-rated-hold-by-sell-side-analysts-2026-11-29/",
    "https://www.tikr.com/blog/intel-is-up-56-in-a-year-but-59-off-its-june-high-sell-or-load-up?ref=tikrblog",
    "https://www.ad-hoc-news.de/boerse/news/unternehmensnachrichten/intel-rides-chip-rebound-as-bernstein-cuts-rating-and-shareholders-sue-over-disclosure/70565231",
-   "https://www.theglobeandmail.com/investing/markets/markets-news/Motley%20Fool/9047267/prediction-this-will-be-eli-lillys-next-growth-area/"
+   "https://www.theglobeandmail.com/investing/markets/markets-news/Motley%20Fool/9047267/prediction-this-will-be-eli-lillys-next-growth-area/",
+   "https://houseofsaud.com/opec-2027-quotas-iran-war-baselines/",
+   "https://www.straitstimes.com/world/opec-braces-itself-for-difficult-2027-oil-output-talks",
+   "https://finance.biggo.com/news/46cda640-e5c0-441f-a60b-76c6701a0c99",
+   "https://houseofsaud.com/us-presses-iraq-venezuela-opec-exit/",
+   "https://www.zawya.com/en/press-release/misr-life-insurance-announces-egp-12.80-per-share-as-the-final-offer-price-for-its-ipo-on-the-egyptian-exchange-2620945",
+   "https://www.arabfinance.com/en/news/newdetails/misr-life-insurance-sets-final-ipo-price",
+   "https://www.tradingview.com/news/prnewswire:279b1771c2323:0-x-financial-reports-third-quarter-2026-unaudited-financial-results/",
+   "https://www.tradingview.com/news/gurufocus:7de5d65e3094b:0-dell-stocks-jump-5-28-as-132-3-billion-ai-backlog-keeps-buyers-coming/",
+   "https://finance.yahoo.com/markets/stocks/articles/broadcom-inc-announces-third-quarter-201500781.html",
+   "https://www.webull.com/news/15511095937917952",
+   "https://www.investors.com/news/technology/broadcom-stock-avgo-fiscal-q3-2026-earnings/",
+   "https://247wallst.com/investing/2026/09/03/broadcom-falls-6-as-soft-guidance-overshadows-221-ai-revenue-surge-nvidia-inches-higher-amd-slips/",
+   "https://siliconangle.com/2026/11/02/apples-stock-drops-as-new-ceo-john-ternus-delivers-his-first-earnings-call/",
+   "https://appleinsider.com/articles/26/11/02/apple-beats-wall-street-forecasts-in-first-ternus-led-q4-earnings",
+   "https://sixcolors.com/post/2026/11/hello-everyone-its-john-apples-q4-2026-earnings-call-transcript/",
+   "https://variety.com/2026/digital/news/apple-september-2026-earnings-services-revenue-hits-new-record-1236937903/",
+   "https://egyptoil-gas.com/news/sidpec-revenue-rises-34-8-in-9m-2026/",
+   "https://www.arabfinance.com/en/news/newdetails/pre-group-consolidated-net-profits-rise-in-9-months-2026",
+   "https://www.arabfinance.com/en/news/newdetails/ci-capital-sees-consolidated-profit-surge-in-9-months-2026",
+   "https://www.arabfinance.com/en/news/newdetails/eipico-consolidated-net-profits-fall-in-9-months-2026"
   ],
-  "stocks": {}
+  "stocks": {
+   "AVGO": "Fiscal Q3 release (Yahoo) and transcript summary: revenue $29.6bn +86%, AI $16.7bn +221%, Q4 guide $34.8bn; desk note written. No new company news since Friday.",
+   "AAPL": "Fiscal Q4: revenue $114.48bn +12%, EPS $2.10 vs $1.99 (SiliconANGLE, AppleInsider), services $31.57bn +9.8% (Variety); desk note written. Weekend leads: COO share sale filing, no price-moving news.",
+   "SKPC": "Nine-month revenue EGP 14.713bn +34.8%, net profit EGP 1.496bn -0.5% (Egypt Oil & Gas, Oct 19); single source, not recorded; Dec 2 calendar entry was a stale estimate, removed.",
+   "AMOC": "Fair-value check: P/E 4.5 from nine-month profit EGP 3.47bn vs 1.37bn on refining margins; note added, figure kept (one outlet).",
+   "INTC": "Leads: analyst consensus hold, Bernstein cut and shareholder suit (ad-hoc-news); Friday's 5.4% rise came with the chip rebound, already covered Saturday.",
+   "TSLA": "Leads: closed $400, a large fund opposes Musk's pay package before the AGM (Benzinga, page blocked); no new price-moving news since Saturday.",
+   "AMZN": "Leads: Black Friday deals pages only; Friday's 4.0% gain on Adobe's $13.1bn Black Friday figure, as in the edition.",
+   "ORAS": "Leads: OCI combination completed, 97,201,359 new shares (PropNewsTime, EnterpriseAM); already covered Saturday.",
+   "ORCL": "Leads: consensus target $249.27 (MarketBeat), CDS at a record 356bp on Nov 25 (via Reuters); no new company news.",
+   "META": "Leads: JD Sports deal for its Muse agent and Amazon talks report (Yahoo); no confirmed new news since Saturday.",
+   "EGAL": "Leads: Al-Masry Al-Youm interview citing EGP 17bn profit; its fiscal Q1 results were out Nov 8; the Dec 2 calendar entry was a stale estimate, removed."
+  },
+  "check": {
+   "at": "2026-11-29 10:22",
+   "errors": [],
+   "warnings": []
+  }
  }
 }
