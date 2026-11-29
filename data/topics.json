@@ -14,8 +14,8 @@
    "drivers": [
     "oil"
    ],
-   "now": "US forces disabled the merchant ship Pacific Archer in the Gulf of Oman on November 26, at least the 15th ship stopped under the blockade of Iranian ports, and Iran's navy chief vowed to break the blockade. Strikes on Sanaa wounded at least 15 people on November 28 as Saudi Arabia said it downed a Houthi cruise missile aimed at Riyadh, after a week of Houthi attacks on the PIF Tower and the Jazan refinery.",
-   "now_date": "2026-11-28"
+   "now": "Pakistan's army said on November 29 that it has sent troops to Saudi Arabia under the Mecca defense pact, after Saudi Arabia intercepted three more Houthi ballistic missiles aimed at Riyadh and the Eastern Province that day and four ballistic missiles and a cruise missile on November 28. The Saudi-led coalition said it struck Houthi assets in response, while the US blockade of Iranian ports continues.",
+   "now_date": "2026-11-29"
   },
   {
    "id": "pound-cbe",
@@ -30,8 +30,8 @@
    "drivers": [
     "egp-rates"
    ],
-   "now": "The central bank's dollar rate ended November 26 at EGP 54.77 buy and 54.91 sell, about 2.3% from its 52-week high, and the one-year treasury bill yield rose to 26.35% at that day's auction, the highest since March 2024. Overnight rates stand at 20% and 21%; the next rate meeting is December 17.",
-   "now_date": "2026-11-27"
+   "now": "The central bank's dollar rate held at 54.77 buy and 54.91 sell on November 29, near its 52-week high, with policy rates at 20% deposit and 21% lending since October and the next meeting on December 17. The one-year treasury bill yield rose to 26.35% at the November 26 auction, the highest since March 2024, as US 10-year yields climbed to 4.94%.",
+   "now_date": "2026-11-29"
   },
   {
    "id": "ai-chips",
@@ -46,8 +46,8 @@
    "drivers": [
     "ai-spending"
    ],
-   "now": "Nvidia fell 3.9% to $149.30 on November 25 and has stopped shipping AI servers to Malaysia, Singapore, Thailand and Indonesia under US export controls, the Financial Times reported. The Nasdaq lost 0.62% to 23,585.80 after recovering from a 4.6% intraday drop.",
-   "now_date": "2026-11-26"
+   "now": "Nvidia's board unanimously reinstated Jensen Huang as chief executive 11 days after he resigned, and he now faces questions from Congress; Nvidia rose 0.8% to $150.49 on November 27 as the Nasdaq gained 2.31% to 24,129.50 to end its best week since April 2025.",
+   "now_date": "2026-11-29"
   },
   {
    "id": "us-midterms",
@@ -103,8 +103,8 @@
     ]
    ],
    "drivers": [],
-   "now": "Prime Minister Mostafa Madbouly said on November 25 that Egypt and the IMF reached a staff-level agreement on the eighth and final review of the loan program, which would release about $2.3 billion, about $1.5 billion from the Extended Fund Facility and up to $800 million from the Resilience and Sustainability Facility, once the board approves it in December. The program expires on December 15, and no successor has been announced.",
-   "now_date": "2026-11-26"
+   "now": "Egypt reached a staff-level agreement with the IMF on the eighth and final review of its $8 billion program, worth about $2.3 billion, with board approval expected in December before the program expires on December 15. Planning Minister Ahmed Rostom said Egypt targets more than $22 billion of foreign direct investment next fiscal year, and a National Economic Transformation Programme is due next month.",
+   "now_date": "2026-11-29"
   },
   {
    "id": "gaza-lebanon",
@@ -112,8 +112,8 @@
    "match": "\\b(Gaza|Hamas|Hezbollah|Lebanon|Lebanese)\\b",
    "related": [],
    "drivers": [],
-   "now": "An Israeli strike late on November 27 killed two Doctors Without Borders watchmen at or near one of its Gaza City clinics, taking the group's staff deaths in Gaza to 17; Israel said the two were Hamas militants. Defense Minister Israel Katz has said Hamas must disarm or face another mass evacuation southward, and in Lebanon France is drafting a plan to keep UN peacekeepers working after their mandate ends on December 31.",
-   "now_date": "2026-11-28"
+   "now": "Eight countries, including France and the UK, called on November 28 for Palestinian elections in the first quarter of 2027 after President Mahmoud Abbas postponed a legislative vote. In Israel, Benjamin Netanyahu offered to let Gadi Eisenkot serve first as prime minister in a power-sharing government, with a coalition deadline of December 6.",
+   "now_date": "2026-11-29"
   },
   {
    "id": "oil",
@@ -128,8 +128,8 @@
    "drivers": [
     "oil"
    ],
-   "now": "Brent settled at $96.57 a barrel on November 26, up 1.2% and its highest since November 6, after the attacks on Kuwait and Jazan, and traded near $96 on November 27. OPEC+ ministers meet on November 29 to set 2027 output.",
-   "now_date": "2026-11-27"
+   "now": "Brent's January contract fell 1.2% to $95.44 on November 27 but gained about 3% on the week, its first weekly rise in November, and is down 15.9% for the month. OPEC+ meets on November 29, with members agreed in principle to hold first-quarter 2027 output targets, according to Reuters sources.",
+   "now_date": "2026-11-29"
   },
   {
    "id": "saudi-deployment",
@@ -144,13 +144,123 @@
    "id": "misr-life",
    "name": "Misr Life Insurance listing",
    "match": "Misr Life",
-   "now": "Misr Life Insurance priced its IPO at EGP 12.80 a share, within its EGP 12.00-13.60 range, after institutional bids of EGP 31.2 billion covered the shares on offer 3.42 times, according to sources cited by Asharq Business. The sale of 750 million shares, 15% of the company, raises about EGP 9.6 billion; retail subscription closes on November 30 and trading is expected around December 3.",
-   "now_date": "2026-11-28",
+   "now": "Misr Life Insurance priced its IPO at EGP 12.80 a share, valuing the insurer at about EGP 64 billion, after institutional orders of about EGP 31.2 billion covered the tranche 3.42 times. The sale of 750 million shares, 15% of the company, raises about EGP 9.6 billion; the retail tranche was 1.33 times covered on November 26 and closes on November 30, with trading expected around December 3.",
+   "now_date": "2026-11-29",
    "related": [],
    "drivers": []
   }
  ],
  "stories": [
+  {
+   "ed": "2026-11-29",
+   "id": "story-palestinian-elections",
+   "lead": "Palestinian elections",
+   "sec": "Regional and Gulf",
+   "text": "Eight countries, including France, the UK, Canada and Australia, called on the Palestinian Authority to hold elections in the first quarter of 2027, regretting President Mahmoud Abbas's postponement of the legislative vote that had been…",
+   "topics": [
+    "gaza-lebanon"
+   ],
+   "added": [
+    "gaza-lebanon"
+   ],
+   "removed": []
+  },
+  {
+   "ed": "2026-11-29",
+   "id": "story-pakistani-troops",
+   "lead": "Pakistani troops",
+   "sec": "Regional and Gulf",
+   "text": "Pakistan's army said on Sunday it has sent troops to Saudi Arabia \"under agreed commitments and the established framework of defence cooperation,\" without giving numbers. The move follows a meeting in Islamabad of ministers from the Mecca…",
+   "topics": [
+    "iran-war"
+   ],
+   "added": [
+    "iran-war"
+   ],
+   "removed": []
+  },
+  {
+   "ed": "2026-11-29",
+   "id": "story-oil-before-opec",
+   "lead": "Oil before OPEC+",
+   "sec": "Markets",
+   "text": "Brent's January contract fell 1.2% to $95.44 on Friday, a weekly gain of about 3% and its first in November, as Houthi attacks on Saudi Arabia kept supply risks in view. OPEC+ meets today; members have agreed in principle to hold…",
+   "topics": [
+    "oil"
+   ]
+  },
+  {
+   "ed": "2026-11-29",
+   "id": "story-misr-life-ipo",
+   "lead": "Misr Life IPO",
+   "sec": "Markets",
+   "text": "Misr Life Insurance set its offer price at EGP 12.80 a share, within its EGP 12.00-13.60 range, valuing the state insurer at about EGP 64 billion. The sale of 750 million existing shares, 15% of the company, raises about EGP 9.6 billion…",
+   "topics": [
+    "misr-life"
+   ]
+  },
+  {
+   "ed": "2026-11-29",
+   "id": "story-investment-push",
+   "lead": "Investment push",
+   "sec": "Egypt News",
+   "text": "Planning Minister Ahmed Rostom said Egypt is aiming for more than $22 billion of foreign direct investment next fiscal year, up from about $18 billion last year, after meeting 17 global investment funds in London over 48 hours. He told…",
+   "topics": [
+    "imf"
+   ],
+   "added": [
+    "imf"
+   ],
+   "removed": []
+  },
+  {
+   "ed": "2026-11-29",
+   "id": "story-huang-before-congress",
+   "lead": "Huang before Congress",
+   "sec": "In Other News",
+   "text": "Nvidia chief executive Jensen Huang faces questions from Congress after the company's board unanimously reinstated him 11 days after he resigned, a return President Donald Trump has claimed credit for: \"I made the deal.\" Nvidia gave $25…",
+   "topics": [
+    "ai-chips"
+   ]
+  },
+  {
+   "ed": "2026-11-29",
+   "id": "story-houthi-missiles",
+   "lead": "Houthi missiles",
+   "sec": "Regional and Gulf",
+   "text": "The Saudi-led coalition said it intercepted three more Houthi ballistic missiles on Sunday, two aimed at the Eastern Province and one at Riyadh, after four ballistic missiles and a cruise missile on Saturday. It said it struck \"vital…",
+   "topics": [
+    "iran-war"
+   ],
+   "added": [
+    "iran-war"
+   ],
+   "removed": []
+  },
+  {
+   "ed": "2026-11-29",
+   "id": "story-drones-over-british-base",
+   "lead": "Drones over British base",
+   "sec": "Top World Headlines",
+   "text": "About six drones flew over RAF Lakenheath, a British base used by the US Air Force, on November 13 and were driven off, the Financial Times reported on Saturday. US officials have not confirmed reports that the drones were Iranian, but the…",
+   "topics": [
+    "iran-war"
+   ]
+  },
+  {
+   "ed": "2026-11-29",
+   "id": "story-bonds-and-the-dollar",
+   "lead": "Bonds and the dollar",
+   "sec": "Markets",
+   "text": "The 10-year Treasury yield rose to 4.94% from 4.85%, the Associated Press reported, and the dollar index edged up to 104.04, near its 52-week high. Higher US yields make Egyptian treasury bills less attractive to foreign carry-trade…",
+   "topics": [
+    "pound-cbe"
+   ],
+   "added": [
+    "pound-cbe"
+   ],
+   "removed": []
+  },
   {
    "ed": "2026-11-28-recap",
    "id": "story-us-disables-another-blockade-runner",

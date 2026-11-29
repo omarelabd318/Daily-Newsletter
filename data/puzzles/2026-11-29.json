@@ -1,0 +1,657 @@
+{
+ "date": "2026-11-29",
+ "no": 18,
+ "crossword": {
+  "size": 11,
+  "grid": [
+   "#DEL##FOAM#",
+   "BASIC#URGES",
+   "LITER#TEETH",
+   "USE#YOU#DAY",
+   "EYED#TRI###",
+   "##MACHETE##",
+   "###SHE#SAGA",
+   "GEM#ERA#SIX",
+   "AROSE#BRIDE",
+   "SINUS#SEEDS",
+   "#COME##FRY#"
+  ],
+  "clues": {
+   "across": [
+    {
+     "n": 1,
+     "row": 0,
+     "col": 1,
+     "len": 3,
+     "answer": "DEL",
+     "clue": "Upside-down triangle operator in vector calculus (nabla)"
+    },
+    {
+     "n": 4,
+     "row": 0,
+     "col": 6,
+     "len": 4,
+     "answer": "FOAM",
+     "clue": "What tops a cappuccino or a breaking wave"
+    },
+    {
+     "n": 8,
+     "row": 1,
+     "col": 0,
+     "len": 5,
+     "answer": "BASIC",
+     "clue": "Elementary, or on the pH scale the opposite of acidic"
+    },
+    {
+     "n": 10,
+     "row": 1,
+     "col": 6,
+     "len": 5,
+     "answer": "URGES",
+     "clue": "Strong desires that nag at you"
+    },
+    {
+     "n": 12,
+     "row": 2,
+     "col": 0,
+     "len": 5,
+     "answer": "LITER",
+     "clue": "Bottle of water, a bit more than a quart"
+    },
+    {
+     "n": 13,
+     "row": 2,
+     "col": 6,
+     "len": 5,
+     "answer": "TEETH",
+     "clue": "Comb's row of points, or a dentist's concern"
+    },
+    {
+     "n": 14,
+     "row": 3,
+     "col": 0,
+     "len": 3,
+     "answer": "USE",
+     "clue": "Put to work"
+    },
+    {
+     "n": 15,
+     "row": 3,
+     "col": 4,
+     "len": 3,
+     "answer": "YOU",
+     "clue": "The reader of this clue"
+    },
+    {
+     "n": 17,
+     "row": 3,
+     "col": 8,
+     "len": 3,
+     "answer": "DAY",
+     "clue": "Spain's snap general election is being held on this single 24-hour period"
+    },
+    {
+     "n": 18,
+     "row": 4,
+     "col": 0,
+     "len": 4,
+     "answer": "EYED",
+     "clue": "Looked over carefully"
+    },
+    {
+     "n": 20,
+     "row": 4,
+     "col": 5,
+     "len": 3,
+     "answer": "TRI",
+     "clue": "Prefix for a bicycle's extra wheel, or a race with swimming, cycling and running"
+    },
+    {
+     "n": 22,
+     "row": 5,
+     "col": 2,
+     "len": 7,
+     "answer": "MACHETE",
+     "clue": "Jungle-clearing blade"
+    },
+    {
+     "n": 25,
+     "row": 6,
+     "col": 3,
+     "len": 3,
+     "answer": "SHE",
+     "clue": "Pronoun for a queen"
+    },
+    {
+     "n": 26,
+     "row": 6,
+     "col": 7,
+     "len": 4,
+     "answer": "SAGA",
+     "clue": "Long family epic, Norse or otherwise"
+    },
+    {
+     "n": 29,
+     "row": 7,
+     "col": 0,
+     "len": 3,
+     "answer": "GEM",
+     "clue": "Cut stone in a ring, or a treasured person"
+    },
+    {
+     "n": 32,
+     "row": 7,
+     "col": 4,
+     "len": 3,
+     "answer": "ERA",
+     "clue": "Age of the dinosaurs, say"
+    },
+    {
+     "n": 34,
+     "row": 7,
+     "col": 8,
+     "len": 3,
+     "answer": "SIX",
+     "clue": "Half a dozen"
+    },
+    {
+     "n": 35,
+     "row": 8,
+     "col": 0,
+     "len": 5,
+     "answer": "AROSE",
+     "clue": "Got out of bed"
+    },
+    {
+     "n": 37,
+     "row": 8,
+     "col": 6,
+     "len": 5,
+     "answer": "BRIDE",
+     "clue": "She is given away at the altar"
+    },
+    {
+     "n": 39,
+     "row": 9,
+     "col": 0,
+     "len": 5,
+     "answer": "SINUS",
+     "clue": "Cavity behind the cheekbone that colds clog"
+    },
+    {
+     "n": 40,
+     "row": 9,
+     "col": 6,
+     "len": 5,
+     "answer": "SEEDS",
+     "clue": "Tennis tournament's top-ranked players, or what a sower scatters"
+    },
+    {
+     "n": 41,
+     "row": 10,
+     "col": 1,
+     "len": 4,
+     "answer": "COME",
+     "clue": "Opposite of go"
+    },
+    {
+     "n": 42,
+     "row": 10,
+     "col": 7,
+     "len": 3,
+     "answer": "FRY",
+     "clue": "Cook in a pan of hot oil"
+    }
+   ],
+   "down": [
+    {
+     "n": 1,
+     "row": 0,
+     "col": 1,
+     "len": 5,
+     "answer": "DAISY",
+     "clue": "Flower whose petals you pull off to decide he loves me or not"
+    },
+    {
+     "n": 2,
+     "row": 0,
+     "col": 2,
+     "len": 6,
+     "answer": "ESTEEM",
+     "clue": "High regard"
+    },
+    {
+     "n": 3,
+     "row": 0,
+     "col": 3,
+     "len": 3,
+     "answer": "LIE",
+     "clue": "What a fib is, or what you do on a sofa"
+    },
+    {
+     "n": 4,
+     "row": 0,
+     "col": 6,
+     "len": 6,
+     "answer": "FUTURE",
+     "clue": "Time still to come"
+    },
+    {
+     "n": 5,
+     "row": 0,
+     "col": 7,
+     "len": 3,
+     "answer": "ORE",
+     "clue": "Rock mined for its metal"
+    },
+    {
+     "n": 6,
+     "row": 0,
+     "col": 8,
+     "len": 4,
+     "answer": "AGED",
+     "clue": "Like a good cheddar or wine"
+    },
+    {
+     "n": 7,
+     "row": 0,
+     "col": 9,
+     "len": 4,
+     "answer": "META",
+     "clue": "Self-referential, like a joke about jokes"
+    },
+    {
+     "n": 8,
+     "row": 1,
+     "col": 0,
+     "len": 4,
+     "answer": "BLUE",
+     "clue": "Colour of the sky on a clear day, or sad"
+    },
+    {
+     "n": 9,
+     "row": 1,
+     "col": 4,
+     "len": 3,
+     "answer": "CRY",
+     "clue": "Shed tears, or shout"
+    },
+    {
+     "n": 11,
+     "row": 1,
+     "col": 10,
+     "len": 3,
+     "answer": "SHY",
+     "clue": "Reluctant to speak up"
+    },
+    {
+     "n": 16,
+     "row": 3,
+     "col": 5,
+     "len": 5,
+     "answer": "OTHER",
+     "clue": "Not this one, but the ___"
+    },
+    {
+     "n": 19,
+     "row": 4,
+     "col": 3,
+     "len": 3,
+     "answer": "DAS",
+     "clue": "German article, like 'the' before Haus"
+    },
+    {
+     "n": 21,
+     "row": 4,
+     "col": 7,
+     "len": 3,
+     "answer": "ITS",
+     "clue": "Possessive that never takes an apostrophe"
+    },
+    {
+     "n": 23,
+     "row": 5,
+     "col": 4,
+     "len": 6,
+     "answer": "CHEESE",
+     "clue": "What you say for the camera, and what a mouse craves"
+    },
+    {
+     "n": 24,
+     "row": 5,
+     "col": 8,
+     "len": 6,
+     "answer": "EASIER",
+     "clue": "Less hard"
+    },
+    {
+     "n": 27,
+     "row": 6,
+     "col": 9,
+     "len": 5,
+     "answer": "GIDDY",
+     "clue": "Dizzy with excitement"
+    },
+    {
+     "n": 28,
+     "row": 6,
+     "col": 10,
+     "len": 4,
+     "answer": "AXES",
+     "clue": "Plural of a woodcutter's tool, and of a graph's lines"
+    },
+    {
+     "n": 29,
+     "row": 7,
+     "col": 0,
+     "len": 3,
+     "answer": "GAS",
+     "clue": "Fuel whose cousin oil has fallen about 16% this November, easing Egypt's fuel import bill"
+    },
+    {
+     "n": 30,
+     "row": 7,
+     "col": 1,
+     "len": 4,
+     "answer": "ERIC",
+     "clue": "Idle of Monty Python"
+    },
+    {
+     "n": 31,
+     "row": 7,
+     "col": 2,
+     "len": 4,
+     "answer": "MONO",
+     "clue": "Single-channel sound, not stereo"
+    },
+    {
+     "n": 33,
+     "row": 7,
+     "col": 6,
+     "len": 3,
+     "answer": "ABS",
+     "clue": "Six-pack muscles, for short"
+    },
+    {
+     "n": 36,
+     "row": 8,
+     "col": 3,
+     "len": 3,
+     "answer": "SUM",
+     "clue": "Total of an addition"
+    },
+    {
+     "n": 38,
+     "row": 8,
+     "col": 7,
+     "len": 3,
+     "answer": "REF",
+     "clue": "Whistle-blower in a football match, for short"
+    }
+   ]
+  },
+  "news": []
+ },
+ "killer": {
+  "level": 0,
+  "solution": "184623759523947168679185324857469213462531897931872546296358471345716982718294635",
+  "cages": [
+   {
+    "sum": 8,
+    "cells": [
+     42
+    ]
+   },
+   {
+    "sum": 26,
+    "cells": [
+     68,
+     69,
+     70,
+     79
+    ]
+   },
+   {
+    "sum": 18,
+    "cells": [
+     22,
+     30,
+     31
+    ]
+   },
+   {
+    "sum": 22,
+    "cells": [
+     43,
+     44,
+     53
+    ]
+   },
+   {
+    "sum": 7,
+    "cells": [
+     26,
+     35
+    ]
+   },
+   {
+    "sum": 16,
+    "cells": [
+     72,
+     73,
+     74
+    ]
+   },
+   {
+    "sum": 15,
+    "cells": [
+     10,
+     11,
+     12,
+     21
+    ]
+   },
+   {
+    "sum": 8,
+    "cells": [
+     62,
+     71,
+     80
+    ]
+   },
+   {
+    "sum": 13,
+    "cells": [
+     18,
+     19
+    ]
+   },
+   {
+    "sum": 11,
+    "cells": [
+     28,
+     37
+    ]
+   },
+   {
+    "sum": 18,
+    "cells": [
+     48,
+     49,
+     57
+    ]
+   },
+   {
+    "sum": 11,
+    "cells": [
+     75,
+     76
+    ]
+   },
+   {
+    "sum": 19,
+    "cells": [
+     6,
+     7,
+     15,
+     16
+    ]
+   },
+   {
+    "sum": 17,
+    "cells": [
+     8,
+     17
+    ]
+   },
+   {
+    "sum": 13,
+    "cells": [
+     55,
+     64
+    ]
+   },
+   {
+    "sum": 6,
+    "cells": [
+     4,
+     13
+    ]
+   },
+   {
+    "sum": 3,
+    "cells": [
+     25,
+     34
+    ]
+   },
+   {
+    "sum": 8,
+    "cells": [
+     66,
+     67
+    ]
+   },
+   {
+    "sum": 7,
+    "cells": [
+     38,
+     39
+    ]
+   },
+   {
+    "sum": 10,
+    "cells": [
+     5,
+     14
+    ]
+   },
+   {
+    "sum": 4,
+    "cells": [
+     40,
+     41
+    ]
+   },
+   {
+    "sum": 12,
+    "cells": [
+     47,
+     56,
+     65
+    ]
+   },
+   {
+    "sum": 14,
+    "cells": [
+     0,
+     1,
+     9
+    ]
+   },
+   {
+    "sum": 17,
+    "cells": [
+     58,
+     59,
+     60
+    ]
+   },
+   {
+    "sum": 12,
+    "cells": [
+     27,
+     36
+    ]
+   },
+   {
+    "sum": 11,
+    "cells": [
+     52,
+     61
+    ]
+   },
+   {
+    "sum": 16,
+    "cells": [
+     20,
+     29
+    ]
+   },
+   {
+    "sum": 8,
+    "cells": [
+     23,
+     24
+    ]
+   },
+   {
+    "sum": 4,
+    "cells": [
+     77
+    ]
+   },
+   {
+    "sum": 10,
+    "cells": [
+     2,
+     3
+    ]
+   },
+   {
+    "sum": 5,
+    "cells": [
+     54,
+     63
+    ]
+   },
+   {
+    "sum": 7,
+    "cells": [
+     50,
+     51
+    ]
+   },
+   {
+    "sum": 12,
+    "cells": [
+     45,
+     46
+    ]
+   },
+   {
+    "sum": 11,
+    "cells": [
+     32,
+     33
+    ]
+   },
+   {
+    "sum": 6,
+    "cells": [
+     78
+    ]
+   }
+  ]
+ }
+}
