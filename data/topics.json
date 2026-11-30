@@ -14,8 +14,8 @@
    "drivers": [
     "oil"
    ],
-   "now": "Pakistan's army said on November 29 that it has sent troops to Saudi Arabia under the Mecca defense pact, after Saudi Arabia intercepted three more Houthi ballistic missiles aimed at Riyadh and the Eastern Province that day and four ballistic missiles and a cruise missile on November 28. The Saudi-led coalition said it struck Houthi assets in response, while the US blockade of Iranian ports continues.",
-   "now_date": "2026-11-29"
+   "now": "US Central Command said on November 29 that its forces destroyed an Iranian unmanned boat trying to lay mines in the Strait of Hormuz, adding that the main shipping lanes remain clear and that more than 4,000 commercial ships have crossed under US protection in recent months. The Saudi-led coalition said it struck 16 Houthi military targets in Sanaa, Saada and Amran early on November 30, after Pakistan sent troops to Saudi Arabia.",
+   "now_date": "2026-11-30"
   },
   {
    "id": "pound-cbe",
@@ -30,8 +30,8 @@
    "drivers": [
     "egp-rates"
    ],
-   "now": "The central bank's dollar rate held at 54.77 buy and 54.91 sell on November 29, near its 52-week high, with policy rates at 20% deposit and 21% lending since October and the next meeting on December 17. The one-year treasury bill yield rose to 26.35% at the November 26 auction, the highest since March 2024, as US 10-year yields climbed to 4.94%.",
-   "now_date": "2026-11-29"
+   "now": "The central bank's dollar rate closed November 29 at EGP 54.56 buy and 54.70 sell, down about 2.5% in November, with policy rates at 20% deposit and 21% lending and the next meeting on December 17. The central bank sold EGP 128.67 billion of treasury bills on November 29 against a EGP 95 billion target, and auctions 00 million of one-year dollar bills on November 30.",
+   "now_date": "2026-11-30"
   },
   {
    "id": "ai-chips",
@@ -112,8 +112,8 @@
    "match": "\\b(Gaza|Hamas|Hezbollah|Lebanon|Lebanese)\\b",
    "related": [],
    "drivers": [],
-   "now": "Eight countries, including France and the UK, called on November 28 for Palestinian elections in the first quarter of 2027 after President Mahmoud Abbas postponed a legislative vote. In Israel, Benjamin Netanyahu offered to let Gadi Eisenkot serve first as prime minister in a power-sharing government, with a coalition deadline of December 6.",
-   "now_date": "2026-11-29"
+   "now": "Israel's cabinet approved on November 29 an initial pilot deployment of the US-backed International Stabilization Force into Gaza, with the stated mission of disarming Hamas; its size and start date were not given. In Israel, unity talks between Benjamin Netanyahu and Gadi Eisenkot ended without agreement the same day, ahead of a December 6 coalition deadline that can be extended to December 20.",
+   "now_date": "2026-11-30"
   },
   {
    "id": "oil",
@@ -144,13 +144,75 @@
    "id": "misr-life",
    "name": "Misr Life Insurance listing",
    "match": "Misr Life",
-   "now": "Misr Life Insurance priced its IPO at EGP 12.80 a share, valuing the insurer at about EGP 64 billion, after institutional orders of about EGP 31.2 billion covered the tranche 3.42 times. The sale of 750 million shares, 15% of the company, raises about EGP 9.6 billion; the retail tranche was 1.33 times covered on November 26 and closes on November 30, with trading expected around December 3.",
-   "now_date": "2026-11-29",
+   "now": "Misr Life Insurance priced its IPO at EGP 12.80 a share, valuing the insurer at about EGP 64 billion. By the end of November 29 retail orders covered the public tranche 9.5 times, with 356.1 million shares sought against 37.5 million offered, after the institutional tranche was covered 3.42 times; the retail offer closes on November 30 and trading is expected around December 3.",
+   "now_date": "2026-11-30",
    "related": [],
    "drivers": []
   }
  ],
  "stories": [
+  {
+   "ed": "2026-11-30",
+   "id": "story-t-bills-and-dollar-bills",
+   "lead": "T-bills and dollar bills",
+   "sec": "Markets",
+   "text": "The central bank sold EGP 128.67 billion of treasury bills on Sunday against a target of EGP 95 billion, with the 91-day yield at 25.25% and the 273-day at 26.30%, Amwal Al Ghad reported. Today it auctions $900 million of one-year dollar…",
+   "topics": [
+    "pound-cbe"
+   ]
+  },
+  {
+   "ed": "2026-11-30",
+   "id": "story-raya-buys-gpx",
+   "lead": "Raya buys GPX",
+   "sec": "Markets",
+   "text": "Raya Holding's board gave preliminary approval for its unit Raya Data Center to buy all of GPX Egypt for $145 million, in partnership with the pan-African infrastructure fund Africa50. EnterpriseAM put the funding at about $48 million of…",
+   "topics": [],
+   "removed": [
+    "ai-chips"
+   ],
+   "added": []
+  },
+  {
+   "ed": "2026-11-30",
+   "id": "story-pound-firms",
+   "lead": "Pound firms",
+   "sec": "Markets",
+   "text": "The central bank's dollar rate closed Sunday at EGP 54.56 buy and 54.70 sell, little changed on Monday morning, according to Al-Masry Al-Youm and EnterpriseAM. The dollar is down about 2.5% against the pound in November.",
+   "topics": [
+    "pound-cbe"
+   ]
+  },
+  {
+   "ed": "2026-11-30",
+   "id": "story-misr-life-offer-closes",
+   "lead": "Misr Life offer closes",
+   "sec": "Markets",
+   "text": "Retail orders for Misr Life Insurance reached 356.1 million shares by the end of Sunday, 9.5 times the 37.5 million offered, worth about EGP 4.56 billion at the EGP 12.80 price, EnterpriseAM and Al Mal reported. The institutional tranche…",
+   "topics": [
+    "misr-life"
+   ]
+  },
+  {
+   "ed": "2026-11-30",
+   "id": "story-hormuz-mine-boat",
+   "lead": "Hormuz mine boat",
+   "sec": "Regional and Gulf",
+   "text": "US Central Command said its forces destroyed an Iranian unmanned boat that was trying to lay mines in the Strait of Hormuz, and that the main shipping lanes remain clear. More than 4,000 commercial ships have crossed the strait under US…",
+   "topics": [
+    "iran-war"
+   ]
+  },
+  {
+   "ed": "2026-11-30",
+   "id": "story-gaza-stabilization-force",
+   "lead": "Gaza stabilization force",
+   "sec": "Regional and Gulf",
+   "text": "Israel's cabinet approved on Sunday the entry of an \"initial pilot\" of the US-backed International Stabilization Force into Gaza \"with one mission: disarming Hamas,\" the Israeli foreign ministry said. The force is part of the US-brokered…",
+   "topics": [
+    "gaza-lebanon"
+   ]
+  },
   {
    "ed": "2026-11-29",
    "id": "story-palestinian-elections",

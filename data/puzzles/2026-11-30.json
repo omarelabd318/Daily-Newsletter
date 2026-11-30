@@ -1,0 +1,620 @@
+{
+ "date": "2026-11-30",
+ "no": 19,
+ "crossword": {
+  "size": 11,
+  "grid": [
+   "#SPIT##TOP#",
+   "SPINE#LUCID",
+   "PANDA#IRENE",
+   "ANTI#SONATA",
+   "###GAIN#NON",
+   "##HOSTESS##",
+   "AKA#HELP###",
+   "MARCOS#RITA",
+   "ERROR#AIDES",
+   "SMOKE#SNEAK",
+   "#AWE##STAR#"
+  ],
+  "clues": {
+   "across": [
+    {
+     "n": 1,
+     "row": 0,
+     "col": 1,
+     "len": 4,
+     "answer": "SPIT",
+     "clue": "Rotisserie skewer, or what a camel does when annoyed"
+    },
+    {
+     "n": 5,
+     "row": 0,
+     "col": 7,
+     "len": 3,
+     "answer": "TOP",
+     "clue": "Where Spain's Popular Party finished in Sunday's snap election"
+    },
+    {
+     "n": 8,
+     "row": 1,
+     "col": 0,
+     "len": 5,
+     "answer": "SPINE",
+     "clue": "Backbone, or the part of a book you read on the shelf"
+    },
+    {
+     "n": 9,
+     "row": 1,
+     "col": 6,
+     "len": 5,
+     "answer": "LUCID",
+     "clue": "Clear-headed, like some dreams"
+    },
+    {
+     "n": 11,
+     "row": 2,
+     "col": 0,
+     "len": 5,
+     "answer": "PANDA",
+     "clue": "Black-and-white bamboo eater"
+    },
+    {
+     "n": 12,
+     "row": 2,
+     "col": 6,
+     "len": 5,
+     "answer": "IRENE",
+     "clue": "Goodnight, ___ (Lead Belly folk standard)"
+    },
+    {
+     "n": 13,
+     "row": 3,
+     "col": 0,
+     "len": 4,
+     "answer": "ANTI",
+     "clue": "Prefix for against, or a poker stake"
+    },
+    {
+     "n": 14,
+     "row": 3,
+     "col": 5,
+     "len": 6,
+     "answer": "SONATA",
+     "clue": "Piece for a soloist, often in three movements"
+    },
+    {
+     "n": 15,
+     "row": 4,
+     "col": 3,
+     "len": 4,
+     "answer": "GAIN",
+     "clue": "No pain, no ___"
+    },
+    {
+     "n": 17,
+     "row": 4,
+     "col": 8,
+     "len": 3,
+     "answer": "NON",
+     "clue": "French 'no'"
+    },
+    {
+     "n": 18,
+     "row": 5,
+     "col": 2,
+     "len": 7,
+     "answer": "HOSTESS",
+     "clue": "She greets diners at the door"
+    },
+    {
+     "n": 20,
+     "row": 6,
+     "col": 0,
+     "len": 3,
+     "answer": "AKA",
+     "clue": "Alias abbreviation"
+    },
+    {
+     "n": 22,
+     "row": 6,
+     "col": 4,
+     "len": 4,
+     "answer": "HELP",
+     "clue": "Beatles film and song with an exclamation mark"
+    },
+    {
+     "n": 23,
+     "row": 7,
+     "col": 0,
+     "len": 6,
+     "answer": "MARCOS",
+     "clue": "Philippine dictator ousted in 1986, with Imelda"
+    },
+    {
+     "n": 25,
+     "row": 7,
+     "col": 7,
+     "len": 4,
+     "answer": "RITA",
+     "clue": "Hayworth of 'Gilda'"
+    },
+    {
+     "n": 29,
+     "row": 8,
+     "col": 0,
+     "len": 5,
+     "answer": "ERROR",
+     "clue": "Typo, say"
+    },
+    {
+     "n": 30,
+     "row": 8,
+     "col": 6,
+     "len": 5,
+     "answer": "AIDES",
+     "clue": "West Wing staffers"
+    },
+    {
+     "n": 31,
+     "row": 9,
+     "col": 0,
+     "len": 5,
+     "answer": "SMOKE",
+     "clue": "Signal sent by a chimney or a cardinal election"
+    },
+    {
+     "n": 32,
+     "row": 9,
+     "col": 6,
+     "len": 5,
+     "answer": "SNEAK",
+     "clue": "Move quietly, or a preview"
+    },
+    {
+     "n": 33,
+     "row": 10,
+     "col": 1,
+     "len": 3,
+     "answer": "AWE",
+     "clue": "Wonder felt at the Grand Canyon"
+    },
+    {
+     "n": 34,
+     "row": 10,
+     "col": 6,
+     "len": 4,
+     "answer": "STAR",
+     "clue": "Hollywood Walk of Fame shape"
+    }
+   ],
+   "down": [
+    {
+     "n": 1,
+     "row": 0,
+     "col": 1,
+     "len": 4,
+     "answer": "SPAN",
+     "clue": "What a bridge does across a river"
+    },
+    {
+     "n": 2,
+     "row": 0,
+     "col": 2,
+     "len": 4,
+     "answer": "PINT",
+     "clue": "Pub measure of beer"
+    },
+    {
+     "n": 3,
+     "row": 0,
+     "col": 3,
+     "len": 6,
+     "answer": "INDIGO",
+     "clue": "Colour between blue and violet in the rainbow"
+    },
+    {
+     "n": 4,
+     "row": 0,
+     "col": 4,
+     "len": 3,
+     "answer": "TEA",
+     "clue": "Earl Grey, for one"
+    },
+    {
+     "n": 5,
+     "row": 0,
+     "col": 7,
+     "len": 4,
+     "answer": "TURN",
+     "clue": "Spain's vote this week was a sharp one to the right"
+    },
+    {
+     "n": 6,
+     "row": 0,
+     "col": 8,
+     "len": 6,
+     "answer": "OCEANS",
+     "clue": "Eleven, twelve and thirteen follow this heist film number"
+    },
+    {
+     "n": 7,
+     "row": 0,
+     "col": 9,
+     "len": 5,
+     "answer": "PINTO",
+     "clue": "Spotted horse or a kind of bean"
+    },
+    {
+     "n": 8,
+     "row": 1,
+     "col": 0,
+     "len": 3,
+     "answer": "SPA",
+     "clue": "Place for a massage and mud wrap"
+    },
+    {
+     "n": 9,
+     "row": 1,
+     "col": 6,
+     "len": 6,
+     "answer": "LIONEL",
+     "clue": "Messi or Richie"
+    },
+    {
+     "n": 10,
+     "row": 1,
+     "col": 10,
+     "len": 4,
+     "answer": "DEAN",
+     "clue": "University college head, or James of 'Rebel Without a Cause'"
+    },
+    {
+     "n": 14,
+     "row": 3,
+     "col": 5,
+     "len": 5,
+     "answer": "SITES",
+     "clue": "Web addresses, loosely"
+    },
+    {
+     "n": 16,
+     "row": 4,
+     "col": 4,
+     "len": 6,
+     "answer": "ASHORE",
+     "clue": "Washed up on the beach"
+    },
+    {
+     "n": 18,
+     "row": 5,
+     "col": 2,
+     "len": 6,
+     "answer": "HARROW",
+     "clue": "Farm tool for breaking up soil, or a famous English school"
+    },
+    {
+     "n": 19,
+     "row": 5,
+     "col": 7,
+     "len": 6,
+     "answer": "SPRINT",
+     "clue": "Race of 100 metres"
+    },
+    {
+     "n": 20,
+     "row": 6,
+     "col": 0,
+     "len": 4,
+     "answer": "AMES",
+     "clue": "Iowa city home to a state university"
+    },
+    {
+     "n": 21,
+     "row": 6,
+     "col": 1,
+     "len": 5,
+     "answer": "KARMA",
+     "clue": "What goes around comes around"
+    },
+    {
+     "n": 24,
+     "row": 7,
+     "col": 3,
+     "len": 4,
+     "answer": "COKE",
+     "clue": "Fizzy cola brand, or fuel made from coal"
+    },
+    {
+     "n": 26,
+     "row": 7,
+     "col": 8,
+     "len": 4,
+     "answer": "IDEA",
+     "clue": "Light bulb moment"
+    },
+    {
+     "n": 27,
+     "row": 7,
+     "col": 9,
+     "len": 4,
+     "answer": "TEAR",
+     "clue": "Rip, or a drop from the eye"
+    },
+    {
+     "n": 28,
+     "row": 7,
+     "col": 10,
+     "len": 3,
+     "answer": "ASK",
+     "clue": "Pose a question"
+    },
+    {
+     "n": 30,
+     "row": 8,
+     "col": 6,
+     "len": 3,
+     "answer": "ASS",
+     "clue": "Donkey"
+    }
+   ]
+  },
+  "news": []
+ },
+ "killer": {
+  "level": 1,
+  "solution": "971624358356817492824395617642178935735962841198543726467259183513486279289731564",
+  "cages": [
+   {
+    "sum": 13,
+    "cells": [
+     3,
+     4,
+     5,
+     13
+    ]
+   },
+   {
+    "sum": 20,
+    "cells": [
+     22,
+     23,
+     24
+    ]
+   },
+   {
+    "sum": 7,
+    "cells": [
+     6,
+     15
+    ]
+   },
+   {
+    "sum": 4,
+    "cells": [
+     76,
+     77
+    ]
+   },
+   {
+    "sum": 14,
+    "cells": [
+     28,
+     36,
+     37
+    ]
+   },
+   {
+    "sum": 19,
+    "cells": [
+     52,
+     53,
+     61,
+     62
+    ]
+   },
+   {
+    "sum": 11,
+    "cells": [
+     12,
+     21
+    ]
+   },
+   {
+    "sum": 9,
+    "cells": [
+     25,
+     34,
+     35
+    ]
+   },
+   {
+    "sum": 13,
+    "cells": [
+     41,
+     42,
+     50
+    ]
+   },
+   {
+    "sum": 2,
+    "cells": [
+     19
+    ]
+   },
+   {
+    "sum": 26,
+    "cells": [
+     39,
+     47,
+     48,
+     49
+    ]
+   },
+   {
+    "sum": 16,
+    "cells": [
+     70,
+     71
+    ]
+   },
+   {
+    "sum": 22,
+    "cells": [
+     57,
+     66,
+     74,
+     75
+    ]
+   },
+   {
+    "sum": 13,
+    "cells": [
+     58,
+     67
+    ]
+   },
+   {
+    "sum": 13,
+    "cells": [
+     31,
+     40
+    ]
+   },
+   {
+    "sum": 10,
+    "cells": [
+     11,
+     20
+    ]
+   },
+   {
+    "sum": 17,
+    "cells": [
+     51,
+     59,
+     60
+    ]
+   },
+   {
+    "sum": 11,
+    "cells": [
+     64,
+     72,
+     73
+    ]
+   },
+   {
+    "sum": 20,
+    "cells": [
+     0,
+     1,
+     2,
+     9
+    ]
+   },
+   {
+    "sum": 14,
+    "cells": [
+     45,
+     46,
+     54
+    ]
+   },
+   {
+    "sum": 17,
+    "cells": [
+     8,
+     17,
+     26
+    ]
+   },
+   {
+    "sum": 17,
+    "cells": [
+     32,
+     33
+    ]
+   },
+   {
+    "sum": 15,
+    "cells": [
+     78,
+     79,
+     80
+    ]
+   },
+   {
+    "sum": 8,
+    "cells": [
+     29,
+     30,
+     38
+    ]
+   },
+   {
+    "sum": 7,
+    "cells": [
+     14
+    ]
+   },
+   {
+    "sum": 14,
+    "cells": [
+     7,
+     16
+    ]
+   },
+   {
+    "sum": 13,
+    "cells": [
+     55,
+     56
+    ]
+   },
+   {
+    "sum": 6,
+    "cells": [
+     27
+    ]
+   },
+   {
+    "sum": 5,
+    "cells": [
+     43,
+     44
+    ]
+   },
+   {
+    "sum": 8,
+    "cells": [
+     68,
+     69
+    ]
+   },
+   {
+    "sum": 5,
+    "cells": [
+     10
+    ]
+   },
+   {
+    "sum": 8,
+    "cells": [
+     18
+    ]
+   },
+   {
+    "sum": 5,
+    "cells": [
+     63
+    ]
+   },
+   {
+    "sum": 3,
+    "cells": [
+     65
+    ]
+   }
+  ]
+ }
+}
