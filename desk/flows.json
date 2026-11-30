@@ -507,6 +507,30 @@
     }
    ],
    "note": "Egyptians sold a net EGP 147.987m, foreigners bought 224.945m and Arabs sold 76.958m (Arab Finance); the split by institutions and individuals was not found."
+  },
+  {
+   "date": "2026-11-29",
+   "confirmed": false,
+   "rows": {
+    "Egyptian investors": -0.0649,
+    "Arab investors": 0.0252,
+    "Foreign investors": 0.0396
+   },
+   "sources": [
+    "Youm7",
+    "Misr El Gedida"
+   ],
+   "turnover": 5.8,
+   "links": [
+    {
+     "source": "Youm7",
+     "url": "https://www.youm7.com/story/2026/11/29/أخبار-البورصة-اليوم-الأحد-29-11-2026/7636971"
+    },
+    {
+     "source": "Misr El Gedida",
+     "url": "https://www.misrelgdeda.com/economy/صعود-جماعي-لمؤشرات-البورصة-ختام-تعاملات-جلسة-اليوم-3"
+    }
+   ]
   }
  ]
 }
