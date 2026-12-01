@@ -1,12 +1,30 @@
 {
  "note": "The desk's stocks' coming results and dividends, from TradingView (fetch_calendar.py); for the US stocks, declared dividends and stock splits from Polygon. Results dates for Egyptian companies are often TradingView's estimate until the company announces one.",
- "fetched": "2026-11-30",
+ "fetched": "2026-12-01",
  "items": [
   {
-   "t": "CLHO",
+   "t": "ALCN",
    "market": "egx",
    "kind": "results",
-   "date": "2026-11-30",
+   "date": "2026-12-02",
+   "period": "2026-09-30",
+   "time": null,
+   "expected": true
+  },
+  {
+   "t": "EGAL",
+   "market": "egx",
+   "kind": "results",
+   "date": "2026-12-02",
+   "period": "2026-09-30",
+   "time": null,
+   "expected": true
+  },
+  {
+   "t": "EMFD",
+   "market": "egx",
+   "kind": "results",
+   "date": "2026-12-02",
    "period": "2026-09-30",
    "time": null,
    "expected": true
@@ -21,6 +39,15 @@
    "cur": "$",
    "declared": "2026-11-17",
    "src": "Polygon"
+  },
+  {
+   "t": "SKPC",
+   "market": "egx",
+   "kind": "results",
+   "date": "2026-12-02",
+   "period": "2026-09-30",
+   "time": null,
+   "expected": true
   },
   {
    "t": "GOOGL",
