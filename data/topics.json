@@ -14,8 +14,8 @@
    "drivers": [
     "oil"
    ],
-   "now": "US Central Command said on November 29 that its forces destroyed an Iranian unmanned boat trying to lay mines in the Strait of Hormuz, adding that the main shipping lanes remain clear and that more than 4,000 commercial ships have crossed under US protection in recent months. The Saudi-led coalition said it struck 16 Houthi military targets in Sanaa, Saada and Amran early on November 30, after Pakistan sent troops to Saudi Arabia.",
-   "now_date": "2026-11-30"
+   "now": "President Trump warned Israel not to attack Iran before its post-election government is formed, Axios reported on November 30, as Gadi Eisenkot tries to build a minority government. Iran's rial crossed 3 million to the dollar on the unofficial market on November 29, a record low, and a Houthi drone set fire to a gas station in Khamis Mushait in Saudi Arabia on November 30.",
+   "now_date": "2026-12-01"
   },
   {
    "id": "pound-cbe",
@@ -30,8 +30,8 @@
    "drivers": [
     "egp-rates"
    ],
-   "now": "The central bank's dollar rate closed November 29 at EGP 54.56 buy and 54.70 sell, down about 2.5% in November, with policy rates at 20% deposit and 21% lending and the next meeting on December 17. The central bank sold EGP 128.67 billion of treasury bills on November 29 against a EGP 95 billion target, and auctions 00 million of one-year dollar bills on November 30.",
-   "now_date": "2026-11-30"
+   "now": "The central bank's dollar rate closed November 30 at EGP 54.36 buy and 54.50 sell, within about 2% of its 52-week low, with policy rates at 20% deposit and 21% lending and the next meeting on December 17. The central bank sold $926 million of one-year dollar bills on November 30 at about 4.6%, up from 4.5% on November 9, while the one-year pound bill yields 26.35%.",
+   "now_date": "2026-12-01"
   },
   {
    "id": "ai-chips",
@@ -46,8 +46,8 @@
    "drivers": [
     "ai-spending"
    ],
-   "now": "Nvidia's board unanimously reinstated Jensen Huang as chief executive 11 days after he resigned, and he now faces questions from Congress; Nvidia rose 0.8% to $150.49 on November 27 as the Nasdaq gained 2.31% to 24,129.50 to end its best week since April 2025.",
-   "now_date": "2026-11-29"
+   "now": "The Nasdaq rose 1.45% to 24,479.21 on November 30 as AI stocks rebounded, with Alphabet up 7.35% and Nvidia 1.4% to $152.55, but it lost 3.77% over November. Nvidia chief executive Jensen Huang faces a closed-door House interview on December 1 and the Senate Banking Committee on December 3.",
+   "now_date": "2026-12-01"
   },
   {
    "id": "us-midterms",
@@ -103,8 +103,8 @@
     ]
    ],
    "drivers": [],
-   "now": "Egypt reached a staff-level agreement with the IMF on the eighth and final review of its $8 billion program, worth about $2.3 billion, with board approval expected in December before the program expires on December 15. Planning Minister Ahmed Rostom said Egypt targets more than $22 billion of foreign direct investment next fiscal year, and a National Economic Transformation Programme is due next month.",
-   "now_date": "2026-11-29"
+   "now": "Egypt's $8 billion IMF program expires on December 15, with board approval of the eighth and final review, worth about $2.3 billion, still pending. The government and the central bank are preparing a four-year National Economic Transformation Programme to replace it, due to be finalized by the end of December.",
+   "now_date": "2026-12-01"
   },
   {
    "id": "gaza-lebanon",
@@ -112,8 +112,8 @@
    "match": "\\b(Gaza|Hamas|Hezbollah|Lebanon|Lebanese)\\b",
    "related": [],
    "drivers": [],
-   "now": "Israel's cabinet approved on November 29 an initial pilot deployment of the US-backed International Stabilization Force into Gaza, with the stated mission of disarming Hamas; its size and start date were not given. In Israel, unity talks between Benjamin Netanyahu and Gadi Eisenkot ended without agreement the same day, ahead of a December 6 coalition deadline that can be extended to December 20.",
-   "now_date": "2026-11-30"
+   "now": "Israel's cabinet approved on November 29 an initial pilot deployment of the US-backed International Stabilization Force into Gaza, and Reuters reported that foreign peacekeepers could enter as soon as January under a narrower mandate than the UN approved in 2025. Trump met Board of Peace officials, including Jared Kushner and Tony Blair, on November 30.",
+   "now_date": "2026-12-01"
   },
   {
    "id": "oil",
@@ -128,8 +128,8 @@
    "drivers": [
     "oil"
    ],
-   "now": "Brent's January contract fell 1.2% to $95.44 on November 27 but gained about 3% on the week, its first weekly rise in November, and is down 15.9% for the month. OPEC+ meets on November 29, with members agreed in principle to hold first-quarter 2027 output targets, according to Reuters sources.",
-   "now_date": "2026-11-29"
+   "now": "Brent's February contract settled 0.4% lower at $90.44 on November 30 and rose about 1.7% to near $92 early on December 1 after a Houthi drone strike in Saudi Arabia. OPEC+ has put off 2027 quotas to June at the latest, keeping first-quarter targets in place.",
+   "now_date": "2026-12-01"
   },
   {
    "id": "saudi-deployment",
@@ -144,13 +144,153 @@
    "id": "misr-life",
    "name": "Misr Life Insurance listing",
    "match": "Misr Life",
-   "now": "Misr Life Insurance priced its IPO at EGP 12.80 a share, valuing the insurer at about EGP 64 billion. By the end of November 29 retail orders covered the public tranche 9.5 times, with 356.1 million shares sought against 37.5 million offered, after the institutional tranche was covered 3.42 times; the retail offer closes on November 30 and trading is expected around December 3.",
-   "now_date": "2026-11-30",
+   "now": "Misr Life Insurance's retail tranche closed on November 30 covered 53.8 times, with orders for about 2.02 billion shares against 37.5 million offered, after the institutional tranche was covered 3.42 times. Priced at EGP 12.80, the sale values the state insurer at about EGP 64 billion and raises about EGP 9.6 billion; trading is expected to start on or around December 3.",
+   "now_date": "2026-12-01",
    "related": [],
    "drivers": []
   }
  ],
  "stories": [
+  {
+   "ed": "2026-12-01",
+   "id": "story-wall-street-ends-november",
+   "lead": "Wall Street ends November",
+   "sec": "Markets",
+   "text": "The S&P 500 rose 0.65% to 7,344.73 on Monday, the Nasdaq 1.45% to 24,479.21 and the Dow Jones 0.10% to 50,823.73, its fifth straight gain, as AI stocks rebounded and Alphabet jumped 7.35%. All three still lost ground in November: the S&P…",
+   "topics": [
+    "ai-chips"
+   ],
+   "added": [
+    "ai-chips"
+   ],
+   "removed": []
+  },
+  {
+   "ed": "2026-12-01",
+   "id": "story-trump-warns-israel",
+   "lead": "Trump warns Israel",
+   "sec": "Regional and Gulf",
+   "text": "President Donald Trump warned Israel not to attack Iran before its post-election picture clears, Axios reported on Monday, according to MS NOW and Ahram Online. Former army chief Gadi Eisenkot, tasked with forming a government, spoke to…",
+   "topics": [
+    "iran-war"
+   ]
+  },
+  {
+   "ed": "2026-12-01",
+   "id": "story-sisi-on-fuel-tankers",
+   "lead": "Sisi on fuel tankers",
+   "sec": "Egypt News",
+   "text": "President Abdel Fattah El Sisi said on Monday there were \"technical problems\" in limiting fuel tankers to set hours after last week's Ring Road fire in Warraq, Giza, which the health minister put at 34 dead. Speaking at the Police Academy,…",
+   "topics": [],
+   "added": [],
+   "removed": [
+    "oil"
+   ]
+  },
+  {
+   "ed": "2026-12-01",
+   "id": "story-pound-holds-firm",
+   "lead": "Pound holds firm",
+   "sec": "Markets",
+   "text": "The central bank's dollar rate closed Monday at EGP 54.36 buy and 54.50 sell, within about 2% of its 52-week low, confirmed by Al Mal and Al-Masry Al-Youm.",
+   "topics": [
+    "pound-cbe"
+   ],
+   "added": [
+    "pound-cbe"
+   ],
+   "removed": []
+  },
+  {
+   "ed": "2026-12-01",
+   "id": "story-post-imf-plan",
+   "lead": "Post-IMF plan",
+   "sec": "Egypt News",
+   "text": "The government and the central bank are preparing a four-year National Economic Transformation Programme, Planning Minister Ahmed Rostom said, with the plan to be finalized by the end of December, according to Daily News Egypt and…",
+   "topics": [
+    "imf"
+   ]
+  },
+  {
+   "ed": "2026-12-01",
+   "id": "story-oil-and-gold",
+   "lead": "Oil and gold",
+   "sec": "Markets",
+   "text": "Brent's February contract settled 0.4% lower at $90.44 on Monday, Reuters reported, then rose about 1.7% to near $92 early Tuesday after the Houthi drone strike in Saudi Arabia. Gold closed near $3,626, Kitco data show, down about 5% in…",
+   "topics": [
+    "oil"
+   ],
+   "added": [
+    "oil"
+   ],
+   "removed": []
+  },
+  {
+   "ed": "2026-12-01",
+   "id": "story-misr-life-53-8-times",
+   "lead": "Misr Life 53.8 times",
+   "sec": "Markets",
+   "text": "Retail orders for Misr Life Insurance reached about 2.02 billion shares against 37.5 million offered, 53.8 times coverage, the EGX said, after the institutional tranche was covered 3.42 times. At the final price of EGP 12.80, the state…",
+   "topics": [
+    "misr-life"
+   ]
+  },
+  {
+   "ed": "2026-12-01",
+   "id": "story-iraq-oil-talks",
+   "lead": "Iraq oil talks",
+   "sec": "Egypt News",
+   "text": "Petroleum Minister Karim Badawi and Iraqi Oil Minister Basim Mohammed Khudair agreed in Baghdad to form a joint working group that will draft a memorandum of understanding on oil and gas, Daily News Egypt and Arab Finance reported. Badawi…",
+   "topics": [
+    "oil"
+   ]
+  },
+  {
+   "ed": "2026-12-01",
+   "id": "story-iran-s-rial-collapses",
+   "lead": "Iran's rial collapses",
+   "sec": "Regional and Gulf",
+   "text": "Iran's rial crossed 3 million to the dollar on the unofficial market on Sunday, a record low, Euronews and Fox Business reported. US Treasury Secretary Scott Bessent likened it to Weimar Germany's hyperinflation and said Washington will…",
+   "topics": [
+    "iran-war"
+   ]
+  },
+  {
+   "ed": "2026-12-01",
+   "id": "story-gaza-force-timing",
+   "lead": "Gaza force timing",
+   "sec": "Regional and Gulf",
+   "text": "Foreign peacekeepers backed by the Board of Peace could enter Gaza as soon as January under a narrower mandate than the UN approved in 2025, Reuters reported, citing sources. Trump met Board of Peace officials, including Jared Kushner and…",
+   "topics": [
+    "gaza-lebanon"
+   ]
+  },
+  {
+   "ed": "2026-12-01",
+   "id": "story-egx30-rally",
+   "lead": "EGX30 rally",
+   "sec": "Markets",
+   "text": "The EGX30 rose 0.80% to 51,151.80 on Monday, leaving it up 22.3% this year, on turnover of about EGP 17.9 billion, roughly three times Sunday's, EnterpriseAM and Youm7 reported. Local investors were the only net sellers. Talaat Moustafa…",
+   "topics": [],
+   "removed": [
+    "gas-fertilizer"
+   ],
+   "added": []
+  },
+  {
+   "ed": "2026-12-01",
+   "id": "story-dollar-bill-sale",
+   "lead": "Dollar bill sale",
+   "sec": "Markets",
+   "text": "The central bank sold $926 million of one-year dollar treasury bills on Monday against a $900 million target, at an average yield of about 4.6%, Asharq Al-Awsat and Masrawy reported, up from 4.5% at the November 9 sale. The issue rolls…",
+   "topics": [
+    "pound-cbe"
+   ],
+   "added": [
+    "pound-cbe"
+   ],
+   "removed": []
+  },
   {
    "ed": "2026-11-30",
    "id": "story-t-bills-and-dollar-bills",

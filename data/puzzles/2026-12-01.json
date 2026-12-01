@@ -1,0 +1,616 @@
+{
+ "date": "2026-12-01",
+ "no": 20,
+ "crossword": {
+  "size": 11,
+  "grid": [
+   "###DAM##ALT",
+   "NEBULA#AREA",
+   "OVERLY#TRAP",
+   "RITE##TEASE",
+   "#LASTLY#YES",
+   "###SHIPS###",
+   "GIG#IDEALS#",
+   "OVENS##FOIL",
+   "TONE#SIERRA",
+   "TRIO#ASLEEP",
+   "AYE##WHY###"
+  ],
+  "clues": {
+   "across": [
+    {
+     "n": 1,
+     "row": 0,
+     "col": 3,
+     "len": 3,
+     "answer": "DAM",
+     "clue": "Aswan structure that tamed the Nile"
+    },
+    {
+     "n": 4,
+     "row": 0,
+     "col": 8,
+     "len": 3,
+     "answer": "ALT",
+     "clue": "Keyboard key held with Tab to switch windows"
+    },
+    {
+     "n": 7,
+     "row": 1,
+     "col": 0,
+     "len": 6,
+     "answer": "NEBULA",
+     "clue": "Stellar nursery seen as a glowing cloud"
+    },
+    {
+     "n": 10,
+     "row": 1,
+     "col": 7,
+     "len": 4,
+     "answer": "AREA",
+     "clue": "Length times width"
+    },
+    {
+     "n": 11,
+     "row": 2,
+     "col": 0,
+     "len": 6,
+     "answer": "OVERLY",
+     "clue": "To an excessive degree"
+    },
+    {
+     "n": 12,
+     "row": 2,
+     "col": 7,
+     "len": 4,
+     "answer": "TRAP",
+     "clue": "Snare for a mouse"
+    },
+    {
+     "n": 13,
+     "row": 3,
+     "col": 0,
+     "len": 4,
+     "answer": "RITE",
+     "clue": "Ceremony of passage"
+    },
+    {
+     "n": 14,
+     "row": 3,
+     "col": 6,
+     "len": 5,
+     "answer": "TEASE",
+     "clue": "Playfully rib"
+    },
+    {
+     "n": 15,
+     "row": 4,
+     "col": 1,
+     "len": 6,
+     "answer": "LASTLY",
+     "clue": "Finally, in a list"
+    },
+    {
+     "n": 18,
+     "row": 4,
+     "col": 8,
+     "len": 3,
+     "answer": "YES",
+     "clue": "Affirmative vote"
+    },
+    {
+     "n": 19,
+     "row": 5,
+     "col": 3,
+     "len": 5,
+     "answer": "SHIPS",
+     "clue": "Fleet members that sail in a convoy"
+    },
+    {
+     "n": 21,
+     "row": 6,
+     "col": 0,
+     "len": 3,
+     "answer": "GIG",
+     "clue": "One-night band booking"
+    },
+    {
+     "n": 24,
+     "row": 6,
+     "col": 4,
+     "len": 6,
+     "answer": "IDEALS",
+     "clue": "Standards of perfection"
+    },
+    {
+     "n": 27,
+     "row": 7,
+     "col": 0,
+     "len": 5,
+     "answer": "OVENS",
+     "clue": "Where bakers work wonders at 200 degrees"
+    },
+    {
+     "n": 29,
+     "row": 7,
+     "col": 7,
+     "len": 4,
+     "answer": "FOIL",
+     "clue": "What Estonia says it did to an arson plot against a drone factory near Tallinn"
+    },
+    {
+     "n": 31,
+     "row": 8,
+     "col": 0,
+     "len": 4,
+     "answer": "TONE",
+     "clue": "Manner of voice, or the quality of a note"
+    },
+    {
+     "n": 32,
+     "row": 8,
+     "col": 5,
+     "len": 6,
+     "answer": "SIERRA",
+     "clue": "S in the phonetic alphabet"
+    },
+    {
+     "n": 34,
+     "row": 9,
+     "col": 0,
+     "len": 4,
+     "answer": "TRIO",
+     "clue": "Three-piece band"
+    },
+    {
+     "n": 35,
+     "row": 9,
+     "col": 5,
+     "len": 6,
+     "answer": "ASLEEP",
+     "clue": "Out for the night"
+    },
+    {
+     "n": 36,
+     "row": 10,
+     "col": 0,
+     "len": 3,
+     "answer": "AYE",
+     "clue": "Sailor's yes"
+    },
+    {
+     "n": 37,
+     "row": 10,
+     "col": 5,
+     "len": 3,
+     "answer": "WHY",
+     "clue": "Question a toddler asks again and again"
+    }
+   ],
+   "down": [
+    {
+     "n": 1,
+     "row": 0,
+     "col": 3,
+     "len": 6,
+     "answer": "DURESS",
+     "clue": "Threat that voids a signed contract"
+    },
+    {
+     "n": 2,
+     "row": 0,
+     "col": 4,
+     "len": 3,
+     "answer": "ALL",
+     "clue": "Every last one"
+    },
+    {
+     "n": 3,
+     "row": 0,
+     "col": 5,
+     "len": 3,
+     "answer": "MAY",
+     "clue": "Month between April and June, or a verb of permission"
+    },
+    {
+     "n": 4,
+     "row": 0,
+     "col": 8,
+     "len": 5,
+     "answer": "ARRAY",
+     "clue": "Orderly display"
+    },
+    {
+     "n": 5,
+     "row": 0,
+     "col": 9,
+     "len": 5,
+     "answer": "LEASE",
+     "clue": "Flat renter's contract"
+    },
+    {
+     "n": 6,
+     "row": 0,
+     "col": 10,
+     "len": 5,
+     "answer": "TAPES",
+     "clue": "Measuring strips in a tailor's kit"
+    },
+    {
+     "n": 7,
+     "row": 1,
+     "col": 0,
+     "len": 3,
+     "answer": "NOR",
+     "clue": "Partner of neither"
+    },
+    {
+     "n": 8,
+     "row": 1,
+     "col": 1,
+     "len": 4,
+     "answer": "EVIL",
+     "clue": "Opposite of good, in a morality play"
+    },
+    {
+     "n": 9,
+     "row": 1,
+     "col": 2,
+     "len": 4,
+     "answer": "BETA",
+     "clue": "Second Greek letter, or a test version of software"
+    },
+    {
+     "n": 10,
+     "row": 1,
+     "col": 7,
+     "len": 3,
+     "answer": "ATE",
+     "clue": "Had for dinner"
+    },
+    {
+     "n": 14,
+     "row": 3,
+     "col": 6,
+     "len": 4,
+     "answer": "TYPE",
+     "clue": "Blood group, say"
+    },
+    {
+     "n": 16,
+     "row": 4,
+     "col": 4,
+     "len": 4,
+     "answer": "THIS",
+     "clue": "Not that, but ___"
+    },
+    {
+     "n": 17,
+     "row": 4,
+     "col": 5,
+     "len": 3,
+     "answer": "LID",
+     "clue": "Pot's cover"
+    },
+    {
+     "n": 20,
+     "row": 5,
+     "col": 7,
+     "len": 6,
+     "answer": "SAFELY",
+     "clue": "Without a scratch"
+    },
+    {
+     "n": 21,
+     "row": 6,
+     "col": 0,
+     "len": 5,
+     "answer": "GOTTA",
+     "clue": "Informal must, as in a song title 'I ___ Feeling'"
+    },
+    {
+     "n": 22,
+     "row": 6,
+     "col": 1,
+     "len": 5,
+     "answer": "IVORY",
+     "clue": "Piano key material, once"
+    },
+    {
+     "n": 23,
+     "row": 6,
+     "col": 2,
+     "len": 5,
+     "answer": "GENIE",
+     "clue": "Lamp dweller granting three wishes"
+    },
+    {
+     "n": 25,
+     "row": 6,
+     "col": 8,
+     "len": 4,
+     "answer": "LORE",
+     "clue": "Traditional tales and wisdom"
+    },
+    {
+     "n": 26,
+     "row": 6,
+     "col": 9,
+     "len": 4,
+     "answer": "SIRE",
+     "clue": "Father a foal, or address a king"
+    },
+    {
+     "n": 28,
+     "row": 7,
+     "col": 3,
+     "len": 3,
+     "answer": "NEO",
+     "clue": "Prefix for new, or the One in The Matrix"
+    },
+    {
+     "n": 30,
+     "row": 7,
+     "col": 10,
+     "len": 3,
+     "answer": "LAP",
+     "clue": "One circuit of the track"
+    },
+    {
+     "n": 32,
+     "row": 8,
+     "col": 5,
+     "len": 3,
+     "answer": "SAW",
+     "clue": "Carpenter's cutting tool, or a past tense of see"
+    },
+    {
+     "n": 33,
+     "row": 8,
+     "col": 6,
+     "len": 3,
+     "answer": "ISH",
+     "clue": "Suffix meaning roughly, as in a vague hour"
+    }
+   ]
+  },
+  "news": []
+ },
+ "killer": {
+  "level": 2,
+  "solution": "361785942429631578875429163147962835982543617653817429218354796736198254594276381",
+  "cages": [
+   {
+    "sum": 27,
+    "cells": [
+     11,
+     12,
+     20,
+     29
+    ]
+   },
+   {
+    "sum": 12,
+    "cells": [
+     24,
+     33,
+     34
+    ]
+   },
+   {
+    "sum": 10,
+    "cells": [
+     8,
+     17
+    ]
+   },
+   {
+    "sum": 17,
+    "cells": [
+     36,
+     45,
+     54
+    ]
+   },
+   {
+    "sum": 9,
+    "cells": [
+     64,
+     65
+    ]
+   },
+   {
+    "sum": 9,
+    "cells": [
+     70,
+     71
+    ]
+   },
+   {
+    "sum": 17,
+    "cells": [
+     41,
+     42,
+     43,
+     44
+    ]
+   },
+   {
+    "sum": 14,
+    "cells": [
+     1,
+     2,
+     3
+    ]
+   },
+   {
+    "sum": 14,
+    "cells": [
+     72,
+     73
+    ]
+   },
+   {
+    "sum": 8,
+    "cells": [
+     46,
+     47
+    ]
+   },
+   {
+    "sum": 15,
+    "cells": [
+     37,
+     38,
+     39
+    ]
+   },
+   {
+    "sum": 17,
+    "cells": [
+     52,
+     53,
+     62
+    ]
+   },
+   {
+    "sum": 14,
+    "cells": [
+     25,
+     26,
+     35
+    ]
+   },
+   {
+    "sum": 25,
+    "cells": [
+     59,
+     60,
+     61,
+     69,
+     78
+    ]
+   },
+   {
+    "sum": 12,
+    "cells": [
+     55,
+     56,
+     57
+    ]
+   },
+   {
+    "sum": 13,
+    "cells": [
+     14,
+     15,
+     16
+    ]
+   },
+   {
+    "sum": 9,
+    "cells": [
+     10,
+     19
+    ]
+   },
+   {
+    "sum": 9,
+    "cells": [
+     79,
+     80
+    ]
+   },
+   {
+    "sum": 13,
+    "cells": [
+     40,
+     48,
+     49
+    ]
+   },
+   {
+    "sum": 5,
+    "cells": [
+     27,
+     28
+    ]
+   },
+   {
+    "sum": 21,
+    "cells": [
+     68,
+     76,
+     77
+    ]
+   },
+   {
+    "sum": 11,
+    "cells": [
+     50,
+     51
+    ]
+   },
+   {
+    "sum": 15,
+    "cells": [
+     0,
+     9,
+     18
+    ]
+   },
+   {
+    "sum": 18,
+    "cells": [
+     5,
+     6,
+     7
+    ]
+   },
+   {
+    "sum": 13,
+    "cells": [
+     4,
+     13,
+     22
+    ]
+   },
+   {
+    "sum": 13,
+    "cells": [
+     21,
+     30
+    ]
+   },
+   {
+    "sum": 7,
+    "cells": [
+     63
+    ]
+   },
+   {
+    "sum": 14,
+    "cells": [
+     58,
+     67
+    ]
+   },
+   {
+    "sum": 17,
+    "cells": [
+     23,
+     31,
+     32
+    ]
+   },
+   {
+    "sum": 7,
+    "cells": [
+     66,
+     74,
+     75
+    ]
+   }
+  ]
+ }
+}
