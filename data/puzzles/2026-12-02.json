@@ -1,0 +1,590 @@
+{
+ "date": "2026-12-02",
+ "no": 21,
+ "crossword": {
+  "size": 11,
+  "grid": [
+   "PABLO##FIN#",
+   "ALLOW#MOTOR",
+   "SLATE#ARENA",
+   "TOM##ACUMEN",
+   "EYE##DOM###",
+   "##DEFENSE##",
+   "###DIP##NAM",
+   "ARTIST##DIE",
+   "SOUTH#STUDS",
+   "HONEY#AIRES",
+   "#MAD##NEEDY"
+  ],
+  "clues": {
+   "across": [
+    {
+     "n": 1,
+     "row": 0,
+     "col": 0,
+     "len": 5,
+     "answer": "PABLO",
+     "clue": "First name of the painter who co-founded Cubism with Braque"
+    },
+    {
+     "n": 6,
+     "row": 0,
+     "col": 7,
+     "len": 3,
+     "answer": "FIN",
+     "clue": "Shark's giveaway above the waves"
+    },
+    {
+     "n": 9,
+     "row": 1,
+     "col": 0,
+     "len": 5,
+     "answer": "ALLOW",
+     "clue": "Let happen, or permit"
+    },
+    {
+     "n": 10,
+     "row": 1,
+     "col": 6,
+     "len": 5,
+     "answer": "MOTOR",
+     "clue": "Engine under the hood, or what an electric car runs on"
+    },
+    {
+     "n": 12,
+     "row": 2,
+     "col": 0,
+     "len": 5,
+     "answer": "SLATE",
+     "clue": "Blackboard material, or a list of candidates"
+    },
+    {
+     "n": 13,
+     "row": 2,
+     "col": 6,
+     "len": 5,
+     "answer": "ARENA",
+     "clue": "Where gladiators fought, or a place for big concerts"
+    },
+    {
+     "n": 14,
+     "row": 3,
+     "col": 0,
+     "len": 3,
+     "answer": "TOM",
+     "clue": "Male cat, or the piper's son in the rhyme"
+    },
+    {
+     "n": 15,
+     "row": 3,
+     "col": 5,
+     "len": 6,
+     "answer": "ACUMEN",
+     "clue": "Business sharpness"
+    },
+    {
+     "n": 16,
+     "row": 4,
+     "col": 0,
+     "len": 3,
+     "answer": "EYE",
+     "clue": "Storm's calm centre"
+    },
+    {
+     "n": 17,
+     "row": 4,
+     "col": 5,
+     "len": 3,
+     "answer": "DOM",
+     "clue": "Portuguese honorific for a gentleman, as for a Pedro"
+    },
+    {
+     "n": 18,
+     "row": 5,
+     "col": 2,
+     "len": 7,
+     "answer": "DEFENSE",
+     "clue": "Saudi Arabia and Qatar signed a cooperation pact on this in Riyadh on Tuesday"
+    },
+    {
+     "n": 22,
+     "row": 6,
+     "col": 3,
+     "len": 3,
+     "answer": "DIP",
+     "clue": "Hummus, say, or a quick swim"
+    },
+    {
+     "n": 23,
+     "row": 6,
+     "col": 8,
+     "len": 3,
+     "answer": "NAM",
+     "clue": "Southeast Asian war, informally, with 'The'"
+    },
+    {
+     "n": 26,
+     "row": 7,
+     "col": 0,
+     "len": 6,
+     "answer": "ARTIST",
+     "clue": "Emirati Hassan Sharif is one, among 500-plus whose works the Guggenheim Abu Dhabi unveiled"
+    },
+    {
+     "n": 29,
+     "row": 7,
+     "col": 8,
+     "len": 3,
+     "answer": "DIE",
+     "clue": "One of a pair thrown at a craps table"
+    },
+    {
+     "n": 30,
+     "row": 8,
+     "col": 0,
+     "len": 5,
+     "answer": "SOUTH",
+     "clue": "Direction opposite of north on a compass"
+    },
+    {
+     "n": 31,
+     "row": 8,
+     "col": 6,
+     "len": 5,
+     "answer": "STUDS",
+     "clue": "Earring types, or horse breeding males"
+    },
+    {
+     "n": 33,
+     "row": 9,
+     "col": 0,
+     "len": 5,
+     "answer": "HONEY",
+     "clue": "Bees' sweet product, or a term of endearment"
+    },
+    {
+     "n": 34,
+     "row": 9,
+     "col": 6,
+     "len": 5,
+     "answer": "AIRES",
+     "clue": "Buenos ___, capital on the Rio de la Plata"
+    },
+    {
+     "n": 35,
+     "row": 10,
+     "col": 1,
+     "len": 3,
+     "answer": "MAD",
+     "clue": "Furious, or hatter's condition in Wonderland"
+    },
+    {
+     "n": 36,
+     "row": 10,
+     "col": 6,
+     "len": 5,
+     "answer": "NEEDY",
+     "clue": "Clingy, or requiring much help"
+    }
+   ],
+   "down": [
+    {
+     "n": 1,
+     "row": 0,
+     "col": 0,
+     "len": 5,
+     "answer": "PASTE",
+     "clue": "Copy's partner on the keyboard, or glue made of flour and water"
+    },
+    {
+     "n": 2,
+     "row": 0,
+     "col": 1,
+     "len": 5,
+     "answer": "ALLOY",
+     "clue": "Bronze or brass, for example"
+    },
+    {
+     "n": 3,
+     "row": 0,
+     "col": 2,
+     "len": 6,
+     "answer": "BLAMED",
+     "clue": "Held responsible for the mess"
+    },
+    {
+     "n": 4,
+     "row": 0,
+     "col": 3,
+     "len": 3,
+     "answer": "LOT",
+     "clue": "Parking space, or a great deal"
+    },
+    {
+     "n": 5,
+     "row": 0,
+     "col": 4,
+     "len": 3,
+     "answer": "OWE",
+     "clue": "Be in debt to"
+    },
+    {
+     "n": 6,
+     "row": 0,
+     "col": 7,
+     "len": 6,
+     "answer": "FORUMS",
+     "clue": "Roman public squares, or online discussion boards"
+    },
+    {
+     "n": 7,
+     "row": 0,
+     "col": 8,
+     "len": 4,
+     "answer": "ITEM",
+     "clue": "One entry on a shopping list"
+    },
+    {
+     "n": 8,
+     "row": 0,
+     "col": 9,
+     "len": 4,
+     "answer": "NONE",
+     "clue": "Zero of them"
+    },
+    {
+     "n": 10,
+     "row": 1,
+     "col": 6,
+     "len": 5,
+     "answer": "MACON",
+     "clue": "Georgia city, or a French wine region name"
+    },
+    {
+     "n": 11,
+     "row": 1,
+     "col": 10,
+     "len": 3,
+     "answer": "RAN",
+     "clue": "Operated, as a business, or jogged"
+    },
+    {
+     "n": 15,
+     "row": 3,
+     "col": 5,
+     "len": 5,
+     "answer": "ADEPT",
+     "clue": "Highly skilled"
+    },
+    {
+     "n": 19,
+     "row": 5,
+     "col": 3,
+     "len": 6,
+     "answer": "EDITED",
+     "clue": "Cut and polished, as a manuscript"
+    },
+    {
+     "n": 20,
+     "row": 5,
+     "col": 4,
+     "len": 5,
+     "answer": "FISHY",
+     "clue": "Suspicious, smelling of the sea"
+    },
+    {
+     "n": 21,
+     "row": 5,
+     "col": 8,
+     "len": 6,
+     "answer": "ENDURE",
+     "clue": "Put up with, or last"
+    },
+    {
+     "n": 24,
+     "row": 6,
+     "col": 9,
+     "len": 5,
+     "answer": "AIDED",
+     "clue": "Lent a hand"
+    },
+    {
+     "n": 25,
+     "row": 6,
+     "col": 10,
+     "len": 5,
+     "answer": "MESSY",
+     "clue": "Not tidy"
+    },
+    {
+     "n": 26,
+     "row": 7,
+     "col": 0,
+     "len": 3,
+     "answer": "ASH",
+     "clue": "Fire's remains, or a tree"
+    },
+    {
+     "n": 27,
+     "row": 7,
+     "col": 1,
+     "len": 4,
+     "answer": "ROOM",
+     "clue": "Space to move, or where you sleep"
+    },
+    {
+     "n": 28,
+     "row": 7,
+     "col": 2,
+     "len": 4,
+     "answer": "TUNA",
+     "clue": "Sandwich fish usually canned"
+    },
+    {
+     "n": 31,
+     "row": 8,
+     "col": 6,
+     "len": 3,
+     "answer": "SAN",
+     "clue": "Spanish saint, as in ___ Francisco"
+    },
+    {
+     "n": 32,
+     "row": 8,
+     "col": 7,
+     "len": 3,
+     "answer": "TIE",
+     "clue": "Neckwear, or a draw"
+    }
+   ]
+  },
+  "news": []
+ },
+ "killer": {
+  "level": 3,
+  "solution": "963174528782539416451628937396451872547382169218796354124963785635847291879215643",
+  "cages": [
+   {
+    "sum": 16,
+    "cells": [
+     7,
+     8,
+     17
+    ]
+   },
+   {
+    "sum": 27,
+    "cells": [
+     24,
+     25,
+     26,
+     33
+    ]
+   },
+   {
+    "sum": 19,
+    "cells": [
+     27,
+     36,
+     37,
+     38
+    ]
+   },
+   {
+    "sum": 26,
+    "cells": [
+     44,
+     52,
+     53,
+     61
+    ]
+   },
+   {
+    "sum": 30,
+    "cells": [
+     63,
+     64,
+     65,
+     73,
+     74
+    ]
+   },
+   {
+    "sum": 20,
+    "cells": [
+     0,
+     9,
+     18
+    ]
+   },
+   {
+    "sum": 16,
+    "cells": [
+     20,
+     28,
+     29
+    ]
+   },
+   {
+    "sum": 13,
+    "cells": [
+     62,
+     71,
+     79,
+     80
+    ]
+   },
+   {
+    "sum": 11,
+    "cells": [
+     58,
+     67,
+     76
+    ]
+   },
+   {
+    "sum": 28,
+    "cells": [
+     4,
+     5,
+     14,
+     23
+    ]
+   },
+   {
+    "sum": 14,
+    "cells": [
+     31,
+     32,
+     40
+    ]
+   },
+   {
+    "sum": 9,
+    "cells": [
+     3,
+     12,
+     13
+    ]
+   },
+   {
+    "sum": 27,
+    "cells": [
+     49,
+     50,
+     59,
+     68,
+     69
+    ]
+   },
+   {
+    "sum": 6,
+    "cells": [
+     41,
+     42,
+     51
+    ]
+   },
+   {
+    "sum": 3,
+    "cells": [
+     45,
+     46
+    ]
+   },
+   {
+    "sum": 10,
+    "cells": [
+     6,
+     15,
+     16
+    ]
+   },
+   {
+    "sum": 23,
+    "cells": [
+     47,
+     55,
+     56,
+     57
+    ]
+   },
+   {
+    "sum": 15,
+    "cells": [
+     10,
+     11,
+     19
+    ]
+   },
+   {
+    "sum": 10,
+    "cells": [
+     66,
+     75
+    ]
+   },
+   {
+    "sum": 14,
+    "cells": [
+     30,
+     39,
+     48
+    ]
+   },
+   {
+    "sum": 9,
+    "cells": [
+     1,
+     2
+    ]
+   },
+   {
+    "sum": 8,
+    "cells": [
+     21,
+     22
+    ]
+   },
+   {
+    "sum": 15,
+    "cells": [
+     34,
+     35,
+     43
+    ]
+   },
+   {
+    "sum": 7,
+    "cells": [
+     60
+    ]
+   },
+   {
+    "sum": 9,
+    "cells": [
+     70
+    ]
+   },
+   {
+    "sum": 11,
+    "cells": [
+     77,
+     78
+    ]
+   },
+   {
+    "sum": 8,
+    "cells": [
+     72
+    ]
+   },
+   {
+    "sum": 1,
+    "cells": [
+     54
+    ]
+   }
+  ]
+ }
+}

@@ -14,8 +14,8 @@
    "drivers": [
     "oil"
    ],
-   "now": "President Trump warned Israel not to attack Iran before its post-election government is formed, Axios reported on November 30, as Gadi Eisenkot tries to build a minority government. Iran's rial crossed 3 million to the dollar on the unofficial market on November 29, a record low, and a Houthi drone set fire to a gas station in Khamis Mushait in Saudi Arabia on November 30.",
-   "now_date": "2026-12-01"
+   "now": "Iran said three tankers struck mines in the Strait of Hormuz on December 1, sending Brent up 4.8%, and Houthi missiles reportedly killed 60 Saudi-backed Yemeni soldiers inside Saudi Arabia, a toll neither Riyadh nor Yemen's government has confirmed. In Israel, Gadi Eisenkot says the anti-Netanyahu bloc has agreed terms for a government, with his mandate running to December 6.",
+   "now_date": "2026-12-02"
   },
   {
    "id": "pound-cbe",
@@ -30,8 +30,8 @@
    "drivers": [
     "egp-rates"
    ],
-   "now": "The central bank's dollar rate closed November 30 at EGP 54.36 buy and 54.50 sell, within about 2% of its 52-week low, with policy rates at 20% deposit and 21% lending and the next meeting on December 17. The central bank sold $926 million of one-year dollar bills on November 30 at about 4.6%, up from 4.5% on November 9, while the one-year pound bill yields 26.35%.",
-   "now_date": "2026-12-01"
+   "now": "The central bank's dollar rate closed December 1 at EGP 53.94 buy and 54.08 sell, within about 1.3% of its 52-week low, with policy rates at 20% deposit and 21% lending and the next meeting on December 17. The one-year pound bill yields 26.35% and the one-year dollar bill about 4.6%.",
+   "now_date": "2026-12-02"
   },
   {
    "id": "ai-chips",
@@ -46,8 +46,8 @@
    "drivers": [
     "ai-spending"
    ],
-   "now": "The Nasdaq rose 1.45% to 24,479.21 on November 30 as AI stocks rebounded, with Alphabet up 7.35% and Nvidia 1.4% to $152.55, but it lost 3.77% over November. Nvidia chief executive Jensen Huang faces a closed-door House interview on December 1 and the Senate Banking Committee on December 3.",
-   "now_date": "2026-12-01"
+   "now": "The Nasdaq rose 1.31% to 24,800.05 on December 1 as chipmakers led, with Broadcom up 5.4% and Nvidia 2.7%, even as the 10-year Treasury yield climbed to about 5.05%. Jensen Huang acknowledged in congressional testimony that Nvidia chips were smuggled into China, the Financial Times reported, and appears before the Senate Banking Committee on December 3.",
+   "now_date": "2026-12-02"
   },
   {
    "id": "us-midterms",
@@ -103,8 +103,8 @@
     ]
    ],
    "drivers": [],
-   "now": "Egypt's $8 billion IMF program expires on December 15, with board approval of the eighth and final review, worth about $2.3 billion, still pending. The government and the central bank are preparing a four-year National Economic Transformation Programme to replace it, due to be finalized by the end of December.",
-   "now_date": "2026-12-01"
+   "now": "The IMF's Executive Board meets on December 11 to consider the eighth and final review of Egypt's $8 billion program and the third Resilience and Sustainability Facility review, four days before the program expires on December 15. Approval would release about $1.5 billion plus up to $800 million, bringing total disbursements to about $9.6 billion. The government is drafting a four-year national economic program to follow it.",
+   "now_date": "2026-12-02"
   },
   {
    "id": "gaza-lebanon",
@@ -112,8 +112,8 @@
    "match": "\\b(Gaza|Hamas|Hezbollah|Lebanon|Lebanese)\\b",
    "related": [],
    "drivers": [],
-   "now": "Israel's cabinet approved on November 29 an initial pilot deployment of the US-backed International Stabilization Force into Gaza, and Reuters reported that foreign peacekeepers could enter as soon as January under a narrower mandate than the UN approved in 2025. Trump met Board of Peace officials, including Jared Kushner and Tony Blair, on November 30.",
-   "now_date": "2026-12-01"
+   "now": "The UN human rights office said on December 1 it has reasonable grounds to believe Israel committed war crimes and crimes against humanity in Lebanon between March and June. Israel has approved a limited pilot deployment of the International Stabilization Force into Gaza, but Indonesia says there are no details yet on next steps.",
+   "now_date": "2026-12-02"
   },
   {
    "id": "oil",
@@ -128,8 +128,8 @@
    "drivers": [
     "oil"
    ],
-   "now": "Brent's February contract settled 0.4% lower at $90.44 on November 30 and rose about 1.7% to near $92 early on December 1 after a Houthi drone strike in Saudi Arabia. OPEC+ has put off 2027 quotas to June at the latest, keeping first-quarter targets in place.",
-   "now_date": "2026-12-01"
+   "now": "Brent's February contract jumped 4.8% to settle at $94.79 on December 1 after Iran said three tankers struck mines in the Strait of Hormuz. OPEC+ has put off 2027 quotas to June at the latest, keeping first-quarter targets in place.",
+   "now_date": "2026-12-02"
   },
   {
    "id": "saudi-deployment",
@@ -144,13 +144,128 @@
    "id": "misr-life",
    "name": "Misr Life Insurance listing",
    "match": "Misr Life",
-   "now": "Misr Life Insurance's retail tranche closed on November 30 covered 53.8 times, with orders for about 2.02 billion shares against 37.5 million offered, after the institutional tranche was covered 3.42 times. Priced at EGP 12.80, the sale values the state insurer at about EGP 64 billion and raises about EGP 9.6 billion; trading is expected to start on or around December 3.",
-   "now_date": "2026-12-01",
+   "now": "Misr Life Insurance starts trading on the EGX on Thursday, December 3, at the offer price of EGP 12.80, after selling 750 million shares, 15% of its capital, for about EGP 9.6 billion. The retail tranche was covered 53.8 times; a buy-back order at EGP 12.80 supports the price until January 3.",
+   "now_date": "2026-12-02",
    "related": [],
    "drivers": []
   }
  ],
  "stories": [
+  {
+   "ed": "2026-12-02",
+   "id": "story-wall-street-and-yields",
+   "lead": "Wall Street and yields",
+   "sec": "Markets",
+   "text": "The S&P 500 rose 0.81% to 7,404.20 on Tuesday, the Nasdaq 1.31% to 24,800.05 and the Dow 0.22% to 50,935.33, its sixth straight gain, as chipmakers led: Broadcom gained 5.4% and Nvidia 2.7%. The 10-year Treasury yield climbed about 12…",
+   "topics": [
+    "ai-chips"
+   ]
+  },
+  {
+   "ed": "2026-12-02",
+   "id": "story-un-report-on-lebanon",
+   "lead": "UN report on Lebanon",
+   "sec": "Regional and Gulf",
+   "text": "The UN human rights office said it has \"reasonable grounds to believe\" Israel committed war crimes and crimes against humanity in Lebanon between March and June. High Commissioner Volker Türk said Israel used \"scorched-earth tactics\" to…",
+   "topics": [
+    "gaza-lebanon"
+   ]
+  },
+  {
+   "ed": "2026-12-02",
+   "id": "story-pound-firms",
+   "lead": "Pound firms",
+   "sec": "Markets",
+   "text": "The central bank's dollar rate closed Tuesday at EGP 53.94 buy and 54.08 sell, 0.8% stronger than Monday and within about 1.3% of its 52-week low. A firmer pound eases import costs even as US yields climb.",
+   "topics": [
+    "pound-cbe"
+   ],
+   "added": [
+    "pound-cbe"
+   ],
+   "removed": []
+  },
+  {
+   "ed": "2026-12-02",
+   "id": "story-oil-jumps",
+   "lead": "Oil jumps",
+   "sec": "Markets",
+   "text": "Brent's February contract settled up 4.8% at $94.79 a barrel on Tuesday, after Iran said three tankers struck mines in the Strait of Hormuz, and edged higher on Wednesday morning. *For Egypt:* every sustained rise adds to the fuel import…",
+   "topics": [
+    "iran-war",
+    "oil"
+   ],
+   "added": [
+    "oil"
+   ],
+   "removed": []
+  },
+  {
+   "ed": "2026-12-02",
+   "id": "story-nvidia-in-washington",
+   "lead": "Nvidia in Washington",
+   "sec": "In Other News",
+   "text": "Nvidia chief executive Jensen Huang acknowledged in congressional testimony that the company's chips had been smuggled into China, the Financial Times reported. President Donald Trump said Congress should let Huang get \"back to business.\"…",
+   "topics": [
+    "ai-chips"
+   ]
+  },
+  {
+   "ed": "2026-12-02",
+   "id": "story-misr-life-debut",
+   "lead": "Misr Life debut",
+   "sec": "Markets",
+   "text": "Misr Life Insurance shares start trading on Thursday at the offer price of EGP 12.80, after the state insurer sold 750 million shares, 15% of its capital, for about EGP 9.6 billion. The retail tranche was covered 53.8 times. Trading will…",
+   "topics": [
+    "misr-life"
+   ]
+  },
+  {
+   "ed": "2026-12-02",
+   "id": "story-imf-final-review",
+   "lead": "IMF final review",
+   "sec": "Egypt News",
+   "text": "The IMF's Executive Board will meet on December 11 to consider the eighth and final review of Egypt's $8 billion Extended Fund Facility and the third review under the Resilience and Sustainability Facility, four days before the program…",
+   "topics": [
+    "imf"
+   ]
+  },
+  {
+   "ed": "2026-12-02",
+   "id": "story-houthi-strike-in-saudi-arabia",
+   "lead": "Houthi strike in Saudi Arabia",
+   "sec": "Regional and Gulf",
+   "text": "Houthi missiles killed 60 Saudi-backed Yemeni soldiers and wounded more than 150 at a base inside Saudi Arabia overnight into Tuesday, three Yemeni military sources told AFP. Neither Riyadh nor Yemen's government has confirmed the toll.…",
+   "topics": [
+    "iran-war"
+   ],
+   "added": [
+    "iran-war"
+   ],
+   "removed": []
+  },
+  {
+   "ed": "2026-12-02",
+   "id": "story-gaza-force",
+   "lead": "Gaza force",
+   "sec": "Regional and Gulf",
+   "text": "Indonesia, one of the countries expected to send troops, said it still has \"no details yet\" on next steps for the International Stabilization Force, after Israel approved a limited pilot deployment whose stated mission is disarming Hamas.…",
+   "topics": [
+    "gaza-lebanon"
+   ]
+  },
+  {
+   "ed": "2026-12-02",
+   "id": "story-egx30-extends-gains",
+   "lead": "EGX30 extends gains",
+   "sec": "Markets",
+   "text": "The EGX30 rose 0.56% to 51,439.50 on Tuesday, leaving it up about 23% this year, on turnover of about EGP 10.4 billion. Foreign investors were net buyers of about EGP 971 million. Emaar Misr gained 3.2% for its fourth straight rise and…",
+   "topics": [],
+   "removed": [
+    "gas-fertilizer"
+   ],
+   "added": []
+  },
   {
    "ed": "2026-12-01",
    "id": "story-wall-street-ends-november",
