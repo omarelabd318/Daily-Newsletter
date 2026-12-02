@@ -1,6 +1,6 @@
 {
  "note": "The desk's stocks' coming results and dividends, from TradingView (fetch_calendar.py); for the US stocks, declared dividends and stock splits from Polygon. Results dates for Egyptian companies are often TradingView's estimate until the company announces one.",
- "fetched": "2026-12-01",
+ "fetched": "2026-12-02",
  "items": [
   {
    "t": "ALCN",
@@ -21,15 +21,6 @@
    "expected": true
   },
   {
-   "t": "EMFD",
-   "market": "egx",
-   "kind": "results",
-   "date": "2026-12-02",
-   "period": "2026-09-30",
-   "time": null,
-   "expected": true
-  },
-  {
    "t": "NVDA",
    "market": "us",
    "kind": "dividend",
@@ -39,15 +30,6 @@
    "cur": "$",
    "declared": "2026-11-17",
    "src": "Polygon"
-  },
-  {
-   "t": "SKPC",
-   "market": "egx",
-   "kind": "results",
-   "date": "2026-12-02",
-   "period": "2026-09-30",
-   "time": null,
-   "expected": true
   },
   {
    "t": "GOOGL",
@@ -97,6 +79,15 @@
    "period": "2026-11-30",
    "time": null,
    "expected": true
+  },
+  {
+   "t": "SKPC",
+   "market": "egx",
+   "kind": "dividend",
+   "date": "2026-12-29",
+   "pay": "2026-12-31",
+   "amount": 0.5,
+   "cur": "EGP"
   },
   {
    "t": "JPM",
