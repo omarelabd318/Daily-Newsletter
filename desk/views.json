@@ -2,6 +2,39 @@
  "note": "Every view and projection the Markets Desk has made, newest first, with the news that bears on each, until it is right, wrong or closed. Never delete an entry: a wrong call stays on the record, marked wrong.",
  "views": [
   {
+   "id": "2026-12-02-phdc-rates",
+   "opened": "2026-12-02",
+   "market": "egx",
+   "kind": "projection",
+   "title": "Palm Hills eases to EGP 10.20–10.80 by end of December",
+   "confidence": "low",
+   "detail": "At EGP 11.47, below its 50-day average of EGP 12.24, which crossed below the 200-day three sessions ago. Nine-month attributable profit fell 4.7% to EGP 3.37bn as the gross margin dropped to 35.1% from 40.8%, and 1-year bills at 26.35% keep credit dear for buyers.",
+   "wrong": "It closes above EGP 12.50.",
+   "due": "2026-12-31",
+   "track": {
+    "key": "egx.PHDC",
+    "label": "Palm Hills",
+    "start": 11.47,
+    "target": [
+     10.2,
+     10.8
+    ],
+    "side": "bear"
+   },
+   "tickers": [
+    "PHDC"
+   ],
+   "status": "open",
+   "wrongIf": [
+    {
+     "key": "egx.PHDC",
+     "op": ">",
+     "level": 12.5
+    }
+   ],
+   "driver": "egp-rates"
+  },
+  {
    "id": "2026-11-26-dollar-below-56-50",
    "opened": "2026-11-26",
    "market": "egp",
@@ -32,6 +65,13 @@
      "text": "The central bank's dollar rate eased to 54.70 sell on Sunday as bills sold EGP 128.67bn against a EGP 95bn target at 25.25% to 26.30%.",
      "source": "Amwal Al Ghad (via Akhbarak)",
      "url": "https://akhbarak.net/news/details/49578644",
+     "effect": "supports"
+    },
+    {
+     "date": "2026-12-02",
+     "text": "The IMF set December 11 for its board on the final reviews, with about $2.3bn on the table, and the dollar fell to EGP 54.08 as foreigners bought a net EGP 970.6m of stocks.",
+     "source": "EnterpriseAM",
+     "url": "https://enterpriseam.com/egypt/2026/12/02/imf-board-meets-11-december-on-our-final-program-reviews-with-up-to-usd-2-3-bn-on-the-table/",
      "effect": "supports"
     }
    ],
@@ -127,6 +167,11 @@
    "result": {
     "date": "2026-12-01",
     "text": "Judged on its date: Telecom Egypt at 134 from 135.01 (-0.7%)."
+   },
+   "lesson": {
+    "date": "2026-12-02",
+    "text": "Telecom Egypt closed at EGP 134.00 on November 30 against a EGP 135.01 start, after peaking at EGP 143.00 on November 16: index buyers bought two weeks ahead and the inclusion day lifted nothing. The desk now treats a known index date as priced in by the day and judges any such call on the run-up, not the event.",
+    "tag": "news-priced-in"
    }
   },
   {
@@ -182,6 +227,13 @@
      "source": "Telecom Egypt",
      "url": "https://ir.te.eg/en/CorporateNews/PressRelease/10248/Q3-2026-Results-Telecom-Egypt-Delivers-Strong-9M-2026-Results-as-Strategy-Execution-Progresses",
      "effect": "against"
+    },
+    {
+     "date": "2026-12-02",
+     "text": "The state is studying a combination of Abu Qir and MOPCO, with nothing decided; Abu Qir, in the cheapest five, fell a sixth day to EGP 70.50.",
+     "source": "Al Borsa",
+     "url": "https://alborsaanews.com/2026/12/01/2010652",
+     "effect": "neutral"
     }
    ],
    "driver": "valuation"
@@ -944,6 +996,11 @@
    "result": {
     "date": "2026-12-01",
     "text": "Judged on its date: Abu Qir Fertilizers at 72 from 77.71 (-7.3%)."
+   },
+   "lesson": {
+    "date": "2026-12-02",
+    "text": "Abu Qir ended November at EGP 72.00, 7.3% below the EGP 77.71 start, as the government deepened gas cuts to 33% from 20% on November 9 and plants paid $12.75 per MMBtu. Nothing: the reasoning held.",
+    "tag": "reasoning-held"
    }
   },
   {

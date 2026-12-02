@@ -265,6 +265,12 @@
    "sector": "Fertilizers",
    "news": [
     {
+     "date": "2026-12-01",
+     "text": "The state-owned companies unit is studying one of Abu Qir and MOPCO acquiring the other to build a larger listed company; nothing is decided and shareholders are being consulted.",
+     "source": "Al Borsa",
+     "url": "https://alborsaanews.com/2026/12/01/2010652"
+    },
+    {
      "date": "2026-11-27",
      "text": "Reported a 33% cut in its gas supply, from 20% before, as fertilizer makers pay $12.75 per MMBtu, 50% more, for unrestricted exports until December 31.",
      "source": "UkrAgroConsult",
@@ -851,6 +857,12 @@
   "AVGO": {
    "sector": "Semiconductors",
    "news": [
+    {
+     "date": "2026-12-01",
+     "text": "Rose 5.4% to $341.86 from $324.30 in the chip rebound; results are due December 9 with consensus EPS of $3.83.",
+     "source": "MarketBeat",
+     "url": "https://www.marketbeat.com/instant-alerts/price-broadcom-nasdaq-avgo-shares-up-54-heres-why-2026-12-01/"
+    },
     {
      "date": "2026-11-27",
      "text": "Rose 3.8% to $312.34 as chipmakers rebounded, the chip index up 4.7%; no company news.",
@@ -1699,7 +1711,7 @@
     "change": "Results on November 16: profit growth well above 30% would support the multiple."
    },
    "preview": {
-    "date": "2026-11-30",
+    "date": "2026-12-06",
     "period": "Third quarter 2026",
     "watch": [
      "Revenue growth against the 27% the company guided for the first half (from EGP 3.382bn a year earlier) and 31% for the second quarter.",
@@ -1949,6 +1961,19 @@
     "source": "Al Mal",
     "url": "https://almalnews.com/2147339/أرباح-الإسكندرية-لتداول-الحاويات-ترتفع-15-لتسجل/",
     "basis": "outlet reports with the same wording (one source); the filing was not read"
+   },
+   "preview": {
+    "date": "2026-12-02",
+    "period": "Results expected with the EGX (period to be confirmed in the filing)",
+    "watch": [
+     "Whether the filing confirms the EGP 5.72bn profit (against EGP 4.96bn) on EGP 6.77bn of revenue that Al Mal reported on November 15, whose period and basis it did not state.",
+     "How much of the profit is interest and currency income: profit at 84% of revenue points there, and a pound that firmed 0.76% to 54.08 on Tuesday trims gains on dollar holdings.",
+     "Container volumes at Alexandria and Dekheila, with Houthi strikes inside Saudi Arabia keeping Red Sea shipping at risk.",
+     "The reaction from EGP 31.14, after a 2.1% fall on Tuesday; the stock is up 27.2% this year."
+    ],
+    "source": "Al Mal",
+    "url": "https://almalnews.com/2147339/أرباح-الإسكندرية-لتداول-الحاويات-ترتفع-15-لتسجل/",
+    "written": "2026-12-02"
    }
   },
   "AAPL": {
@@ -2102,6 +2127,12 @@
     ]
    },
    "news": [
+    {
+     "date": "2026-12-01",
+     "text": "Struck a multiyear collaboration with Cerebras on AI agent inference, with its GB300 systems handling prompt processing; Cerebras rose 17.3%.",
+     "source": "Yahoo Finance",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/cerebras-systems-cbrs-stock-breaking-021815639.html"
+    },
     {
      "date": "2026-11-26",
      "text": "Told partners including Dell and Supermicro to hold AI-server orders for Malaysia, Singapore, Thailand and Indonesia under new US export rules, the Financial Times reported.",
@@ -2633,6 +2664,12 @@
    },
    "news": [
     {
+     "date": "2026-12-01",
+     "text": "Warren Buffett died aged 96; Greg Abel has been chief executive since January 1, and the B shares fell about 1% after hours.",
+     "source": "Yahoo Finance",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/berkshire-hathaway-brk-names-greg-011508204.html"
+    },
+    {
      "date": "2026-11-14",
      "text": "Third-quarter profit fell 28% to $22.1bn on smaller investment gains; operating earnings fell 6% to $12.7bn and buybacks reached $9.6bn.",
      "source": "Reuters (via Business Insurance)",
@@ -2768,6 +2805,12 @@
     ]
    },
    "news": [
+    {
+     "date": "2026-12-01",
+     "text": "The state-owned companies unit is studying one of MOPCO and Abu Qir acquiring the other to build a larger listed company; nothing is decided and shareholders are being consulted.",
+     "source": "Daily News Egypt",
+     "url": "https://africa.dailynewsegypt.com/egypt-abu-qir-fertilizers-mopco-merger/"
+    },
     {
      "date": "2026-11-22",
      "text": "CI Capital kept its neutral rating and raised its 12-month target 24.2% to EGP 42.1; the stock fell 5.3% to EGP 36.21 on Sunday, its lowest since July.",
@@ -4025,6 +4068,12 @@
   "INTC": {
    "sector": "Semiconductors",
    "news": [
+    {
+     "date": "2026-12-01",
+     "text": "Rose 5.6% to $62.54 as chip stocks rebounded and Semafor reported that President Trump floated a government stake in Nvidia; the government already owns 9.9% of Intel.",
+     "source": "TIKR",
+     "url": "https://www.tikr.com/blog/intel-soars-6-as-chip-stocks-rebound-from-november-rout-and-trump-eyes-nvidia-stake"
+    },
     {
      "date": "2026-11-27",
      "text": "Rose 5.4% to $57.40 in Friday's half-day session as the chip index gained 4.7% in a rebound from the month's AI selloff.",

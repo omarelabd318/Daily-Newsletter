@@ -12,15 +12,6 @@
    "expected": true
   },
   {
-   "t": "EGAL",
-   "market": "egx",
-   "kind": "results",
-   "date": "2026-12-02",
-   "period": "2026-09-30",
-   "time": null,
-   "expected": true
-  },
-  {
    "t": "NVDA",
    "market": "us",
    "kind": "dividend",

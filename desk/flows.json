@@ -531,6 +531,30 @@
      "url": "https://www.misrelgdeda.com/economy/صعود-جماعي-لمؤشرات-البورصة-ختام-تعاملات-جلسة-اليوم-3"
     }
    ]
+  },
+  {
+   "date": "2026-12-01",
+   "confirmed": true,
+   "rows": {
+    "Egyptian investors": -1.4435,
+    "Arab investors": 0.4729,
+    "Foreign investors": 0.9706
+   },
+   "sources": [
+    "Masrawy",
+    "Al Mal"
+   ],
+   "turnover": 10.35,
+   "links": [
+    {
+     "source": "Masrawy",
+     "url": "https://www.masrawy.com/news/news_economy/details/2026/12/1/3087446/صعود-جماعي-لمؤشرات-البورصة-مع-ختام-تعاملات-جلسة-اليوم-الثلاثاء"
+    },
+    {
+     "source": "Al Mal",
+     "url": "https://almalnews.com/2150908/البورصة-تربح-18-مليار-جنيه-بنهاية-التعاملات/"
+    }
+   ]
   }
  ]
 }
