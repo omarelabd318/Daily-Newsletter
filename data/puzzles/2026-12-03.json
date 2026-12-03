@@ -1,0 +1,596 @@
+{
+ "date": "2026-12-03",
+ "no": 22,
+ "crossword": {
+  "size": 11,
+  "grid": [
+   "#HEAR##ARE#",
+   "CEASE##LEND",
+   "ARRIVE#LADY",
+   "RAND#COARSE",
+   "GLEE#OWN###",
+   "ODD#ILL#BAD",
+   "###BOO#CASE",
+   "NAMING#ELSE",
+   "EVEN#YELLED",
+   "WING##GLASS",
+   "#DUE##GODS#"
+  ],
+  "clues": {
+   "across": [
+    {
+     "n": 1,
+     "row": 0,
+     "col": 1,
+     "len": 4,
+     "answer": "HEAR",
+     "clue": "Listen to, as a court case"
+    },
+    {
+     "n": 5,
+     "row": 0,
+     "col": 7,
+     "len": 3,
+     "answer": "ARE",
+     "clue": "Some form of 'to be' with you"
+    },
+    {
+     "n": 8,
+     "row": 1,
+     "col": 0,
+     "len": 5,
+     "answer": "CEASE",
+     "clue": "Stop, as a truce demands"
+    },
+    {
+     "n": 9,
+     "row": 1,
+     "col": 7,
+     "len": 4,
+     "answer": "LEND",
+     "clue": "Give temporarily, like a friend with a tenner"
+    },
+    {
+     "n": 11,
+     "row": 2,
+     "col": 0,
+     "len": 6,
+     "answer": "ARRIVE",
+     "clue": "Reach the station, say"
+    },
+    {
+     "n": 13,
+     "row": 2,
+     "col": 7,
+     "len": 4,
+     "answer": "LADY",
+     "clue": "Peer's wife, perhaps"
+    },
+    {
+     "n": 14,
+     "row": 3,
+     "col": 0,
+     "len": 4,
+     "answer": "RAND",
+     "clue": "South African money"
+    },
+    {
+     "n": 15,
+     "row": 3,
+     "col": 5,
+     "len": 6,
+     "answer": "COARSE",
+     "clue": "Rough to the touch, like sandpaper"
+    },
+    {
+     "n": 17,
+     "row": 4,
+     "col": 0,
+     "len": 4,
+     "answer": "GLEE",
+     "clue": "Choir club on a hit TV show"
+    },
+    {
+     "n": 18,
+     "row": 4,
+     "col": 5,
+     "len": 3,
+     "answer": "OWN",
+     "clue": "Possess"
+    },
+    {
+     "n": 19,
+     "row": 5,
+     "col": 0,
+     "len": 3,
+     "answer": "ODD",
+     "clue": "Not divisible by two"
+    },
+    {
+     "n": 20,
+     "row": 5,
+     "col": 4,
+     "len": 3,
+     "answer": "ILL",
+     "clue": "Under the weather"
+    },
+    {
+     "n": 21,
+     "row": 5,
+     "col": 8,
+     "len": 3,
+     "answer": "BAD",
+     "clue": "Opposite of good"
+    },
+    {
+     "n": 24,
+     "row": 6,
+     "col": 3,
+     "len": 3,
+     "answer": "BOO",
+     "clue": "Ghostly shout"
+    },
+    {
+     "n": 25,
+     "row": 6,
+     "col": 7,
+     "len": 4,
+     "answer": "CASE",
+     "clue": "Detective's job"
+    },
+    {
+     "n": 26,
+     "row": 7,
+     "col": 0,
+     "len": 6,
+     "answer": "NAMING",
+     "clue": "Christening, in effect"
+    },
+    {
+     "n": 29,
+     "row": 7,
+     "col": 7,
+     "len": 4,
+     "answer": "ELSE",
+     "clue": "Or ___ (a threat)"
+    },
+    {
+     "n": 30,
+     "row": 8,
+     "col": 0,
+     "len": 4,
+     "answer": "EVEN",
+     "clue": "Level, or divisible by two"
+    },
+    {
+     "n": 31,
+     "row": 8,
+     "col": 5,
+     "len": 6,
+     "answer": "YELLED",
+     "clue": "Shouted at the top of one's lungs"
+    },
+    {
+     "n": 33,
+     "row": 9,
+     "col": 0,
+     "len": 4,
+     "answer": "WING",
+     "clue": "Part of a plane or a theatre stage"
+    },
+    {
+     "n": 34,
+     "row": 9,
+     "col": 6,
+     "len": 5,
+     "answer": "GLASS",
+     "clue": "Window material"
+    },
+    {
+     "n": 35,
+     "row": 10,
+     "col": 1,
+     "len": 3,
+     "answer": "DUE",
+     "clue": "Owed, as rent"
+    },
+    {
+     "n": 36,
+     "row": 10,
+     "col": 6,
+     "len": 4,
+     "answer": "GODS",
+     "clue": "Olympus residents"
+    }
+   ],
+   "down": [
+    {
+     "n": 1,
+     "row": 0,
+     "col": 1,
+     "len": 6,
+     "answer": "HERALD",
+     "clue": "Messenger who announces"
+    },
+    {
+     "n": 2,
+     "row": 0,
+     "col": 2,
+     "len": 6,
+     "answer": "EARNED",
+     "clue": "Made through work"
+    },
+    {
+     "n": 3,
+     "row": 0,
+     "col": 3,
+     "len": 5,
+     "answer": "ASIDE",
+     "clue": "Actor's whisper to the audience"
+    },
+    {
+     "n": 4,
+     "row": 0,
+     "col": 4,
+     "len": 3,
+     "answer": "REV",
+     "clue": "Engine's turn, briefly"
+    },
+    {
+     "n": 5,
+     "row": 0,
+     "col": 7,
+     "len": 5,
+     "answer": "ALLAN",
+     "clue": "Poe's middle name"
+    },
+    {
+     "n": 6,
+     "row": 0,
+     "col": 8,
+     "len": 4,
+     "answer": "REAR",
+     "clue": "Back end"
+    },
+    {
+     "n": 7,
+     "row": 0,
+     "col": 9,
+     "len": 4,
+     "answer": "ENDS",
+     "clue": "Finishes"
+    },
+    {
+     "n": 8,
+     "row": 1,
+     "col": 0,
+     "len": 5,
+     "answer": "CARGO",
+     "clue": "What a freighter carries"
+    },
+    {
+     "n": 10,
+     "row": 1,
+     "col": 10,
+     "len": 3,
+     "answer": "DYE",
+     "clue": "Colour for hair or Easter eggs"
+    },
+    {
+     "n": 12,
+     "row": 2,
+     "col": 5,
+     "len": 7,
+     "answer": "ECOLOGY",
+     "clue": "Study of how living things relate to their surroundings"
+    },
+    {
+     "n": 16,
+     "row": 3,
+     "col": 6,
+     "len": 3,
+     "answer": "OWL",
+     "clue": "Night bird that gives a hoot"
+    },
+    {
+     "n": 20,
+     "row": 5,
+     "col": 4,
+     "len": 3,
+     "answer": "ION",
+     "clue": "Charged particle"
+    },
+    {
+     "n": 21,
+     "row": 5,
+     "col": 8,
+     "len": 6,
+     "answer": "BALLAD",
+     "clue": "Slow, story-telling song"
+    },
+    {
+     "n": 22,
+     "row": 5,
+     "col": 9,
+     "len": 6,
+     "answer": "ASSESS",
+     "clue": "Judge the worth of"
+    },
+    {
+     "n": 23,
+     "row": 5,
+     "col": 10,
+     "len": 5,
+     "answer": "DEEDS",
+     "clue": "Acts, or property papers"
+    },
+    {
+     "n": 24,
+     "row": 6,
+     "col": 3,
+     "len": 5,
+     "answer": "BINGE",
+     "clue": "Watch a whole series in one sitting"
+    },
+    {
+     "n": 25,
+     "row": 6,
+     "col": 7,
+     "len": 5,
+     "answer": "CELLO",
+     "clue": "Bowed string instrument, unlike the oud just added to UNESCO's heritage list"
+    },
+    {
+     "n": 26,
+     "row": 7,
+     "col": 0,
+     "len": 3,
+     "answer": "NEW",
+     "clue": "Fresh, as the EGP 2,750-2,850 prices the Cabinet set for local wheat this week"
+    },
+    {
+     "n": 27,
+     "row": 7,
+     "col": 1,
+     "len": 4,
+     "answer": "AVID",
+     "clue": "Keenly enthusiastic"
+    },
+    {
+     "n": 28,
+     "row": 7,
+     "col": 2,
+     "len": 4,
+     "answer": "MENU",
+     "clue": "Diner's list of dishes"
+    },
+    {
+     "n": 32,
+     "row": 8,
+     "col": 6,
+     "len": 3,
+     "answer": "EGG",
+     "clue": "Breakfast item that might be poached"
+    }
+   ]
+  },
+  "news": []
+ },
+ "killer": {
+  "level": 4,
+  "solution": "832579641196824537745631928318297456467153289259468173924786315681345792573912864",
+  "cages": [
+   {
+    "sum": 20,
+    "cells": [
+     75,
+     76,
+     77,
+     78
+    ]
+   },
+   {
+    "sum": 15,
+    "cells": [
+     33,
+     34,
+     35
+    ]
+   },
+   {
+    "sum": 21,
+    "cells": [
+     8,
+     16,
+     17,
+     25,
+     26
+    ]
+   },
+   {
+    "sum": 18,
+    "cells": [
+     0,
+     9,
+     10
+    ]
+   },
+   {
+    "sum": 24,
+    "cells": [
+     43,
+     44,
+     52
+    ]
+   },
+   {
+    "sum": 22,
+    "cells": [
+     63,
+     64,
+     65,
+     66,
+     67
+    ]
+   },
+   {
+    "sum": 17,
+    "cells": [
+     37,
+     46,
+     55,
+     56
+    ]
+   },
+   {
+    "sum": 19,
+    "cells": [
+     1,
+     2,
+     11,
+     12
+    ]
+   },
+   {
+    "sum": 26,
+    "cells": [
+     38,
+     47,
+     48,
+     49
+    ]
+   },
+   {
+    "sum": 24,
+    "cells": [
+     60,
+     68,
+     69,
+     70
+    ]
+   },
+   {
+    "sum": 15,
+    "cells": [
+     72,
+     73,
+     74
+    ]
+   },
+   {
+    "sum": 12,
+    "cells": [
+     71,
+     79,
+     80
+    ]
+   },
+   {
+    "sum": 15,
+    "cells": [
+     36,
+     45,
+     54
+    ]
+   },
+   {
+    "sum": 20,
+    "cells": [
+     22,
+     23,
+     24,
+     32
+    ]
+   },
+   {
+    "sum": 21,
+    "cells": [
+     57,
+     58,
+     59
+    ]
+   },
+   {
+    "sum": 15,
+    "cells": [
+     18,
+     19,
+     27,
+     28
+    ]
+   },
+   {
+    "sum": 9,
+    "cells": [
+     53,
+     61,
+     62
+    ]
+   },
+   {
+    "sum": 19,
+    "cells": [
+     29,
+     30,
+     31
+    ]
+   },
+   {
+    "sum": 6,
+    "cells": [
+     41,
+     42,
+     51
+    ]
+   },
+   {
+    "sum": 27,
+    "cells": [
+     3,
+     4,
+     5,
+     6
+    ]
+   },
+   {
+    "sum": 4,
+    "cells": [
+     7
+    ]
+   },
+   {
+    "sum": 5,
+    "cells": [
+     15
+    ]
+   },
+   {
+    "sum": 11,
+    "cells": [
+     20,
+     21
+    ]
+   },
+   {
+    "sum": 6,
+    "cells": [
+     13,
+     14
+    ]
+   },
+   {
+    "sum": 6,
+    "cells": [
+     39,
+     40
+    ]
+   },
+   {
+    "sum": 8,
+    "cells": [
+     50
+    ]
+   }
+  ]
+ }
+}

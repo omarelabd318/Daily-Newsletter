@@ -14,8 +14,8 @@
    "drivers": [
     "oil"
    ],
-   "now": "Iran said three tankers struck mines in the Strait of Hormuz on December 1, sending Brent up 4.8%, and Houthi missiles reportedly killed 60 Saudi-backed Yemeni soldiers inside Saudi Arabia, a toll neither Riyadh nor Yemen's government has confirmed. In Israel, Gadi Eisenkot says the anti-Netanyahu bloc has agreed terms for a government, with his mandate running to December 6.",
-   "now_date": "2026-12-02"
+   "now": "Debris from an intercepted Houthi cruise missile hit a Riyadh office tower on December 3, injuring four people, two of them Egyptians, and Iran said another tanker struck a mine in the Strait of Hormuz on December 2. Brent rose for a third day to about $95 a barrel.",
+   "now_date": "2026-12-03"
   },
   {
    "id": "pound-cbe",
@@ -30,8 +30,8 @@
    "drivers": [
     "egp-rates"
    ],
-   "now": "The central bank's dollar rate closed December 1 at EGP 53.94 buy and 54.08 sell, within about 1.3% of its 52-week low, with policy rates at 20% deposit and 21% lending and the next meeting on December 17. The one-year pound bill yields 26.35% and the one-year dollar bill about 4.6%.",
-   "now_date": "2026-12-02"
+   "now": "The central bank's dollar rate closed December 2 at EGP 53.85 buy and 53.99 sell, the pound's fourth straight gain and within about 1.1% of its strongest in a year. Policy rates stand at 20% deposit and 21% lending, with the next meeting on December 17.",
+   "now_date": "2026-12-03"
   },
   {
    "id": "ai-chips",
@@ -46,8 +46,8 @@
    "drivers": [
     "ai-spending"
    ],
-   "now": "The Nasdaq rose 1.31% to 24,800.05 on December 1 as chipmakers led, with Broadcom up 5.4% and Nvidia 2.7%, even as the 10-year Treasury yield climbed to about 5.05%. Jensen Huang acknowledged in congressional testimony that Nvidia chips were smuggled into China, the Financial Times reported, and appears before the Senate Banking Committee on December 3.",
-   "now_date": "2026-12-02"
+   "now": "The Justice Department has subpoenaed Nvidia in probes of alleged AI chip smuggling to China, ABC News reported, and the shares fell 3.2% on December 2 as the Nasdaq slipped 0.45% to 24,689.01. Jensen Huang has acknowledged in testimony that some chips reached China.",
+   "now_date": "2026-12-03"
   },
   {
    "id": "us-midterms",
@@ -89,8 +89,8 @@
    "drivers": [
     "gas-supply"
    ],
-   "now": "Three LNG cargoes bound for Egypt turned away in November as European buyers outbid Cairo, with a cargo costing about $100 million; Egypt asked for about 10 cargoes in November, down from 12 in October, and deferred five of 15 contracted cargoes into 2027. Gas supply to fertilizer plants is cut by 20% to 40%, and plants pay $12.75 per mmBtu, up 50%, through December 31.",
-   "now_date": "2026-11-23"
+   "now": "The government is studying combining Mopco and Abu Qir Fertilizers into one company, the State-Owned Companies Unit said on December 2, without deciding which would acquire the other. Mopco rose 5.9% to EGP 40.55 on about EGP 1 billion of turnover.",
+   "now_date": "2026-12-03"
   },
   {
    "id": "imf",
@@ -103,8 +103,8 @@
     ]
    ],
    "drivers": [],
-   "now": "The IMF's Executive Board meets on December 11 to consider the eighth and final review of Egypt's $8 billion program and the third Resilience and Sustainability Facility review, four days before the program expires on December 15. Approval would release about $1.5 billion plus up to $800 million, bringing total disbursements to about $9.6 billion. The government is drafting a four-year national economic program to follow it.",
-   "now_date": "2026-12-02"
+   "now": "The IMF's Executive Board meets on December 11 to consider the eighth and final review of Egypt's $8 billion program, which expires on December 15. Egypt's non-oil PMI fell to 46.4 in November, with input costs at an eight-year high.",
+   "now_date": "2026-12-03"
   },
   {
    "id": "gaza-lebanon",
@@ -112,8 +112,8 @@
    "match": "\\b(Gaza|Hamas|Hezbollah|Lebanon|Lebanese)\\b",
    "related": [],
    "drivers": [],
-   "now": "The UN human rights office said on December 1 it has reasonable grounds to believe Israel committed war crimes and crimes against humanity in Lebanon between March and June. Israel has approved a limited pilot deployment of the International Stabilization Force into Gaza, but Indonesia says there are no details yet on next steps.",
-   "now_date": "2026-12-02"
+   "now": "A Lebanese soldier was killed during Hezbollah supporters' road protests after the Cabinet referred an explosives case to a special court, and Egypt's foreign minister called on December 2 for Israel's full withdrawal from Lebanon and full implementation of Resolution 1701.",
+   "now_date": "2026-12-03"
   },
   {
    "id": "oil",
@@ -128,8 +128,8 @@
    "drivers": [
     "oil"
    ],
-   "now": "Brent's February contract jumped 4.8% to settle at $94.79 on December 1 after Iran said three tankers struck mines in the Strait of Hormuz. OPEC+ has put off 2027 quotas to June at the latest, keeping first-quarter targets in place.",
-   "now_date": "2026-12-02"
+   "now": "Brent rose for a third straight day to about $95.33 a barrel on December 3 on tanker attacks in the Gulf, up about 57% this year, after jumping 4.8% on December 1 when Iran said three tankers hit mines near Hormuz.",
+   "now_date": "2026-12-03"
   },
   {
    "id": "saudi-deployment",
@@ -144,13 +144,135 @@
    "id": "misr-life",
    "name": "Misr Life Insurance listing",
    "match": "Misr Life",
-   "now": "Misr Life Insurance starts trading on the EGX on Thursday, December 3, at the offer price of EGP 12.80, after selling 750 million shares, 15% of its capital, for about EGP 9.6 billion. The retail tranche was covered 53.8 times; a buy-back order at EGP 12.80 supports the price until January 3.",
-   "now_date": "2026-12-02",
+   "now": "Misr Life Insurance shares start trading on the EGX on December 3 at the EGP 12.80 offer price, after the state insurer sold 15% of its capital for about EGP 9.6 billion. Retail investors subscribed 53.8 times over, valuing the company at about EGP 64 billion.",
+   "now_date": "2026-12-03",
    "related": [],
    "drivers": []
   }
  ],
  "stories": [
+  {
+   "ed": "2026-12-03",
+   "id": "story-wall-street-mixed",
+   "lead": "Wall Street mixed",
+   "sec": "Markets",
+   "text": "The S&P 500 slipped 0.04% to 7,401.26 on Wednesday, the Nasdaq fell 0.45% to 24,689.01 and the Dow rose 0.63% to 51,257.32, its seventh straight gain. Chipmakers dragged as Nvidia fell 3.2% on the subpoena report; Salesforce fell about 10%…",
+   "topics": [
+    "ai-chips"
+   ]
+  },
+  {
+   "ed": "2026-12-03",
+   "id": "story-pound-near-its-best",
+   "lead": "Pound near its best",
+   "sec": "Markets",
+   "text": "The central bank's dollar rate closed Wednesday at EGP 53.85 buy and 53.99 sell, the pound's fourth straight gain and within about 1.1% of its 52-week high against the dollar.",
+   "topics": [
+    "pound-cbe"
+   ]
+  },
+  {
+   "ed": "2026-12-03",
+   "id": "story-pmi-slides",
+   "lead": "PMI slides",
+   "sec": "Egypt News",
+   "text": "Egypt's non-oil private sector shrank faster in November, with the S&P Global purchasing managers' index falling to 46.4 from 47.2 in October. New orders weakened and input costs rose at their fastest pace since July 2018, an eight-year…",
+   "topics": [
+    "imf"
+   ],
+   "added": [
+    "imf"
+   ],
+   "removed": []
+  },
+  {
+   "ed": "2026-12-03",
+   "id": "story-oil-climbs-again",
+   "lead": "Oil climbs again",
+   "sec": "Markets",
+   "text": "Brent rose for a third day to about $95.33 a barrel on tanker attacks in the Gulf, up about 57% this year, raising Egypt's fuel import bill.",
+   "topics": [
+    "oil"
+   ],
+   "added": [
+    "oil"
+   ],
+   "removed": []
+  },
+  {
+   "ed": "2026-12-03",
+   "id": "story-nvidia-subpoena",
+   "lead": "Nvidia subpoena",
+   "sec": "Top World Headlines",
+   "text": "The US Justice Department has subpoenaed Nvidia as part of investigations into alleged smuggling of its AI chips to China, ABC News reported, citing sources; the department declined to comment. Chief executive Jensen Huang acknowledged in…",
+   "topics": [
+    "ai-chips"
+   ]
+  },
+  {
+   "ed": "2026-12-03",
+   "id": "story-misr-life-debut",
+   "lead": "Misr Life debut",
+   "sec": "Markets",
+   "text": "Misr Life Insurance shares start trading today at the offer price of EGP 12.80, after the state insurer sold 750 million shares, 15% of its capital, for about EGP 9.6 billion. Retail investors subscribed 53.8 times over and institutions…",
+   "topics": [
+    "misr-life"
+   ]
+  },
+  {
+   "ed": "2026-12-03",
+   "id": "story-lebanon-protests",
+   "lead": "Lebanon protests",
+   "sec": "Regional and Gulf",
+   "text": "A Lebanese soldier was killed when struck by a vehicle as thousands of Hezbollah supporters blocked roads, after the Cabinet referred a case over 780 kilograms of seized explosives to a special criminal court, DW and Al Jazeera reported.…",
+   "topics": [
+    "gaza-lebanon"
+   ]
+  },
+  {
+   "ed": "2026-12-03",
+   "id": "story-houthi-missile-over-riyadh",
+   "lead": "Houthi missile over Riyadh",
+   "sec": "Regional and Gulf",
+   "text": "Debris from an intercepted Houthi cruise missile hit an office tower in Riyadh early on Thursday, injuring four people, two Saudis and two Egyptians, according to Saudi Civil Defense, Al Jazeera and The Guardian reported. Saudi Arabia…",
+   "topics": [
+    "iran-war"
+   ],
+   "added": [
+    "iran-war"
+   ],
+   "removed": []
+  },
+  {
+   "ed": "2026-12-03",
+   "id": "story-hormuz-tankers",
+   "lead": "Hormuz tankers",
+   "sec": "Regional and Gulf",
+   "text": "Iran's navy said a tanker caught fire after striking a mine in the Strait of Hormuz on Wednesday, a day after Iran said three tankers hit mines, a claim with disputed details. Calls inside Iran to \"break the blockade\" are growing as…",
+   "topics": [
+    "iran-war"
+   ]
+  },
+  {
+   "ed": "2026-12-03",
+   "id": "story-fertilizer-merger-talk",
+   "lead": "Fertilizer merger talk",
+   "sec": "Markets",
+   "text": "The government is studying combining Mopco and Abu Qir Fertilizers into a single company, Hashem El-Sayed, head of the State-Owned Companies Unit, told Asharq Business, adding that it has not decided which would acquire the other. Mopco…",
+   "topics": [
+    "gas-fertilizer"
+   ]
+  },
+  {
+   "ed": "2026-12-03",
+   "id": "story-cairo-on-lebanon",
+   "lead": "Cairo on Lebanon",
+   "sec": "Egypt News",
+   "text": "Foreign Minister Badr Abdelatty spoke with Lebanese Prime Minister Nawaf Salam and Parliament Speaker Nabih Berri on Wednesday and met the acting UN special coordinator for Lebanon, Jean Arnault. He called for Israel's full withdrawal from…",
+   "topics": [
+    "gaza-lebanon"
+   ]
+  },
   {
    "ed": "2026-12-02",
    "id": "story-wall-street-and-yields",

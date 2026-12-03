@@ -199,7 +199,13 @@
     "Gehry": "ɡˈɛɹi",
     "Afsha": "ˈæfʃɑː",
     "Rajeh": "ɹˈɑːdʒɛ",
-    "Sharif": "ʃɑːɹˈiːf"
+    "Sharif": "ʃɑːɹˈiːf",
+    "Nahed": "nˈɑːhɪd",
+    "Youssry": "jˈuːsɹi",
+    "Qamsan": "ʔɑmsˈɑːn",
+    "Hawass": "hɑwˈɑːs",
+    "Jadeed": "dʒædˈiːd",
+    "Pavlović": "pˈævləvɪtʃ"
   },
   "prefix_re": [
     "financ",
@@ -1355,6 +1361,24 @@
     "Zidane",
     "Zinedine",
     "Zirkzee",
-    "Zverev"
+    "Zverev",
+    "Pointe",
+    "Confederation",
+    "Luke",
+    "Shaw",
+    "Jason",
+    "Wilcox",
+    "Atlético",
+    "Sociedad",
+    "Bayern",
+    "Munich",
+    "Hertha",
+    "Leipzig",
+    "Frankfurt",
+    "Fat-Free",
+    "Guinness",
+    "Guggenheim",
+    "Monica",
+    "Hanna"
   ]
 }
