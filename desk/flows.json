@@ -555,6 +555,29 @@
      "url": "https://almalnews.com/2150908/البورصة-تربح-18-مليار-جنيه-بنهاية-التعاملات/"
     }
    ]
+  },
+  {
+   "date": "2026-12-02",
+   "confirmed": false,
+   "rows": {
+    "Egyptian investors": 0.0541,
+    "Arab investors": 0.0458,
+    "Foreign investors": -0.1
+   },
+   "sources": [
+    "Misr El Gedida"
+   ],
+   "turnover": 9.1,
+   "links": [
+    {
+     "source": "Misr El Gedida",
+     "url": "https://www.misrelgdeda.com/economy/انخفاض-مؤشرات-البورصة-ختام-تعاملات-اليوم-2-12"
+    },
+    {
+     "source": "Al Raees News",
+     "url": "https://www.alraeesnews.com/350009"
+    }
+   ]
   }
  ]
 }

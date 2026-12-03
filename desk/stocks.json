@@ -168,6 +168,12 @@
    "sector": "Real estate",
    "news": [
     {
+     "date": "2026-12-02",
+     "text": "Signed with the Sovereign Fund of Egypt to invest more than $1bn in three hotels with over 1,800 rooms on the former NDP plot in Tahrir.",
+     "source": "Daily News Egypt",
+     "url": "https://dailynewsegypt.com/2026/12/02/tmg-to-invest-over-1bn-in-three-hotel-tourism-project-in-cairo/"
+    },
+    {
      "date": "2026-11-16",
      "text": "Nine-month profit attributable to shareholders rose 11.9% to EGP 11.72bn from EGP 10.47bn, half the pace of revenue growth of about 24%.",
      "source": "Arab Finance",
@@ -2140,6 +2146,12 @@
    },
    "news": [
     {
+     "date": "2026-12-02",
+     "text": "Fell 3.2% to $151.72 after reports the Justice Department subpoenaed it in chip-smuggling probes; Reuters said it is treated as a witness, not the focus.",
+     "source": "Reuters (via the Jerusalem Post)",
+     "url": "https://www.jpost.com/business-and-innovation/article-916874"
+    },
+    {
      "date": "2026-12-01",
      "text": "Struck a multiyear collaboration with Cerebras on AI agent inference, with its GB300 systems handling prompt processing; Cerebras rose 17.3%.",
      "source": "Yahoo Finance",
@@ -2817,6 +2829,12 @@
     ]
    },
    "news": [
+    {
+     "date": "2026-12-02",
+     "text": "Rose 5.9% to EGP 40.55 on about EGP 1bn of turnover after the state said it is studying a merger with Abu Qir; no terms or acquirer decided.",
+     "source": "Al Mal",
+     "url": "https://almalnews.com/2151145/رهانات-صفقة-الاستحواذ-المحتملة-مع-أبو-قير/"
+    },
     {
      "date": "2026-12-01",
      "text": "The state-owned companies unit is studying one of MOPCO and Abu Qir acquiring the other to build a larger listed company; nothing is decided and shareholders are being consulted.",
