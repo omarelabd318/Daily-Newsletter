@@ -33,15 +33,15 @@
     }
    ],
    "driver": "egp-rates",
-   "updates": {
-    "+": {
+   "updates": [
+    {
      "date": "2026-12-03",
      "text": "Egypt's PMI fell to 46.4 with input costs at their highest since July 2018, which makes a rate cut on December 17 less likely and keeps credit dear for developers.",
      "source": "Reuters",
      "url": "https://www.reuters.com/world/africa/egypts-non-oil-downturn-deepens-costs-hit-eight-year-high-pmi-shows-2026-12-03/",
      "effect": "supports"
     }
-   }
+   ]
   },
   {
    "id": "2026-11-26-dollar-below-56-50",

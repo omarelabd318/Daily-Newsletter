@@ -478,6 +478,13 @@
    "NVDA": "-3.2% to 151.72 on ABC report of DOJ subpoena in chip smuggling probe; Senate hearing Dec 3",
    "INTC": "-3.3% to 60.50 with chips; Tesla backup-foundry report, Terafab delay",
    "ORAS": "-2.8% to 761; no news found"
+  },
+  "check": {
+   "at": "2026-12-03 10:25",
+   "errors": [],
+   "warnings": [
+    "ALCN: its results were due 2026-12-02; if they are out, record \"lastResults\" (verdict, headline, the points, what it means for the desk's view, source); if delayed, move the preview's date."
+   ]
   }
  }
 }
