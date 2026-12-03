@@ -1206,9 +1206,27 @@ body.listening #content .s-body :is(p,li,blockquote,h3,h4){cursor:pointer}
     }
     balance(); if(document.fonts && document.fonts.ready) document.fonts.ready.then(balance); setTimeout(balance, 1200);
     clearTimeout(window.__fbal); window.onresize = function(){ clearTimeout(window.__fbal); window.__fbal = setTimeout(function(){ if(document.getElementById('front') === sec) balance(); }, 150); };
+    // the sky in a word or two, for the strip and the paper ear: never a clipped phrase ("cloudy after the week's"), only
+    // a known sky term, the first one the sentence names (a negated one, "no rain", is skipped); none found, no sky shown
+    function skyShort(t){
+      t = String(t || '').toLowerCase();
+      var K = [[/thunder/, 'Thunderstorms'], [/heavy rain/, 'Heavy rain'], [/(?:showers?|drizzle)/, 'Showers'], [/rain(?:y|fall)?\b/, 'Rain'],
+        [/sandstorm|dust ?storm|khamaseen/, 'Sandstorm'], [/dust(?:y)?|sand/, 'Dusty'], [/fog(?:gy)?|mist/, 'Fog'], [/ha(?:ze|zy)/, 'Hazy'],
+        [/(?:mix(?:ed)?(?: of)? sun and cloud|sun and cloud)/, 'Sun and cloud'], [/partly (?:cloudy|sunny)/, 'Partly cloudy'],
+        [/mostly sunny/, 'Mostly sunny'], [/mostly clear/, 'Mostly clear'], [/mostly cloudy/, 'Mostly cloudy'], [/overcast/, 'Overcast'], [/(?:some|patchy|light) cloud/, 'Some cloud'], [/cloud(?:y|s)?\b/, 'Cloudy'],
+        [/(?:clear|cloudless)/, 'Clear'], [/sun(?:ny|shine)?\b/, 'Sunny'], [/windy|strong winds?/, 'Windy'],
+        [/(?:very )?hot\b|heatwave|heat wave/, 'Hot'], [/warm/, 'Warm'], [/mild/, 'Mild'], [/(?:chilly|cold|cool)/, 'Cool'], [/\bdry\b/, 'Dry']];
+      // the sky itself first; heat, wind and dryness only when the sentence names no sky at all
+      var parts = t.split(/[.;]/), best = null, n = K.length - 6;
+      for(var q = 0; q < 2 && !best; q++) for(var p = 0; p < parts.length && !best; p++) K.slice(q ? n : 0, q ? K.length : n).forEach(function(k){
+        var re = new RegExp('\\b(?:' + k[0].source + ')', 'g'), m;
+        while((m = re.exec(parts[p]))){ if(/\b(?:no|not|without|little|any|less)\s+(?:\w+\s+)?$/.test(parts[p].slice(0, m.index))) continue; if(!best || m.index < best.i) best = {i: m.index, l: k[1]}; break; }
+      });
+      return best ? best.l : '';
+    }
     // the strip: the session's closes from the data log, each against the last different close, and Cairo's weather
     var W = document.getElementById('weather'), wp = W && W.querySelector('.s-body p'), wx = '';
-    if(wp){ var wt = body(wp).textContent, tm = wt.match(/(\d{1,2})(?:\s*[-–]\s*(\d{1,2}))?\s*°C/), ds = wt.split(/[,.]/)[0].trim(); if(tm) wx = '<a href="#weather" data-jump="1"><span>Cairo</span><b>'+(tm[2] || tm[1])+'°</b><em class="f-mu">'+esc(ds.toLowerCase().slice(0,22))+'</em></a>'; }
+    if(wp){ var wt = body(wp).textContent, tm = wt.match(/(\d{1,2})(?:\s*[-–]\s*(\d{1,2}))?\s*°C/), ds = skyShort(wt); if(tm) wx = '<a href="#weather" data-jump="1"><span>Cairo</span><b>'+(tm[2] || tm[1])+'°</b>'+(ds ? '<em class="f-mu">'+esc(ds.toLowerCase())+'</em>' : '')+'</a>'; }
     loadMarket('markets-recent.json').then(function(L){
       var days = ((L && L.days) || []).filter(function(e){ return e.date <= ed.date; });
       function fig(k){ var v = days.map(function(e){ return e[k]; }).filter(function(x){ return typeof x === 'number'; }); if(!v.length) return null; var now = v[v.length-1], i = v.length-2; while(i > 0 && v[i] === now) i--; return {now:now, chg:(i >= 0 && v[i] !== now) ? (now/v[i]-1)*100 : null}; }
@@ -1225,10 +1243,8 @@ body.listening #content .s-body :is(p,li,blockquote,h3,h4){cursor:pointer}
       // paper mode: the "ears" beside the name (the weather, the EGX30's close) and a boxed markets panel in the rail
       [].slice.call(document.querySelectorAll('.p-ear')).forEach(function(x){ x.remove(); });
       var mast = document.querySelector('.mast'), ex = fig('egx30');
-      // the sky in a few words for the ear: its first clause, cut at a whole word (never "mostly cle")
-      function skyShort(t){ t = String(t || '').split(/[,;.]/)[0].trim().toLowerCase(); if(t.length > 24){ var c = t.split(/\s+(?:with|and|but|then|turning|becoming|later)\s+/)[0]; if(c && c.length <= 24) return c.charAt(0).toUpperCase() + c.slice(1); var w = t.split(/\s+/), o = ''; for(var i = 0; i < w.length && (o + ' ' + w[i]).trim().length <= 24; i++) o = (o + ' ' + w[i]).trim(); t = o || w[0]; while(/\s(and|with|or|of|a|an|the|in|some|but|then|to|at|by|for)$/.test(t)) t = t.replace(/\s+\S+$/, ''); } return t.charAt(0).toUpperCase() + t.slice(1); }
       function ear(side, lab, big, sub){ var d = document.createElement('div'); d.className = 'p-ear ' + side; d.innerHTML = lab + '<b>' + big + '</b>' + sub; mast.appendChild(d); }
-      if(tm) ear('l', 'Cairo weather', (tm[2] || tm[1]) + '\u00b0 \u00b7 ' + esc(skyShort(ds)), 'Today');
+      if(tm) ear('l', 'Cairo weather', (tm[2] || tm[1]) + '\u00b0' + (ds ? ' \u00b7 ' + esc(ds) : ''), 'Today');
       if(ex) ear('r', 'EGX30 close', n0(ex.now), ex.chg == null ? '' : (ex.chg >= 0 ? 'Up ' : 'Down ') + Math.abs(ex.chg).toFixed(2) + '%');
       var mb = document.getElementById('f-mbox');
       if(mb && ex){
