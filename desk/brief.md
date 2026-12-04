@@ -1,174 +1,171 @@
-# Desk brief, Thursday, December 3, 2026
+# Desk brief, Friday, December 4, 2026
 
 Built by run_data.py. Work for the run, not for publication.
 
 ## Steps
-- **intraday**: ok in 26s (GitHub Actions). GLOBAL week and month: hourly from TradingView, brent, gold_usd, dxy, btc
-- **rates**: ok in 0s (GitHub Actions). Rates: VIX to 2026-12-02 (18.38).
-- **valuation**: ok in 22s (GitHub Actions). LLY: $1.33tn, P/E (last 12 months) 44.1, Forecast P/E (fiscal 2026) 39.5 (the four quarters to Sep 2026)
-- **movers**: ok in 17s (GitHub Actions). Market values: 39 of 39 updated
+- **intraday**: ok in 288s (GitHub Actions). GLOBAL week and month: hourly from TradingView, brent, gold_usd, dxy, btc
+- **rates**: ok in 1s (GitHub Actions). Rates: VIX to 2026-12-03 (18.46); Treasury yields to 2026-12-03 (10-year 5.08%).
+- **valuation**: ok in 24s (GitHub Actions). LLY: $1.33tn, P/E (last 12 months) 43.5, Forecast P/E (fiscal 2026) 38.9 (the four quarters to Sep 2026)
+- **movers**: ok in 22s (GitHub Actions). Market values: 39 of 39 updated
 - **calendar**: ok in 0s (GitHub Actions). 2027-02-10 LLY results  2026-12-31
-- **indicators**: ok in 0s (GitHub Actions). indicators: 49 series; EGX30 down, RSI 50.3
-- **fairvalue**: ok in 1s (GitHub Actions). fair value: 53 stocks, k 16.4%, median P/E 9.7; cheapest AMOC +98%, ORWE +75%, MASR +73%; dearest ARAB -66%, MOIN -67%, BTFH -69%
+- **indicators**: ok in 0s (GitHub Actions). indicators: 49 series; EGX30 down, RSI 48.6
+- **fairvalue**: ok in 1s (GitHub Actions). fair value: 53 stocks, k 16.4%, median P/E 9.7; cheapest AMOC +105%, MASR +78%, ORWE +75%; dearest ARAB -66%, LCSW -68%, BTFH -72%
 - **views**: ok in 0s (GitHub Actions). Views: nothing to change.
-- **results**: ok in 57s (GitHub Actions). 
-- **news**: ok in 173s (GitHub Actions). 
-- **leads**: ok in 77s (GitHub Actions). 
-- **sources**: english.mubasher.info: 54 failed, 0 needed a retry (fetch_intraday.py, fetch_valuation.py, fetch_movers.py); query2.finance.yahoo.com: 2 failed, 0 needed a retry (fetch_intraday.py); home.treasury.gov: 1 failed, 0 needed a retry (fetch_rates.py); data.sec.gov: 7 failed, 0 needed a retry (results_due.py); news.google.com: 3 failed, 36 needed a retry (stock_news.py).
+- **results**: ok in 56s (GitHub Actions). 
+- **news**: ok in 95s (GitHub Actions). 
+- **leads**: ok in 87s (GitHub Actions). 
+- **sources**: english.mubasher.info: 46 failed, 0 needed a retry (fetch_intraday.py, fetch_valuation.py, fetch_movers.py); query2.finance.yahoo.com: 4 failed, 0 needed a retry (fetch_intraday.py); data.sec.gov: 7 failed, 0 needed a retry (results_due.py); news.google.com: 0 failed, 3 needed a retry.
 
 ## What moved (latest close against the one before)
-- EGX30 51,108.50 (-0.64%); EGX70 EWI 17,587.40 (-1.01%); USD/EGP 54.00 (-0.14%); Gold 21K 5,770.00 (+0.52%); Brent 95.33 (+0.57%); S&P 500 7,401.26 (-0.04%); Nasdaq 24,689.01 (-0.45%); Bitcoin 56,217.00 (-5.95%)
-- Desk stocks that moved 3% or more (each needs its leads opened and a stock line in the research log): MFPC +5.9%, FWRY -3.4%, INTC -3.3%, NVDA -3.2%.
+- EGX30 50,909.90 (-0.39%); EGX70 EWI 17,492.20 (-0.54%); USD/EGP 53.89 (-0.22%); Gold 21K 5,770.00 (+0.52%); Brent 92.94 (-2.51%); S&P 500 7,405.98 (+0.06%); Nasdaq 24,773.02 (+0.34%); Bitcoin 50,761.00 (-9.71%)
+- Desk stocks that moved 3% or more (each needs its leads opened and a stock line in the research log): MFPC -4.9%, INTC +4.2%, EFID -4.1%, AMOC -3.8%, ORAS -3.0%.
 - Trend and momentum worth a mention (description only, never a reason on its own):
-    - JUFO: In a downtrend: below its 50-day average, which is below the 200-day; RSI 39, neither stretched nor washed out; the 50-day average crossed below the 200-day today.
-    - AMZN: In an uptrend: above its 50-day average, which is above the 200-day; RSI 54, neither stretched nor washed out; momentum turned up today (MACD crossed its signal line).
-    - V: In an uptrend: above its 50-day average, which is above the 200-day; RSI 63, neither stretched nor washed out; momentum turned up today (MACD crossed its signal line).
-    - XOM: No clear trend: 3.5% below its 50-day average and 3.7% above the 200-day; RSI 46, neither stretched nor washed out; momentum turned up today (MACD crossed its signal line).
+    - ABUK: Turning down: below both its 50-day average (16.0% under) and its 200-day (13.7% under), though the 50-day is still above the 200-day; RSI 28, washed out: below 30.
+    - ORCL: In a downtrend: below its 50-day average, which is below the 200-day; RSI 42, neither stretched nor washed out; momentum turned up today (MACD crossed its signal line).
+    - TSLA: In an uptrend: above its 50-day average, which is above the 200-day; RSI 63, neither stretched nor washed out; the 50-day average crossed above the 200-day today; momentum turned up 4 sessions ago (MACD crossed its signal line).
 
 ## Movers that still need a reason (top five each way, 5% or more)
-- EGX COPR (Cooper for Commercial Investment & Real Estate Development) +9.7%; EGX IEEC (Industrial & Engineering Enterprises) +7.0%; EGX MFPC (Misr Fertilizers Production Company MOPCO) +5.9%; EGX CRST (Creast mark For Contracting) -13.9%; EGX HBCO (Heibco for Commercial Investments & Real Estate Development) -10.0%; EGX GTWL (Golden Textiles & Clothes Wool) -6.4%; EGX CSAG (Canal Shipping Agencies) -6.3%; US SMMT (Summit Therapeutics) +17.9%; US QNT (Quantinuum) +12.2%; US CACI (CACI International) +7.7%; US SN (SharkNinja) +6.5%; US GH (Guardant Health) +6.4%; US MDB (MongoDB) -19.4%; US SWKS (Skyworks Solutions) -8.4%; US ALAB (Astera Labs) -8.3%; US F (Ford Motor) -6.9%; US NTAP (NetApp) -6.8%
+- EGX GTWL (Golden Textiles & Clothes Wool) +6.8%; EGX MBEG (MB for Engineering & Contracting) +5.9%; EGX UBEE (United Bank) +5.4%; EGX CRST (Creast mark For Contracting) +5.0%; EGX COPR (Cooper for Commercial Investment & Real Estate Development) -6.9%; EGX ACAMD (Arab Co. for Asset Management & Development) -6.1%; EGX MOIN (Mohandes Insurance) -6.0%; US NTSK (Netskope) +30.8%; US QNT (Quantinuum) +27.6%; US IONQ (IonQ) +20.3%; US BIIB (Biogen) +18.7%; US FFIV (F5) +18.1%; US DXCM (DexCom) -15.9%; US MSTR (Strategy) -15.5%; US HRL (Hormel Foods) -11.6%; US COIN (Coinbase Global) -9.9%; US CRCL (Circle Internet Group) -9.5%
 
 Leads for them (open before using; never guess a reason):
 ```
 EGX: Mubasher's list failed (HTTP Error 401: Unauthorized); reading the session from TradingView
-EGX: 2026-12-02 (TradingView's closes; Mubasher's list refused), 193 stocks
-EGX week and month: EGX stocks trading at least EGP 1m a day on average (202)
-US: 2026-12-02, 851 companies
-US week and month: US companies worth $10bn or more (851)
-EGX30 heatmap: 2026-12-02, 31 members
-US heatmap: 2026-12-02, 100 members
+EGX: 2026-12-03 (TradingView's closes; Mubasher's list refused), 196 stocks
+EGX week and month: EGX stocks trading at least EGP 1m a day on average (201)
+US: 2026-12-03, 848 companies
+US week and month: US companies worth $10bn or more (848)
+EGX30 heatmap: 2026-12-03, 31 members
+US heatmap: 2026-12-03, 100 members
 Market values: 39 of 39 updated
 
-# EGX 2026-12-02
-## COPR +9.7%  Cooper for Commercial Investment & Real Estate Development
+# EGX 2026-12-03
+## GTWL +6.8%  Golden Textiles & Clothes Wool
 - no headlines found
-## IEEC +7.0%  Industrial & Engineering Enterprises
+## MBEG +5.9%  MB for Engineering & Contracting
 - no headlines found
-## MFPC +5.9%  Misr Fertilizers Production Company MOPCO
+## UBEE +5.4%  United Bank
+- Fri 04 Dec | Investify | UBL Share Price Today - United Bank Ltd
+  https://www.investify.pk/company/UBL/quote
+  > United Bank Ltd Share price today About UBL share price United Bank Ltd (UBL) is listed on the Pakistan Stock Exchange in the Commercial Banks sector.
+- Thu 03 Dec | marketscreener.com | Pakistan's central bank says that actions on United Bank don't impact domestic operations
+  https://www.marketscreener.com/news/pakistan-s-central-bank-says-that-actions-on-united-bank-don-t-impact-domestic-operations-ce7851ddde89f521
+  (page: did not load (403))
+- Thu 03 Dec | TipRanks | First United Declares $0.28 Per Share Cash Dividend
+  https://www.tipranks.com/news/company-announcements/first-united-declares-0-28-per-share-cash-dividend
+  (page: did not load (403))
+- Thu 03 Dec | Quantisnow | FUNC: First United Corporation filed SEC Form 8-K: Other Events, Financial Statements and Exhibits
+  https://www.quantisnow.com/insight/first-united-corporation-filed-sec-form-8-k-other-events-financial-6814962
+  (page: did not load (403))
+## CRST +5.0%  Creast mark For Contracting
 - no headlines found
-## IRON +5.0%  Egyptian Iron & Steel
+## ASCM +4.7%  ASEC Co. for Mining
 - no headlines found
-## EGCH +4.1%  Egyptian Chemical Industries
+## COPR -6.9%  Cooper for Commercial Investment & Real Estate Development
 - no headlines found
-## CRST -13.9%  Creast mark For Contracting
+## ACAMD -6.1%  Arab Co. for Asset Management & Development
 - no headlines found
-## HBCO -10.0%  Heibco for Commercial Investments & Real Estate Development
+## MOIN -6.0%  Mohandes Insurance
+- Wed 02 Dec | Traders Union | AM Best affirms Mohandes Insurance ratings with stable outlook in Egypt
+  https://tradersunion.com/news/companies/show/4509998-am-best-mohandes-insurance-egypt-ratings/
+  (page: did not load (403))
+- Wed 02 Dec | Yahoo Finance | AM Best Affirms Credit Ratings of Mohandes Insurance Company
+  https://finance.yahoo.com/healthcare/articles/am-best-affirms-credit-ratings-152500536.html
+  > LONDON, December 02, 2026--(BUSINESS WIRE)--AM Best has affirmed the Financial Strength Rating of B (Fair), the Long-Term Issuer Credit Rating of "bb" (Fair) and the Egypt National Scale Rating of "aaa.EG" (Exceptional) of Mohandes Insurance Company (Mohandes) (Egypt). The outlook of these Credit Ratings (ratings) is stable.
+## MFPC -4.9%  Misr Fertilizers Production Company MOPCO
 - no headlines found
-## GTWL -6.4%  Golden Textiles & Clothes Wool
-- no headlines found
-## CSAG -6.3%  Canal Shipping Agencies
-- no headlines found
-## ALUM -4.7%  Arab Aluminum Co
+## ACTF -4.6%  Act Financial
 - no headlines found
 
-# US 2026-12-02
-## SMMT +17.9%  Summit Therapeutics
-- Thu 03 Dec | TIKR.com | Summit Therapeutics Soars 13% on Wolfe Upgrade After Lung Cancer Drug Beats Keytruda
-  https://www.tikr.com/blog/summit-therapeutics-soars-13-on-wolfe-upgrade-after-lung-cancer-drug-beats-keytruda
-  > - Summit Therapeutics rose 13% on a Wolfe Research upgrade after ivonescimab beat Merck’s Keytruda in a global lung cancer trial. - The benefit held in Asia and western countries, answering the biggest doubt about ivonescimab’s China data.
-- Wed 02 Dec | Barron's | U.S. Markets Ended Wednesday Mixed As Summit Therapeutics Led, MongoDB Lagged
-  https://www.barrons.com/articles/u-s-markets-ended-wednesday-mixed-as-summit-therapeutics-led-mongodb-lagged-8e3c872b
+# US 2026-12-03
+## NTSK +30.8%  Netskope
+- Fri 04 Dec | TechGraph | Netskope Inc (NTSK) Share Price Today, Live Chart and News
+  https://techgraph.co/stock-market/quote/ntsk/
+  (page: only 25 words came back (a paywall or a page the reader cannot see): open it by hand if it matters)
+- Fri 04 Dec | Startup Fortune | Netskope stock jumps about 28% on earnings, nearly double what the cyber rally gave peers
+  https://startupfortune.com/netskope-stock-jumps-about-28-on-earnings-nearly-double-what-the-cyber-rally-gave-peers/
+  > Security stocks rose on an NSA encryption warning the same day Netskope reported, so the gain in Netskope shares can't all be the company's doing. If you track recent security IPOs, the useful question is how much was.
+- Fri 04 Dec | Quantisnow | Netskope jumps 31% to a record close, about 17 points more than its security peers
+  https://www.quantisnow.com/articles/netskope-jumps-31-on-q3-beat-new-cfo-and-a-sector-rally-that-explains-more-than-half
+  (page: did not load (403))
+- Thu 03 Dec | TradingView | Netskope, Inc. Stock 12‑Month Price Target Raised to $34.06, Implies 20% Upside
+  https://www.tradingview.com/news/tradingview:0413c6059442e:0-netskope-inc-stock-12-month-price-target-raised-to-34-06-implies-20-upside/
+  > Stock 12‑Month Price Target Raised to $34.06, Implies 20% Upside Less than 1 min read - According to estimates from 18 analysts, Netskope, Inc. stock's average price target has risen from $25.22 to $34.06, with forecasts ranging from $23 to $38 per share
+## QNT +27.6%  Quantinuum
+- Fri 04 Dec | Startup Fortune | Quantinuum stock jumps 28% on NSA quantum warning but still trades below its $60 IPO price
+  https://startupfortune.com/quantinuum-stock-jumps-28-on-nsa-quantum-warning-but-still-trades-below-its-60-ipo-price/
+  > If you own Quantinuum, or any quantum stock, Thursday showed what moves the group: a government warning about broken encryption, more than any company's sales. The shares sit under where they debuted in June.
+- Fri 04 Dec | Quantisnow | Quantinuum cuts its logical error rate 15-fold with real-time GPU decoding
+  https://www.quantisnow.com/desk/miles-prescott/miles-quantinuum-cuts-its-logical-error-rate-15-fold-with-2026-12-03
+  (page: did not load (403))
+- Thu 03 Dec | Barron's | Nvidia, Palo Alto, Strategy, Quantinuum, Salesforce, Anthropic, and More Stocks That Explain Today’s Market
+  https://www.barrons.com/articles/stock-movers-0e348fdd
   (page: did not load (401))
-- Wed 02 Dec | marketscreener.com | Summit Therapeutics Shares Climb After Upgrade From Wolfe
-  https://www.marketscreener.com/news/summit-therapeutics-shares-climb-after-upgrade-from-wolfe-ce7851dcd188f427
+- Thu 03 Dec | TIKR.com | Quantinuum Soars 11% as Big Tech Backs Post-Quantum Push After NSA Warns of “A Significant Threat”
+  https://www.tikr.com/blog/quantinuum-soars-11-as-big-tech-backs-post-quantum-push-after-nsa-warns-of-a-significant-threat
+  > - Quantinuum shares jumped 11% after the NSA urged a faster move to post-quantum encryption and eight tech giants backed the call. D-Wave, Rigetti, IBM and Infleqtion rose with it. - Analysts expect Quantinuum’s revenue to roughly double in 2027, then jump more than 4x to $276 million in 2028.
+## IONQ +20.3%  IonQ
+- Fri 04 Dec | MarketBeat | IonQ, Inc. (NYSE:IONQ) Stock Has Consensus Target Price of $60.23 According to Brokerages
+  https://www.marketbeat.com/instant-alerts/consensus-ionq-inc-nyse-ionq-stock-has-consensus-target-price-of-6023-according-to-brokerages-2026-12-04/
+  > (NYSE:IONQ) Stock Has Consensus Target Price of $60.23 According to Brokerages - Analysts give IonQ a “Moderate Buy” consensus, with 10 buy, three hold, and two sell ratings among 15 analysts. The average 12-month price target is $60.23, though several firms recently lowered their targets.
+- Fri 04 Dec | Trefis | A 6-Day Winning Streak Has IonQ Stock Up 55%
+  https://www.trefis.com/stock/ionq/articles/631280/a-6-day-winning-streak-has-ionq-stock-up-55/2026-12-04
+  > A 6-Day Winning Streak Has IonQ Stock Up 55% IonQ stock has risen for 6 consecutive trading days, gaining 54.6% over that stretch. That added about $4.8 billion to the company’s market value, which now stands at about $13.5 billion.
+- Fri 04 Dec | MEXC | Why Is IonQ Stock Up 20%? The Quantum Computing Rally Explained
+  https://www.mexc.com/crypto-pulse/article/why-is-ionq-stock-up-20-the-quantum-computing-rally-explained-197601
   (page: did not load (403))
-- Wed 02 Dec | TradingKey | Summit Therapeutics Inc Stock (SMMT) Moved Up by 16.01% on Dec 2: Facts Behind the Movement
-  https://www.tradingkey.com/news/market-movers/262331807-market-movers-smmt-20261202
-  > Summit Therapeutics Inc Stock (SMMT) Moved Up by 16.01% on Dec 2: Facts Behind the Movement Summit Therapeutics Inc (SMMT) moved up by 16.01%. The Pharmaceuticals & Medical Research sector is up by 1.89%.
-## QNT +12.2%  Quantinuum
-- Thu 03 Dec | TipRanks | Quantinuum Stock (QNT) Surged 12%+ on December 2. Here’s Why
-  https://www.tipranks.com/news/quantinuum-stock-qnt-surged-12-on-december-2-heres-why
+- Fri 04 Dec | Gotrade | IonQ Stock Rises 20.3% on US Agency Encryption Push (Dec 3)
+  https://www.heygotrade.com/en/news/ionq-ionq-stock-news-december-4-2026/
+  > AI-powered contentSome parts of this article are powered by AI. - IonQ (IONQ) stock rose 20.32% to close at $34.64 on December 3, 2026, far ahead of QQQ (Nasdaq-100 ETF), which rose 0.89%.
+## BIIB +18.7%  Biogen
+- Fri 04 Dec | Investing.com UK | Biogen stock rating upgraded by BMO Capital on Leqembi uptake, pipeline outlook
+  https://uk.investing.com/news/stock-market-news/biogen-stock-rating-upgraded-by-bmo-capital-on-leqembi-uptake-pipeline-outlook-93CH-5018427
   (page: did not load (403))
-- Thu 03 Dec | TIKR.com | Quantinuum Soars 12% on Real-Time GPU Decoding Breakthrough: “The Quantum Industry’s First”
-  https://www.tikr.com/blog/quantinuum-soars-12-on-real-time-gpu-decoding-breakthrough-the-quantum-industrys-first?ref=tikrblog
-  > - Quantinuum shares jumped 12% after it showed a fault-tolerant computation guided by real-time GPU decoding. - The result is a real step toward its 2029 Apollo computer, and it raises the bar for IonQ and Rigetti.
-- Thu 03 Dec | Yahoo Finance | What Could Quantinuum (QNT) First Fault Tolerant Quantum Breakthrough Mean?
-  https://finance.yahoo.com/technology/ai/articles/could-quantinuum-qnt-first-fault-011417952.html
-  > - Quantinuum (NasdaqGM:QNT) reports achieving the first universal fault tolerant logical quantum computation using real time GPU decoding on its Helios system. - The firm integrates active error correction directly into live quantum workflows, targeting scalable fault tolerant processing for general purpose algorithms.
-- Thu 03 Dec | Yahoo Finance | Quantinuum (QNT) Stock Looks Fully Priced On Book Value
-  https://finance.yahoo.com/markets/stocks/articles/quantinuum-qnt-stock-looks-fully-002021941.html
-  > Quantinuum has just delivered a sharp rebound, with the stock price moving quickly enough to make investors ask whether that market value still lines up with the company's book value.
-## CACI +7.7%  CACI International
-- Thu 03 Dec | MarketBeat | Rep. William R. Keating Unloads Shares of CACI International, Inc. (NYSE:CACI)
-  https://www.marketbeat.com/instant-alerts/congress-rep-william-r-keating-unloads-shares-of-caci-international-inc-nyse-caci-2026-12-03/
-  > Keating Unloads Shares of CACI International, Inc. Keating disclosed selling $1,001–$15,000 of CACI International shares on November 6; the filing also reported sales in 10 other stocks on the same date.
-- Wed 02 Dec | Yahoo! Finance Canada | CACI International, Inc. (CACI) Stock Forecasts
-  https://ca.finance.yahoo.com/research/reports/ARGUS_3924_QuantitativeReport_1796169600000
-  (page: only 4 words came back (a paywall or a page the reader cannot see): open it by hand if it matters)
-- Wed 02 Dec | GuruFocus | CACI International (CACI) Stock: Modestly Overvalued at $679 Despite Strong Profitability
-  https://www.gurufocus.com/news/9236147/caci-international-caci-stock-modestly-overvalued-at-679-despite-strong-profitability
+- Fri 04 Dec | Yahoo Finance | Biogen Sees Path to Lupus Drug Filing After Phase 3 Skin Disease Win, SLE Setback
+  https://finance.yahoo.com/healthcare/articles/biogen-sees-path-lupus-drug-061216388.html
+  > - Interested in Biogen Inc.? Here are five stocks we like better. - Litifilimab met its primary and key secondary goals in Phase 3 for cutaneous lupus, including significant improvement in skin disease activity and fewer adverse events than control.
+- Fri 04 Dec | Yahoo Finance | Biogen Stock Gets FDA Breakthrough Tag After Lupus Trial Success
+  https://finance.yahoo.com/healthcare/articles/biogen-stock-gets-fda-breakthrough-002022468.html
+  > - Biogen reported that litifilimab met the primary endpoint with high statistical significance in the Phase 3 AMETHYST trial for cutaneous lupus erythematosus, with the FDA granting Breakthrough Therapy Designation for this indication. Two systemic lupus studies did not reach their main goals but maintained a consistent safety profile.
+- Thu 03 Dec | GuruFocus | Biogen (BIIB) Valuation Check: Is the 18.7% Surge Justified?
+  https://www.gurufocus.com/news/9238749/biogen-biib-valuation-check-is-the-187-surge-justified
   (page: did not load (403))
-- Wed 02 Dec | kalkine.com | CACI International (NYSE:CACI) Climbs 7% With $34.0 Billion Backlog and Raised Fiscal 2027 Guidance in View
-  https://kalkine.com/news/industrials/caci-international-nysecaci-climbs-7-with-340-billion-backlog-and-raised-fiscal-2027-guidance-in-view
-  > - CACI shares are trading up 7.44% at $677.37 today. - First-quarter fiscal 2027 Revenue was about $2.47 billion, up 8.2%. - Contract awards totaled $4.8 billion, a book-to-bill ratio of 2.0. - Fiscal 2027 revenue guidance was raised to $10.7 billion to $10.9 billion.
-## SN +6.5%  SharkNinja
-- Wed 02 Dec | GuruFocus | SharkNinja Inc (SN) Shares Surge 6.5% -- What GF Score of 83 Tells Investors
-  https://www.gurufocus.com/news/9236143/sharkninja-inc-sn-shares-surge-65-what-gf-score-of-83-tells-investors
+## FFIV +18.1%  F5
+- Fri 04 Dec | Investing.com Canada | F5 Networks stock price target raised to $450 by Evercore ISI on Zenity deal
+  https://ca.investing.com/news/stock-market-news/f5-networks-stock-price-target-raised-to-450-by-evercore-isi-on-zenity-deal-93CH-4995418
   (page: did not load (403))
-- Wed 02 Dec | kalkine.com | SharkNinja (NYSE:SN) Reports Third Quarter Results and Raised 2026 Outlook Alongside Tariff Refunds: Stock Sees Elevated Volume
-  https://kalkine.com/news/consumer/sharkninja-nysesn-reports-third-quarter-results-and-raised-2026-outlook-alongside-tariff-refunds-stock-sees-elevated-volume
-  > - SharkNinja joined the S&P 500 before trading opened on December 2, 2026, and launched a new Shark Jet hair dryer. - Third quarter 2026 net sales were $1.98 billion, and Net Income was $338.4 million, or $2.39 per diluted share. [Figures on the page: nine months; one quarter. Check which one each figure is.]
-- Wed 02 Dec | Quiver Quantitative | SharkNinja rises as S&P 500 addition appears to lift shares
-  https://www.quiverquant.com/news/SharkNinja+rises+as+S&P+500+addition+appears+to+lift+shares
-  > SharkNinja (SN) is up 3.1% today. Here is some analysis on what might have caused this price movement. Analysis: The most likely catalyst is SharkNinja’s addition to the S&P 500, which became effective before the open on December 2, 2026 and can drive buying from index funds and benchmark-tracking investors.
-- Wed 02 Dec | Trefis | Why Is Everybody Paying A Premium For SharkNinja Stock?
-  https://www.trefis.com/stock/sn/articles/630427/why-is-everybody-paying-a-premium-for-sharkninja-stock/2026-12-02
-  > Why Is Everybody Paying A Premium For SharkNinja Stock? For questions about this article or underlying research, email help@trefis.com. SharkNinja (SN) shares now cost about 40 times the past year’s earnings, against about 22 times for the S&P 500.
-## GH +6.4%  Guardant Health
-- Thu 03 Dec | Briefs Finance | Guardant, D3 Bio Partner on KRAS Oncology Programs
-  https://www.briefs.co/news/guardant-health-teams-with-d3-bio-for-3-year-oncology-push-a/
-  > - Guardant Health and D3 Bio inked a three-year collaboration pairing D3 Bio's oncology pipeline with Guardant's blood and tissue tests, data capabilities and pharma expertise.
-- Thu 03 Dec | Nasdaq | Guardant Health, D3 Bio Forms Partnership To Support Cancer Drug Development
-  https://www.nasdaq.com/articles/guardant-health-d3-bio-forms-partnership-support-cancer-drug-development
+- Fri 04 Dec | Zacks Investment Research | F5 (FFIV) Soars 18.1%: Is Further Upside Left in the Stock?
+  https://www.zacks.com/stock/news/3039824/f5-ffiv-soars-181-is-further-upside-left-in-the-stock
+  > We use cookies to understand how you use our site and to improve your experience. This includes personalizing content and advertising. F5 (FFIV) Soars 18.1%: Is Further Upside Left in the Stock? F5 Networks (FFIV - Free Report) shares soared 18.1% in the last trading session to close at $391.9.
+- Fri 04 Dec | Globes - Israel Business News | F5 to acquire Israeli cybersecurity co Zenity for $900m
+  https://en.globes.co.il/en/article-f5-to-acquire-israeli-cybersecurity-co-zenity-for-900m-1001566344
+  > Veteran US software company F5 has announced that it will acquire Israeli cybersecurity company Zenity. The Tel Aviv-based company, which was founded by CEO Ben Kliger and CTO Michael Bargury, was chosen as one of "Globes" ten most promising startups in 2025.
+- Fri 04 Dec | Seeking Alpha | F5, Inc. (FFIV) M&A Call - Slideshow (NASDAQ:FFIV) 2026-12-04
+  https://seekingalpha.com/article/4974721-f5-inc-ffiv-m-and-a-call-slideshow?source=feed_all_articles
   (page: did not load (403))
-- Thu 03 Dec | TipRanks | Guardant Health enters partnership to support D3 Bio’s oncology development
-  https://www.tipranks.com/news/the-fly/guardant-health-enters-partnership-to-support-d3-bios-oncology-development-thefly-news
+## DXCM -15.9%  DexCom
+- Fri 04 Dec | Investing.com | Millions Manage Diabetes With DexCom—Why Is Wall Street Ignoring It?
+  https://www.investing.com/news/stock-market-news/millions-manage-diabetes-with-dexcomwhy-is-wall-street-ignoring-it-5063934
   (page: did not load (403))
-- Thu 03 Dec | Investing.com India | Guardant Health, D3 Bio form 3-year oncology partnership By Investing.com
-  https://in.investing.com/news/stock-market-news/guardant-health-d3-bio-form-3year-oncology-partnership-93CH-5736652
+- Fri 04 Dec | Yahoo Finance | Why Investors Are Suddenly Dumping DexCom (DXCM)
+  https://finance.yahoo.com/markets/stocks/articles/why-investors-suddenly-dumping-dexcom-024311381.html
+  > (NASDAQ:DXCM) is one of the 10 Stocks Having a Terrible Time on Wall Street.
+- Fri 04 Dec | GuruFocus | DexCom (DXCM) Valuation Review: Is the 30% Discount to Intrinsic Value Justified?
+  https://www.gurufocus.com/news/9238757/dexcom-dxcm-valuation-review-is-the-30-discount-to-intrinsic-value-justified
   (page: did not load (403))
-## MDB -19.4%  MongoDB
-- Thu 03 Dec | Barron's | Nvidia, Marvell, Astera Labs, Berkshire, MongoDB, and More Stocks That Explain Today’s Market
-  https://www.barrons.com/articles/stock-movers-99e4865e
-  (page: did not load (401))
-- Thu 03 Dec | TipRanks | MongoDB Earnings Call Signals Strong Growth and AI Momentum
-  https://www.tipranks.com/news/company-announcements/mongodb-earnings-call-signals-strong-growth-and-ai-momentum
+- Thu 03 Dec | GuruFocus | DexCom Inc (DXCM) Shares Fall 15.9% -- What GF Score of 95 Tells Investors
+  https://www.gurufocus.com/news/9238791/dexcom-inc-dxcm-shares-fall-159-what-gf-score-of-95-tells-investors
   (page: did not load (403))
-- Wed 02 Dec | GuruFocus | MongoDB (MDB) Stock: A Comprehensive Look at Its Intrinsic Value
-  https://www.gurufocus.com/news/9236184/mongodb-mdb-stock-a-comprehensive-look-at-its-intrinsic-value
-  (page: did not load (403))
-- Wed 02 Dec | Barron's | MongoDB Stock: Beats Expectations and Raised Guidance but Is Still Sinking.
-  https://www.barrons.com/articles/mongodb-earnings-stock-price-f0514c21
-  (page: did not load (401))
-## SWKS -8.4%  Skyworks Solutions
-- Thu 03 Dec | Investing.com India | Form 4 Skyworks Solutions Inc: Robert A. Bruggeworth (Director) For: 1 December
-  https://in.investing.com/news/stock-market-news/form-4-skyworks-solutions-inc-robert-a-bruggeworth-director-for-1-december-93CH-5736943
-  (page: did not load (403))
-- Thu 03 Dec | Investing.com South Africa | Skyworks Solutions at UBS tech conference: deal bets on broader RF growth By Investing.com
-  https://za.investing.com/news/stock-market-news/skyworks-solutions-at-ubs-tech-conference-deal-bets-on-broader-rf-growth-93CH-4607395
-  (page: did not load (403))
-- Wed 02 Dec | GuruFocus | Skyworks Solutions Inc (SWKS) Stock Down 8.4% -- Now Undervalued? GF Score: 81/100
-  https://www.gurufocus.com/news/9236227/skyworks-solutions-inc-swks-stock-down-84-now-undervalued-gf-score-81100
-  (page: did not load (403))
-- Wed 02 Dec | GuruFocus | Skyworks Solutions (SWKS) Stock: Modestly Undervalued Despite Today's 8.36% Drop
-  https://www.gurufocus.com/news/9236131/skyworks-solutions-swks-stock-modestly-undervalued-despite-todays-836-drop
-  (page: did not load (403))
-## ALAB -8.3%  Astera Labs
-- Thu 03 Dec | Barron's | Nvidia, Marvell, Astera Labs, Berkshire, MongoDB, and More Stocks That Explain Today’s Market
-  https://www.barrons.com/articles/stock-movers-99e4865e
-  (page: did not load (401))
-- Wed 02 Dec | GuruFocus | Astera Labs Inc (ALAB) Stock Down 8.3% -- Now Undervalued? GF Score: 38/100
-  https://www.gurufocus.com/news/9236141/astera-labs-inc-alab-stock-down-83-now-undervalued-gf-score-38100
-  (page: did not load (403))
+## MSTR -15.5%  Strategy
+- Fri 04 Dec | Seeking Alpha | Strategy stock tumbles 15% as death cross flashes (MSTR:NASDAQ)
+  https://seekingalpha.com/news/4679460-strategy-stock-tumbles-15-as-death-cross-flashes
+  (page: only 40 words came back (a paywall or a page the reader cannot see): open it by hand if it matters)
 ```
 
 ## Results to record (results_due.py)
 ## Out and not yet recorded: write lastResults, and for an Egyptian stock run set_results.py
 ### CLHO
 - Tue 01 Dec | آراب فاينانس | تقلُص أرباح مستشفي كليوباترا في ثلاثة أشهر
-  https://www.arabfinance.com/ar/news/44101
-- Mon 30 Nov | آراب فاينانس | Cleopatra Hospital Company’s consolidated profits down 16% YoY in 2022
-  https://www.arabfinance.com/en/news/2412
+  https://arabfinance.com/ar/news/44101
 - lastResults written but set_results.py not run, so the P/E is still on the old quarter: TMGH, PHDC, SWDY, FWRY, HRHO, JUFO, ALCN, MFPC, EAST, EFIH, AMOC, SKPC, EFID.
 - Already recorded: WMT, COMI, ABUK, ETEL, ORAS, EMFD, BQDC, EGAL.
 
@@ -176,64 +173,70 @@ Market values: 39 of 39 updated
 - 2026-12-07 GOOGL dividend
 - 2026-12-09 AVGO results (expected)
 - 2026-12-10 COST results (expected)
+- 2026-12-11 WMT dividend
 
 ## Views
     Views: nothing to change.
 
 ## Fair value
-- Changed since the last run: ETEL +32% -> +59% (medium -> low); ORHD +25% -> +29% (high -> medium); CSAG +7% -> +28% (medium -> medium); ADIB +24% -> +27% (medium -> high); SCEM +17% -> +22% (high -> medium); GBCO +1% -> +15% (high -> medium); RAYA -26% -> -5% (medium -> medium); ZMID +1% -> -23% (medium -> medium); ARAB -67% -> -66% (medium -> low).
-- Figures to check before trusting (a P/E under 3 or upside above 80%): AMOC (P/E 4.6, +98%).
-- In the ten cheapest or dearest with no note: ORWE, EMFD, EAST, MCQE, QNBE, PHAR, MTIE, MHOT, ZMID, AMIA, BINV.
+- Changed since the last run: CSAG +28% -> +29% (medium -> low); ORHD +29% -> +29% (medium -> high); FWRY -1% -> +13% (low -> low); ARAB -66% -> -66% (low -> medium).
+- Figures to check before trusting (a P/E under 3 or upside above 80%): AMOC (P/E 4.4, +105%).
+- In the ten cheapest or dearest with no note: ORWE, EMFD, EAST, MCQE, QNBE, MTIE, MHOT, ZMID, AMIA, BINV, ARAB.
 
 ## Due today
 - Nothing beyond the daily steps.
 
 ## News leads by stock (stock_news.py; all leads for stocks that moved 2% or more, three for the rest)
-News leads for the last 2 days, 2026-12-03. Open each story before using it.
+News leads for the last 2 days, 2026-12-04. Open each story before using it.
 ## COMI  (8 leads)
-- Wed 02 Dec | هير نيوز | البنك التجاري الدولي يطلق إطار "تفعيل الأثر" لقياس انعكاس الأثر البيئي والمجتمعي على الأداء المالي للمؤسسات المصرفية
-  https://www.her-news.com/136160
-  > البنك التجاري الدولي يطلق إطار "تفعيل الأثر" لقياس انعكاس الأثر البيئي والمجتمعي على الأداء المالي للمؤسسات المصرفية في إطار استراتيجية البنك التجاري الدولي – مصر (CIB) لدمج الاستدامة في قرارات التمويل وإدارة الأعمال، أطلق البنك إطار «تفعيل الأثر»، الذي يستهدف تقييم انعكاس معايير الاستدامة على الأداء المالي للمؤسسات المصرفية.
-- Wed 02 Dec | بوابة أخبار اليوم الإلكترونية | المؤسسة العلاجية ومؤسسة البنك التجاري الدولي
-  https://akhbarelyom.com/Tags/NewsTagList/1994027/1/المؤسسة-العلاجية-ومؤسسة-البنك-التجاري-ال
-  (page: only 9 words came back (a paywall or a page the reader cannot see): open it by hand if it matters)
-- Wed 02 Dec | سي نيوز | خبير : اندماج «موبكو» و«أبو قير» يخلق كيانًا ينافس «التجاري الدولي» على الوزن النسبي بمؤشر EGX30
-  https://www.cnewsarab.com/خبير-اندماج-موبكو-وأبو-قير-يخلق-كي/
-  > خبير : اندماج «موبكو» و«أبو قير» يخلق كيانًا ينافس «التجاري الدولي» على الوزن النسبي بمؤشر EGX30
-## TMGH  (8 leads)
-- Thu 03 Dec | شبكة تواصل الإخبارية | استثمارات بمليار دولار.. طلعت مصطفى تطلق مشروعًا فندقيًا ضخمًا على النيل
-  https://twaslnews1.twaslnews.com/8736733/
+- Fri 04 Dec | أموال الغد | البنك التجاري الدولي يطرح شهادة ادخار ثلاثية بعائد 40% يُصرف مقدمًا
+  https://amwalalghad.com/2026/12/04/البنك-التجاري-الدولي-يطرح-شهادة-ادخار-2/
+  (page: only 60 words came back (a paywall or a page the reader cannot see): open it by hand if it matters)
+- Fri 04 Dec | المصري اليوم | شهادة CIB بعائد 40% مقدمًا لمدة 3 سنوات.. الحد الأدنى 1000 جنيه
+  https://www.almasryalyoum.com/news/details/4428378
+  > شهادة CIB بعائد 40% مقدمًا لمدة 3 سنوات.. الحد الأدنى 1000 جنيه أعلن البنك التجاري الدولي مصر (CIB) عن طرح شهادة ادخار جديدة بعائد ثابت يُصرف مقدمًا بنسبة 40%، لمدة 3 سنوات، وتُتاح اعتبارًا من 4 ديسمبر 2026، بحد أدنى للشراء يبدأ من ألف جنيه ومضاعفات الألف جنيه. - مدة الشهادة: 3 سنوات.
+- Fri 04 Dec | قناة صدى البلد | تفاصيل شهادة ادخار البنك التجاري الدولي CIB بعائد مقدم 40% لمدة 3 سنوات
+  https://elbaladtv.net/تفاصيل-شهادة-ادخار-البنك-التجاري-الدو
   (page: did not load (403))
-- Thu 03 Dec | بوابة التكنولوجيا المالية | «طلعت مصطفى» تستهدف 750 مليون دولار إيرادات سنوية من «الضيافة» بحلول 2031
-  https://fintechgate.net/259114
-  > مضاعفة أرباح قطاع الضيافة الفندقية «طلعت مصطفى» تستهدف 750 مليون دولار إيرادات سنوية من «الضيافة» بحلول 2031
-- Thu 03 Dec | بوابة التكنولوجيا المالية | «طلعت مصطفى» تستهدف 800 مليون دولار مبيعات سكنية بمشروعها الجديد على النيل
-  https://fintechgate.net/259113
-  > «آيكون» تطور 3 فنادق فاخرة بالشراكة مع صندوق مصر السيادي «طلعت مصطفى» تستهدف 800 مليون دولار مبيعات سكنية بمشروعها الجديد على النيل
+## TMGH  (8 leads)
+- Fri 04 Dec | شبكة تواصل الإخبارية | 800 مليار جنيه قيمة أصول «طلعت مصطفى» ومستهدف زيادتها 4 أضعاف
+  https://twaslnews1.twaslnews.com/8801209/
+  (page read: it never names the company, so probably not about it: skip)
+- Fri 04 Dec | العربي الجديد | صفقة حكومية غامضة في مصر: منح طلعت مصطفى أرض "الحزب الوطني"
+  https://www.alaraby.co.uk/economy/صفقة-حكومية-غامضة-في-مصر-منح-طلعت-مصطفى-أرض-الحزب-الوطني
+  (page: did not load (403))
+- Thu 03 Dec | Billionaires.Africa | Hisham Talaat Moustafa Invests $1 Billion in Cairo
+  https://www.billionaires.africa/2026/12/03/egyptian-billionaire-hisham-talaat-moustafa-commits-1-billion-to-new-cairo-hotel-project/
+  > Egyptian billionaire Hisham Talaat Moustafa’s Talaat Moustafa Group is investing more than $1 billion in a new hotel and tourism development along the Nile in central Cairo, deepening the company’s push into hospitality and recurring income.
+- Thu 03 Dec | أصول مصر | الأسهم العقارية بالبورصة المصرية.. طلعت مصطفى وعامر جروب يتصدران الارتفاعات الخميس
+  https://www.osoulmisrmagazine.com/454038
+  > الأسهم العقارية بالبورصة المصرية.. طلعت مصطفى وعامر جروب يتصدران الارتفاعات الخميس تباين أداء أسهم الشركات العقارية المدرجة بالبورصة المصرية في ختام تعاملات جلسة اليوم الخميس، إذ ارتفعت أسهم شركتين، بينما تراجعت 7 أسهم، واستقر سهم واحد دون تغيير.
+- Thu 03 Dec | مجلة أرقام | طلعت مصطفى والصندوق السيادي يطلقان مشروعاً فندقياً وسكنياً عالمياً على النيل باستثمارات ضخمة
+  https://arqam.news/614679/
+- Thu 03 Dec | Construction Review | TMG Cairo Hotel Project Secures Over US$1 Billion Investment for Three Hotels with 1,800 Rooms
+  https://constructionreviewonline.com/tmg-cairo-hotel-project-secures-over-us1-billion-investment-for-three-hotels-with-1800-rooms/
+- Thu 03 Dec | https://www.youlyou.com/ | أكثر من 100 مطعم مستهدف.. كيف تخطط مجموعة طلعت مصطفى للتوسع مع «ماري براون» في مصر؟
+  https://www.youlyou.com/109153
+- Thu 03 Dec | CNN الاقتصادية | «طلعت مصطفى» تبحث تنفيذ مشروع مدينة اقتصادية في العراق
+  https://cnnbusinessarabic.com/sectors/1153886/طلعت-مصطفى-تبحث-تنفيذ-مشروع-مدينة-اقتصادية-في-العراق
 ## ETEL  (8 leads)
+- Thu 03 Dec | scanx.trade | Tejas Networks deploys 400 Gbps optical solution on Telecom Egypt network
+  https://scanx.trade/stock-market-news/companies/tejas-networks-deploys-high-capacity-optical-solution-telecom-egypt/57742158
+  > Tejas Networks deploys 400 Gbps optical solution on Telecom Egypt network - Tejas Networks deployed TJ1600 optical transport on Telecom Egypt - Solution validated for 400 Gbps transmission on live network - Platform supports up to 1.2 Tbps per channel capacity - Deployment supports Telecom Egypt's fiberization and digital transformation goals
+- Thu 03 Dec | menafn | حلول النقل الضوئي عالية السعة من تيجاس نتوركس تدخل الخدمة على شبكة المصرية للاتصالات
+  https://menafn.com/arabic/1112058562/حلول-النقل-الضوئي-عالية-السعة-من-تيجاس-نتوركس-تدخل-الخدمة-على-شبكة-المصرية-للاتصالات
+  > حلول النقل الضوئي عالية السعة من تيجاس نتوركس تدخل الخدمة على شبكة المصرية للاتصالات
 - Thu 03 Dec | TelecomTalk | Tejas Optical Platform Goes Live on Telecom Egypt After 400 Gbps Validation
   https://telecomtalk.info/tejas-optical-platform-live-on-telecom-egypt/1014671/
   > Tejas Networks said on December 2 that its TJ1600 optical transport platform is live on Telecom Egypt’s network. The Indian equipment maker said the system went into service after testing its transmission performance and reliability at 400 Gbps against Telecom Egypt’s technical requirements.
-- Thu 03 Dec | tele.net | Tejas Networks rolls out optical transport solution on Telecom Egypt's live network
-  https://tele.net.in/national-news/tejas-networks-rolls-out-optical-transport-solution-on-telecom-egypts-live-network-12861706
-  > Tejas Networks has announced that it has deployed its high-capacity optical transport solution on Telecom Egypt's live network, after extensive validation of its 400 Gigabits per second transmission performance against technical specifications.
-- Wed 02 Dec | Briefs Finance | Tejas Networks Lands Live Deployment with Telecom Egypt to Boost Backbone Capacity
-  https://www.briefs.co/news/tejas-networks-lands-live-deployment-with-telecom-egypt-to-b/
-  > 2, 2026 in Bengaluru and Cairo, Tejas Networks announced its optical transport solution is live on Telecom Egypt's network after validating 400 Gbps performance and reliability against the operator's specs.
-## SWDY  (7 leads)
-- Wed 02 Dec | شرشال نيوز | مجلة أميركية ترصد توسّع الاستثمار السويدي في الجزائر.. ثلاثة مشاريع للمعادن والسيارات الكهربائية
-  https://national.cherchellnews.dz/مجلة-أميركية-ترصّد-توسّع-الاستثمار-ال/
-  > ثلاثة مشاريع صناعية للألمنيوم والحديد والصلب والسيارات الكهربائية تدرسها مجموعة «السويدي إليكتريك» في الجزائر، وفق تقرير نشرته مجلة «CEOWORLD» الأميركية في 30 نوفمبر 2026، خصصته لتحول نشاط المجموعة المصرية من الكابلات والتجهيزات الكهربائية إلى صناعات جديدة، تستهدف تعميق الإنتاج المحلي وتوسيع قاعدة الموردين.
+## SWDY  (1 leads)
 - Wed 02 Dec | جريدة المال | «السويدي وطنية» تخطط لتحقيق مبيعات بقيمة 4 مليارات جنيه بنهاية 2026
   https://almalnews.com/2151229/«السويدي-وطنية»-تخطط-لتحقيق-مبيعات-بقيمة-4/
   > تستهدف "السويدي وطنية" للصناعات والمشروعات الهندسية تحقيق زيادة في مبيعاتها بنسبة 33% لتصل إلى نحو 4 مليارات جنيه بنهاية 2026، مقارنة مع حوالي 3 مليارات خلال 2025، وفقًا لما كشفه محمود صابر المدير المالي بالشركة، لـ«المال».
-- Wed 02 Dec | آراب فاينانس | السويدي إليكتريك تصعد بأرباحها إلى 9.921 مليار جنيه بنهاية يونيو 2026
-  https://www.arabfinance.com/ar/news/46584
-  (page: only 14 words came back (a paywall or a page the reader cannot see): open it by hand if it matters)
 ## ORAS  (1 leads)
-- Tue 01 Dec | آراب فاينانس | Orascom Construction-Metito Consortium to develop $2.4B project in UAE
-  https://www.arabfinance.com/en/news/4061
-  (page: only 12 words came back (a paywall or a page the reader cannot see): open it by hand if it matters)
+- Thu 03 Dec | Securities.io | OCI Sets Net Orascom Construction Distribution at 0.3953 Shares
+  https://www.securities.io/oci-sets-net-orascom-construction-distribution-at-0-3953-shares/
+  > Key PointsOCI shareholders receive 0.3953 Orascom Construction shares per share after Dutch… - OCI shareholders receive 0.3953 Orascom Construction shares per share after Dutch dividend withholding tax.
 ## FWRY  (8 leads)
 - Wed 02 Dec | العالم اليوم | فوري وسبيكة توقعان شراكة استراتيجية لتقديم حلول دفع رقمية متكاملة تدعم الاستثمار في الذهب والفضة
   https://alalamelyoum.co/298828/
@@ -244,18 +247,13 @@ News leads for the last 2 days, 2026-12-03. Open each story before using it.
 - Wed 02 Dec | البوابة نيوز | "فوري" و"سبيكة" توقعان شراكة لتسهيل الاستثمار في الذهب والفضة
   https://www.albawabhnews.com/5443509
   (page: did not load (403))
-- Wed 02 Dec | Masrawy | فوري وسبيكة توقعان شراكة لتسهيل الاستثمار الرقمي في الذهب والفضة
-  https://www.masrawy.com/news/news-banking/details/2026/12/2/3088098/فوري-وسبيكة-توقعان-شراكة-لتسهيل-الاستثمار-الرقمي-في-الذهب-والفضة
-  > أعلنت شركة فوري، إحدى الشركات العاملة في التكنولوجيا المالية توقيع اتفاقية شراكة استراتيجية مع منصة سبيكة، المتخصصة في الاستثمار الرقمي في الذهب والفضة.
-- Wed 02 Dec | بالبلدي | شراكة فوري وسبيكة: اتفاقية لدعم الاستثمار الرقمي في الذهب والفضة
-  https://belbalady.net/7722443
-- Wed 02 Dec | شبكة تواصل الإخبارية | «فوري» تتيح تمويل حسابات «سبيكة» للاستثمار في الذهب والفضة عبر فروعها
-  https://twaslnews1.twaslnews.com/8686378/
-- Wed 02 Dec | almotawwer.com | Fawry and Sabika Sign Strategic Partnership to Offer Integrated Digital Payment Solutions for Gold and Silver Investment
-  https://almotawwer.com/english/336283/
-- Wed 02 Dec | مجلة أرقام | فوري وسبيكة تتعاونان لإتاحة تمويل حسابات الاستثمار في الذهب والفضة عبر فروع فوري بلس
-  https://arqam.news/614313/
 ## ABUK  (8 leads)
+- Fri 04 Dec | Pioneers Misr | إيقاف التداول على سهمي «أبوقير للأسمدة» و«موبكو» لحين الرد على البورصة بشأن أنباء الاندماج
+  https://pioneersmisr.com/124884/
+  > قررت إدارة البورصة المصرية، اليوم الأربعاء الموافق 2 ديسمبر 2026، إيقاف التعامل على أسهم شركتي «أبوقير للأسمدة والصناعات الكيماوية» و«مصر لإنتاج الأسمدة – موبكو»، وذلك لحين قيام الشركتين بالرد على استفسارات البورصة بشأن ما تم تداوله حول دراسة تنفيذ صفقة استحواذ بينهما.
+- Thu 03 Dec | شبكة تواصل الإخبارية | تحرك حكومي جديد.. هل تندمج «موبكو» و«أبوقير للأسمدة»؟
+  https://twaslnews1.twaslnews.com/8751869/
+  > تدرس الحكومة المصرية تنفيذ صفقة استحواذ محتملة بين شركتي مصر لإنتاج الأسمدة «موبكو» وأبوقير للأسمدة والصناعات الكيماوية، في خطوة تستهدف تأسيس كيان اقتصادي أكبر يتمتع بقدرات مالية وإنتاجية وتنافسية قوية، بما يدعم إعادة هيكلة صناعة الأسمدة والكيماويات في مصر ويعزز قدرتها على المنافسة في الأسواق المحلية والعالمية.
 - Wed 02 Dec | المصري اليوم | أبوقير للأسمدة يهزم منتخب السويس بتروجيت في كأس عاصمة مصر (فيديو)
   https://www.almasryalyoum.com/news/details/4427209
   > أبوقير للأسمدة يهزم منتخب السويس بتروجيت في كأس عاصمة مصر (فيديو) حقق أبوقير للأسمدة الفوز على نظيره منتخب السويس بتروجيت، بهدفين دون رد، في المباراة التي جمعت بينهما مساء اليوم الأربعاء، في إطار مسابقة كأس عاصمة مصر.
@@ -264,323 +262,303 @@ News leads for the last 2 days, 2026-12-03. Open each story before using it.
   (page: did not load (403))
 - Wed 02 Dec | بوابة أخبار اليوم الإلكترونية | سيراميكا وأبوقير للأسمدة
   https://m.akhbarelyom.com/Tags/NewsTagList/1976919/1/سيراميكا-وأبوقير-للأسمدة
-  (page: only 0 words came back (a paywall or a page the reader cannot see): open it by hand if it matters)
-## HRHO  (5 leads)
-- Wed 02 Dec | Vietnam.vn | هيرميس قيد الإنشاء: اكتشف جوهر الحرفية الفرنسية في هانوي.
-  https://www.vietnam.vn/ar/hermes-in-the-making-kham-pha-tinh-hoa-thu-cong-phap-tai-ha-noi
-  > هيرميس قيد الإنشاء: اكتشف جوهر الحرفية الفرنسية في هانوي. في الفترة من 27 نوفمبر إلى 6 ديسمبر 2026، ستقيم هيرميس معرضها الدولي، هيرميس في طور التكوين، في حديقة ثونغ نهات، هانوي، داعية الجمهور للدخول إلى عالم الحرفية للعلامة التجارية العالمية الفاخرة.
-- Wed 02 Dec | آراب فاينانس | إي اف جي هيرميس تتم خدماتها الاستشارية للطرح العام الأولي للوطنية للطباعة
-  https://www.arabfinance.com/ar/news/27150
-  (page: only 15 words came back (a paywall or a page the reader cannot see): open it by hand if it matters)
-- Wed 02 Dec | www.marketscreener.com | EFG-Hermes Brokerage Downgrades Jarir Marketing to Neutral, Lowers PT
-  https://www.marketscreener.com/news/efg-hermes-brokerage-downgrades-jarir-marketing-to-neutral-lowers-pt-ce7851dcdc81f525
-  (page: did not load (403))
-## CLHO  (8 leads)
-- Wed 02 Dec | عالم المال | البورصة تعلن تنفيذ صفقتين من الحجم الكبير على أسهم شركتي مستشفى كليوباترا ومدينة مصر للإسكان
-  https://alamalmal.net/article/944784/البورصة-تعلن-تنفيذ-صفقتين-من-الحجم-الكبير
-  > أعلنت البورصة المصرية عن تنفيذ صفقتين من الحجم الكبير على أسهم شركتي مستشفى كليوباترا ومدينة مصر للإسكان والتعمير بقيمة إجمالية 332 مليون جنيه، في إطار نظام الإثابة والتحفيز للعاملين.
-- Wed 02 Dec | جريدة البورصة | تنفيذ صفقة على أسهم "كليوباترا" بـ296.9 مليون جنيه ضمن نظام الإثابة
-  https://alborsaanews.com/2026/12/02/2010744
-  > كشفت إدارة البورصة عن تنفيذ صفقة على أسهم مستشفى كليوباترا بقيمة إجمالية 296.9 مليون جنيه خلال جلسة اليوم، في إطار نظام الإثابة والتحفيز للعاملين. وجاء تنفيذ الصفقة ضمن نقل ملكية أسهم في إطار نظام الإثابة والتحفيز، على أسهم الشركة المصدرة لعدد 18,36 مليون سهم.
-- Wed 02 Dec | أموال الغد | تنفيذ صفقة على 18.36 مليون سهم بـ«مستشفى كليوباترا» بقيمة 296.9 مليون جنيه
-  https://amwalalghad.com/2026/12/02/تنفيذ-صفقة-على-18-36-مليون-سهم-بـمستشفى-كل/
-  (page: only 40 words came back (a paywall or a page the reader cannot see): open it by hand if it matters)
-## JUFO  (8 leads)
-- Wed 02 Dec | https://www.youlyou.com/ | الشركات العائلية تواجه اختبار الخلافة.. تجارب «العربي» و«جهينة» في إعداد الجيل الجديد
-  https://www.youlyou.com/107972
-  > - ناقش اليوم الأول من المؤتمر البحثي للشركات العائلية تحديات انتقال القيادة من المؤسسين إلى الأجيال الجديدة. - نجيب سميح ساويرس استعرض تجربة صاحب كشك في شبرا خلال حديثه عن المشروعات الصغيرة وعلاقتها بالحكومة. - هبة ثابت كشفت عن مسارين لإعداد انتقال القيادة في «جهينة»: تجهيز الشركة وتأهيل الجيل الثاني.
-- Tue 01 Dec | أهل مصر | أسعار ألبان جهينة
-  https://ahlmasrnews.com/tags/1465224/أسعار-ألبان-جهينة
-  (page: only 14 words came back (a paywall or a page the reader cannot see): open it by hand if it matters)
-- Tue 01 Dec | جريدة المال | جهينة ترفع أسعار الألبان اليوم .. سعر عبوة اللبن 1 لتر تصل لـ57 جنيهًا للمستهلك
-  https://almalnews.com/2150929/جهينة-ترفع-أسعار-الألبان-اليوم-سعر-عبوة/
-  > أخطرت شركة جهينة للتجار والموزعين بتطبيق زيادات جديدة على أسعار عدد من منتجات الألبان، اعتبارًا من اليوم الثلاثاء، وفقًا لقائمة الأسعار الجديدة التي أرسلتها الشركة إلى المتعاملين معها، وشملت الزيادات مجموعة من أصناف اللبن بأحجام وعبوات مختلفة.
+- Wed 02 Dec | اخبارك نت | سهم «موبكو» يقفز 10% عقب توضيحات بشأن دراسة الاندماج مع «أبوقير للأسمدة» | أموال الغد
+  https://www.akhbarak.net/news/details/49584193/4/سهم-موبكو-يقفز-10-عقب-توضيحات-بشأن-دراسة-الاندماج-مع-أبوقير-للأسمدة-أموال-الغد
+- Wed 02 Dec | Ahram Online | Egypt studies merger of state-owned Mopco, Abu Qir Fertilizers to create larger entity - Markets & Companies - Business
+  https://english.ahram.org.eg/NewsContentP/3/584949/Business/Egypt-studies-merger-of-stateowned-Mopco,-Abu-Qir-.aspx
+- Wed 02 Dec | اخبارك نت | البورصة توقف التداول على «موبكو» و«أبوقير للأسمدة» لحين ورود بيان من الشركتين | أموال الغد
+  https://www.akhbarak.net/news/details/49584208/4/البورصة-توقف-التداول-على-موبكو-و-أبوقير-للأسمدة-لحين-ورود-بيان-من-الشركتين-أموال-الغد
+## HRHO  (8 leads)
+- Fri 04 Dec | المصري اليوم | «فيركيم مصر» تعين «هيرميس» لدراسة تمويل توسعاتها
+  https://www.almasryalyoum.com/news/details/4428264
+  > «فيركيم مصر» تعين «هيرميس» لدراسة تمويل توسعاتها وافق مجلس إدارة شركة فيركيم مصر للأسمدة والكيماويات بالإجماع على تعيين شركة إى إف جى هيرميس لترويج وتغطية الاكتتاب، لدراسة آليات تمويل التوسعات المستقبلية للشركة، وعلى رأسها مشروع شركة النيل فيركيم للأسمدة الفوسفاتية.
+- Thu 03 Dec | شبكة تواصل الإخبارية | «إي إف چي هيرميس» تنفذ طرح «مصر لتأمينات الحياة» بقيمة 9.6 مليار جنيه
+  https://twaslnews1.twaslnews.com/8747158/
+  > تمت شركة «إي إف چي هيرميس»، بنك الاستثمار التابع لمجموعة «إي إف چي القابضة»، دور المنسق الدولي الأوحد ومدير الطرح الأوحد للاكتتاب العام الأولي لشركة «مصر لتأمينات الحياة» في البورصة المصرية، بقيمة 9.6 مليار جنيه، بما يعادل نحو 178 مليون دولار، وبدأ تداول أسهم الشركة اليوم.
+- Thu 03 Dec | آراب فاينانس | EFG Hermes completes advisory on Misr Life Insurance’s EGX IPO
+  https://www.arabfinance.com/en/news/newdetails/efg-hermes-completes-advisory-on-misr-life-Insurance-ipo
+  (page: only 13 words came back (a paywall or a page the reader cannot see): open it by hand if it matters)
+## CLHO  (3 leads)
+- Fri 04 Dec | Pioneers Misr | تنفيذ صفقة على أسهم «مستشفى كليوباترا» بقيمة 296.94 مليون جنيه
+  https://pioneersmisr.com/124886/
+  > أعلنت إدارة البورصة المصرية، اليوم الأربعاء الموافق 2 ديسمبر 2026، عن تنفيذ صفقة نقل ملكية على أسهم شركة «مستشفى كليوباترا» بقيمة إجمالية بلغت 296,943,503 جنيهات، وذلك في إطار نظام الإثابة والتحفيز المخصص للعاملين بالشركة.
+- Wed 02 Dec | اخبارك نت | تنفيذ صفقة على 18.36 مليون سهم بـ«مستشفى كليوباترا» بقيمة 296.9 مليون جنيه | أموال الغد
+  https://www.akhbarak.net/news/details/49584000/4/تنفيذ-صفقة-على-18-36-مليون-سهم-بـ-مستشفى-كليوباترا-بقيمة-296-9-مليون-جنيه-أموال-الغد
+  > أعلنت شركة مستشفى كليوباترا، تنفيذ صفقة على أسهمها المصدرة لعدد 18,363,853 سهمًا، بقيمة إجمالية بلغت 296.94 مليون جنيه. أوضحت الشركة، في إفصاح لبورصة مصر، أن الصفقة تم تنفيذها اليوم الأربعاء 2 ديسمبر 2026، في إطار نظام الإثابة والتحفيز للعاملين بالشركة.
+- Wed 02 Dec | menafn | تنفيذ صفقة على أسهم كليوباترا بـ296.9 مليون جنيه ضمن نظام الإثابة
+  https://menafn.com/arabic/1112053772/تنفيذ-صفقة-على-أسهم-كليوباترا-بـ2969-مليون-جنيه-ضمن-نظام-الإثابة
+  > تنفيذ صفقة على أسهم كليوباترا بـ296.9 مليون جنيه ضمن نظام الإثابة وجاء تنفيذ الصفقة ضمن نقل ملكية أسهم في إطار نظام الإثابة والتحفيز، على أسهم الشركة المصدرة لعدد 18,36 مليون سهم. موضوعات متعلقة “مدينة مصر” تشتري 1.2 مليون سهم خزينة بعد أنباء الإندماج..
 ## MFPC  (8 leads)
-- Thu 03 Dec | شبكة تواصل الإخبارية | “موبكو وأبوقير” على أعتاب كيان موحد يعيد رسم خريطة قطاع الأسمدة
-  https://twaslnews1.twaslnews.com/8736100/
-  (page: did not load (403))
+- Fri 04 Dec | Pioneers Misr | إيقاف التداول على سهمي «أبوقير للأسمدة» و«موبكو» لحين الرد على البورصة بشأن أنباء الاندماج
+  https://pioneersmisr.com/124884/
+  > قررت إدارة البورصة المصرية، اليوم الأربعاء الموافق 2 ديسمبر 2026، إيقاف التعامل على أسهم شركتي «أبوقير للأسمدة والصناعات الكيماوية» و«مصر لإنتاج الأسمدة – موبكو»، وذلك لحين قيام الشركتين بالرد على استفسارات البورصة بشأن ما تم تداوله حول دراسة تنفيذ صفقة استحواذ بينهما.
+- Thu 03 Dec | شبكة تواصل الإخبارية | اندماج موبكو وأبو قير للأسمدة.. كيان يسيطر على 48% من طاقة إنتاج اليوريا في مصر
+  https://twaslnews1.twaslnews.com/8773249/
+  > رائد الصعوب لـ”البوصلة الاقتصادية” الدمج قد يعزز صادرات الأسمدة المصرية إلى 2 مليون طن سنويًا.. وإعادة تسعير الغاز تهدد بتكاليف إضافية تصل إلى 412.5 مليون دولار [Figures on the page: consolidated; unaudited or preliminary. Check which one each figure is.]
+- Thu 03 Dec | شبكة تواصل الإخبارية | تحرك حكومي جديد.. هل تندمج «موبكو» و«أبوقير للأسمدة»؟
+  https://twaslnews1.twaslnews.com/8751869/
+  > تدرس الحكومة المصرية تنفيذ صفقة استحواذ محتملة بين شركتي مصر لإنتاج الأسمدة «موبكو» وأبوقير للأسمدة والصناعات الكيماوية، في خطوة تستهدف تأسيس كيان اقتصادي أكبر يتمتع بقدرات مالية وإنتاجية وتنافسية قوية، بما يدعم إعادة هيكلة صناعة الأسمدة والكيماويات في مصر ويعزز قدرتها على المنافسة في الأسواق المحلية والعالمية.
+- Thu 03 Dec | عالم المال | الحكومة تعلق على دمج «أبو قير» و«موبكو»: كيان عملاق لتعظيم قيمة الأصول
+  https://alamalmal.net/article/944887/الحكومة-تعلق-على-دمج-«أبو-قير»-و«موبكو»
+  > في تعليق حكومي على المقترح المتداول خلال الساعات الماضية بشأن دمج شركتي أبو قير للأسمدة ومصر لإنتاج الأسمدة «موبكو» في كيان استثماري واحد، كشف الدكتور هاشم السيد، مساعد رئيس مجلس الوزراء ورئيس وحدة الشركات المملوكة للدولة، أن الحكومة تدرس أفكارًا لتأسيس كيانات اقتصادية كبرى من خلال الشركات المقيدة بالبورصة المصرية، بما يعزز أحجام الشركات المدرجة ...
+- Thu 03 Dec | جريدة البورصة | "موبكو وأبوقير" على أعتاب كيان موحد يعيد رسم خريطة قطاع الأسمدة
+  https://alborsaanews.com/2026/12/03/2010980
+- Wed 02 Dec | عالم المال | دمج شركتي موبكو وأبو قير للأسمدة
+  https://alamalmal.net/tagnews/262797/دمج-شركتي-موبكو-وأبو-قير-للأسمدة/1
 - Wed 02 Dec | بالبلدي | هاشم السيد: دراسة استحواذ بين موبكو وأبو قير للأسمدة لخلق كيان أكبر.. وطرح حصص من بنكي الأهلي ومصر مستقبلاً
   https://belbalady.net/7722567
-  > كشف هاشم السيد، مساعد رئيس الوزراء والرئيس التنفيذي لوحدة الشركات المملوكة للدولة، عن دراسة تنفيذ عملية استحواذ بين شركتي موبكو وأبو قير للأسمدة، بهدف خلق كيان أكبر يدعم مؤشرات البورصة المصرية ويعزز فرص تصنيفها ضمن الأسواق الناشئة.
 - Wed 02 Dec | بالبلدي | خبير : اندماج «موبكو» و«أبو قير» يخلق كيانًا ينافس «التجاري الدولي» على الوزن النسبي بمؤشر EGX30
   https://belbalady.net/7722566
-  > قال حسام عيد، خبير أسواق المال، إن مقترح دمج شركتي مصر لإنتاج الأسمدة «موبكو» وأبو قير للأسمدة يمثل خطوة إيجابية ورائدة من شأنها تشكيل كيان اقتصادي قوي في قطاع الأسمدة والبتروكيماويات، بما يدعم زيادة الاستثمارات والطاقة الإنتاجية، ويعزز موارد الدولة من العملة الأجنبية.
-- Wed 02 Dec | لحظات نيوز | وحدة الشركات المملوكة للدولة تدرس استحواذ موبكو لأبو قير للأسمدة
-  https://nl7za.com/economy/وحدة-الشركات-المملوكة-للدولة-تدرس-استحواذ-موبكو-لأبو-قير-للأسمدة
-  > كشف هاشم السيد، مساعد رئيس الوزراء والرئيس التنفيذي لوحدة الشركات المملوكة للدولة، أن الوحدة تدرس تنفيذ صفقة استحواذ بين شركتي موبكو وأبو قير للأسمدة، بهدف تكوين كيان أكبر يدعم مؤشرات البورصة المصرية ويعزز تصنيفها ضمن الأسواق الناشئة.
-- Wed 02 Dec | صدى البلد | وحدة الشركات المملوكة للدولة: ندرس استحواذ بين موبكو وأبو قير للأسمدة
-  https://www.elbalad.news/7203057
-- Wed 02 Dec | موقع الموقع | الحكومة تدرس إنشاء كيان أكبر للأسمدة بالتكامل بين «موبكو» و«أبو قير»
-  https://almawq3.com/الحكومة-تدرس-إنشاء-كيان-أكبر-للأسمدة-ب/
-- Wed 02 Dec | Egypt Oil & Gas | Egypt Studies Merger of Fertilizer Giants MOPCO, Abu Qir
-  https://egyptoil-gas.com/news/egypt-explores-consolidation-of-mopco-abu-qir-fertilizers/
-- Wed 02 Dec | الشرق بلومبرغ | أسهم موبكو وأبو قير تقفز مع دراسة مصر جمعهما في كيان استثماري أكبر
-  https://asharqbusiness.com/financial-markets/158774/مصر-تدرس-دمج-استثمارات-موبكو-وأبو-قير-في-كيان-أكبر/
 ## EAST  (1 leads)
 - Wed 02 Dec | شبكة تواصل الإخبارية | لاتحاد السكندري يختتم استعداداته لمواجهة الشرقية للدخان بكأس عاصمة مصر
   https://twaslnews1.twaslnews.com/8673885/
-  (page: did not load (403))
-## EMFD  (3 leads)
+  > يختتم الفريق الأول لكرة القدم بنادي الاتحاد السكندري، بقيادة مديره الفني حمزة الجمل، استعداداته لمواجهة فريق الشرقية للدخان، غدًا الخميس، ضمن منافسات بطولة كأس عاصمة مصر، في المباراة المقرر إقامتها على ملعب جهاز الرياضة العسكري، في تمام الثامنة مساءً.
+## EMFD  (2 leads)
 - Wed 02 Dec | آراب فاينانس | 110% نموًا في أرباح إعمار مصر خلال 9 أشهر
   https://www.arabfinance.com/ar/news/20279
   (page: only 12 words came back (a paywall or a page the reader cannot see): open it by hand if it matters)
-- Wed 02 Dec | آراب فاينانس | أرباح إعمار مصرالنصف سنوية تتجاوز الـ 3 مليارات جنيه
-  https://www.arabfinance.com/ar/news/6599
+- Wed 02 Dec | آراب فاينانس | لجنة القيد توافق على زيادة رأس مال إعمار مصر
+  https://www.arabfinance.com/ar/news/22895
   (page: only 12 words came back (a paywall or a page the reader cannot see): open it by hand if it matters)
-- Tue 01 Dec | آراب فاينانس | Emaar Misr sees 119.2% YoY leap in consolidated profits in H1 2024
-  https://www.arabfinance.com/en/news/17374
-  (page: only 15 words came back (a paywall or a page the reader cannot see): open it by hand if it matters)
 ## BQDC  (8 leads)
-- Thu 03 Dec | intlbm | Mastercard and Banque du Caire strengthen collaboration to advance digital payments innovation in Egypt
-  https://intlbm.com/2026/12/03/mastercard-and-banque-du-caire-strengthen-collaboration-to-advance-digital-payments-innovation-in-egypt/
-  > Building on their strategic collaboration, Banque du Caire and Mastercard are further advancing payment innovation in Egypt, expanding the Bank’s card portfolio across consumer credit and debit cards. The collaboration reflects Banque du Caire’s continued focus on growing its retail and affluent banking businesses and reinforcing its position as one of Egypt’s leading banks.
-- Thu 03 Dec | خبري نيوز | صافي أصول صندوق استثمار البنك الزراعي المصري وبنك القاهرة (الوفاق) ترتفع 37.2%
-  https://khabrynews.com/216373/
-  > إرتفع صافي أصول صندوق استثمار البنك الزراعي المصري وبنك القاهرة ذو العائد الدوري التراكمي- الوفاق بنحو 37.2% ، في الربع الثالث من العام الجاري 2026 ( للفترة من أول يوليو حتي نهاية سبتمبر) ، مقارنة بالربع الثاني من العام الحالي 2026 ( للفترة من أول أبريل حتي نهاية يونيو)، وفق تحليل أجراه موقع «خبري نيوز» ...
-- Wed 02 Dec | شبكة تواصل الإخبارية | بنك القاهرة وماستركارد يطلقان مرحلة جديدة لتطوير المدفوعات الرقمية وتوسيع خدمات البطاقات في مصر
-  https://twaslnews1.twaslnews.com/8716438/
-  (page: did not load (403))
-## EGAL  (5 leads)
+- Fri 04 Dec | فيتو | هل متاح الإيداع بدون بطاقة في ماكينات الصراف الآلي بـ «بنك القاهرة»؟
+  https://www.vetogate.com/5784052
+  > هل متاح الإيداع بدون بطاقة في ماكينات الصراف الآلي بـ «بنك القاهرة»؟ يتساءل العديد من عملاء بنك القاهرة عن إمكانية الإيداع بدون بطاقة في ماكينات الصراف الآلي. وأوضح مسؤولو بنك القاهرة أنه بالفعل متاح خدمة «الإيداع بدون بطاقة» من خلال ماكينات الصراف الآلي التابعة للبنك ATM.
+- Thu 03 Dec | بوابة أخبار اليوم الإلكترونية | بنك القاهرة وماستركارد يعززان تعاونهما لدعم الابتكار في مجال المدفوعات الرقمية في مصر
+  https://akhbarelyom.com/news/newdetails/4917661/1/بنك-القاهرة-وماستركارد-يعززان-تعاونهما-ل
+  > في إطار شراكتهما الاستراتيجية، يواصل كل من بنك القاهرة وماستركارد تعزيز الابتكار في مجال المدفوعات في السوق المصرية، عبر التوسع في محفظة بطاقات البنك لتشمل بطاقات الائتمان والخصم المباشر للأفراد.
+- Thu 03 Dec | شبكة تواصل الإخبارية | وزير الاستثمار: طرح بنك القاهرة ومصر لتأمينات الحياة يمثل إضافة مهمة إلى رأس المال السوق للبورصة
+  https://twaslnews1.twaslnews.com/8768378/
+  (page: only 46 words came back (a paywall or a page the reader cannot see): open it by hand if it matters)
+## EGAL  (3 leads)
+- Thu 03 Dec | https://ekhbary24.com/ | إنجازات شركة مصر للألومنيوم وخطط التوسع
+  https://ekhbary24.com/article/82516
+  > نظم الاتحاد العام لنقابات عمال مصر مؤتمرًا عماليًا بمجمع مصر للألومنيوم في نجع حمادي، تحت عنوان "دعم الدولة المصرية"، بمشاركة 500 قيادة عمالية ونقابية، بهدف تعزيز التواصل المباشر مع العاملين وترسيخ الوعي بقضايا الوطن والإنتاج. أهداف المؤتمر ومحاور النقاش إنجازات شركة مصر للألومنيوم وخطط التوسع
+- Thu 03 Dec | بوابة أخبار اليوم الإلكترونية | أمينات الحياة ومصر للألومنيوم
+  https://m.akhbarelyom.com/Tags/NewsTagList/1979676/1/أمينات-الحياة-ومصر-للألومنيوم
+  (page: only 4 words came back (a paywall or a page the reader cannot see): open it by hand if it matters)
 - Thu 03 Dec | اخبارك نت | مصر للألومنيوم تخفض أسعار الخام 10 آلاف جنيه للطن خلال ديسمبر.. والتراجع يصل إلى 4.9% | أموال الغد
-  https://www.akhbarak.net/news/details/49585470/4/مصر-للألومنيوم-تخفض-أسعار-الخام-10-آلاف-جنيه-للطن-خلال-ديسمبر-والتراجع-يصل-إلى-4-9-أموال-الغد
+  https://akhbarak.net/news/details/49585470/4/مصر-للألومنيوم-تخفض-أسعار-الخام-10-آلاف-جنيه-للطن-خلال-ديسمبر-والتراجع-يصل-إلى-4-9-أموال-الغد
   > خفضت شركة مصر للألومنيوم أسعار خاماتها الموجهة للسوق المحلية خلال شهر ديسمبر 2026، بقيمة 10 آلاف جنيه للطن لمختلف الأصناف، مقارنة بمستويات الأسعار المسجلة في نوفمبر الماضي، لتتراوح نسب التراجع بين 4.4% و4.9%.
-- Tue 01 Dec | آراب فاينانس | %160 نموًا بأرباح مصر للألومنيوم بنهاية سبتمبر 2024
-  https://www.arabfinance.com/ar/news/20163
-  (page: only 11 words came back (a paywall or a page the reader cannot see): open it by hand if it matters)
-- Tue 01 Dec | آراب فاينانس | Egypt Aluminum’s profits hike 60% YoY in FY2023/24
-  https://www.arabfinance.com/en/news/18745
-  (page: only 11 words came back (a paywall or a page the reader cannot see): open it by hand if it matters)
-## AMOC  (1 leads)
+## AMOC  (2 leads)
+- Thu 03 Dec | قناة ومنصة المشهد - أخبار العالم اليوم | برد قارس ووفيات قياسية.. أوروبا تحاكي سيناريو انهيار "تيار أموك" المناخي
+  https://www.almashhad.com/article/459217420284850-entertainment/188911770789290-برد-قارس-ووفيات-قياسية-أوروبا-تحاكي-سيناريو-انهيار-تيار-أموك-المناخي/
+  (page: only 0 words came back (a paywall or a page the reader cannot see): open it by hand if it matters)
 - Wed 02 Dec | آراب فاينانس | أموك تضاعف أرباحها وتحقق 3.474 مليار جنيه بنهاية سبتمبر 2026
   https://arabfinance.com/ar/news/newdetails/أموك-تضاعف-أرباحها-وتحقق-3و474-مليار-جنيه-بنهاية-سبتمبر-2026
   (page: only 13 words came back (a paywall or a page the reader cannot see): open it by hand if it matters)
 ## SKPC  (1 leads)
-- Tue 01 Dec | آراب فاينانس | سيدي كرير للبتروكيماويات تستهدف 1.64 مليار جنيه أرباح خلال 2025
-  https://www.arabfinance.com/ar/news/21513
-  (page: only 13 words came back (a paywall or a page the reader cannot see): open it by hand if it matters)
+- Thu 03 Dec | جريدة باور نيوز الاخبارية | سيدبك تعزز حضورها في الأسواق المحلية والعالمية بدخول مجال تطبيقات العبوات الدوائية وفقاً لأعلى المعايير الدولية
+  https://powernews.cc/?p=295714
+  > باور نيوز : خاص في إطار استراتيجيه شركة سيدي كرير للبتروكيماويات (سيدبك) المستمرة لتطوير منتجاتها من البولي إيثيلين وتوسيع نطاق تطبيقاتها لخدمة مختلف القطاعات الصناعية، وتعزيز قدرتها التنافسية في الأسواق المحلية والعالمية، نجحت الشركة في تأهيل ثلاثة من منتجاتها من البولي إيثيلين عالي الكثافة (HDPE) للاستخدام في تصنيع العبوات الدوائية.
+## EFID  (2 leads)
+- Fri 04 Dec | شبكة تواصل الإخبارية | الزمالك يعزز شراكته مع إيديتا بإضافة شعار الشركة إلى الزي الرسمي
+  https://twaslnews1.twaslnews.com/8809791/
+  (page: only 49 words came back (a paywall or a page the reader cannot see): open it by hand if it matters)
+- Thu 03 Dec | Yahoo Finance UK | Edita Food Industries Company (S.A.E) (EFID.CA) Seasonal returns chart
+  https://uk.finance.yahoo.com/quote/EFID.CA/seasonality/
+  (page: did not load (404))
 ## AAPL  (8 leads)
-- Wed 02 Dec | Fox Business | Warren Buffett's strategy for buying Apple stock shared by Liz Claman
-  https://www.foxbusiness.com/video/6409165633112
-  (page: only 60 words came back (a paywall or a page the reader cannot see): open it by hand if it matters)
-- Wed 02 Dec | Nasdaq | Not Nvidia. Not Apple. This Is My Top "Magnificent Seven" Stock for 2027.
-  https://www.nasdaq.com/articles/not-nvidia-not-apple-my-top-magnificent-seven-stock-2027
-  (page: did not load (403))
-- Wed 02 Dec | Yahoo Finance | Apple Stock Is Up 5 Months Straight. Time to Take Profits?
-  https://finance.yahoo.com/markets/stocks/articles/apple-stock-5-months-straight-174228878.html
-  > - Apple (AAPL) has gained five straight months and trades near $351, yet its 39 times earnings multiple sits close to its tracked high of 42. - Apple grabbed 57% of U.S. smartphone shipments last quarter, up from 50% a year earlier, even as total U.S.
+- Fri 04 Dec | The Motley Fool | 1 Stat That Makes Apple Hard to Ignore This December
+  https://www.fool.com/investing/2026/12/04/1-stat-that-makes-apple-hard-to-ignore-this-december/
+  > By Neil Patel – - Apple spent only $9 billion on capital expenditures in fiscal 2026, lifting free cash flow 38% to $136.1 billion. In fiscal 2026 (ended Sept. 26), Apple (AAPL -1.17%) spent just $9 billion on capital expenditures, down from $12.7 billion the year before.
+- Fri 04 Dec | Trefis | Can Apple Turn $10,000 Into $11 Million Again?
+  https://www.trefis.com/stock/aapl/articles/631200/can-apple-turn-10-000-into-11-million-again/2026-12-04
+  > Can Apple Turn $10,000 Into $11 Million Again? Today’s big story: What’s Next With Nvidia Stock? If you had put $10,000 into Apple on Dec 3, 2001, and reinvested the dividends, you would have about $11.0 million at Thursday’s close, Dec 3. In the S&P 500, the same $10,000 grew to about $102,000.
+- Fri 04 Dec | Yahoo Finance | Apple (AAPL) Stock Could Be 31% Overvalued Following Encryption Push
+  https://finance.yahoo.com/markets/stocks/articles/apple-aapl-stock-could-31-061518354.html
+  > Apple has climbed to a recent close of US$346.85 after a strong multi‑year run. This puts a sharper spotlight on whether that share price lines up with the cash flows the business can generate over time.
 ## MSFT  (8 leads)
-- Thu 03 Dec | FXLeaders | Microsoft Stock Near $477 as $677bn Backlog Tests $170bn AI Spending Bill
-  https://www.fxleaders.com/news/2026/12/03/microsoft-stock-near-477-as-677bn-backlog-tests-170bn-ai-spending-bill/
-  > Microsoft Stock Near $477 as $677bn Backlog Tests $170bn AI Spending Bill Microsoft (NASDAQ: MSFT) traded near $476.78 on the latest chart, up 0.64%, while still below $484.62 resistance. - Microsoft's stock is currently trading near $476.78, up 0.64%, but remains below the key resistance level of $484.62.
-- Thu 03 Dec | Neowin | Microsoft shares PowerShell script and steps to remove Windows Update client broker
-  https://news.google.com/rss/articles/CBMisgFBVV95cUxOSnNEZ0JybWhRaDU1RlFKNjA1c2NsOG1oSU1MbXFBTy05eVUyS1pVdTJmNThfWlVna3pJSGxfa04tVWtJOGVpVlBhM25BYkVveUhLeEtGLXlfdW1CZmh5SjNOUW5ubTFDNi0tRm83dmxDSzNGN2RXbmpNaHdtXzgzOWwtQXlwM29ZV1d
+- Fri 04 Dec | Nacionale | Which stocks are tied to OpenAI? Microsoft, Oracle, CoreWeave and the chipmakers
+  https://www.nacionale.com/en/articles/which-stocks-are-tied-to-openai-microsoft-oracle-coreweave-softbank-revenue-miss
   (page: did not load (403))
-- Thu 03 Dec | AD HOC NEWS | Microsoft stock gains 0.95% to EUR 438.53 before Xetra
-  https://www.ad-hoc-news.de/boerse/news/vorboerse/microsoft-stock-gains-0-95-to-eur-438-53-before-xetra/70600416
-  > Microsoft develops cloud services, productivity software, gaming products and artificial intelligence platforms. On Xetra, the stock closed at EUR 434.40 on Wednesday, December 2, 2026. Microsoft's business mix supports AI focus - Microsoft combines cloud services, productivity software, gaming and artificial intelligence platforms.
+- Fri 04 Dec | Blockchain News | Microsoft (MSFT) Stock Price Prediction: Oversold at $459.26 as $470 resistance caps the rebound
+  https://blockchain.news/news/20261204-price-prediction-msft-oversold-at-45926-as-470-resistance
+  > Price action: Microsoft is trading below key trend markers Microsoft (MSFT) finished at $459.26 after a 3.35% decline, leaving the stock below its 7-day, 20-day, 50-day and 200-day moving averages.
+- Fri 04 Dec | Simply Wall St | Is Microsoft (MSFT) Priced For Perfection On AI Cash Flow?
+  https://simplywall.st/stocks/us/software/nasdaq-msft/microsoft/news/is-microsoft-msft-priced-for-perfection-on-ai-cash-flow
+  > Microsoft has pulled back in recent weeks after a strong multi year run, and the question now is whether the current share price lines up with the cash flows the business can reasonably produce.
 ## NVDA  (8 leads)
-- Thu 03 Dec | The Stanford Daily | Huang decisions: Students weigh in on Nvidia scandal
-  https://stanforddaily.com/2026/12/02/jensen-huang-nvidia-scandal-reactions/
-  > If you’ve been online in the past two weeks, you’ve likely been bombarded with memes about Nvidia CEO and co-founder Jensen Huang M.S. ’92 and his (multiple) extramarital entanglements — including one with an alleged Chinese spy, raising national security concerns. After Huang admitted to the affairs early last month, Nvidia stock plummeted $300 billion.
-- Thu 03 Dec | TradingView | NVDA: Nvidia Stock Drops After Top Lawyer Contradicts Jensen Huang’s Chips & China Story
-  https://www.tradingview.com/news/tradingview:75a74ae81094b:0-nvda-nvidia-stock-drops-after-top-lawyer-contradicts-jensen-huang-s-chips-china-story/
-  > NVDA: Nvidia Stock Drops After Top Lawyer Contradicts Jensen Huang’s Chips & China Story - Nvidia slides 3%, extends losses ⚖️ Nvidia's Washington headache gets bigger - Nvidia stock NVDA dropped roughly 3.2% on Wednesday before shedding another 1% in extended trading as congressional scrutiny intensified.
-- Thu 03 Dec | Business Insider | Jensen Huang says he didn't 'see clearly' Nvidia's place in geopolitics. Read his statement before his public testimony.
-  https://www.businessinsider.com/jensen-huang-banking-committee-public-testimony-prepared-remarks-2026-12
-  > Nvidia CEO Jensen Huang recognized a blind spot in his leadership in a prepared statement released by the US Senate Banking Committee on Wednesday night. "For over 30 years, I focused NVIDIA on moving technology forward and growing the company," Huang said in the statement.
-- Thu 03 Dec | Bozeman Daily Chronicle | Asian stocks are mixed as the Nvidia inquiry widens in the US
-  https://www.bozemandailychronicle.com/wire/business/asian-stocks-are-mixed-as-the-nvidia-inquiry-widens-in-the-us/article_9d2195cc-3f39-579e-99e6-18d0569ceff6.html
-  (page: did not load (429))
-- Thu 03 Dec | Briefs Finance | Jensen Huang's Return Boosts Nvidia Stock
-  https://www.briefs.co/news/jensen-huang-s-whiplash-exit-and-return-puts-a-spotlight-on/
-- Thu 03 Dec | Yahoo Finance | Jim Cramer flags a 'very tough call' for Nvidia stock investors
-  https://finance.yahoo.com/markets/stocks/articles/jim-cramer-flags-very-tough-050300942.html
-- Thu 03 Dec | Investor's Business Daily | Dow Jones Futures Fall As Salesforce Leads Earnings Movers; Nvidia's Huang Faces Senate Hearing
-  https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-salesforce-snowflake-earnings-movers-nvidia-ceo-jensen-huang-faces-senate-hearing/
-- Thu 03 Dec | Fortune | Jensen Huang holds $52.5 million less in Nvidia stock than he did in September, and his filings don’t explain why
-  https://fortune.com/2026/12/02/jensen-huang-nvidia-less-stock-testimony/
+- Fri 04 Dec | The Globe and Mail | Is Nvidia Still a Millionaire-Maker Stock?
+  https://www.theglobeandmail.com/investing/markets/markets-news/motley/9136145/is-nvidia-still-a-millionaire-maker-stock/
+  > - Nvidia's stock has dropped about 36% from its October highs, but its chips remain essential for AI data centers. - Demand is broadening beyond the cloud giants, which are building their own competing chips.
+- Fri 04 Dec | Barron's | Nvidia Stock Drops. It’s More Than Just Huang’s Bruising Trip to Congress.
+  https://www.barrons.com/articles/nvidia-stock-price-jensen-huang-8c94c0fb
+  (page: did not load (401))
+- Fri 04 Dec | Trefis | Bloom Energy Rose 38-Fold. Next Nvidia Or Super Micro?
+  https://www.trefis.com/stock/be/articles/631258/bloom-energy-rose-38-fold-next-nvidia-or-super-micro/2026-12-04
+  > Bloom Energy Rose 38-Fold. Next Nvidia Or Super Micro? Today’s big story: What’s Next With Nvidia Stock? Its stock rose 38-fold from October 2024 to June 2026, then lost 59%. At Thursday’s close on Dec 3, it was 34% below its June high.
 ## AMZN  (8 leads)
-- Thu 03 Dec | MarketBeat | Amazon.com (NASDAQ:AMZN) Stock Sale Disclosed by Rep. William R. Keating
-  https://www.marketbeat.com/instant-alerts/congress-amazoncom-nasdaq-amzn-stock-sale-disclosed-by-rep-william-r-keating-2026-12-03/
-  > Amazon.com (NASDAQ:AMZN) Stock Sale Disclosed by Rep. Keating disclosed selling $15,001–$50,000 of Amazon shares on November 6; the filing also reported sales in 10 other companies that day. - Amazon’s latest quarterly results fell slightly short of expectations: EPS was $1.89 versus the $1.97 consensus, and revenue was $201.94 billion versus $202.22 billion.
-- Thu 03 Dec | JournalArta | travel document listings launch on Amazon with more than 60 options
-  https://journalarta.com/en/2026/12/03/amazon-adds-travel-documents-as-ivisa-launches-more-than-60-listings/
-  > Amazon adds travel documents as iVisa launches more than 60 listings and Canadian passport holders can buy travel document services through Amazon's U.S. The offering includes more than 60 listings covering dozens of destinations. Customers can purchase a service using their existing Amazon account and payment method.
-- Thu 03 Dec | FourWeekMBA | Amazon Paid $18 a Share for One Medical; Stock Up 174%
-  https://fourweekmba.com/ai-amazon-paid-18-a-share-for-one-medical-stock-up-174/
+- Fri 04 Dec | FourWeekMBA | $1,000 in Amazon Before AWS Launched Is Now $143,012
+  https://fourweekmba.com/ai-1000-in-amazon-before-aws-launched-is-now-143012/
+  (page: did not load (403))
+- Fri 04 Dec | شبكة تواصل الإخبارية | The streaming battle enters its profit era: Netflix and Amazon compete for advertising Dollars | FXStreet
+  https://twaslnews1.twaslnews.com/8813775/
+  > Netflix aired the Packers against the Rams on Thanksgiving Eve. Two days later, Prime Video had the Broncos against the Steelers on the Black Friday schedule (per the NFL’s viewing guide), and Amazon let viewers shop for gear and deals shown during the broadcast (as Amazon’s announcement outlined). [Figures on the page: nine months; one quarter. Check which one each figure is.]
+- Fri 04 Dec | CryptoRank | Amazon (Securitize Tokenized Stock): Funding, Investors, Team and Key Events
+  https://cryptorank.io/price/amazon-securitize-tokenized-stock
   (page: did not load (403))
 ## GOOGL  (8 leads)
-- Thu 03 Dec | TradingKey | Alphabet Announces $17 Billion Data Center Investment as Rising CapEx Halts Stock at $300, Risking Further 10% Downside
-  https://www.tradingkey.com/analysis/stocks/us-stocks/262332817-alphabet-capex-ai-google-googl-goog-price-prediction-tradingkey
-  > Alphabet Announces $17 Billion Data Center Investment as Rising CapEx Halts Stock at $300, Risking Further 10% Downside On Eastern Time December 2, Alphabet announced a $17 billion AI data center investment in Georgia, fueling investor anxieties over surging CapEx and cash-burn. Alphabet shares fell 2.8% to close at $291.63, struggling at the $300 resistance.
-- Thu 03 Dec | CryptoRank | Alphabet Class A (Securitize Tokenized Stock): Funding, Investors, Team and Key Events
-  https://cryptorank.io/price/alphabet-class-a-securitize-tokenized-stock
-  (page: did not load (403))
-- Thu 03 Dec | Yahoo Finance | Alphabet (GOOGL) Stock Looks Reasonable Given Its Cash Flow Outlook
-  https://finance.yahoo.com/markets/stocks/articles/alphabet-googl-stock-looks-reasonable-043158678.html
-  > Alphabet has had a strong multi year share price run alongside heavy spending on AI infrastructure. This puts the spotlight squarely on whether the cash it can generate over time is enough to support today's US$291.63 price.
-- Thu 03 Dec | Coingecko | GOOGL to PHP: Alphabet Class A (Securitize Tokenized Stock) Price in Philippine Peso
-  https://www.coingecko.com/en/coins/alphabet-class-a-securitize-tokenized-stock/php
-  (page: did not load (403))
-- Thu 03 Dec | Investing.com UK | Form 4 Alphabet Inc Class A: Brin Sergey (Director, 10% Owner) For: 30 November
-  https://uk.investing.com/news/stock-market-news/form-4-alphabet-inc-class-a-brin-sergey-director-10-owner-for-30-november-93CH-5015183
-- Thu 03 Dec | TipRanks | Alphabet Stock (GOOGL) Forecast – Analysts Remain Bullish Despite Ongoing Concerns
-  https://www.tipranks.com/news/alphabet-stock-googl-forecast-analysts-remain-bullish-despite-ongoing-concerns
-- Thu 03 Dec | MEXC | Google Earnings Date: When Does Alphabet Report Earnings? Time, Results History and Stock Reaction
-  https://www.mexc.com/learn/article/google-alphabet-earnings-date-time-results-history
-- Thu 03 Dec | www.equiti.com | Alphabet Stock Forecast: AI Spending Weighs on GOOGL
-  https://www.equiti.com/sc-en/news/stock-market/alphabet-stock-forecast-ai-spending-google-cloud/
+- Fri 04 Dec | Binance | Binance Will Support the Cash Dividend Distribution of Alphabet Inc. (GOOGL), BitMine Immersion Technologies, Inc. (BMNR), Hewlett Packard Enterprise (HPE) and Taiwan Semiconductor Manufacturing Company Li
+  https://www.binance.com/en/support/announcement/a565007f5e9d42c28c4fd79608282b5a
+  (page: only 0 words came back (a paywall or a page the reader cannot see): open it by hand if it matters)
+- Fri 04 Dec | BBN Times | Why Did Google Stock Jump 7%? Alphabet's SpaceX Computing Deal and the Return of the AI Trade
+  https://www.bbntimes.com/financial/google-stock-jumps-spacex-compute-ai-trade
+  > Why Did Google Stock Jump 7%? Alphabet's SpaceX Computing Deal and the Return of the AI Trade Alphabet shares surged 7.35% on Monday after Elon Musk revealed that Google wants to rent even more computing power from SpaceX and Morgan Stanley declared the AI sell-off over.
+- Fri 04 Dec | Blockchain News | Alphabet (GOOGL) Stock Price Prediction: $284.40 tests near-term support as analyst targets stay far above spot
+  https://blockchain.news/news/20261204-price-prediction-googl-28440-tests-near-term-support-as
+  > Price action is soft, but the tape is not broken Alphabet (Google) (GOOGL) is trading at $284.40 after a 2.71% 24-hour decline, with the session range stretching from $293.13 down to $284.28.
 ## META  (8 leads)
-- Thu 03 Dec | AD HOC NEWS | Meta Platforms stock gains 0.90% to EUR 596.95 before Xetra
-  https://www.ad-hoc-news.de/boerse/news/vorboerse/meta-platforms-stock-gains-0-90-to-eur-596-95-before-xetra/70600506
-  > Meta Platforms stock traded at EUR 596.95 on Lang & Schwarz at 07:53 CET on Thursday, December 3, 2026, 0.90 percent above the Xetra close of EUR 591.60 on Wednesday, December 2. AI spending meets advertising growth
-- Thu 03 Dec | Investing.com India | Form 4 Meta Platforms Inc: Javier Olivan (COO) For: 30 November
-  https://in.investing.com/news/stock-market-news/form-4-meta-platforms-inc-javier-olivan-coo-for-30-november-93CH-5736569
+- Fri 04 Dec | Blockchain News | Meta Platforms (META) Stock Price Prediction: Scotiabank’s $750 call meets a $618 pullback and mixed short-term tape
+  https://blockchain.news/news/20261204-price-prediction-meta-scotiabanks-750-call-meets-a-618
+  > AI spend is still the debate, but the market is no longer paying up for perfection Meta Platforms (META) is trading at $618.36 after a 4.44% drop over the last 24 hours, with the session range stretching from $647.20 down to $614.94.
+- Fri 04 Dec | GuruFocus | Meta (META) Declares $0.525 Quarterly Dividend, Payable Dec. 22
+  https://www.gurufocus.com/news/9239217/meta-meta-declares-0525-quarterly-dividend-payable-dec-22
   (page: did not load (403))
-- Thu 03 Dec | Investing.com | Meta COO Javier Olivan sells $925,000 in company stock
-  https://www.investing.com/news/insider-trading-news/meta-coo-javier-olivan-sells-925000-in-company-stock-93CH-5062969
-  (page: did not load (403))
+- Fri 04 Dec | Univest | Meta Shares Fall 3% as EU Escalates Scam Ads Probe
+  https://univest.in/blogs/meta-shares-fall-3-percent-eu-dsa-probe-facebook-instagram-scam-ads-december-2026
+  > Meta Shares Fall 2.8% to $628 on 3 December 2026 as EU Finds Facebook and Instagram Failed to Curb Scam Ads; Fine Could Reach 6% of Turnover Updated: 4 Dec 2026 • 10:02 am
+- Fri 04 Dec | The Motley Fool | Meta Stock Could Post Only Its 3rd Full-Year Loss as a Public Company. History Says What Came Next.
+  https://www.fool.com/investing/2026/12/03/meta-stock-could-post-only-its-3rd-full-year-loss-as-a-public-company-history-says-what-came-next/
+  > By Daniel Sparks – - Meta stock gained around 57% in 2019 and almost tripled in 2023, the years after its two full-year losses. - Meta's capital spending grew only modestly in 2019 and dropped in 2023. - Meta expects capital expenditures of $135 billion to $145 billion this year, almost double its 2025 total. [Figures on the page: nine months; one quarter. Check which one each figure is.]
+- Fri 04 Dec | Investing.com Australia | Meta declares $0.525 quarterly dividend payable Dec. 22 By Investing.com
+  https://au.investing.com/news/stock-market-news/meta-declares-0525-quarterly-dividend-payable-dec-22-93CH-4812003
+- Fri 04 Dec | Gotrade | Meta Declares Quarterly Dividend of $0.525 a Share
+  https://www.heygotrade.com/en/news/meta-declares-quarterly-dividend-0-525-per-share/
+- Fri 04 Dec | marketscreener.com | Meta Platforms Inc. Declares Quarterly Dividend of $0.525 per Share, Payable Dec. 22, to Shareholders of Record Dec. 14
+  https://www.marketscreener.com/news/meta-platforms-inc-declares-quarterly-dividend-of-0-525-per-share-payable-dec-22-to-shareholder-ce7851ddd08df225
+- Thu 03 Dec | Briefs Finance | Meta Declares $0.525 Quarterly Dividend
+  https://www.briefs.co/news/meta-sets-0-525-quarterly-dividend-payable-dec-22/
 ## TSLA  (8 leads)
-- Thu 03 Dec | Wisevoter | Gerber Warns Tesla Stock Above $420 Complicates SpaceX Merger
-  https://wisevoter.com/world/us/2026/12/03/gerber-tesla-spacex-merger-stock-price
-  > Gerber Warns Tesla Stock Above $420 Complicates SpaceX Merger Investor Ross Gerber says a higher Tesla share price could make a Tesla-SpaceX combination harder to complete, while Gary Black questions the deal's benefits for Tesla shareholders. 3, 2026 in Public Companies by Wisevoter Business Desk
-- Thu 03 Dec | Benzinga | TSLA Stock Soaring Over $420 Could Make Tesla, SpaceX Merger Trickier, Warns Ross Gerber: ‘Just Merge and
-  https://www.benzinga.com/markets/tech/26/12/63819509/tsla-stock-over-420-make-tesla-spacex-merger-trickier-warns-ross-gerber
+- Fri 04 Dec | Benzinga | Elon Musk Defends Tesla’s Cybertruck Shutdown: Says Cybercab Could Deliver 10X Profit, 5X Production
+  https://www.benzinga.com/markets/tech/26/12/63862861/elon-musk-defends-teslas-cybertruck-shutdown-says-cybercab-could-deliver-10x-profit-5x-production
   (page: did not load (403))
-- Thu 03 Dec | CryptoRank | StoneX Reaffirms Bullish Thesis for Tesla Stock Price Prediction 2027 Amid SpaceX Merger Deal
-  https://cryptorank.io/news/feed/2a00f-stonex-reaffirms-bullish-thesis-for-tesla-stock-price-prediction-2027-amid-spacex-merger-deal
-  (page: did not load (403))
+- Fri 04 Dec | Yahoo Finance | Tesla leaves shareholders in the dark on potential SpaceX merger
+  https://finance.yahoo.com/technology/article/tesla-leaves-shareholders-in-the-dark-on-potential-spacex-merger-225848049.html
+  > Tesla (TSLA) shareholders tuning in Thursday to hear what Elon Musk had to say about a potential SpaceX (SPCX) merger came away very disappointed. Musk didn't say a word about it.
+- Fri 04 Dec | TradingView | Tesla gets a golden cross; the last one sparked a 12% two-week jump
+  https://www.tradingview.com/news/seekingalpha:688586899094b:0-tesla-gets-a-golden-cross-the-last-one-sparked-a-12-two-week-jump/
+  > Tesla gets a golden cross; the last one sparked a 12% two-week jump Tesla TSLA has formed its first golden cross since September 2025, with the stock's 50-day moving average climbing above its 200-day average, according to Barchart.
 ## JPM  (8 leads)
-- Thu 03 Dec | MarketBeat | JPMorgan Chase & Co. (NYSE:JPM) Stock Sale Disclosed by Rep. William R. Keating
-  https://www.marketbeat.com/instant-alerts/congress-jpmorgan-chase-co-nyse-jpm-stock-sale-disclosed-by-rep-william-r-keating-2026-12-03/
-  > JPMorgan Chase & Co. (NYSE:JPM) Stock Sale Disclosed by Rep. Keating disclosed selling $15,001–$50,000 of JPMorgan Chase shares on November 6 from his FOCUS PARTNERS IRA. - JPMorgan reported quarterly EPS of $5.75, below the $5.94 consensus, and revenue of $50.17 billion, also below expectations; revenue nevertheless rose 8.1% year over year.
-- Thu 03 Dec | 머니투데이 | 'Stocks and bonds are no longer enough' — JPMorgan outlines investment strategy for AI era
-  https://www.mt.co.kr/en/stock/2026/12/03/2026120315221418427
-  > Rising productivity driven by the adoption of artificial intelligence (AI) is expected to boost returns in global stock and bond markets over the next 10 to 15 years, according to a new outlook.
-- Thu 03 Dec | Investing.com | Aurora Innovation stock gets JPMorgan coverage initiation with $7 target
-  https://www.investing.com/news/analyst-ratings/aurora-innovation-stock-gets-jpmorgan-coverage-initiation-with-7-target-93CH-5063329
-  (page: did not load (403))
-## XOM  (8 leads)
-- Thu 03 Dec | Egypt Oil & Gas | ExxonMobil Inspects Venezuelan Oil Project Ahead of Potential Return
-  https://egyptoil-gas.com/news/exxonmobil-inspects-venezuelan-oil-project-ahead-of-potential-return/
-  > ExxonMobil has inspected the Petromonagas heavy crude project in Venezuela’s Orinoco Belt as part of its assessment of potential investment opportunities in the country, Reuters reported, citing six people familiar with the visit The project, in which Russian state-owned Roszarubezhneft holds a minority stake, was previously expropriated from Exxon.
-- Thu 03 Dec | The Globe and Mail | Will ExxonMobil's Growth Strategy Boost Cash Flows Through 2030?
-  https://www.theglobeandmail.com/investing/markets/stocks/XOM-N/pressreleases/9103865/will-exxonmobil-s-growth-strategy-boost-cash-flows-through-2030/
-  > Will ExxonMobil's Growth Strategy Boost Cash Flows Through 2030? ExxonMobil Holdings Corporation XOM has reaffirmed its strategic plans to deliver substantial earnings and cash flow growth through 2030, supported by its high-quality asset portfolio and operational efficiencies. [Figures on the page: one quarter; attributable to shareholders. Check which one each figure is.]
-- Thu 03 Dec | The Guardian Nigeria News | Esso deploys ExxonMobil’s Proxxima technology for Usan deepwater project
-  https://guardian.ng/business-services/esso-deploys-exxonmobils-proxxima-technology-for-usan-deepwater-project/
-  > Esso Exploration and Production Nigeria (Offshore East) Limited, operator of the OML 138 deepwater block, has deployed ExxonMobil‘s proprietary Proxxima polyolefin thermoset resin system for subsea thermal insulation in the Usan Infill Project.
-## AVGO  (8 leads)
-- Thu 03 Dec | FourWeekMBA | Broadcom Paid $44.50 a Share for CA; Its Stock Is Now 15.5x
-  https://fourweekmba.com/ai-broadcom-paid-44-50-a-share-for-ca-its-stock-is-now-15-5x/
-  (page: did not load (403))
-- Thu 03 Dec | Yahoo Finance | Broadcom (AVGO) Stock Gets Fair Value Trim As AI Optimism Meets Valuation Caution
-  https://finance.yahoo.com/markets/stocks/articles/broadcom-avgo-stock-gets-fair-001659176.html
-  > Broadcom's modeled fair value price target has shifted to US$521.05 from US$531.85, pointing to a slightly more conservative view on upside. Analysts link this adjustment to the tug of war between enthusiasm for AI related growth and custom silicon, as well as more cautious views on valuation and competitive risks.
-- Wed 02 Dec | Yahoo Finance | What to Watch When Broadcom Reports on Dec. 9
-  https://finance.yahoo.com/markets/stocks/articles/watch-broadcom-reports-dec-9-192102621.html
-  > Broadcom (NASDAQ:AVGO) reports fourth-quarter results after the market closes on Dec. 9, and one of the most important things to watch will be news about its business with Alphabet (NASDAQ:GOOG) (NASDAQ:GOOGL). Broadcom stock fell more than 12% in a single day on Nov.
-## BRK.B  (8 leads)
-- Thu 03 Dec | Kotak Neo | Berkshire Hathaway Share Price Recovers From Early Losses in First Trading Session After Warren Buffett's Death
-  https://www.kotakneo.com/news/global-markets/berkshire-hathaway-share-price-recovers-from-early-losses-in-first-trading-session-after-warren-buffetts-death/
-  > Berkshire Hathaway Share Price Recovers From Early Losses in First Trading Session After Warren Buffett's Death The market reaction remained subdued as Berkshire had completed its leadership transition before Buffett's death.
-- Thu 03 Dec | timesdaily.com | Buffett's death not expected to lead to Berkshire Hathaway changes
-  https://www.timesdaily.com/news/buffetts-death-not-expected-to-lead-to-berkshire-hathaway-changes/article_1e3e272f-e034-487c-b42e-6a09f4e1970d.html
-  > — Very little is expected to change at Berkshire Hathaway following the death of billionaire Warren Buffett, who built the conglomerate through dozens of acquisitions and investments over six decades leading the company. Submitting this form below will send a message to your email with a link to change your password.
-- Thu 03 Dec | Around Prague | Warren Buffett Dies at 96: What Happens to Berkshire Hathaway Now
-  https://aroundprague.cz/en/news/us/warren-buffett-dies-at-96-what-happens-to-berkshire-hathaway-now
-  (page: did not load (403))
-## WMT  (8 leads)
-- Thu 03 Dec | AD HOC NEWS | Walmart stock slips 1.07% to EUR 116.76 before Xetra
-  https://www.ad-hoc-news.de/boerse/news/vorboerse/walmart-stock-slips-1-07-to-eur-116-76-before-xetra/70601288
-  > Walmart stock traded at EUR 116.76 on Lang & Schwarz at 08:27 CET on Thursday, December 3, 2026, 1.07% below the Xetra close of EUR 118.02 on Wednesday, December 2, 2026. Walmart operates stores, membership clubs and e-commerce businesses across several markets.
-- Thu 03 Dec | Investing.com | Walmart-owned Flipkart appoints Rohit Bhagat as group CEO and executive chair
-  https://www.investing.com/news/stock-market-news/walmartowned-flipkart-appoints-rohit-bhagat-as-group-ceo-and-executive-chair-93CH-5063319
-  (page: did not load (403))
-- Thu 03 Dec | The Times of India | Walmart names Rohit Bhagat as Flipkart executive chair, CEO
-  https://timesofindia.indiatimes.com/business/india-business/walmart-names-rohit-bhagat-as-flipkart-executive-chair-ceo/articleshow/136401922.cms
-  > has named financial services veteran and PhonePe chairman Rohit Bhagat as its executive chair and group CEO, a little over a week after announcing the abrupt departure of longstanding chief executive Kalyan Krishnamurthy amid differences with its US parent over listing plans and financial priorities.
-## V  (8 leads)
-- Wed 02 Dec | MarketBeat | Visa (NYSE:V) Stock Price Up 1.9% - Still a Buy?
-  https://www.marketbeat.com/instant-alerts/price-visa-nyse-v-stock-price-up-19-still-a-buy-2026-12-02/
-  > Visa (NYSE:V) Stock Price Up 1.9% - Still a Buy? - Visa shares rose 1.9% to about $433.10, while trading volume was 24% below its average. Analysts remain broadly bullish, with a consensus “Buy” rating and a $444.60 price target.
-- Wed 02 Dec | Investing.com Canada | Form 4 Visa Inc: Julie B. Rottenberg (GENERAL COUNSEL) For: 30 November
-  https://ca.investing.com/news/stock-market-news/form-4-visa-inc-julie-b-rottenberg-general-counsel-for-30-november-93CH-4991757
-  (page: did not load (403))
-- Wed 02 Dec | MarketBeat | Visa (NYSE:V) CEO Sells $2,517,437.50 in Stock
-  https://www.marketbeat.com/instant-alerts/insider-visa-nyse-v-ceo-sells-251743750-in-stock-2026-12-02/
-  > Visa (NYSE:V) CEO Sells $2,517,437.50 in Stock - Visa CEO Ryan McInerney sold 5,875 shares for $2.52 million at an average price of $428.50, under a pre-arranged Rule 10b5-1 plan. He retained 40,348 shares after the sale. - Visa shares rose 1.9% to $433.10 in Wednesday trading.
-## ORCL  (8 leads)
-- Thu 03 Dec | FinanceFeeds | Oracle Stock $107.19: Street Sees $241 Before Q2 Results
-  https://financefeeds.com/oracle-orcl-stock-107-thursday-before-fiscal-q2-results-date-bull-114-bear-99/
-  > - Latest close: $107.19 on Wednesday 2 December, down $2.04 or 1.87 percent; range $104.28-$108.60 on volume of 24.3 million shares (Yahoo Finance). - After hours: $106.20 at 7:59 p.m.
-- Thu 03 Dec | Wisevoter | Ellison Pledges Oracle Shares Worth $45 Billion
-  https://wisevoter.com/world/us/2026/12/03/larry-ellison-pledges-oracle-shares-collateral
-  > Ellison Pledges Oracle Shares Worth $45 Billion Oracle's founder has pledged about 36% of his holdings as collateral for personal term loans, according to a September proxy filing. 3, 2026 in Corporate Finance by Wisevoter Finance Desk
-- Thu 03 Dec | The Times of India | Larry Ellison has pledged hundreds of millions of Oracle shares to raise cash; strategy that wealth plann
-  https://timesofindia.indiatimes.com/technology/tech-news/larry-ellison-has-pledged-hundreds-of-millions-of-oracle-shares-to-raise-cash-strategy-that-wealth-planners-call-buy-borrow-die-and-oracles-board-says-is-/articleshow/1364
-  > Larry Ellison has pledged 413 million Oracle shares worth around $45 billion. The company’s co-founder and executive chairman put up the shares to secure personal debt, according to Oracle’s September 2026 proxy filing. That was up from 346 million shares a year earlier and represented about 36% of his roughly 1.16 billion Oracle shares.
-## COST  (8 leads)
-- Thu 03 Dec | MarketBeat | Costco Wholesale (COST) Projected to Post Earnings on Thursday
-  https://www.marketbeat.com/instant-alerts/upcoming-costco-wholesale-cost-projected-to-post-earnings-on-thursday-2026-12-03/
-  > Costco Wholesale (COST) Projected to Post Earnings on Thursday - Costco is expected to report Q1 fiscal 2027 results after market close on December 10; analysts forecast $4.92 in EPS and $74.45 billion in revenue. - Recent trading signals include November net sales of $26.45 billion, up 11.9% year over year.
-- Wed 02 Dec | MarketBeat | Costco Wholesale (NASDAQ:COST) Shares Climb 1.2% - Here's Why
-  https://www.marketbeat.com/instant-alerts/price-costco-wholesale-nasdaq-cost-shares-climb-12-heres-why-2026-12-02/
-  > Costco Wholesale (NASDAQ:COST) Shares Climb 1.2% - Here's Why - Costco shares rose 1.2% Wednesday, closing at $1,090.29, with trading volume slightly above its average. - Investors are watching the company’s December 10 earnings report; some analysts see potential for another consensus-beating quarter, while Costco’s high valuation may heighten sensitivity to disappointing results. [Figures on the page: unaudited or preliminary; one quarter. Check which one each figure is.]
-- Wed 02 Dec | Pluang | Costco reports November net sales rose 11.9% ye...
-  https://pluang.com/en/news-feed/costco-laporkan-penjualan-november-naik-119-persen
-  (page: did not load (403))
-## NFLX  (8 leads)
-- Thu 03 Dec | TIKR.com | Trump Says Legislation to Bring Back Film Production Is “Moving Along Quickly.” Netflix Just Bought an LA Lot
-  https://www.tikr.com/blog/netflix-radford-studio-center-trump-film-production-legislation?ref=yahoofinance&tlnk=yf-261203-vcwjm44x
-  > - Netflix (NFLX) bought the Radford Studio Center lot in Los Angeles for $380 million, days before President Trump said legislation to bring film and TV production back to the US is moving quickly.
-- Thu 03 Dec | Nasdaq | Is Netflix Stock a Buy With Disney Closing In on Its Market Value?
-  https://www.nasdaq.com/articles/netflix-stock-buy-disney-closing-its-market-value
-  (page: did not load (403))
-- Thu 03 Dec | Pluang | Netflix's falling shares have narrowed its valu...
-  https://pluang.com/en/news-feed/pertumbuhan-netflix-melambat-saat-disney-mendekati-nilai-pasar
-  (page: did not load (403))
-## INTC  (8 leads)
-- Thu 03 Dec | Investing.com Nigeria | Why is Intel stock sliding today? By Investing.com
-  https://ng.investing.com/news/stock-market-news/why-is-intel-stock-sliding-today-93CH-2838908
-  (page: did not load (403))
-- Thu 03 Dec | The Motley Fool | Is Intel Stock a Buy After It Said Its Data Center Chip Shortage Will Last Into 2027?
-  https://www.fool.com/investing/2026/12/02/is-intel-stock-a-buy-after-it-said-its-data-center-chip-shortage-will-last-into-2027/
-  > By Daniel Sparks – - Intel's CFO said the company can't meet all its data center chip demand in 2027. - Most of Intel's recent server revenue growth came from selling pricier chips, not more of them. - Even at under half its June record, Intel stock isn't cheap. [Figures on the page: first half; one quarter. Check which one each figure is.]
-- Thu 03 Dec | Gotrade | Intel Stock (INTC) Falls 3.3% as Chip Stocks Slide (Dec 2)
-  https://www.heygotrade.com/en/news/intel-intc-stock-news-december-3-2026/
-  > AI-powered contentSome parts of this article are powered by AI. - Intel (INTC) closed at $60.50 on December 2, 2026, down 3.26% in the US session. - Financial media tied the drop to a chip sector pullback, with Nvidia down 3.16%.
-- Thu 03 Dec | Stocktwits | Tesla Reportedly Axes Car Chip Over Memory Snag And Eyes Intel Backup — BofA Sees 20% SpaceX Deal Premium
-  https://stocktwits.com/news-articles/markets/equity/tesla-reportedly-axes-car-chip-memory-snag-intel-backup-bofa-spacex-deal-premium/cN55anSR9qJ
-  > Tesla (TSLA) reportedly dropped its AI4.5 car chip and is weighing whether chips built for robots and data centers can power its vehicles without cutting driving range. Tesla has also apparently discussed having Intel make future chips if Terafab, its factory project with SpaceX, falls behind. [Figures on the page: standalone; one quarter. Check which one each figure is.]
-- Thu 03 Dec | TIKR.com | Scott Galloway: “Nvidia Has Been Nationalized.” Trump’s Team Now Weighs a Stake, and Intel Shows What Comes Next
-  https://www.tikr.com/blog/scott-galloway-nvidia-has-been-nationalized-trumps-team-now-weighs-a-stake-and-intel-shows-what-comes-next
-- Wed 02 Dec | TIKR.com | Plot Twist: Tesla Weighs Intel to Make Its AI Chips as Musk’s Terafab Slips
-  https://www.tikr.com/blog/plot-twist-tesla-weighs-intel-to-make-its-ai-chips-as-musks-terafab-slips?ref=tikrblog
-- Wed 02 Dec | MarketBeat | Intel (NASDAQ:INTC) Stock Falls 3.3% - Should You Sell?
-  https://www.marketbeat.com/instant-alerts/price-intel-nasdaq-intc-stock-falls-33-should-you-sell-2026-12-02/
-- Wed 02 Dec | Barchart.com | INTC Stock Could Win as Tesla Reportedly Looks to Intel for AI Chip Help
-  https://www.barchart.com/story/news/9109362/intc-stock-could-win-as-tesla-reportedly-looks-to-intel-for-ai-chip-help
-## LLY  (8 leads)
-- Thu 03 Dec | Fierce Biotech | Illumina nabs FDA green light for companion diagnostic to Eli Lilly's Retevmo
-  https://www.fiercebiotech.com/medtech/illumina-nabs-fda-green-light-companion-diagnostic-eli-lillys-retevmo
-  > Illumina has been handed an FDA approval for its TruSight Oncology Comprehensive technology as a companion diagnostic for Eli Lilly's cancer drug Retevmo. The genomic profiling IVD kit is designed to seek out patients with thyroid and medullary thyroid cancer with rearranged during transfection (RET) alterations who may benefit from treatment with Retevmo (selpercatinib).
-- Wed 02 Dec | marketscreener.com | Eli Lilly Japan, Tanabe Mull Restriction on Mounjaro Supply Over Inappropriate Prescribing
-  https://www.marketscreener.com/news/eli-lilly-japan-tanabe-mull-restriction-on-mounjaro-supply-over-inappropriate-prescribing-ce7851dcd08cff24
-  (page: did not load (403))
-- Wed 02 Dec | Indianapolis Business Journal | 2026 CEO of the Year & C-Suite Awards: David Ricks leads Eli Lilly and Co. through blockbuster growth
-  https://www.ibj.com/articles/2026-ceo-of-the-year-c-suite-awards-david-ricks-leads-eli-lilly-and-co-through-blockbuster-growth
+- Fri 04 Dec | TradingView | REG - Gamma Communications JPMorgan Chase & Co - Holding(s) in Company
+  https://www.tradingview.com/news/reuters.com,2026-12-04:newsml_RSD8817Fa:0-reg-gamma-communications-jpmorgan-chase-co-holding-s-in-company/
+  > REG - Gamma Communications JPMorgan Chase & Co - Holding(s) in Company TR-1: Standard form for notification of major holdings JPMorgan Chase & Co.
+- Fri 04 Dec | 매일경제 | [Exclusive] JPMorgan Chase Urged a Higher Allocation to Korean Stocks During the KOSPI’s Range-Bound Period ... “Also Considering Unlisted Stocks”
+  https://www.mk.co.kr/en/stock/12225898
   (page read: it never names the company, so probably not about it: skip)
-- Wed 02 Dec | scanx.trade | Eli Lilly Q2 EPS beats at $8.38, raises FY26 guidance
-  https://scanx.trade/stock-market-news/investment-ideas/eli-lilly-q2-earnings-preview-analysts-project-6-58-eps/47397009
-  > Eli Lilly Q2 EPS beats at $8.38, raises FY26 guidance Eli Lilly delivered strong Q2 results with EPS of $8.38 and revenue of $22.97 billion, driven by $14.9 billion in Mounjaro and Zepbound sales. The company raised its FY26 revenue guidance to $85-87 billion, despite a 13% drop in realized prices offsetting 60% volume growth.
-- Wed 02 Dec | TIKR.com | AI Means Big Pharma’s Assets “Will Be Obsolete,” Leopold Aschenbrenner Predicts. Eli Lilly’s Numbers Beg to Differ
-  https://www.tikr.com/blog/ai-means-big-pharmas-assets-will-be-obsolete-leopold-aschenbrenner-predicts-eli-lillys-numbers-beg-to-differ
-- Wed 02 Dec | NAVLIN DAILY | Lilly, Biolojic, Announce $1B Antibody Collaboration
-  https://www.navlindaily.com/article/32794/lilly-biolojic-announce-1b-antibody-collaboration
-- Wed 02 Dec | StreetInsider | Eli Lilly stock climbs on UBS target raise and pipeline news
-  https://www.streetinsider.com/Investing/Eli+Lilly+stock+climbs+on+UBS+target+raise+and+pipeline+news/27425930.html
-- Wed 02 Dec | CNBC | Final Trades: Celestica, Charles Schwab, Thermo Fisher and Eli Lilly
-  https://www.cnbc.com/video/2026/12/02/final-trades-celestica-charles-schwab-thermo-fisher-and-eli-lilly.html
-Read 78 lead pages for you (logged in the research log); open a page only where the excerpt is not enough.
-- No leads: PHDC, ALCN, EFIH, EFID.
+- Thu 03 Dec | Kalkine Media | JPMorgan Chase (NYSE:JPM) Draws Fresh Attention As A Transition Nears
+  https://kalkinemedia.com/us/stocks/financial/jpmorgan-chase-nysejpm-draws-fresh-attention-as-a-transition-nears
+  > - The update said the quality of JPMorgan's franchise, its growth profile and its returns support a premium to US peers. - Any discussion of capital levels and owner returns will likely draw attention as well, given the company's large capital base.
+## XOM  (8 leads)
+- Fri 04 Dec | CoinCodex | Exxon Mobil Tokenized gStocks Price: Live XOMG/USD Rate, Market Cap & XOMG Price Chart
+  https://coincodex.com/crypto/exxon-mobil-tokenized-gstocks/
+  > | Exchange | Price | Volume | Price/Volume |  | Action | | Gate | $ 161.76$ 74,571 |  | $ 161.76 | $ 74,571 | Trade Now | | Exxon Mobil Tokenized gStocks Price | $ 161.76 | | 24H Volume | $ 74,571 | | Dominance | 0.00% |
+- Fri 04 Dec | CoinCodex | Exxon Mobil Tokenized gStocks (XOMG) Price History & Historical Data
+  https://coincodex.com/crypto/exxon-mobil-tokenized-gstocks/historical-data/
+  (page: only 52 words came back (a paywall or a page the reader cannot see): open it by hand if it matters)
+- Thu 03 Dec | Wisevoter | ExxonMobil Sets 2027 Capex at $28B to $30B
+  https://wisevoter.com/world/us/2026/12/03/exxonmobil-2027-capex-buyback-output-plan
+  > ExxonMobil Sets 2027 Capex at $28B to $30B ExxonMobil laid out its 2027 corporate plan, keeping share buybacks steady while targeting higher upstream output. 3, 2026 in Oil and Gas by Wisevoter Business Desk ExxonMobil set 2027 cash capital spending at $28 billion to $30 billion and kept share repurchases at $20 billion.
+## AVGO  (8 leads)
+- Fri 04 Dec | Blockchain News | Broadcom (AVGO) Stock Price Prediction: $336 pivot in focus as AVGO trades below resistance but above support
+  https://blockchain.news/news/20261204-price-prediction-avgo-336-pivot-in-focus-as-avgo
+  > What the tape is saying Broadcom (AVGO) finished the latest move at $330.85, modestly below the $336.19 pivot and just above immediate support at $324.22. That leaves the stock in a narrow decision zone: close enough to support for dip buyers to defend, but still below the first meaningful resistance band at $342.83.
+- Thu 03 Dec | MarketBeat | Broadcom (NASDAQ:AVGO) Stock Price Up 1.1% - Still a Buy?
+  https://www.marketbeat.com/instant-alerts/price-broadcom-nasdaq-avgo-stock-price-up-11-still-a-buy-2026-12-03/
+  > Broadcom (NASDAQ:AVGO) Stock Price Up 1.1% - Still a Buy? - Broadcom shares rose 1.1% to $344.08 on Thursday, while trading volume was 39% below its average. - Investors are focused on growing demand for Broadcom’s custom AI accelerators and networking products, including potential work for OpenAI.
+- Thu 03 Dec | Yahoo Finance | Broadcom (AVGO) Heads Into December 9 Earnings With AI Chip Demand In Focus
+  https://finance.yahoo.com/technology/ai/articles/broadcom-avgo-heads-december-9-221033944.html
+  > - Broadcom (NasdaqGS:AVGO) is scheduled to report Q4 and FY2026 results on 9 December. - Analyst focus is on Broadcom's custom AI chips, with demand from customers such as Google, Meta and OpenAI under close watch. - Broker research flags Anthropic as on track to become Broadcom's largest custom chip customer by 2027.
+## BRK.B  (8 leads)
+- Fri 04 Dec | azcentral.com and The Arizona Republic | Warren Buffett made getting rich look easy. It wasn't | Opinion
+  http://www.azcentral.com/story/opinion/2026/12/04/warren-buffett-investing-berkshire-hathaway/93066423007/
+  (page: did not load (402))
+- Fri 04 Dec | The Motley Fool | Warren Buffett's Successor, Greg Abel, Has 27% of Berkshire Hathaway's $359 Billion Portfolio Invested in 3 Stocks Yielding at Least 41% Annually
+  https://www.fool.com/investing/2026/12/04/warren-buffett-successor-greg-abel-27-berkshire-hathaway-359-billion-portfolio-3-stocks-yielding-41-annually/
+  > By Sean Williams – - The now-late Warren Buffett retired at the end of last year, passing the oversight of Berkshire’s $359 billion investment portfolio to Greg Abel. - Some of the longest-held stocks are doling out jaw-dropping yields relative to Berkshire Hathaway’s cost basis.
+- Fri 04 Dec | The Globe and Mail | Warren Buffett's $377 Billion Warning to Wall Street Looms Larger Than Ever After His Passing
+  https://www.theglobeandmail.com/investing/markets/stocks/BRK-B-N/pressreleases/9136147/warren-buffetts-377-billion-warning-to-wall-street-looms-larger-than-ever-after-his-passing/
+  > - Berkshire Hathaway’s longtime pillar, Warren Buffett, passed away on Dec. - Although the Oracle of Omaha left investors with a wealth of investing knowledge, he also offered an ominous $377 billion warning prior to his passing. - Thankfully, patience has historically worked wonders for Berkshire Hathaway and its shareholders.
+## WMT  (8 leads)
+- Fri 04 Dec | marketscreener.com | Walmart Offers to Buy Back Flipkart Employee Shares as IPO Plans Delayed
+  https://www.marketscreener.com/news/walmart-offers-to-buy-back-flipkart-employee-shares-as-ipo-plans-delayed-ce7851d2d880f127
+  (page: did not load (403))
+- Fri 04 Dec | Yahoo Finance | Walmart-owned Flipkart names Rohit Bhagat as CEO
+  https://finance.yahoo.com/news/walmart-owned-flipkart-names-rohit-092437026.html
+  > Walmart-owned Indian e-commerce firm Flipkart has named Rohit Bhagat as its executive chair and CEO, with the appointment effective in late February 2027. Bhagat will replace Kalyan Krishnamurthy, who leaves the company today, 4 December 2026. Bhagat has been chairman of PhonePe's – Walmart's financial services subsidiary– board for almost six years.
+- Fri 04 Dec | The Globe and Mail | The Zacks Analyst Blog Highlights Costco, Walmart and BJ's Wholesale Club
+  https://www.theglobeandmail.com/investing/markets/stocks/COST/pressreleases/9135914/the-zacks-analyst-blog-highlights-costco-walmart-and-bjs-wholesale-club/
+  > The Zacks Analyst Blog Highlights Costco, Walmart and BJ's Wholesale Club Chicago, IL – December 4, 2026 – Zacks.com announces the list of stocks featured in the Analyst Blog. maintained its strong sales momentum in November 2026, supported by healthy comparable sales across its operating regions and continued growth in its digitally enabled business.
+## V  (8 leads)
+- Thu 03 Dec | Investing.com Canada | Form 8K Visa Inc For: 3 December By Investing.com
+  https://ca.investing.com/news/stock-market-news/form-8k-visa-inc-for-3-december-93CH-4994381
+  (page: did not load (403))
+- Thu 03 Dec | The Motley Fool | Visa's New Dividend Gives 2008 IPO Investors a 28% Yield on Their Original Investment
+  https://www.fool.com/investing/2026/12/03/visa-s-new-dividend-gives-2008-ipo-investors-a-28-yield-on-their-original-investment/
+  > Most income investors probably aren't impressed by Visa's (V -0.64%) paltry forward yield of 0.7%. But if you had invested in Visa in its 2008 IPO, you'd actually be earning a 28.4% yield on your initial investment.
+- Thu 03 Dec | Stock Titan | A Visa (V) officer proposes selling 6,902 shares from performance awards that vested Nov. 30.
+  https://www.stocktitan.net/sec-filings/V/144-visa-inc-sec-filing-e8910b92170f.html
+  > Visa officer Fabara proposes $2.93M stock sale Sentiment and the balance of points Rhea-AI Sentiment reads the wording of the document, how positive or negative its language is on a 1 to 5 scale. Fabara reported a proposed sale of 6,902 common shares, with an approximate sale date of December 3, 2026.
+## ORCL  (8 leads)
+- Fri 04 Dec | Trefis | Is Oracle Stock About To Rebound?
+  https://www.trefis.com/stock/orcl/articles/631288/is-oracle-stock-about-to-rebound/2026-12-04?from=home_earnings
+  > Is Oracle Stock About To Rebound? Oracle has lost more than half its value since early June. On Thursday it closed at $107.69, close to the price where the stock began a long rally in late 2023. Oracle has rallied from this price before, but the latest test failed
+- Fri 04 Dec | Nacionale | Which stocks are tied to OpenAI? Microsoft, Oracle, CoreWeave and the chipmakers
+  https://www.nacionale.com/en/articles/which-stocks-are-tied-to-openai-microsoft-oracle-coreweave-softbank-revenue-miss
+  (page: did not load (403))
+- Fri 04 Dec | Blockchain News | Oracle (ORCL) Stock Price Prediction: Slides to $102.24 as momentum breaks below short-term support
+  https://blockchain.news/news/20261204-price-prediction-orcl-slides-to-10224-as-momentum-breaks
+  > What happened and why it matters Oracle (ORCL) is trading at $102.24 after a 5.54% 24-hour decline, with the recorded range stretching from $110.36 to $102.03 and volume at $67.9 million on Binance futures.
+## COST  (8 leads)
+- Fri 04 Dec | The Globe and Mail | The Zacks Analyst Blog Highlights Costco, Walmart and BJ's Wholesale Club
+  https://www.theglobeandmail.com/investing/markets/stocks/COST/pressreleases/9135914/the-zacks-analyst-blog-highlights-costco-walmart-and-bjs-wholesale-club/
+  > The Zacks Analyst Blog Highlights Costco, Walmart and BJ's Wholesale Club Chicago, IL – December 4, 2026 – Zacks.com announces the list of stocks featured in the Analyst Blog. Stockss recently featured in the blog include: Costco Wholesale Corp. Costco's November Sales Surge as Value Strategy Pays Off
+- Thu 03 Dec | Yahoo! Finance Canada | Costco Wholesale Corp Stock Fut (SCOST=F)
+  https://ca.finance.yahoo.com/quote/SCOST=F/futures/
+  (page: did not load (404))
+- Thu 03 Dec | Barchart.com | As Nvidia and Other AI Stocks Bleed Red for 2026, Powerhouse Costco Stock Is Up More Than 25%
+  https://www.barchart.com/story/news/9130012/as-nvidia-and-other-ai-stocks-bleed-red-for-2026-powerhouse-costco-stock-is-up-more-than-25
+  (page: only 0 words came back (a paywall or a page the reader cannot see): open it by hand if it matters)
+## NFLX  (8 leads)
+- Fri 04 Dec | Chosunbiz | Netflix shares Song Hyekyo and Gong Yoo photos ahead of ‘Tantara’ release
+  https://biz.chosun.com/en/en-entertainment/2026/12/04/MRMOBO2JQFH2JGKVK7I7IV2FYE/
+  > Couple photos of actors Song Hyekyo and Gong Yoo have been released. On the 4th, Netflix posted several photos on its official account with the caption, "Minja and Dong-gu's time, slowly building and leaving a lasting impression #SlowlyIntensely #Tantara."
+- Fri 04 Dec | The Times of India | Netflix co-founder Marc Randolph shares his idea of a successful life: 'Staying married to the same perso
+  https://timesofindia.indiatimes.com/relationships/netflix-co-founder-marc-randolph-shares-his-idea-of-a-successful-life-staying-married-to-the-same-person/articleshow/136444121.cms
+  > Ask most tech founders to define success, and you’ll probably hear a rundown of valuations, exits, or the companies they scaled from scratch. Netflix co-founder Marc Randolph sees things a little differently.
+- Thu 03 Dec | Yahoo Finance | Netflix Is a Once-in-a-Decade Opportunity at This Price
+  https://finance.yahoo.com/markets/stocks/articles/netflix-once-decade-opportunity-price-234701388.html
+  > Netflix (NASDAQ:NFLX) trimmed its 2026 advertising forecast in its latest quarter, and its shares dropped about 44% below their 52-week high. However, the company continues to deliver double-digit sales growth while profitability improves. Why Netflix's ad tier delay is a trade worth making
+## INTC  (8 leads)
+- Fri 04 Dec | Morningstar | Robbins LLP Urges INTC Investors Who Lost Money Investing in Intel Corporation to Contact the Firm About Leading the Class Action
+  https://www.morningstar.com/news/pr-newswire/20261204la12369/robbins-llp-urges-intc-investors-who-lost-money-investing-in-intel-corporation-to-contact-the-firm-about-leading-the-class-action
+  > Robbins LLP Urges INTC Investors Who Lost Money Investing in Intel Corporation to Contact the Firm About Leading the Class Action
+- Fri 04 Dec | Blockchain News | Intel (INTC) Stock Price Prediction: $59.67 tests pivot support as analysts keep a Hold stance
+  https://blockchain.news/news/20261204-price-prediction-intc-5967-tests-pivot-support-as-analysts
+  > Price action: a pullback into the first support band Intel (INTC) finished the latest session at $59.67, down 2.96% on the day, after trading between $64.00 and $59.20.
+- Fri 04 Dec | FinanceFeeds | Intel Stock $60: INTC After Report of Tesla Chip Talks
+  https://financefeeds.com/intel-intc-stock-60-thursday-after-tesla-chip-talks-report-bull-63-bear-57/
+  > - Premarket: $59.97 at 8:10 a.m. ET on Thursday 3 December, down 0.9 percent (Yahoo Finance). - Latest close: $60.50 on Wednesday 2 December, down 3.3 percent from Tuesday’s $62.54; Wednesday’s range was $58.82-$61.74 (Yahoo Finance). [Figures on the page: unaudited or preliminary; one quarter. Check which one each figure is.]
+- Thu 03 Dec | Pluang | A securities class action alleges Intel misled ...
+  https://pluang.com/en/news-feed/gugatan-kolektif-investor-intel-perlambatan-penjualan-pc
+  (page: did not load (403))
+- Thu 03 Dec | MarketBeat | Intel (NASDAQ:INTC) Stock Price Up 4.2% - Here's Why
+  https://www.marketbeat.com/instant-alerts/price-intel-nasdaq-intc-stock-price-up-42-heres-why-2026-12-03/
+- Thu 03 Dec | GuruFocus | Intel (INTC) Says Foundry Customers Are Eyeing Prepayments and Equity Stakes
+  https://www.gurufocus.com/news/9238518/intel-intc-says-foundry-customers-are-eyeing-prepayments-and-equity-stakes
+- Thu 03 Dec | Seeking Alpha | Intel CFO says some foundry clients considering equity investment (INTC:NASDAQ)
+  https://seekingalpha.com/news/4679289-intel-cfo-says-some-foundry-clients-considering-equity-investment
+- Thu 03 Dec | GlobeNewswire | INTC INVESTOR ALERT: Class Expanded to All Intel Securities
+  https://www.globenewswire.com/news-release/2026/12/03/3415228/32716/en/intc-investor-alert-class-expanded-to-all-intel-securities-investors-with-substantial-losses-encouraged-to-contact-hagens-berman-before-jan-12th-deadline-in-
+## LLY  (8 leads)
+- Fri 04 Dec | Yahoo Finance | The Zacks Analyst Blog Highlights Eli Lilly, Mastercard, Marvell and Spruce Power
+  https://finance.yahoo.com/markets/stocks/articles/zacks-analyst-blog-highlights-eli-070500739.html
+  > Chicago, IL – December 4, 2026 – Zacks.com announces the list of stocks featured in the Analyst Blog. Every day the Zacks Equity Research analysts discuss the latest news and events impacting stocks and the financial markets. Stockss recently featured in the blog include: Eli Lilly and Co.
+- Fri 04 Dec | Chosunbiz | Lilly pursues Alzheimer's treatment before symptoms appear
+  https://biz.chosun.com/en/en-science/2026/12/04/G2HNRF7BTBE43IQKVDQ2I65GPY/?outputType=amp
+  > "Alzheimer's disease is not simply a disease that causes memory loss. It robs patients of their dignity and the irreplaceable time they could spend with the people they cherish. Lilly has taken on this disease for more than 35 years because we want to protect patients' daily lives."
+- Fri 04 Dec | Simply Wall St | What Eli Lilly Bulls Got Right
+  https://simplywall.st/stocks/us/pharmaceuticals-biotech/nyse-lly/eli-lilly/news/what-eli-lilly-bulls-got-right-1
+  > If you had been weighing Eli Lilly in late 2025, the story looked powerful but crowded with execution and pricing risks. Holding Eli Lilly over the past year would have returned 37.9%, including dividends. That result sits against a year where Q3 2026 revenue and profit both rose, yet net margin moved lower.
+Read 82 lead pages for you (logged in the research log); open a page only where the excerpt is not enough.
+- No leads: PHDC, JUFO, ALCN, EFIH.
