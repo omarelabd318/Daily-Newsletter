@@ -14,8 +14,8 @@
    "drivers": [
     "oil"
    ],
-   "now": "Debris from an intercepted Houthi cruise missile hit a Riyadh office tower on December 3, injuring four people, two of them Egyptians, and Iran said another tanker struck a mine in the Strait of Hormuz on December 2. Brent rose for a third day to about $95 a barrel.",
-   "now_date": "2026-12-03"
+   "now": "Syria's navy chief and several officers were killed at a Saudi naval base on December 3; both governments called it an exercise accident, while Syrian sources told Reuters it was a Houthi attack. The US Treasury says Iran has loaded no oil onto ships for 100 days under its pressure campaign.",
+   "now_date": "2026-12-04"
   },
   {
    "id": "pound-cbe",
@@ -30,8 +30,8 @@
    "drivers": [
     "egp-rates"
    ],
-   "now": "The central bank's dollar rate closed December 2 at EGP 53.85 buy and 53.99 sell, the pound's fourth straight gain and within about 1.1% of its strongest in a year. Policy rates stand at 20% deposit and 21% lending, with the next meeting on December 17.",
-   "now_date": "2026-12-03"
+   "now": "Saudi Arabia has turned its $5 billion deposit at the central bank into long-term debt, repayable monthly from April 2027 to September 2028, and the central bank cut its 2026/27 inflation forecast to 13%. The dollar rate closed December 3 at EGP 53.87 buy and 54.01 sell, near the pound's strongest in a year; rates stand at 20% and 21% before the December 17 meeting.",
+   "now_date": "2026-12-04"
   },
   {
    "id": "ai-chips",
@@ -46,8 +46,8 @@
    "drivers": [
     "ai-spending"
    ],
-   "now": "The Justice Department has subpoenaed Nvidia in probes of alleged AI chip smuggling to China, ABC News reported, and the shares fell 3.2% on December 2 as the Nasdaq slipped 0.45% to 24,689.01. Jensen Huang has acknowledged in testimony that some chips reached China.",
-   "now_date": "2026-12-03"
+   "now": "Senator Elizabeth Warren said Jensen Huang lied to Congress about Nvidia chips reaching China and should be prosecuted, as the Justice Department investigates alleged smuggling. Asian markets fell on December 4, with the Kospi down 5%, on reports that OpenAI is trailing its revenue target.",
+   "now_date": "2026-12-04"
   },
   {
    "id": "us-midterms",
@@ -89,8 +89,8 @@
    "drivers": [
     "gas-supply"
    ],
-   "now": "The government is studying combining Mopco and Abu Qir Fertilizers into one company, the State-Owned Companies Unit said on December 2, without deciding which would acquire the other. Mopco rose 5.9% to EGP 40.55 on about EGP 1 billion of turnover.",
-   "now_date": "2026-12-03"
+   "now": "Mopco fell 4.9% and Abu Qir Fertilizers 2.2% on December 3, a day after the state said it is studying merging the two companies, with no decision yet on which would acquire the other.",
+   "now_date": "2026-12-04"
   },
   {
    "id": "imf",
@@ -103,8 +103,8 @@
     ]
    ],
    "drivers": [],
-   "now": "The IMF's Executive Board meets on December 11 to consider the eighth and final review of Egypt's $8 billion program, which expires on December 15. Egypt's non-oil PMI fell to 46.4 in November, with input costs at an eight-year high.",
-   "now_date": "2026-12-03"
+   "now": "The IMF's Executive Board meets on December 11 on the eighth and final review of Egypt's $8 billion program, which would release about $1.5 billion plus up to $800 million under the Resilience and Sustainability Facility. The program expires on December 15.",
+   "now_date": "2026-12-04"
   },
   {
    "id": "gaza-lebanon",
@@ -112,8 +112,8 @@
    "match": "\\b(Gaza|Hamas|Hezbollah|Lebanon|Lebanese)\\b",
    "related": [],
    "drivers": [],
-   "now": "A Lebanese soldier was killed during Hezbollah supporters' road protests after the Cabinet referred an explosives case to a special court, and Egypt's foreign minister called on December 2 for Israel's full withdrawal from Lebanon and full implementation of Resolution 1701.",
-   "now_date": "2026-12-03"
+   "now": "Up to 500 troops of the international stabilization force will deploy to Gaza within 60 days, starting in Rafah on Egypt's border, its US commander said on December 3. In Lebanon, Hezbollah supporters protested after the Cabinet referred an explosives case to a special court.",
+   "now_date": "2026-12-04"
   },
   {
    "id": "oil",
@@ -128,8 +128,8 @@
    "drivers": [
     "oil"
    ],
-   "now": "Brent rose for a third straight day to about $95.33 a barrel on December 3 on tanker attacks in the Gulf, up about 57% this year, after jumping 4.8% on December 1 when Iran said three tankers hit mines near Hormuz.",
-   "now_date": "2026-12-03"
+   "now": "Brent settled down 2.5% at $92.94 a barrel on December 3 and slipped to about $91 on December 4, after three days of gains on tanker attacks in the Gulf. It is still up about 50% this year.",
+   "now_date": "2026-12-04"
   },
   {
    "id": "saudi-deployment",
@@ -144,13 +144,133 @@
    "id": "misr-life",
    "name": "Misr Life Insurance listing",
    "match": "Misr Life",
-   "now": "Misr Life Insurance shares start trading on the EGX on December 3 at the EGP 12.80 offer price, after the state insurer sold 15% of its capital for about EGP 9.6 billion. Retail investors subscribed 53.8 times over, valuing the company at about EGP 64 billion.",
-   "now_date": "2026-12-03",
+   "now": "Misr Life Insurance began trading on the EGX on December 3 at its EGP 12.80 offer price, with reports of its first close ranging from EGP 13.06 to 13.26. The state insurer sold 15% of its capital for about EGP 9.6 billion.",
+   "now_date": "2026-12-04",
    "related": [],
    "drivers": []
   }
  ],
  "stories": [
+  {
+   "ed": "2026-12-04",
+   "id": "story-syrian-navy-chief-killed",
+   "lead": "Syrian navy chief killed",
+   "sec": "Regional and Gulf",
+   "text": "Syria's navy commander, Mohammad al-Saud, and several senior officers were killed at a Saudi naval base on Thursday. Both governments called it an accident during a joint exercise, but four Syrian sources told Reuters it was a Houthi…",
+   "topics": [
+    "iran-war"
+   ],
+   "added": [
+    "iran-war"
+   ],
+   "removed": []
+  },
+  {
+   "ed": "2026-12-04",
+   "id": "story-saudi-deposit-extended",
+   "lead": "Saudi deposit extended",
+   "sec": "Egypt News",
+   "text": "Saudi Arabia has turned its $5 billion deposit at the Central Bank of Egypt into long-term debt. Under the central bank's latest report on Egypt's external position, released on Thursday, the deposit will be repaid in equal monthly…",
+   "topics": [
+    "pound-cbe"
+   ]
+  },
+  {
+   "ed": "2026-12-04",
+   "id": "story-pound-steady",
+   "lead": "Pound steady",
+   "sec": "Markets",
+   "text": "The central bank's dollar rate closed Thursday at EGP 53.87 buy and 54.01 sell, little changed, and within about 1.2% of the pound's strongest level in a year.",
+   "topics": [
+    "pound-cbe"
+   ]
+  },
+  {
+   "ed": "2026-12-04",
+   "id": "story-oil-and-gold",
+   "lead": "Oil and gold",
+   "sec": "Markets",
+   "text": "Brent settled down 2.5% at $92.94 a barrel on Thursday and slipped to about $91 on Friday, easing Egypt's fuel import bill. Gold rose about 2% on Thursday, then fell about 2.5% to near $3,640 an ounce on Friday as the dollar strengthened.",
+   "topics": [
+    "oil"
+   ],
+   "added": [
+    "oil"
+   ],
+   "removed": []
+  },
+  {
+   "ed": "2026-12-04",
+   "id": "story-nvidia-under-fire",
+   "lead": "Nvidia under fire",
+   "sec": "Top World Headlines",
+   "text": "Senator Elizabeth Warren said Nvidia chief executive Jensen Huang \"demonstrably lied to Congress\" and should be prosecuted, after his testimony this week acknowledged that some of the company's AI chips had reached China, TechCrunch…",
+   "topics": [
+    "ai-chips"
+   ]
+  },
+  {
+   "ed": "2026-12-04",
+   "id": "story-misr-life-debut",
+   "lead": "Misr Life debut",
+   "sec": "Markets",
+   "text": "Misr Life Insurance began trading on Thursday at its offer price of EGP 12.80. Reports of its first close differ: EnterpriseAM and Hapi Journal put it at EGP 13.06, up 2%, while other outlets gave EGP 13.26 (unconfirmed). The state insurer…",
+   "topics": [
+    "misr-life"
+   ]
+  },
+  {
+   "ed": "2026-12-04",
+   "id": "story-iran-pressure-at-100-days",
+   "lead": "Iran pressure at 100 days",
+   "sec": "Regional and Gulf",
+   "text": "US Treasury Secretary Scott Bessent said Iran has loaded no oil onto ships for 100 days under Washington's economic pressure campaign, calling it an \"unprecedented\" success, Anadolu Agency reported. The Wall Street Journal has reported…",
+   "topics": [
+    "iran-war"
+   ]
+  },
+  {
+   "ed": "2026-12-04",
+   "id": "story-industrials-lead-losses",
+   "lead": "Industrials lead losses",
+   "sec": "Markets",
+   "text": "Mopco fell 4.9%, giving back most of Wednesday's gain on talk of a merger with Abu Qir Fertilizers, which lost 2.2% to its lowest since July. Orascom Construction dropped 3.0% to its lowest close since August, and Alexandria Mineral Oils…",
+   "topics": [
+    "gas-fertilizer"
+   ]
+  },
+  {
+   "ed": "2026-12-04",
+   "id": "story-imf-s-last-review",
+   "lead": "IMF's last review",
+   "sec": "Egypt News",
+   "text": "The IMF's Executive Board meets on December 11 to consider the eighth and final review of Egypt's $8 billion Extended Fund Facility, which expires on December 15. Approval would release about $1.5 billion, plus up to $800 million under the…",
+   "topics": [
+    "imf"
+   ]
+  },
+  {
+   "ed": "2026-12-04",
+   "id": "story-gaza-force-within-60-days",
+   "lead": "Gaza force within 60 days",
+   "sec": "Regional and Gulf",
+   "text": "Up to 500 troops of the international stabilization force will deploy to Gaza \"within the next 60 days,\" starting in Rafah, its commander, US Major General Jasper Jeffers, said, Al Jazeera and The National reported. Israel approved a pilot…",
+   "topics": [
+    "gaza-lebanon"
+   ]
+  },
+  {
+   "ed": "2026-12-04",
+   "id": "story-data-center-deal",
+   "lead": "Data center deal",
+   "sec": "Markets",
+   "text": "Raya Data Center, backed by Raya Holding and Africa50, agreed to buy all of GPX Egypt for $145 million, with closing expected in the first half of 2027 subject to approvals, EnterpriseAM reported.",
+   "topics": [],
+   "removed": [
+    "ai-chips"
+   ],
+   "added": []
+  },
   {
    "ed": "2026-12-03",
    "id": "story-wall-street-mixed",

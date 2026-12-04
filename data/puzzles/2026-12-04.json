@@ -1,0 +1,606 @@
+{
+ "date": "2026-12-04",
+ "no": 23,
+ "crossword": {
+  "size": 11,
+  "grid": [
+   "#PAY##UGLY#",
+   "FIRED#GLOOM",
+   "ALTAR#HINGE",
+   "CLERIC#DEAL",
+   "EAR#VICE###",
+   "TRY#EVE#SEA",
+   "###GRIM#ARC",
+   "ALSO#CELLAR",
+   "NANNY#NOISE",
+   "DRONE#TONES",
+   "#SWAN##PER#"
+  ],
+  "clues": {
+   "across": [
+    {
+     "n": 1,
+     "row": 0,
+     "col": 1,
+     "len": 3,
+     "answer": "PAY",
+     "clue": "Egypt will ___ back Saudi Arabia's $5 billion in monthly installments from April 2027"
+    },
+    {
+     "n": 4,
+     "row": 0,
+     "col": 6,
+     "len": 4,
+     "answer": "UGLY",
+     "clue": "Duckling that became a swan, in Andersen's tale"
+    },
+    {
+     "n": 8,
+     "row": 1,
+     "col": 0,
+     "len": 5,
+     "answer": "FIRED",
+     "clue": "Let go from the job, or shot from a gun"
+    },
+    {
+     "n": 10,
+     "row": 1,
+     "col": 6,
+     "len": 5,
+     "answer": "GLOOM",
+     "clue": "Doom's partner in a famous pairing of despair"
+    },
+    {
+     "n": 12,
+     "row": 2,
+     "col": 0,
+     "len": 5,
+     "answer": "ALTAR",
+     "clue": "Where a bride and groom stand to exchange vows"
+    },
+    {
+     "n": 13,
+     "row": 2,
+     "col": 6,
+     "len": 5,
+     "answer": "HINGE",
+     "clue": "Door's swinging joint"
+    },
+    {
+     "n": 14,
+     "row": 3,
+     "col": 0,
+     "len": 6,
+     "answer": "CLERIC",
+     "clue": "Priest, imam or rabbi, for one"
+    },
+    {
+     "n": 16,
+     "row": 3,
+     "col": 7,
+     "len": 4,
+     "answer": "DEAL",
+     "clue": "Bargain struck"
+    },
+    {
+     "n": 17,
+     "row": 4,
+     "col": 0,
+     "len": 3,
+     "answer": "EAR",
+     "clue": "Corn has a kernel on it; a person has a lobe on it"
+    },
+    {
+     "n": 18,
+     "row": 4,
+     "col": 4,
+     "len": 4,
+     "answer": "VICE",
+     "clue": "Bad habit, or the tool in a workshop that grips"
+    },
+    {
+     "n": 20,
+     "row": 5,
+     "col": 0,
+     "len": 3,
+     "answer": "TRY",
+     "clue": "Attempt, or what a rugby player scores"
+    },
+    {
+     "n": 21,
+     "row": 5,
+     "col": 4,
+     "len": 3,
+     "answer": "EVE",
+     "clue": "Night before a holiday, or the first woman in Eden"
+    },
+    {
+     "n": 22,
+     "row": 5,
+     "col": 8,
+     "len": 3,
+     "answer": "SEA",
+     "clue": "Rough in the Mediterranean off Alexandria, per this week's marine warning"
+    },
+    {
+     "n": 25,
+     "row": 6,
+     "col": 3,
+     "len": 4,
+     "answer": "GRIM",
+     "clue": "Bleak and forbidding, like the Reaper"
+    },
+    {
+     "n": 26,
+     "row": 6,
+     "col": 8,
+     "len": 3,
+     "answer": "ARC",
+     "clue": "Part of a circle, or Noah's vessel minus a letter"
+    },
+    {
+     "n": 27,
+     "row": 7,
+     "col": 0,
+     "len": 4,
+     "answer": "ALSO",
+     "clue": "Too, in addition"
+    },
+    {
+     "n": 30,
+     "row": 7,
+     "col": 5,
+     "len": 6,
+     "answer": "CELLAR",
+     "clue": "Wine is kept here, below ground"
+    },
+    {
+     "n": 32,
+     "row": 8,
+     "col": 0,
+     "len": 5,
+     "answer": "NANNY",
+     "clue": "Mary Poppins, by profession"
+    },
+    {
+     "n": 34,
+     "row": 8,
+     "col": 6,
+     "len": 5,
+     "answer": "NOISE",
+     "clue": "Unwanted sound, or static on a line"
+    },
+    {
+     "n": 35,
+     "row": 9,
+     "col": 0,
+     "len": 5,
+     "answer": "DRONE",
+     "clue": "Male bee, or a pilotless aircraft"
+    },
+    {
+     "n": 36,
+     "row": 9,
+     "col": 6,
+     "len": 5,
+     "answer": "TONES",
+     "clue": "Shades of a color, or sounds on a phone keypad"
+    },
+    {
+     "n": 37,
+     "row": 10,
+     "col": 1,
+     "len": 4,
+     "answer": "SWAN",
+     "clue": "Bird whose song is said to come just before its end"
+    },
+    {
+     "n": 38,
+     "row": 10,
+     "col": 7,
+     "len": 3,
+     "answer": "PER",
+     "clue": "Each, in a rate like miles ___ hour"
+    }
+   ],
+   "down": [
+    {
+     "n": 1,
+     "row": 0,
+     "col": 1,
+     "len": 6,
+     "answer": "PILLAR",
+     "clue": "Column holding up a roof, or a core supporter of a cause"
+    },
+    {
+     "n": 2,
+     "row": 0,
+     "col": 2,
+     "len": 6,
+     "answer": "ARTERY",
+     "clue": "Blood vessel carrying blood away from the heart"
+    },
+    {
+     "n": 3,
+     "row": 0,
+     "col": 3,
+     "len": 4,
+     "answer": "YEAR",
+     "clue": "Bitcoin sank to a two-___ low this week"
+    },
+    {
+     "n": 4,
+     "row": 0,
+     "col": 6,
+     "len": 3,
+     "answer": "UGH",
+     "clue": "Grunt of disgust"
+    },
+    {
+     "n": 5,
+     "row": 0,
+     "col": 7,
+     "len": 5,
+     "answer": "GLIDE",
+     "clue": "Move smoothly without effort, as an eagle does"
+    },
+    {
+     "n": 6,
+     "row": 0,
+     "col": 8,
+     "len": 4,
+     "answer": "LONE",
+     "clue": "Solitary, like a ranger in a western"
+    },
+    {
+     "n": 7,
+     "row": 0,
+     "col": 9,
+     "len": 4,
+     "answer": "YOGA",
+     "clue": "Practice of poses and breathing, done on a mat"
+    },
+    {
+     "n": 8,
+     "row": 1,
+     "col": 0,
+     "len": 5,
+     "answer": "FACET",
+     "clue": "One side of a cut gem"
+    },
+    {
+     "n": 9,
+     "row": 1,
+     "col": 4,
+     "len": 6,
+     "answer": "DRIVER",
+     "clue": "Golf club for long tee shots, or the one at the wheel"
+    },
+    {
+     "n": 11,
+     "row": 1,
+     "col": 10,
+     "len": 3,
+     "answer": "MEL",
+     "clue": "Brooks of Blazing Saddles and The Producers, informally"
+    },
+    {
+     "n": 15,
+     "row": 3,
+     "col": 5,
+     "len": 5,
+     "answer": "CIVIC",
+     "clue": "Of a city or citizens, as duty; also a Honda"
+    },
+    {
+     "n": 19,
+     "row": 4,
+     "col": 6,
+     "len": 6,
+     "answer": "CEMENT",
+     "clue": "Gray powder mixed with sand and water to make concrete"
+    },
+    {
+     "n": 22,
+     "row": 5,
+     "col": 8,
+     "len": 6,
+     "answer": "SALINE",
+     "clue": "Salty solution used in a hospital drip"
+    },
+    {
+     "n": 23,
+     "row": 5,
+     "col": 9,
+     "len": 6,
+     "answer": "ERASER",
+     "clue": "Pencil-top rubber that undoes mistakes"
+    },
+    {
+     "n": 24,
+     "row": 5,
+     "col": 10,
+     "len": 5,
+     "answer": "ACRES",
+     "clue": "Farmland measure, 43,560 square feet each"
+    },
+    {
+     "n": 25,
+     "row": 6,
+     "col": 3,
+     "len": 5,
+     "answer": "GONNA",
+     "clue": "Casual way to say 'going to'"
+    },
+    {
+     "n": 27,
+     "row": 7,
+     "col": 0,
+     "len": 3,
+     "answer": "AND",
+     "clue": "Logic gate, or a conjunction joining two things"
+    },
+    {
+     "n": 28,
+     "row": 7,
+     "col": 1,
+     "len": 4,
+     "answer": "LARS",
+     "clue": "Ulrich, drummer of Metallica"
+    },
+    {
+     "n": 29,
+     "row": 7,
+     "col": 2,
+     "len": 4,
+     "answer": "SNOW",
+     "clue": "White flakes of winter; Jon of Game of Thrones"
+    },
+    {
+     "n": 31,
+     "row": 7,
+     "col": 7,
+     "len": 4,
+     "answer": "LOOP",
+     "clue": "Circle of rope, or a roller coaster's upside-down feature"
+    },
+    {
+     "n": 33,
+     "row": 8,
+     "col": 4,
+     "len": 3,
+     "answer": "YEN",
+     "clue": "Currency of Tokyo, or a strong craving"
+    }
+   ]
+  },
+  "news": []
+ },
+ "killer": {
+  "level": 5,
+  "solution": "752964138193287645486531729618459273945372861237618594829146357561793482374825916",
+  "cages": [
+   {
+    "sum": 10,
+    "cells": [
+     6,
+     7,
+     15
+    ]
+   },
+   {
+    "sum": 15,
+    "cells": [
+     45,
+     54,
+     63
+    ]
+   },
+   {
+    "sum": 21,
+    "cells": [
+     33,
+     42,
+     43,
+     51
+    ]
+   },
+   {
+    "sum": 8,
+    "cells": [
+     28,
+     37,
+     46
+    ]
+   },
+   {
+    "sum": 22,
+    "cells": [
+     16,
+     25,
+     26,
+     34
+    ]
+   },
+   {
+    "sum": 14,
+    "cells": [
+     68,
+     69,
+     76,
+     77
+    ]
+   },
+   {
+    "sum": 20,
+    "cells": [
+     64,
+     72,
+     73,
+     74
+    ]
+   },
+   {
+    "sum": 24,
+    "cells": [
+     62,
+     70,
+     71,
+     79,
+     80
+    ]
+   },
+   {
+    "sum": 15,
+    "cells": [
+     41,
+     49,
+     50,
+     58
+    ]
+   },
+   {
+    "sum": 10,
+    "cells": [
+     1,
+     2,
+     11
+    ]
+   },
+   {
+    "sum": 12,
+    "cells": [
+     55,
+     56,
+     57
+    ]
+   },
+   {
+    "sum": 16,
+    "cells": [
+     65,
+     66,
+     75
+    ]
+   },
+   {
+    "sum": 17,
+    "cells": [
+     23,
+     24,
+     32
+    ]
+   },
+   {
+    "sum": 21,
+    "cells": [
+     52,
+     53,
+     60,
+     61
+    ]
+   },
+   {
+    "sum": 34,
+    "cells": [
+     3,
+     4,
+     5,
+     13,
+     14
+    ]
+   },
+   {
+    "sum": 25,
+    "cells": [
+     0,
+     9,
+     10,
+     19
+    ]
+   },
+   {
+    "sum": 24,
+    "cells": [
+     29,
+     30,
+     31,
+     40
+    ]
+   },
+   {
+    "sum": 4,
+    "cells": [
+     35,
+     44
+    ]
+   },
+   {
+    "sum": 19,
+    "cells": [
+     18,
+     27,
+     36
+    ]
+   },
+   {
+    "sum": 21,
+    "cells": [
+     38,
+     39,
+     47,
+     48
+    ]
+   },
+   {
+    "sum": 13,
+    "cells": [
+     8,
+     17
+    ]
+   },
+   {
+    "sum": 9,
+    "cells": [
+     78
+    ]
+   },
+   {
+    "sum": 5,
+    "cells": [
+     21
+    ]
+   },
+   {
+    "sum": 3,
+    "cells": [
+     22
+    ]
+   },
+   {
+    "sum": 2,
+    "cells": [
+     12
+    ]
+   },
+   {
+    "sum": 6,
+    "cells": [
+     20
+    ]
+   },
+   {
+    "sum": 9,
+    "cells": [
+     67
+    ]
+   },
+   {
+    "sum": 6,
+    "cells": [
+     59
+    ]
+   }
+  ]
+ }
+}
