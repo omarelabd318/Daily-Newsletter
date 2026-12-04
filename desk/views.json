@@ -2,6 +2,34 @@
  "note": "Every view and projection the Markets Desk has made, newest first, with the news that bears on each, until it is right, wrong or closed. Never delete an entry: a wrong call stays on the record, marked wrong.",
  "views": [
   {
+   "id": "2026-12-04-tbill-above-25",
+   "opened": "2026-12-04",
+   "market": "egp",
+   "kind": "view",
+   "title": "The one-year T-bill yield stays above 25% through the December 17 meeting",
+   "confidence": "medium",
+   "detail": "The one-year yield rose to 26.36% at the December 3 auction, with EGP 356.5bn of bids for EGP 185.3bn accepted. A Fed hike expected on December 9, foreign selling of local debt and input costs at an eight-year high leave the central bank little room to let yields fall before its December 17 meeting; its cut to a 13% inflation forecast for 2026/27 is the case against.",
+   "wrong": "A one-year T-bill auction clears below 25% before December 17.",
+   "due": "2026-12-17",
+   "track": {
+    "key": "tbill_364",
+    "label": "1-year T-bill yield",
+    "start": 26.36,
+    "good": "up"
+   },
+   "tickers": [],
+   "status": "on track",
+   "wrongIf": [
+    {
+     "key": "tbill_364",
+     "op": "<",
+     "level": 25
+    }
+   ],
+   "driver": "egp-rates",
+   "updates": []
+  },
+  {
    "id": "2026-12-02-phdc-rates",
    "opened": "2026-12-02",
    "market": "egx",
@@ -81,6 +109,13 @@
      "text": "The IMF set December 11 for its board on the final reviews, with about $2.3bn on the table, and the dollar fell to EGP 54.08 as foreigners bought a net EGP 970.6m of stocks.",
      "source": "EnterpriseAM",
      "url": "https://enterpriseam.com/egypt/2026/12/02/imf-board-meets-11-december-on-our-final-program-reviews-with-up-to-usd-2-3-bn-on-the-table/",
+     "effect": "supports"
+    },
+    {
+     "date": "2026-12-03",
+     "text": "Saudi Arabia's $5bn deposit moved from short-term to long-term debt, repaid monthly from April 2027 to September 2028, easing the near-term call on reserves; the dollar held at EGP 54.01.",
+     "source": "Masrawy",
+     "url": "https://www.masrawy.com/news/news-banking/details/2026/12/3/3088406/السعودية-تعيد-جدولة-وديعة-الـ5-مليارات-دولار-لدى-البنك-المركزي-المصري-حتى",
      "effect": "supports"
     }
    ],

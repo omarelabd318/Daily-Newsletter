@@ -168,6 +168,12 @@
    "sector": "Real estate",
    "news": [
     {
+     "date": "2026-12-03",
+     "text": "Rose 2.2% to EGP 87.50 after its hotel arm ICON signed with the Sovereign Fund of Egypt for three branded hotels with about 1,800 rooms on a 16,600 m² Nile site, with more than $1bn of investment.",
+     "source": "Arqam",
+     "url": "https://arqam.news/614679/"
+    },
+    {
      "date": "2026-12-02",
      "text": "Signed with the Sovereign Fund of Egypt to invest more than $1bn in three hotels with over 1,800 rooms on the former NDP plot in Tahrir.",
      "source": "Daily News Egypt",
@@ -270,6 +276,12 @@
   "ABUK": {
    "sector": "Fertilizers",
    "news": [
+    {
+     "date": "2026-12-03",
+     "text": "Fell 2.2% to EGP 69.02, its lowest since July, after it told the EGX the merger study with Mopco is at an early stage with no binding decision.",
+     "source": "Al Borsa",
+     "url": "https://alborsaanews.com/2026/12/03/2010980"
+    },
     {
      "date": "2026-12-01",
      "text": "The state-owned companies unit is studying one of Abu Qir and MOPCO acquiring the other to build a larger listed company; nothing is decided and shareholders are being consulted.",
@@ -1302,6 +1314,12 @@
    },
    "news": [
     {
+     "date": "2026-12-03",
+     "text": "Fell 3.0% to EGP 738 as OCI set 0.3953 Orascom Construction shares per OCI share after Dutch tax, to be credited around December 8; OCI's holders meet on December 15 on its dissolution.",
+     "source": "OCI (via TradingView)",
+     "url": "https://www.tradingview.com/news/prnewswire:2fb07b76e8663:0-oci-announces-net-exchange-ratio-and-convenes-egm/"
+    },
+    {
      "date": "2026-11-30",
      "text": "The 97,201,359 new shares issued for the OCI combination began trading on the EGX and ADX, lifting the count to 207.4m from 110.2m; they reach OCI's holders by December 8.",
      "source": "Youlyou",
@@ -1564,6 +1582,12 @@
     ]
    },
    "news": [
+    {
+     "date": "2026-12-03",
+     "text": "EFG Hermes completed its advisory role on Misr Life Insurance's EGP 9.6bn offering, which began trading on Thursday.",
+     "source": "Zawya",
+     "url": "https://www.zawya.com/en/press-release/companies-news/efg-hermes-concludes-advisory-on-misr-life-insurances-egp-9.6bln-c.-178mln-ipo-2740892"
+    },
     {
      "date": "2026-11-18",
      "text": "Rose 5.0% to EGP 25.30 after third-quarter results: EFG Hermes' revenue rose 36% to EGP 2.9bn and EFG Finance's 26%, while Bank NXT's fell 31%; profit excluding one-offs rose 96% to EGP 805m.",
@@ -1981,8 +2005,8 @@
     "basis": "outlet reports with the same wording (one source); the filing was not read"
    },
    "preview": {
-    "date": "2026-12-02",
-    "period": "Results expected with the EGX (period to be confirmed in the filing)",
+    "date": "2026-12-10",
+    "period": "The filing had not appeared by December 4; date to be confirmed",
     "watch": [
      "Whether the filing confirms the EGP 5.72bn profit (against EGP 4.96bn) on EGP 6.77bn of revenue that Al Mal reported on November 15, whose period and basis it did not state.",
      "How much of the profit is interest and currency income: profit at 84% of revenue points there, and a pound that firmed 0.76% to 54.08 on Tuesday trims gains on dollar holdings.",
@@ -2829,6 +2853,12 @@
     ]
    },
    "news": [
+    {
+     "date": "2026-12-03",
+     "text": "Fell 4.9% to EGP 38.55 after Mopco and Abu Qir told the EGX the state's merger letter describes an early-stage study with no binding decision.",
+     "source": "Al Borsa",
+     "url": "https://alborsaanews.com/2026/12/03/2010980"
+    },
     {
      "date": "2026-12-02",
      "text": "Rose 5.9% to EGP 40.55 on about EGP 1bn of turnover after the state said it is studying a merger with Abu Qir; no terms or acquirer decided.",
@@ -4122,6 +4152,12 @@
   "INTC": {
    "sector": "Semiconductors",
    "news": [
+    {
+     "date": "2026-12-03",
+     "text": "Rose 4.2% to $63.06 on a report by The Information that Tesla is in talks to make chips on Intel's 14A process; neither company confirmed.",
+     "source": "Electronics Weekly",
+     "url": "https://www.electronicsweekly.com/news/business/terafab-hitch-sends-tesla-to-intel-for-foundry-talks-2026-12/"
+    },
     {
      "date": "2026-12-01",
      "text": "Rose 5.6% to $62.54 as chip stocks rebounded and Semafor reported that President Trump floated a government stake in Nvidia; the government already owns 9.9% of Intel.",
