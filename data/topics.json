@@ -14,8 +14,8 @@
    "drivers": [
     "oil"
    ],
-   "now": "Syria's navy chief and several officers were killed at a Saudi naval base on December 3; both governments called it an exercise accident, while Syrian sources told Reuters it was a Houthi attack. The US Treasury says Iran has loaded no oil onto ships for 100 days under its pressure campaign.",
-   "now_date": "2026-12-04"
+   "now": "A US F-16 went down near the Strait of Hormuz on December 4 and its pilot was rescued; the cause is under investigation, and Iran calls it friendly fire. A tanker caught fire off Fujairah the same day, and Saudi Arabia shot down a Houthi missile fired toward Riyadh.",
+   "now_date": "2026-12-05"
   },
   {
    "id": "pound-cbe",
@@ -30,8 +30,8 @@
    "drivers": [
     "egp-rates"
    ],
-   "now": "Saudi Arabia has turned its $5 billion deposit at the central bank into long-term debt, repayable monthly from April 2027 to September 2028, and the central bank cut its 2026/27 inflation forecast to 13%. The dollar rate closed December 3 at EGP 53.87 buy and 54.01 sell, near the pound's strongest in a year; rates stand at 20% and 21% before the December 17 meeting.",
-   "now_date": "2026-12-04"
+   "now": "Saudi Arabia has turned its $5 billion deposit at the central bank into long-term debt, repayable from April 2027 to September 2028, and the bank cut its 2026/27 inflation forecast to 13%. The central bank's dollar rate ended the week at EGP 54.01, 1.6% stronger for the pound; rates stand at 20% and 21% before the December 17 meeting.",
+   "now_date": "2026-12-05"
   },
   {
    "id": "ai-chips",
@@ -151,6 +151,96 @@
   }
  ],
  "stories": [
+  {
+   "ed": "2026-12-05-recap",
+   "id": "story-us-jet-goes-down-near-hormuz",
+   "lead": "US jet goes down near Hormuz",
+   "sec": "Since Friday",
+   "text": "A US F-16 crashed near the Strait of Hormuz on Friday night and its pilot was rescued \"following an emergency ejection near the coast of Oman,\" US Central Command said, adding that the cause is under investigation, the BBC reported. A US…",
+   "topics": [
+    "iran-war"
+   ]
+  },
+  {
+   "ed": "2026-12-05-recap",
+   "id": "story-treasury-bill-auction",
+   "lead": "Treasury bill auction",
+   "sec": "How It Played Out",
+   "text": "Watched after the pound's recovery; the one-year bill cleared at 26.36% on December 3, little changed from 26.35% a week earlier, central bank results show.",
+   "topics": [
+    "pound-cbe"
+   ]
+  },
+  {
+   "ed": "2026-12-05-recap",
+   "id": "story-nvidia-in-washington",
+   "lead": "Nvidia in Washington",
+   "sec": "Culture and Tech",
+   "text": "Jensen Huang told the Senate Banking Committee on December 3 that Nvidia chips had been smuggled into China, NPR and the BBC reported, and the Justice Department subpoenaed the company, ABC News reported, citing sources. Senator Elizabeth…",
+   "topics": [
+    "ai-chips"
+   ]
+  },
+  {
+   "ed": "2026-12-05-recap",
+   "id": "story-misr-life-insurance-lists",
+   "lead": "Misr Life Insurance lists",
+   "sec": "Egypt This Week",
+   "text": "The state insurer's retail tranche closed 53.8 times covered, the second-highest of the EGX's five IPOs this year, EnterpriseAM reported. The sale of 15% raised about EGP 9.6 billion at EGP 12.80 a share, and the shares closed their first…",
+   "topics": [
+    "misr-life"
+   ]
+  },
+  {
+   "ed": "2026-12-05-recap",
+   "id": "story-misr-life-debut",
+   "lead": "Misr Life debut",
+   "sec": "How It Played Out",
+   "text": "Expected to start trading on December 3; it did, closing its first session 2.03% above the offer price.",
+   "topics": [
+    "misr-life"
+   ]
+  },
+  {
+   "ed": "2026-12-05-recap",
+   "id": "story-iran-war-and-hormuz",
+   "lead": "Iran war and Hormuz",
+   "sec": "Region and World",
+   "text": "Iran's Revolutionary Guards said three tankers hit mines near Hormuz on December 1, sending Brent up 4.8% to $94.79 that day, Anadolu and Middle East Eye reported. US Treasury Secretary Scott Bessent said Iran had loaded no oil onto ships…",
+   "topics": [
+    "iran-war"
+   ]
+  },
+  {
+   "ed": "2026-12-05-recap",
+   "id": "story-imf-finale",
+   "lead": "IMF finale",
+   "sec": "Egypt This Week",
+   "text": "The IMF's Executive Board meets on Friday, December 11, on the eighth and final review of Egypt's $8 billion program, which would release about $1.5 billion, plus up to $800 million under the Resilience and Sustainability Facility,…",
+   "topics": [
+    "imf"
+   ]
+  },
+  {
+   "ed": "2026-12-05-recap",
+   "id": "story-gulf-money-and-the-pound",
+   "lead": "Gulf money and the pound",
+   "sec": "Egypt This Week",
+   "text": "Saudi Arabia's $5 billion deposit at the Central Bank of Egypt has been reclassified as long-term debt, repaid in equal monthly installments from April 2027 to September 2028, the central bank's external position report shows; no new cash…",
+   "topics": [
+    "pound-cbe"
+   ]
+  },
+  {
+   "ed": "2026-12-05-recap",
+   "id": "story-gaza-force-and-floods",
+   "lead": "Gaza force and floods",
+   "sec": "Region and World",
+   "text": "Up to 500 troops of the international stabilization force will deploy to Gaza \"within the next 60 days,\" starting in Rafah, their commander, US Major General Jasper Jeffers, said on December 3, after Israel approved a pilot mission to…",
+   "topics": [
+    "gaza-lebanon"
+   ]
+  },
   {
    "ed": "2026-12-04",
    "id": "story-syrian-navy-chief-killed",

@@ -1,6 +1,12 @@
 {
   "editions": [
     {
+      "date": "2026-12-05",
+      "id": "2026-12-05-recap",
+      "label": "Weekly Recap",
+      "summary": "Gulf money steadies the pound before the IMF's final review, the Ring Road fire's aftermath, and a shaky week for the AI trade."
+    },
+    {
       "date": "2026-12-04",
       "summary": "Saudi Arabia makes its $5bn deposit long-term, inflation forecast cut to 13%, Storm Qasim floods Alexandria, bitcoin at two-year low."
     },

@@ -213,7 +213,14 @@
     "Bagoury": "bɑːɡˈuːɹi",
     "Nakheel": "nɑːxˈiːl",
     "Qasim": "kˈɑːsɪm",
-    "Kospi": "kˈɑːspi"
+    "Kospi": "kˈɑːspi",
+    "Fujairah": "fuːdʒˈaɪɹə",
+    "Beheira": "bɛħˈeɪɾə",
+    "Masoud": "mɑsˈuːd",
+    "Nusseibeh": "nuːsˈeɪbə",
+    "Thuwaylah": "θuwˈeɪlə",
+    "Saud": "saʕˈuːd",
+    "Bosla": "bˈɔslə"
   },
   "prefix_re": [
     "financ",
@@ -1387,6 +1394,23 @@
     "Guinness",
     "Guggenheim",
     "Monica",
-    "Hanna"
+    "Hanna",
+    "Algiers",
+    "El-Sheikh",
+    "Pezeshkian",
+    "Jasper",
+    "Jeffers",
+    "Grynspan",
+    "Lana",
+    "António",
+    "Buffett",
+    "Omaha",
+    "Greg",
+    "Abel",
+    "Papua",
+    "Zerbi",
+    "Caine",
+    "Alfie",
+    "Batman"
   ]
 }
