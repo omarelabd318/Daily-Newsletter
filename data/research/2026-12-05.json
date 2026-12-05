@@ -297,8 +297,30 @@
   }
  },
  "desk": {
-  "searches": [],
-  "pages": [],
+  "searches": [
+   "November jobs report payrolls average hourly earnings revisions unemployment 4.0%",
+   "Fed December 9 rate hike odds FedWatch Treasury 2-year 10-year yield Friday",
+   "Wall Street Friday Nvidia filing OpenAI revenue target Nasdaq sell-off",
+   "F-16 Hormuz Fujairah tanker fire Houthi Riyadh Brent oil Monday",
+   "Treasury yields close Friday 2-year 10-year jobs report Fed hike bets",
+   "Houthi ballistic missile Riyadh Saudi intercepted Brent oil outlook Monday",
+   "gold price Friday close weekly Bitcoin below 5,000 Saturday",
+   "Egypt IMF board December 11 pound EGX November inflation Saudi deposit",
+   "Nvidia 10-Q delay former senior sales executive investigation Reuters",
+   "أرباح مستشفى كليوباترا الربع الثالث 2026 صافي الربح",
+   "Cleopatra Hospitals third quarter 2026 net profit",
+   "Nebius CoreWeave Celestica IonQ Cerebras shares fall Friday December 4 reason",
+   "Nvidia confirms 10-Q delay material weaknesses internal controls Puri Reuters",
+   "كليوباترا هوسبيتالز أرباح 9 أشهر 2026"
+  ],
+  "pages": [
+   "https://www.ad-hoc-news.de/boerse/news/unternehmensnachrichten/microsoft-sinks-as-openai-misses-targets-and-an-outlook-outage-bites-into-cloud-growth/70648754",
+   "https://fortune.com/2026/12/04/nvidia-investigation-jay-puri-cenly-chen-jensen-alice-super-micro-computer/",
+   "https://www.haver.com/articles/u-s-nonfarm-payrolls-unexpectedly-fell-in-november",
+   "https://www.kotakneo.com/news/global-markets/oracles-five-year-cds-widens-to-a-record-high-of-384-87-bps-as-2031-bond-yield-hits-8-47-percent-on-openai-concerns/",
+   "https://arabfinance.com/ar/news/44101",
+   "https://stocksdownunder.com/why-amd-broadcom-stocks-falling-today-openai/"
+  ],
   "read": [
    "https://www.egypttelegraph.com/article/302914/%D8%A7%D8%AD%D8%B5%D9%84-%D8%B9%D9%84%D9%89-40-%D8%A3%D9%84%D9%81-%D8%AC%D9%86%D9%8A%D9%87-%D9%85%D9%82%D8%AF%D9%85%D9%8B%D8%A7-%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84",
    "https://www.bankygate.com/products/savings/24",
@@ -401,8 +423,50 @@
    "https://www.marketbeat.com/instant-alerts/price-celestica-nyse-cls-shares-gap-down-heres-why-2026-12-04/",
    "https://www.stocktitan.net/news/IONQ/ion-q-selected-for-uk-s-pro-qure-national-quantum-computing-program-uhshaxpjls83.html",
    "https://www.theglobeandmail.com/investing/markets/stocks/IONQ-N/pressreleases/9150719/1-reason-ionq-could-be-the-best-quantum-computing-stock-to-buy-before-2027/",
-   "https://simplywall.st/stocks/us/semiconductors/nyse-ionq/ionq/news/ionq-ionq-on-quantum-security-buzz-and-new-deals-is-the-valu/amp"
+   "https://simplywall.st/stocks/us/semiconductors/nyse-ionq/ionq/news/ionq-ionq-on-quantum-security-buzz-and-new-deals-is-the-valu/amp",
+   "https://www.haver.com/articles/u-s-nonfarm-payrolls-unexpectedly-fell-in-november",
+   "https://finance.biggo.com/news/37cbfb15-42f6-4d0a-a7be-4acf49711956",
+   "https://investinglive.com/news/us-november-non-farm-payrolls-k-vs-90k-expected/",
+   "https://www.stocktitan.net/articles/november-2026-jobs-report",
+   "https://finance.yahoo.com/markets/articles/asian-shares-rise-tech-rally-022321528.html",
+   "https://www.investors.com/news/jobs-report-nov-federal-reserve-dollar-sp-500/",
+   "https://finance.biggo.com/news/e60e64ba-c58e-4480-8130-5d2047c02df8",
+   "https://www.briefs.co/news/treasury-yields-ease-as-markets-wait-on-jobs-and-the-fed/",
+   "http://pensionpulse.blogspot.com/2026/12/nvidia-openai-hit-tech-stocks-before.html",
+   "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-4-221155314.html",
+   "https://finance.biggo.com/news/771a9882-f23f-4fcb-a59a-a0e21307f5d5",
+   "https://www.kotakneo.com/news/global-markets/dow-falls-400-points-as-nvidia-plunges-8-percent-and-nasdaq-drops-2-4-percent-amid-renewed-ai-sell-off-and-growing-concerns-over-technology-stock-valuations",
+   "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-sp-500-breaks-openai-nvidia-fed-rate-hike-23-hour-trading/",
+   "https://www.ad-hoc-news.de/boerse/news/unternehmensnachrichten/nebius-stock-a-12-tradegate-slide-a-short-seller-s-6-billion-hole-and-the-microsoft-deadlines-that/70648764",
+   "https://sg.finance.yahoo.com/news/federal-problem-brewing-bond-market-184700770.html",
+   "https://www.tradingview.com/news/stocktwits:f17bbb375094b:0-the-weekly-spread-what-shaped-us-treasury-yields-and-the-dollar-this-week/",
+   "https://www.tradingnews.com/news/wti-sinks-2-4-to-84-94-brent-2-2-to-93-24-on-422m-barrel-build-88-and-96-50-usd-targets",
+   "https://www.trendingtopics.eu/bitcoin-plunge-42000-dollars/",
+   "https://www.moneycontrol.com/news/business/bitcoin-falls-below-50-000-for-first-time-since-2024-14096509.html/amp",
+   "https://journalarta.com/en/2026/12/05/microstrategys-64-40-close-puts-its-52-week-low-in-focus/",
+   "https://crowdwisdom.live/us-stocks/gold-price-forecast-today/",
+   "https://ca.finance.yahoo.com/news/nvidia-misses-sec-deadline-quarterly-232725396.html",
+   "https://www.ynetnews.com/article/hjaujgwg7l",
+   "https://digg.com/world-business/ogqieddd",
+   "https://www.ad-hoc-news.de/boerse/news/unternehmensnachrichten/microsoft-sinks-as-openai-misses-targets-and-an-outlook-outage-bites-into-cloud-growth/70648754"
   ],
-  "stocks": {}
+  "stocks": {
+   "ORCL": "-9.5%: OpenAI revenue-shortfall report; 5y CDS record 384.87bp (Kotak Neo)",
+   "NVDA": "-7.9%: 10-Q delayed, material weaknesses (Yahoo Finance/Reuters-linked)",
+   "AVGO": "-7.9%: OpenAI revenue report (WSJ via Stocks Down Under)",
+   "INTC": "-7.3%: AI-spending selloff (MarketBeat)",
+   "MSFT": "-3.7%: AI selloff after OpenAI report; Outlook outage (ad-hoc-news citing AP/CNBC)",
+   "TSLA": "-3.4%: AI selloff; SpaceX merger talks, no terms (Globe and Mail)",
+   "NFLX": "-3.0%: no company news; Nasdaq -2.37% (Yahoo Finance)",
+   "MFPC": "no new news since Thursday",
+   "EFID": "no news",
+   "AMOC": "no news",
+   "ORAS": "no new news"
+  },
+  "check": {
+   "at": "2026-12-05 12:23",
+   "errors": [],
+   "warnings": []
+  }
  }
 }

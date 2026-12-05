@@ -888,6 +888,12 @@
    "sector": "Semiconductors",
    "news": [
     {
+     "date": "2026-12-04",
+     "text": "Fell 7.9% to $316.91 on the report that OpenAI's revenue run rate is about $50bn, nearly 20% below its target; results are due December 9.",
+     "source": "Stocks Down Under",
+     "url": "https://stocksdownunder.com/why-amd-broadcom-stocks-falling-today-openai/"
+    },
+    {
      "date": "2026-12-01",
      "text": "Rose 5.4% to $341.86 from $324.30 in the chip rebound; results are due December 9 with consensus EPS of $3.83.",
      "source": "MarketBeat",
@@ -2169,6 +2175,12 @@
     ]
    },
    "news": [
+    {
+     "date": "2026-12-04",
+     "text": "Fell 7.9% to $138.63 after saying it will miss its 10-Q deadline over material weaknesses in internal controls; it found no misstatement of past results.",
+     "source": "Fortune",
+     "url": "https://fortune.com/2026/12/04/nvidia-investigation-jay-puri-cenly-chen-jensen-alice-super-micro-computer/"
+    },
     {
      "date": "2026-12-02",
      "text": "Fell 3.2% to $151.72 after reports the Justice Department subpoenaed it in chip-smuggling probes; Reuters said it is treated as a witness, not the focus.",
@@ -3539,6 +3551,12 @@
    },
    "news": [
     {
+     "date": "2026-12-04",
+     "text": "Fell 9.5% to $97.46 after a report that OpenAI, its biggest cloud customer, ended November nearly 20% below its revenue target; its five-year CDS widened to a record 384.87bp.",
+     "source": "Kotak Neo",
+     "url": "https://www.kotakneo.com/news/global-markets/oracles-five-year-cds-widens-to-a-record-high-of-384-87-bps-as-2031-bond-yield-hits-8-47-percent-on-openai-concerns/"
+    },
+    {
      "date": "2026-11-25",
      "text": "Fell 5.1% to $103.88 after opening 7.45% lower as its five-year credit-default swap spread hit a record, about 10% below its November 2 offer price of $116.",
      "source": "GuruFocus (via TradingView)",
@@ -3667,15 +3685,7 @@
      "url": "https://www.tradingview.com/news/zacks:593161f8a094b:0-costco-s-october-net-sales-jump-1"
     }
    ],
-   "next": [
-    {
-     "event": "$30 special dividend paid",
-     "when": "Fri, Dec 4",
-     "date": "2026-12-04",
-     "why": "About $13.3bn paid; the stock already trades without it.",
-     "impact": "low"
-    }
-   ]
+   "next": []
   },
   "EGAL": {
    "sector": "Metals",
@@ -4107,7 +4117,14 @@
   },
   "NFLX": {
    "sector": "Streaming",
-   "news": [],
+   "news": [
+    {
+     "date": "2026-12-04",
+     "text": "Fell 3.0% to $57.98 with the market; no company news found.",
+     "source": "MarketBeat",
+     "url": "https://www.marketbeat.com/instant-alerts/price-netflix-nasdaq-nflx-shares-down-3-time-to-sell-2026-12-04/"
+    }
+   ],
    "next": [],
    "valuation": {
     "source": "Nasdaq",
@@ -4152,6 +4169,12 @@
   "INTC": {
    "sector": "Semiconductors",
    "news": [
+    {
+     "date": "2026-12-04",
+     "text": "Fell 7.3% to $58.47 as doubts about AI spending hit chip stocks.",
+     "source": "MarketBeat",
+     "url": "https://www.marketbeat.com/instant-alerts/price-intel-nasdaq-intc-stock-price-down-72-should-you-sell-2026-12-04/"
+    },
     {
      "date": "2026-12-03",
      "text": "Rose 4.2% to $63.06 on a report by The Information that Tesla is in talks to make chips on Intel's 14A process; neither company confirmed.",

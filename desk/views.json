@@ -2,6 +2,35 @@
  "note": "Every view and projection the Markets Desk has made, newest first, with the news that bears on each, until it is right, wrong or closed. Never delete an entry: a wrong call stays on the record, marked wrong.",
  "views": [
   {
+   "id": "2026-12-05-nasdaq-lags-dow",
+   "opened": "2026-12-05",
+   "market": "us",
+   "kind": "view",
+   "title": "The Nasdaq trails the Dow through December 31",
+   "confidence": "medium",
+   "detail": "OpenAI ended November at about $50bn of annualized revenue, nearly 20% below its fourth-quarter target (WSJ, via Stocks Down Under and Kotak Neo), putting the AI build-out's funding in question: Oracle's five-year CDS hit a record 384.87bp and Broadcom fell 7.9%. Nvidia's delayed 10-Q adds governance risk, and a December 9 Fed rise is about 92% priced with the 10-year near 5%, which weighs on long-duration tech more than on the Dow's industrials and banks. A strong Broadcom forecast on December 9 or new OpenAI funding is the main risk.",
+   "wrong": "The Nasdaq does better than the Dow from Friday's close to December 31.",
+   "due": "2026-12-31",
+   "driver": "ai-spending",
+   "track": {
+    "key": "nasdaq",
+    "label": "Nasdaq",
+    "start": 24186.78,
+    "vs": "dow",
+    "vsStart": 50760.79,
+    "vsLabel": "the Dow",
+    "good": "lag"
+   },
+   "tickers": [
+    "ORCL",
+    "AVGO",
+    "NVDA",
+    "MSFT"
+   ],
+   "status": "open",
+   "updates": []
+  },
+  {
    "id": "2026-12-04-tbill-above-25",
    "opened": "2026-12-04",
    "market": "egp",
