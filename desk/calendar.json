@@ -1,6 +1,6 @@
 {
  "note": "The desk's stocks' coming results and dividends, from TradingView (fetch_calendar.py); for the US stocks, declared dividends and stock splits from Polygon. Results dates for Egyptian companies are often TradingView's estimate until the company announces one.",
- "fetched": "2026-12-04",
+ "fetched": "2026-12-05",
  "items": [
   {
    "t": "GOOGL",
@@ -41,6 +41,15 @@
    "cur": "$",
    "declared": "2026-02-19",
    "src": "Polygon"
+  },
+  {
+   "t": "META",
+   "market": "us",
+   "kind": "dividend",
+   "date": "2026-12-14",
+   "pay": "2026-12-22",
+   "amount": 0.525,
+   "cur": "$"
   },
   {
    "t": "ORCL",
@@ -185,6 +194,15 @@
    "period": "2026-12-31",
    "time": null,
    "expected": true
+  },
+  {
+   "t": "MSFT",
+   "market": "us",
+   "kind": "dividend",
+   "date": "2027-02-18",
+   "pay": "2027-03-11",
+   "amount": 0.98,
+   "cur": "$"
   }
  ],
  "recentSplits": [],
