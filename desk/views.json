@@ -2,6 +2,35 @@
  "note": "Every view and projection the Markets Desk has made, newest first, with the news that bears on each, until it is right, wrong or closed. Never delete an entry: a wrong call stays on the record, marked wrong.",
  "views": [
   {
+   "id": "2026-12-06-brent-below-100",
+   "opened": "2026-12-06",
+   "market": "global",
+   "kind": "view",
+   "title": "Brent stays below $100 through December 31",
+   "confidence": "low",
+   "detail": "Iran's Guards said they struck five tankers in Hormuz on Saturday, yet Brent fell 1.4% to $91.63 on Friday and about 4% on the week as US inventories rose, and Saudi Aramco cut its January prices to Asia for a third month, a sign buyers are scarce. The market treats Hormuz as a known risk and trades the surplus. For Egypt, Brent near $90 eases the fuel and LNG import bill. A strike on a large loaded tanker or a closure of the strait is the main risk.",
+   "wrong": "Brent settles above $100 before December 31.",
+   "due": "2026-12-31",
+   "driver": "oil",
+   "wrongIf": [
+    {
+     "key": "brent",
+     "op": ">",
+     "level": 100
+    }
+   ],
+   "track": {
+    "key": "brent",
+    "label": "Brent",
+    "start": 91.63
+   },
+   "tickers": [
+    "AMOC"
+   ],
+   "status": "open",
+   "updates": []
+  },
+  {
    "id": "2026-12-05-nasdaq-lags-dow",
    "opened": "2026-12-05",
    "market": "us",
@@ -28,7 +57,15 @@
     "MSFT"
    ],
    "status": "open",
-   "updates": []
+   "updates": [
+    {
+     "date": "2026-12-06",
+     "text": "Nvidia's late-filing notice adds a board investigation of its chief executive and export-control compliance to the material weaknesses; its 10-Q extension runs to about December 9, the day of the Fed and Broadcom's results.",
+     "source": "Nvidia (SEC filing)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm",
+     "effect": "supports"
+    }
+   ]
   },
   {
    "id": "2026-12-04-tbill-above-25",
@@ -146,6 +183,13 @@
      "source": "Masrawy",
      "url": "https://www.masrawy.com/news/news-banking/details/2026/12/3/3088406/السعودية-تعيد-جدولة-وديعة-الـ5-مليارات-دولار-لدى-البنك-المركزي-المصري-حتى",
      "effect": "supports"
+    },
+    {
+     "date": "2026-12-06",
+     "text": "The Saudi-led coalition launched an offensive on the Houthis after a missile hit Saudi Arabia's Farasan port on the Red Sea, a risk to the Suez recovery that is adding dollars.",
+     "source": "DW",
+     "url": "https://www.dw.com/en/yemen-saudi-coalition-launches-operation-against-houthis/a-80150972",
+     "effect": "against"
     }
    ],
    "wrongIf": [

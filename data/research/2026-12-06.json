@@ -271,8 +271,27 @@
   }
  },
  "desk": {
-  "searches": [],
-  "pages": [],
+  "searches": [
+   "Cleopatra Hospital results nine months 2026 profit",
+   "EGX short selling launch date December",
+   "Broadcom earnings preview December 2026 expectations AI revenue",
+   "Nvidia delays 10-Q filing",
+   "Fed rate hike odds December 9 FedWatch after jobs report",
+   "oil prices Hormuz tankers struck Iran blockade Brent Monday",
+   "Orascom Construction OCI shareholders distribution shares",
+   "Egypt November inflation forecast economists",
+   "Houthi Farasan Saudi coalition Red Sea shipping",
+   "23-hour trading Nasdaq NYSE start date",
+   "Amazon third quarter 2026 results AWS revenue operating income net sales",
+   "Oracle shareholder lawsuit AI data center claims OpenAI"
+  ],
+  "pages": [
+   "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000038/amzn-20260930xex991.htm",
+   "https://www.sec.gov/Archives/edgar/data/1018724/000110465926134848/tm2631152d1_ex99-1.htm",
+   "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm",
+   "https://dailynewsegypt.com/2026/12/06/edita-raises-morocco-stake-to-99-after-buying-dislogs-share/",
+   "https://www.aljazeera.com/news/2026/12/5/five-oil-tankers-catch-fire-in-strait-of-hormuz-irgc-navy-says"
+  ],
   "read": [
    "https://febanks.com/1358412/",
    "https://almalnews.com/2151828/%D8%B7%D9%84%D8%B9%D8%AA-%D9%85%D8%B5%D8%B7%D9%81%D9%89-%D8%AA%D8%B3%D8%AA%D9%87%D8%AF%D9%81-%D8%A7%D8%B3%D8%AA%D9%82%D8%A8%D8%A7%D9%84-3-%D9%85%D9%84%D8%A7%D9%8A%D9%8A%D9%86-%D8%B3%D8%A7%D8%A6%D8%AD/",
@@ -353,8 +372,58 @@
    "https://www.tikr.com/blog/intel-lost-39-in-three-months-its-data-center-sales-just-grew-78",
    "https://simplywall.st/stocks/us/pharmaceuticals-biotech/nyse-lly/eli-lilly/news/eli-lilly-lly-could-be-4-below-fair-value-following-fresh-on",
    "https://finance.biggo.com/news/d1ef4b1e-476d-4e0c-9903-e90b00ff7635",
-   "https://finance.yahoo.com/markets/stocks/articles/eli-lilly-stock-near-1-205002080.html"
+   "https://finance.yahoo.com/markets/stocks/articles/eli-lilly-stock-near-1-205002080.html",
+   "https://enterpriseam.com/egypt/issues/the-eca-officially-joins-a-highly-exclusive-club-of-regulators/",
+   "https://www.tradingview.com/news/gurufocus:ee734aaa2094b:0-wall-street-braces-for-wild-swing-in-broadcom-stock/",
+   "https://247wallst.com/investing/2026/12/04/michael-wilson-added-broadcom-to-morgan-stanleys-buy-list-monday-today-its-down-5-as-openais-revenue-report-hits-ai-chips/",
+   "https://news.alphastreet.com/broadcom-avgo-q4-2026-preview-eps-est-3-83-reports-december-9/",
+   "https://finance.yahoo.com/markets/stocks/articles/nvidia-delays-10-q-says-122219396.html",
+   "https://www.investors.com/news/technology/nvidia-stock-delayed-10-q-jensen-huang-congress/",
+   "https://www.semafor.com/article/12/04/2026/nvidia-likely-to-delay-quarterly-filing-in-midst-of-ceo-jensen-huangs-dc-testimony",
+   "https://finance.yahoo.com/economy/policy/articles/federal-december-rate-hike-looks-174002926.html",
+   "https://abcnews.com/Business/fed-set-make-interest-rate-decision-inflation-hits/story?id=133758112",
+   "https://247wallst.com/investing/2026/12/04/jobs-report-today-shows-the-u-s-lost-6000-jobs-in-november-the-last-time-payrolls-fell-kevin-warshs-fed-raised-rates-anyway/?tpid=1723932&tv=link&tc=in_content",
+   "https://www.ogj.com/general-interest/economics-markets/article/55423235/crude-markets-ignore-attacks-focus-on-surplus",
+   "https://oilprice.com/Latest-Energy-News/World-News/Iran-Claims-Three-More-Tankers-Hit-Mines-in-Hormuz.html",
+   "https://www.aa.com.tr/en/energy/oil/brent-crude-set-for-nearly-5-weekly-loss-as-supply-concerns-ease/61387",
+   "https://kalkine.com/news/general-news/oil-prices-swing-as-hormuz-tanker-attacks-meet-record-us-output",
+   "https://www.conference-board.org/research/global-economy-briefs/pce-insights-oct-2026",
+   "https://www.intellinews.com/kenya-and-uganda-inflation-at-highest-since-2023-sets-up-rate-hikes-capital-economics-491209/?source=kenya",
+   "https://www.aljazeera.com/news/2026/12/5/red-sea-port-targeted-by-houthis-as-fighting-continues-with-saudi-coalition",
+   "https://www.dw.com/en/yemen-saudi-coalition-launches-operation-against-houthis/a-80150972",
+   "https://www.middleeasteye.net/news/Houthis-strike-Saudi-Red-Sea-port-attacks-kingdom-infrastructure-escalate",
+   "https://www.jpost.com/middle-east/article-917186",
+   "https://www.morganlewis.com/pubs/2026/12/nyse-arca-and-nasdaq-to-launch-23-hour-trading-sessions",
+   "https://finance.yahoo.com/personal-finance/investing/article/235-stock-trading-arrives-dec-6-what-changes-for-investors-130000643.html",
+   "https://www.investors.com/news/stock-trading-23-5-access-nyse-nasdaq-us-exchanges/",
+   "https://finance.yahoo.com/markets/stocks/articles/netflix-vs-amazon-stock-holds-113702680.html",
+   "https://www.fool.com/investing/2026/12/04/amazon-vs-alphabet-which-is-the-better-ai-stock-to-own-for-the-next-10-years/",
+   "https://www.theglobeandmail.com/investing/markets/markets-news/Motley%20Fool/9146684/cheetah-cmcm-q3-2026-earnings-call-transcript/",
+   "https://debuglies.com/2026/12/04/ai-and-the-global-capital-markets-industrial-power-financial-concentration-and-systemic-risk/",
+   "https://ceoworld.biz/2026/12/06/billionaire-larry-ellison-is-being-sued-for-2-billion-over-ai-data-center-claims/",
+   "https://news.kalshi.com/p/oracle-solana-fall-to-multi-year-lows",
+   "https://www.tikr.com/blog/opinion-oracles-abilene-ai-data-center-will-earn-nothing-just-10-11-billion-a-year-on-a-70-billion-build-per-ed-zitron?ref=yahoofinance&tlnk=yf-261204-p43vfg2x",
+   "https://www.fxleaders.com/news/2026/12/04/orcl-stock-falls-below-100-as-bondholder-lawsuit-openai-revenue-concerns-weigh-on-oracle/"
   ],
-  "stocks": {}
+  "stocks": {
+   "NVDA": "NT 10-Q filed Dec 4 (SEC): material weaknesses, board probe of Huang, Puri and export controls; no misstatement of past results; Semafor and Yahoo agree",
+   "AVGO": "Preview: Q4 FY26 results Dec 9 after close; consensus EPS $3.83, revenue $34.89bn (AlphaStreet); options price ~10% move (GuruFocus via TradingView)",
+   "AMZN": "8-K Dec 1: $13bn convertible notes due 2030 (+$2bn option); Q3 release read for the desk note",
+   "EFID": "Bought Dislog's 20.35% of Moroccan arm, now 99.02% (DNE, EnterpriseAM); price not disclosed",
+   "ORCL": "Delaware suit over AI data-center claims, about $2bn (CEOWORLD; Bloomberg Law via Dealroom not loaded): single source, not used",
+   "ORAS": "OCI distribution 0.3953 shares per OCI share, credited Dec 8 (edition, Securities.io lead); no new news",
+   "MFPC": "Al Wafd analysis on swap ratio with Abu Qir; no new disclosure since Thursday",
+   "INTC": "Leads are commentary and Form 4; no new company news since Friday's 7.3% fall",
+   "MSFT": "Leads are commentary on OpenAI exposure and a cloud outage; no new company news",
+   "TSLA": "Leads on SpaceX lock-up ending Tuesday and merger talk; no company disclosure",
+   "NFLX": "Leads are valuation commentary; no company news",
+   "AMOC": "Only lead is unrelated (AMOC ocean current); no company news",
+   "CLHO": "Results on calendar for Dec 6: searched, no release found yet"
+  },
+  "check": {
+   "at": "2026-12-06 10:23",
+   "errors": [],
+   "warnings": []
+  }
  }
 }
