@@ -115,26 +115,26 @@
    "read": "Turning down: below both its 50-day average (1.4% under) and its 200-day (0.1% under), though the 50-day is still above the 200-day; RSI 47, neither stretched nor washed out; momentum turned up 3 sessions ago (MACD crossed its signal line)."
   },
   "usd_egp": {
-   "asOf": "2026-12-05",
-   "sessions": 1342,
-   "close": 54.0063,
-   "sma20": 54.22,
-   "sma50": 54.3,
-   "sma200": 52.2,
-   "vs50": -0.5,
-   "vs200": 3.5,
-   "rsi": 45.5,
-   "macd": -0.006,
-   "signal": 0.065,
-   "hist": -0.071,
+   "asOf": "2026-12-06",
+   "sessions": 1343,
+   "close": 54.0,
+   "sma20": 54.23,
+   "sma50": 54.33,
+   "sma200": 52.22,
+   "vs50": -0.6,
+   "vs200": 3.4,
+   "rsi": 45.4,
+   "macd": -0.026,
+   "signal": 0.047,
+   "hist": -0.073,
    "trend": "mixed",
    "goldenCross": null,
    "macdCross": {
     "dir": "down",
-    "ago": 3
+    "ago": 4
    },
    "range": 76.0,
-   "read": "No clear trend: 0.5% below its 50-day average and 3.5% above the 200-day; RSI 45, neither stretched nor washed out; momentum turned down 3 sessions ago (MACD crossed its signal line)."
+   "read": "No clear trend: 0.6% below its 50-day average and 3.4% above the 200-day; RSI 45, neither stretched nor washed out; momentum turned down 4 sessions ago (MACD crossed its signal line)."
   },
   "brent": {
    "asOf": "2026-12-05",
@@ -197,29 +197,29 @@
    "read": "In an uptrend: above its 50-day average, which is above the 200-day; RSI 72, stretched after a run: above 70."
   },
   "btc": {
-   "asOf": "2026-12-05",
-   "sessions": 2164,
-   "close": 45020.0,
-   "sma20": 59458.59,
-   "sma50": 70353.99,
-   "sma200": 70965.4,
-   "vs50": -36.0,
-   "vs200": -36.6,
-   "rsi": 14.7,
-   "macd": -5067.547,
-   "signal": -4321.294,
-   "hist": -746.253,
+   "asOf": "2026-12-06",
+   "sessions": 2165,
+   "close": 43788.0,
+   "sma20": 58430.24,
+   "sma50": 69599.73,
+   "sma200": 70800.59,
+   "vs50": -37.1,
+   "vs200": -38.2,
+   "rsi": 14.0,
+   "macd": -5714.567,
+   "signal": -4599.949,
+   "hist": -1114.619,
    "trend": "down",
    "goldenCross": {
     "dir": "down",
-    "ago": 1
+    "ago": 2
    },
    "macdCross": {
     "dir": "down",
-    "ago": 1
+    "ago": 2
    },
    "range": 0.0,
-   "read": "In a downtrend: below its 50-day average, which is below the 200-day; RSI 15, washed out: below 30; the 50-day average crossed below the 200-day 1 sessions ago; momentum turned down 1 sessions ago (MACD crossed its signal line)."
+   "read": "In a downtrend: below its 50-day average, which is below the 200-day; RSI 14, washed out: below 30; the 50-day average crossed below the 200-day 2 sessions ago; momentum turned down 2 sessions ago (MACD crossed its signal line)."
   },
   "egx.ABUK": {
    "asOf": "2026-12-04",
