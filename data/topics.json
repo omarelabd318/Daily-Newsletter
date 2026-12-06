@@ -14,8 +14,8 @@
    "drivers": [
     "oil"
    ],
-   "now": "A US F-16 went down near the Strait of Hormuz on December 4 and its pilot was rescued; the cause is under investigation, and Iran calls it friendly fire. A tanker caught fire off Fujairah the same day, and Saudi Arabia shot down a Houthi missile fired toward Riyadh.",
-   "now_date": "2026-12-05"
+   "now": "Iran's Revolutionary Guards said on December 5 that five tankers were struck by explosions and fires in the Strait of Hormuz for breaking Iran's blockade, a claim with no independent confirmation, a day after a US F-16 went down near the strait. The Saudi-led coalition launched an offensive on the Houthis after an attack on Farasan port, and Egypt's foreign minister urged Washington and Tehran to resume talks at the Doha Forum.",
+   "now_date": "2026-12-06"
   },
   {
    "id": "pound-cbe",
@@ -30,8 +30,8 @@
    "drivers": [
     "egp-rates"
    ],
-   "now": "Saudi Arabia has turned its $5 billion deposit at the central bank into long-term debt, repayable from April 2027 to September 2028, and the bank cut its 2026/27 inflation forecast to 13%. The central bank's dollar rate ended the week at EGP 54.01, 1.6% stronger for the pound; rates stand at 20% and 21% before the December 17 meeting.",
-   "now_date": "2026-12-05"
+   "now": "The central bank's dollar rate closed the week of December 3 at EGP 53.86 buy and 54.00 sell, within about 1.2% of the pound's strongest level in a year. Rates stand at 20% and 21% before the December 17 meeting, and the one-year treasury bill yielded 26.36% on December 3.",
+   "now_date": "2026-12-06"
   },
   {
    "id": "ai-chips",
@@ -46,8 +46,8 @@
    "drivers": [
     "ai-spending"
    ],
-   "now": "Senator Elizabeth Warren said Jensen Huang lied to Congress about Nvidia chips reaching China and should be prosecuted, as the Justice Department investigates alleged smuggling. Asian markets fell on December 4, with the Kospi down 5%, on reports that OpenAI is trailing its revenue target.",
-   "now_date": "2026-12-04"
+   "now": "US chip stocks slid on December 4 after a report that OpenAI's revenue is about 20% below its fourth-quarter target and a delay to Nvidia's quarterly filing: Nvidia and Broadcom fell 7.9% and Oracle 9.5%, and the Nasdaq lost 2.37%. Amazon has unveiled Ergo, a 1.1-trillion-parameter model running on its own Trainium3 chips.",
+   "now_date": "2026-12-06"
   },
   {
    "id": "us-midterms",
@@ -103,8 +103,8 @@
     ]
    ],
    "drivers": [],
-   "now": "The IMF's Executive Board meets on December 11 on the eighth and final review of Egypt's $8 billion program, which would release about $1.5 billion plus up to $800 million under the Resilience and Sustainability Facility. The program expires on December 15.",
-   "now_date": "2026-12-04"
+   "now": "The IMF's Executive Board meets on December 11 on the final review of Egypt's  billion program, which expires on December 15. Central bank data show external debt rose to 64.8 billion at end-March 2026, up 2.2% from end-June 2025.",
+   "now_date": "2026-12-06"
   },
   {
    "id": "gaza-lebanon",
@@ -112,8 +112,8 @@
    "match": "\\b(Gaza|Hamas|Hezbollah|Lebanon|Lebanese)\\b",
    "related": [],
    "drivers": [],
-   "now": "Up to 500 troops of the international stabilization force will deploy to Gaza within 60 days, starting in Rafah on Egypt's border, its US commander said on December 3. In Lebanon, Hezbollah supporters protested after the Cabinet referred an explosives case to a special court.",
-   "now_date": "2026-12-04"
+   "now": "Israel said it killed Nafez Sabih, head of Hamas's military wing, in an overnight strike on December 6, as an international stabilization force prepares to deploy starting in Rafah. In Lebanon, Prime Minister Nawaf Salam refused to reverse the March 2 ban on Hezbollah's military activities as the group's protests continued.",
+   "now_date": "2026-12-06"
   },
   {
    "id": "oil",
@@ -128,8 +128,8 @@
    "drivers": [
     "oil"
    ],
-   "now": "Brent settled down 2.5% at $92.94 a barrel on December 3 and slipped to about $91 on December 4, after three days of gains on tanker attacks in the Gulf. It is still up about 50% this year.",
-   "now_date": "2026-12-04"
+   "now": "Brent fell 1.4% to $91.63 a barrel on December 4, and Saudi Aramco cut its January crude prices to Asia for a third month. Brent is still up about 50% this year.",
+   "now_date": "2026-12-06"
   },
   {
    "id": "saudi-deployment",
@@ -144,13 +144,121 @@
    "id": "misr-life",
    "name": "Misr Life Insurance listing",
    "match": "Misr Life",
-   "now": "Misr Life Insurance began trading on the EGX on December 3 at its EGP 12.80 offer price, with reports of its first close ranging from EGP 13.06 to 13.26. The state insurer sold 15% of its capital for about EGP 9.6 billion.",
-   "now_date": "2026-12-04",
+   "now": "Misr Life Insurance closed its first session on December 3 up 2% at EGP 13.06, against an offer price of EGP 12.80, after a EGP 9.6 billion sale with the retail tranche covered 53.8 times. State asset sales now total about .2 billion against an IMF target of about .5 billion, and the next offering is planned for early January.",
+   "now_date": "2026-12-06",
    "related": [],
    "drivers": []
   }
  ],
  "stories": [
+  {
+   "ed": "2026-12-06",
+   "id": "story-wall-street-s-ai-sell-off",
+   "lead": "Wall Street's AI sell-off",
+   "sec": "Markets",
+   "text": "US stocks fell on Friday after a Wall Street Journal report that OpenAI's revenue is running about 20% below its fourth-quarter target, and a delay to Nvidia's quarterly filing. The S&P 500 lost 1.47% to 7,297.07, the Nasdaq 2.37% to…",
+   "topics": [
+    "ai-chips"
+   ]
+  },
+  {
+   "ed": "2026-12-06",
+   "id": "story-pound-near-its-strongest-in-a-year",
+   "lead": "Pound near its strongest in a year",
+   "sec": "Markets",
+   "text": "The central bank's dollar rate closed the week at EGP 53.86 buy and 54.00 sell, within about 1.2% of the pound's strongest level in a year, ahead of the central bank's December 17 rate meeting, with rates at 20% and 21%.",
+   "topics": [
+    "pound-cbe"
+   ]
+  },
+  {
+   "ed": "2026-12-06",
+   "id": "story-oil-and-gold",
+   "lead": "Oil and gold",
+   "sec": "Markets",
+   "text": "Brent fell 1.4% to $91.63 a barrel on Friday, and Saudi Aramco cut its January prices to Asia for a third month, a sign of softer demand. Gold ended near $3,783 an ounce, and the dollar index held at 104.94, close to its 52-week high.",
+   "topics": [
+    "oil"
+   ],
+   "added": [
+    "oil"
+   ],
+   "removed": []
+  },
+  {
+   "ed": "2026-12-06",
+   "id": "story-misr-life-s-debut",
+   "lead": "Misr Life's debut",
+   "sec": "Markets",
+   "text": "Misr Life Insurance closed its first session up 2% at EGP 13.06, against an offer price of EGP 12.80. The sale raised EGP 9.6 billion, with the retail tranche covered 53.8 times, and brings state asset sales to about $1.2 billion against…",
+   "topics": [
+    "misr-life"
+   ]
+  },
+  {
+   "ed": "2026-12-06",
+   "id": "story-lebanon-standoff",
+   "lead": "Lebanon standoff",
+   "sec": "Regional and Gulf",
+   "text": "Prime Minister Nawaf Salam refused to reverse the government's March 2 ban on Hezbollah's military activities, as the group kept up protests across the country after a \"day of rage\" on Friday, Al-Monitor and Shafaq News reported. Hezbollah…",
+   "topics": [
+    "gaza-lebanon"
+   ]
+  },
+  {
+   "ed": "2026-12-06",
+   "id": "story-hormuz-tanker-claims",
+   "lead": "Hormuz tanker claims",
+   "sec": "Regional and Gulf",
+   "text": "Iran's Revolutionary Guards said five oil tankers \"were struck by explosions and intense fires\" in the Strait of Hormuz on Saturday for violating Iran's blockade, Al Jazeera and DW reported, citing Iranian state media. There was no…",
+   "topics": [
+    "iran-war"
+   ]
+  },
+  {
+   "ed": "2026-12-06",
+   "id": "story-hamas-commander-killed",
+   "lead": "Hamas commander killed",
+   "sec": "Regional and Gulf",
+   "text": "Israel said it killed Nafez Sabih, the head of Hamas's military wing, in an overnight strike in Gaza, according to a statement from Prime Minister Benjamin Netanyahu and Defense Minister Israel Katz. Hamas had not confirmed his death. The…",
+   "topics": [
+    "gaza-lebanon"
+   ]
+  },
+  {
+   "ed": "2026-12-06",
+   "id": "story-external-debt-edges-up",
+   "lead": "External debt edges up",
+   "sec": "Egypt News",
+   "text": "Egypt's external debt rose to $164.8 billion at the end of March 2026, up $3.6 billion, or 2.2%, from $161.2 billion at end-June 2025, central bank data show. Net new borrowing added $4.5 billion, partly offset by weaker euro and other…",
+   "topics": [
+    "imf"
+   ],
+   "added": [
+    "imf"
+   ],
+   "removed": []
+  },
+  {
+   "ed": "2026-12-06",
+   "id": "story-doha-diplomacy",
+   "lead": "Doha diplomacy",
+   "sec": "Egypt News",
+   "text": "Foreign Minister Badr Abdelatty urged the United States and Iran to resume talks at the Doha Forum on Saturday, warning that escalation threatens shipping, energy and fertilizer supply chains, and met his Iranian, Qatari, Kuwaiti and…",
+   "topics": [
+    "iran-war"
+   ]
+  },
+  {
+   "ed": "2026-12-06",
+   "id": "story-amazon-s-own-frontier-model",
+   "lead": "Amazon's own frontier model",
+   "sec": "In Other News",
+   "text": "Amazon Web Services unveiled Ergo, a 1.1-trillion-parameter model for coding and agentic reasoning that runs on its in-house Trainium3 chips rather than Nvidia's, at its re:Invent conference, Crypto Briefing and The Motley Fool reported.…",
+   "topics": [
+    "ai-chips"
+   ]
+  },
   {
    "ed": "2026-12-05-recap",
    "id": "story-us-jet-goes-down-near-hormuz",
