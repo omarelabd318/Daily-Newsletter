@@ -12,6 +12,10 @@ For the reasons: open the leads, check the cause at the outlet, and write it int
 Also saves each market's biggest movers over the past week and month ("week", "month", from TradingView's screener)
 and the reasons written in the last 31 days ("why_log"), which those lists reuse.
 
+The desk runs every other day, so when a new session replaces the saved one, the old session's top-five movers of 5%
+or more still without a reason are kept in "missed" (with their "session"), listed with leads by --leads and in the
+brief, until the next desk writes their why, source and url (path egx/missed/t=TICKER/why); they then move to why_log.
+
 Writes desk/movers.json: the EGX session's breadth (how many stocks that traded rose, fell or were unchanged),
 and the ten biggest rises and falls and the ten most traded by value ("active") among all EGX stocks (Mubasher's price list; TradingView's screener when Mubasher refuses it, as it has since
 November 2026, with the names saved from Mubasher earlier or else TradingView's) and
@@ -495,7 +499,8 @@ def _safe(fn, *a):
 
 
 def leads(saved):
-    """News leads for the top five gainers and losers in each market, from the last two days."""
+    """News leads for the top five gainers and losers in each market, from the last two days, then for the movers of
+    sessions the desk missed ("missed"), reaching back to their session."""
     sys.path.insert(0, os.path.dirname(__file__))
     import stock_news as sn
     try:
@@ -509,28 +514,31 @@ def leads(saved):
         if not X:
             continue
         print(f"\n# {m.upper()} {X['session']}")
-        for side in ("gainers", "losers"):
-            for r in X[side][:5]:
-                q = f'"{r["ar"]}"' if m == "egx" and r.get("ar") else f'"{r["name"]}" stock'
-                core = (r.get("ar") or r["name"]).split()[0] if m == "egx" else r["name"].split()[0]
-                try:
-                    rows = sn.google(q, 3, arabic=(m == "egx" and bool(r.get("ar"))))
-                except Exception as e:
-                    rows = []
-                rows = [x for x in sorted(rows, key=lambda x: x[0], reverse=True) if core in x[2]][:4]
-                print(f"## {r['t']} {r['pct']:+.1f}%  {r['name']}")
-                urls = [sn.resolve(l) for w, o, t, l in rows]
-                # the pages themselves, so the reason can usually be written without opening them (articles.py)
-                pages = art.read_many(urls) if art and abs(r.get("pct") or 0) >= 5 and not r.get("why") else [None] * len(rows)
-                for (w, o, t, l), u, pg in zip(rows, urls, pages):
-                    print(f"- {w:%a %d %b} | {o} | {t}\n  {art.short(u) if art else u}")
-                    if pg and not pg["error"] and art.names(pg["text"], [core]):
-                        print(f"  > {art.excerpt(pg['text'], 50, [core])}")
-                        read.append(pg["url"])
-                    elif pg and pg["error"]:
-                        print(f"  (page: {pg['error']})")
-                if not rows:
-                    print("- no headlines found")
+        rows_ = [(r, 3) for side in ("gainers", "losers") for r in X[side][:5]]
+        if X.get("missed"):
+            print(f"(then the movers of earlier sessions the desk did not cover: missed)")
+            rows_ += [(r, min(10, (datetime.date.today() - datetime.date.fromisoformat(r["session"])).days + 2)) for r in X["missed"] if not r.get("why")]
+        for r, back in rows_:
+            q = f'"{r["ar"]}"' if m == "egx" and r.get("ar") else f'"{r["name"]}" stock'
+            core = (r.get("ar") or r["name"]).split()[0] if m == "egx" else r["name"].split()[0]
+            try:
+                rows = sn.google(q, back, arabic=(m == "egx" and bool(r.get("ar"))))
+            except Exception as e:
+                rows = []
+            rows = [x for x in sorted(rows, key=lambda x: x[0], reverse=True) if core in x[2]][:4]
+            print(f"## {r['t']} {r['pct']:+.1f}%  {r['name']}" + (f"  (missed session {r['session']})" if r.get("session") else ""))
+            urls = [sn.resolve(l) for w, o, t, l in rows]
+            # the pages themselves, so the reason can usually be written without opening them (articles.py)
+            pages = art.read_many(urls) if art and abs(r.get("pct") or 0) >= 5 and not r.get("why") else [None] * len(rows)
+            for (w, o, t, l), u, pg in zip(rows, urls, pages):
+                print(f"- {w:%a %d %b} | {o} | {t}\n  {art.short(u) if art else u}")
+                if pg and not pg["error"] and art.names(pg["text"], [core]):
+                    print(f"  > {art.excerpt(pg['text'], 50, [core])}")
+                    read.append(pg["url"])
+                elif pg and pg["error"]:
+                    print(f"  (page: {pg['error']})")
+            if not rows:
+                print("- no headlines found")
     if art and read:
         cairo = (datetime.datetime.now(datetime.timezone.utc) + datetime.timedelta(hours=2)).date().isoformat()
         art.log_pages(cairo, "desk", read)
@@ -549,6 +557,7 @@ def main():
                     log[r["t"]] = {k: r[k] for k in ("why", "source", "url") if k in r} | {"session": X.get("session", "")}
         cutoff = (datetime.date.today() - datetime.timedelta(days=31)).isoformat()
         why_log[name] = {t: v for t, v in log.items() if v.get("session", "") >= cutoff}
+    cutoff10 = (datetime.date.today() - datetime.timedelta(days=10)).isoformat()
     for name, fn in (("egx", egx), ("us", us)):
         try:
             data, line = fn()
@@ -556,6 +565,18 @@ def main():
             data, line = None, f"{name.upper()}: failed ({e}); kept the saved session"
         if data and data["session"] >= (saved.get(name) or {}).get("session", ""):
             old = saved.get(name) or {}
+            # the desk runs every other day: a session it never saw keeps its unexplained top movers in "missed"
+            # until the next desk gives each a reason (then they go to why_log) or they are ten days old
+            missed = [r for r in old.get("missed", []) if not r.get("why") and r.get("session", "") >= cutoff10]
+            for r in old.get("missed", []):
+                if r.get("why"):
+                    why_log[name][r["t"]] = {k: r[k] for k in ("why", "source", "url") if k in r} | {"session": r.get("session", "")}
+            if old.get("session") and old["session"] != data["session"]:
+                for side in ("gainers", "losers"):
+                    for r in old.get(side, [])[:5]:
+                        if not r.get("why") and abs(r.get("pct") or 0) >= 5 and not any(x["t"] == r["t"] and x["session"] == old["session"] for x in missed):
+                            missed.append({k: r[k] for k in ("t", "name", "ar", "price", "pct") if k in r} | {"session": old["session"]})
+            data["missed"] = missed
             if old.get("session") == data["session"]:   # same session again: keep the reasons already written
                 notes = {r["t"]: r for side in ("gainers", "losers") for r in old.get(side, []) if r.get("why")}
                 for side in ("gainers", "losers"):

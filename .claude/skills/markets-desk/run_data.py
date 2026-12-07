@@ -35,10 +35,25 @@ ROOT = os.path.normpath(os.path.join(HERE, "..", "..", ".."))
 D = lambda *p: os.path.join(ROOT, "desk", *p)
 TODAY = datetime.date.today()
 SUNDAY = TODAY.weekday() == 6
+
+
+def last_desk():
+    """The newest desk published before today (the desk runs every other day), as (date, asOf), or (None, None)."""
+    try:
+        f = max(x for x in os.listdir(D("days")) if re.match(r"20\d\d-\d\d-\d\d\.json$", x) and x[:10] < TODAY.isoformat())
+        d = json.load(open(D("days", f)))
+        return f[:10], d.get("asOf") or f[:10]
+    except (OSError, ValueError):
+        return None, None
+
+
+LAST, LAST_ASOF = last_desk()
+# news leads reach back to the last desk, so the days between desks leave no gap (2 days at least, 3 on a Sunday)
+NEWS_DAYS = min(6, max(3 if SUNDAY else 2, (TODAY - datetime.date.fromisoformat(LAST)).days + 1 if LAST else 2))
 STEPS = [("intraday", ["fetch_intraday.py"], 420), ("rates", ["fetch_rates.py"], 120), ("valuation", ["fetch_valuation.py"], 240),
          ("movers", ["fetch_movers.py"], 300), ("calendar", ["fetch_calendar.py"], 420), ("indicators", ["indicators.py"], 60),
          ("fairvalue", ["fetch_fairvalue.py"], 120), ("views", ["judge_views.py", "--write"], 60),
-         ("results", ["results_due.py"], 240), ("news", ["stock_news.py", "3" if SUNDAY else "2", "--read"], 540), ("leads", ["fetch_movers.py", "--leads"], 360)]
+         ("results", ["results_due.py"], 240), ("news", ["stock_news.py", str(NEWS_DAYS), "--read"], 600), ("leads", ["fetch_movers.py", "--leads"], 480)]
 
 
 def load(path, default=None):
@@ -89,6 +104,21 @@ def brief(results, started):
         except Exception:
             pass
         add("")
+    # 1b. the days since the last desk: the desk runs every other day, and the days between are filled in, not skipped
+    if LAST:
+        add(f"## Since the last desk ({LAST}, closes as of {LAST_ASOF})")
+        flows = {x.get("date") for x in (load(D("flows.json")) or {}).get("days", [])}
+        hol = {h.get("date") for h in (load(os.path.join(ROOT, "data", "holidays.json")) or {}).get("days", []) if h.get("egx_closed")}
+        d, egx_s = datetime.date.fromisoformat(LAST_ASOF) + datetime.timedelta(days=1), []
+        while d < TODAY:
+            if d.weekday() not in (4, 5) and d.isoformat() not in hol:
+                egx_s.append(d.isoformat())
+            d += datetime.timedelta(days=1)
+        nofl = [x for x in egx_s if x not in flows]
+        add(f"- EGX sessions to cover: {', '.join(egx_s) or 'none'}." + (f" Flows still missing for: {', '.join(nofl)} (add each to desk/flows.json, with its links)." if nofl else ""))
+        add(f"- News leads reach back {NEWS_DAYS} days. Write the sections, stories and stock news across every session since the last desk, not only the latest one; "
+            "the movers of the sessions in between are under \"missed\" below.")
+        add("")
     # 2. what moved
     def last_two(pick):
         v = [x for x in (pick(e) for e in days) if isinstance(x, (int, float))]
@@ -105,6 +135,15 @@ def brief(results, started):
         if x:
             row.append(f"{n} {x[0]:,.2f} ({x[1]:+.2f}%)")
     add("- " + "; ".join(row))
+    if LAST_ASOF and (TODAY - datetime.date.fromisoformat(LAST_ASOF)).days > 2:
+        base = [e for e in days if e.get("date", "") <= LAST_ASOF]
+        if base:
+            since = []
+            for k, n in [("egx30", "EGX30"), ("egx70", "EGX70 EWI"), ("usd_egp", "USD/EGP"), ("gold21_egp", "Gold 21K"), ("brent", "Brent"), ("sp500", "S&P 500"), ("nasdaq", "Nasdaq")]:
+                a, b = base[-1].get(k), days[-1].get(k)
+                if isinstance(a, (int, float)) and isinstance(b, (int, float)) and a:
+                    since.append(f"{n} {(b / a - 1) * 100:+.2f}%")
+            add(f"- Since the last desk's closes ({LAST_ASOF}): " + "; ".join(since))
     big, busy = [], set()
     for g in ("egx", "us"):
         for t in sorted({t for e in days[-3:] for t in (e.get(g) or {})}):
@@ -128,6 +167,9 @@ def brief(results, started):
             for r in (mv.get(mk, {}).get(side) or [])[:5]:
                 if not r.get("why") and abs(r.get("pct") or 0) >= 5:
                     need.append(f"{mk.upper()} {r['t']} ({r.get('name', '')}) {r['pct']:+.1f}%")
+        for r in mv.get(mk, {}).get("missed") or []:
+            if not r.get("why"):
+                need.append(f"{mk.upper()} {r['t']} ({r.get('name', '')}) {r['pct']:+.1f}% on {r['session']} (missed: set {mk}/missed/t={r['t']}/why, source, url)")
     add("## Movers that still need a reason (top five each way, 5% or more)")
     add("- " + ("; ".join(need) if need else "None: every one has a reason or is under 5%.") )
     leads = next((r["out"] for r in results if r["name"] == "leads"), "")
@@ -135,7 +177,7 @@ def brief(results, started):
         add("")
         add("Leads for them (open before using; never guess a reason):")
         add("```")
-        L.extend(x[:700] if x.startswith("  >") else x[:230] for x in leads.splitlines()[:130])
+        L.extend(x[:700] if x.startswith("  >") else x[:230] for x in leads.splitlines()[:200])
         add("```")
     add("")
     # 3b. results out but not recorded (results_due.py): the figures are already read, so no search is needed for them

@@ -5,7 +5,9 @@ description: House rules for the Markets Desk, the daily markets analysis page p
 
 # Markets Desk
 
-Status: written every day by the newsletter's scheduled runs, after the edition is published (see Daily run).
+Status: written every other day (Sunday, Tuesday, Thursday and Saturday, from December 8, 2026) by its own
+scheduled runs, after the edition is published (see Daily run). The days between are covered by the next desk, so the
+record has no gaps (see "Every other day: no gaps").
 The first desk is 30 October 2026.
 These are the rules agreed so far; add to them as the desk is finished.
 
@@ -20,7 +22,7 @@ news leads (`sed '/^## News leads by stock/,$d' desk/brief.md`; the stocks sessi
 desk/stocks.json; Markets and macro: notes only), and write the desk from their notes. Read that file before the
 research starts.
 
-The desk has its own scheduled run, about 45 minutes after the newsletter's, so a desk problem never holds up
+The desk has its own scheduled run (Sunday, Tuesday, Thursday and Saturday), about 45 minutes after the newsletter's, so a desk problem never holds up
 the edition and the desk gets a full session to itself. Start from the day's research: pull the repo and read
 the parts of today's edition the desk uses with `python3 .claude/skills/markets-desk/edition_for_desk.py DATE` (in
 full: Today at a Glance, both Markets parts, Stocks Watch, the currency table and the calendar; the first sentence of
@@ -31,16 +33,34 @@ stop, write and publish nothing, and say so in the final reply (the silent Marke
 again about two hours later if the edition has arrived by then, and skips the day if not). Add your own searches
 for anything the desk needs beyond the edition (the stock research below, flows, movers' reasons), with search.py first. Do not write
 or change the newsletter, and do not log figures the edition already logged. On days with no session (Friday and Saturday for the EGX, Saturday and Sunday for the US) the
-closes are the last session's; the news, stock research and analysis are still updated.
+closes are the last session's; the news, stock research and analysis are still updated. The silent backup checks
+run on the desk's days only, so they never start a desk on a day off.
 
-**Saturdays (from November 14, 2026) are a lighter run.** There is no Saturday edition: start from the Weekly Recap
-(`editions/DATE-recap.md`, which also logs Saturday's figures) and Friday's edition. The job is Friday's Wall Street
-session (the USA section, its stories, movers and the US stocks that moved) and the week's figures. The EGX last
-traded on Thursday and Friday's run already covered it: carry the Egypt section over from Friday, updating only what
-changed (news since Friday, a view due, results published on Friday or Saturday), and skip the per-stock research for
-Egyptian stocks unless one has news. The research floor is 10 searches and 5 pages opened on a Saturday.
+**Every other day: no gaps (from December 8, 2026).** To save usage the desk runs on Sunday, Tuesday, Thursday and
+Saturday only; there is no Monday, Wednesday or Friday desk. Each desk covers **every session since the last desk's
+closes**, not only the latest: Tuesday covers the EGX's Sunday and Monday sessions and Wall Street's Monday; Thursday
+the EGX's and Wall Street's Tuesday and Wednesday; Saturday the EGX's Thursday and Wall Street's Thursday and Friday.
+The brief's "Since the last desk" section lists the sessions to cover, the flows still missing and the moves since
+the last desk's closes; news leads reach back to the last desk. So, on each run:
+- **Flows:** add every EGX session since the last desk to `desk/flows.json`, each with its links (check_desk.py warns
+  about any session between desks left without one).
+- **Movers:** the in-between sessions' top-five movers of 5% or more without a reason are kept in `desk/movers.json`
+  under `egx/missed` and `us/missed` (fetch_movers.py, with leads in the brief): give each its `why`, `source` and
+  `url` (`desk_json.py set desk/movers.json -` with paths like `egx/missed/t=TICKER/why`), as for the day's movers.
+- **Stories, board and stock news:** write the findings, calls, winners and losers, pages and `desk/stocks.json` news
+  across all the sessions since the last desk (a story from the skipped day is still news to the reader); name dates
+  rather than "yesterday". Results published in between are recorded (results_due.py looks back ten days).
+- **Views:** judge every view whose date passed since the last desk (judge_views.py does).
+- desk/index.json gets one entry per desk, its summary covering the days since the last one.
+A desk run costs a little more than a one-day run; four runs a week cost about 40% less than seven. The research
+floor and the 35-search cap stay as they are.
 
-**Sundays (from November 15, 2026) are a light run too.** Neither market has traded since Saturday's desk (the EGX
+**Saturdays (from December 12, 2026) are a full run.** There is no Saturday edition and no Friday desk: start from the
+Weekly Recap (`editions/DATE-recap.md`, which also logs Saturday's figures) and Friday's edition. The desk covers the
+EGX's Thursday session (written fresh, not carried over: there is no Friday desk; its flows and movers too), Wall
+Street's Thursday and Friday sessions, and the week's figures. The research floor is the full 15 searches and 8 pages.
+
+**Sundays (from November 15, 2026) are a light run.** Neither market has traded since Saturday's desk (the EGX
 last traded on Thursday, Wall Street on Friday), so every close, mover and figure stays as Saturday's. Start from
 Sunday's edition and Saturday's desk: carry both sections over, updating only what changed (news since Saturday,
 the week ahead now that it starts, a view due, results published since Saturday), and do the Sunday jobs the brief
@@ -147,8 +167,8 @@ not changed before).
 
 A daily page of well-informed market analysis for one reader in Cairo who knows finance: terms such as
 basis points, T-bills, YTD and P/E need no explanation. The newsletter says what happened; the desk says
-what it means for Egyptian markets and the reader's stocks. It is published every day, from the same run
-and the same research as the newsletter.
+what it means for Egyptian markets and the reader's stocks. It is published every other day (Sunday, Tuesday, Thursday, Saturday), each one covering the days since the last, from the same
+research as the newsletter.
 
 ## Two sections
 

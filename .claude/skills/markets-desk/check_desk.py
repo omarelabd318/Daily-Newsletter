@@ -226,6 +226,18 @@ def main(args):
     # (not when asOf is a day the EGX was closed: a Friday, a Saturday or a holiday in data/holidays.json)
     if D.get("asOf") and egx_traded(D["asOf"]) and not any(d.get("date") == D["asOf"] for d in FLW.get("days", [])):
         warnings.append(f"desk/flows.json has no entry for the {D['asOf']} session: add who bought and who sold (and egypt.flows in the day's file).")
+    # the desk runs every other day: every EGX session since the last desk's closes needs its flows too, so the
+    # history has no gaps
+    if D.get("asOf") and D.get("date"):
+        prev = sorted(f[:10] for f in os.listdir(os.path.join(ROOT, "desk", "days")) if re.match(r"20\d\d-\d\d-\d\d\.json$", f) and f[:10] < D["date"])
+        if prev:
+            p_asof = (load(f"desk/days/{prev[-1]}.json") or {}).get("asOf") or prev[-1]
+            d = datetime.date.fromisoformat(p_asof) + datetime.timedelta(days=1)
+            have = {x.get("date") for x in FLW.get("days", [])}
+            while d.isoformat() < D["asOf"]:
+                if egx_traded(d.isoformat()) and d.isoformat() not in have:
+                    warnings.append(f"desk/flows.json has no entry for the {d} session (between desks): add who bought and who sold, with its links.")
+                d += datetime.timedelta(days=1)
     if not (D.get("egypt") or {}).get("flows"):
         warnings.append("egypt.flows is missing from the day's file: the EGX page shows the flow history's entry instead, if there is one.")
     # views: open entries need a price test, and nothing judge_views.py would change should be left pending
@@ -297,6 +309,10 @@ def main(args):
                 if abs(r.get("pct") or 0) >= 5 and not r.get("why"):
                     warnings.append(f"desk/movers.json: {label} {r.get('t')} {r.get('pct', 0):+.1f}% has no reason: research it (fetch_movers.py --leads) "
                                     "and add why, source and url, or write \"No company news found.\"")
+        for r in (MV.get(m) or {}).get("missed", []):
+            if not r.get("why"):
+                warnings.append(f"desk/movers.json: {label} {r.get('t')} {r.get('pct', 0):+.1f}% on {r.get('session')} (a session between desks) has no reason: "
+                                f"set {m}/missed/t={r.get('t')}/why, source and url, or write \"No company news found.\"")
     RS = load("desk/reserves.json") or {}
     months = [r.get("month", "") for r in RS.get("months", [])]
     if months != sorted(months):
