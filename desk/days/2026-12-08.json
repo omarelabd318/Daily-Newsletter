@@ -1,0 +1,1179 @@
+{
+ "date": "2026-12-08",
+ "asOf": "2026-12-07",
+ "fetched": "Tue, Dec 8, 10:20 Cairo",
+ "egypt": {
+  "finding": "Foreign institutions bought a net EGP 98.5m on Monday as the EGX30 rose 1.01% to 51,325.30, recovering Sunday's 0.19% fall, before a week that brings November inflation, a Fed hike, the IMF board and the December 17 rate meeting. The pound held at 54.12, near its strongest in a year.",
+  "next": "November inflation and the Fed on December 9, the IMF board on December 11 and the central bank on December 17.",
+  "close": {
+   "title": "Monday's close",
+   "groups": [
+    {
+     "name": "Egypt",
+     "rows": [
+      {
+       "label": "EGX30",
+       "value": "51,325.30",
+       "change": 1.01,
+       "lead": true
+      },
+      {
+       "label": "EGX70 EWI",
+       "value": "17,381.40",
+       "change": 0.23
+      },
+      {
+       "label": "USD/EGP (central bank, sell)",
+       "value": "54.12",
+       "change": 0.23
+      },
+      {
+       "label": "Gold 24K, per gram",
+       "value": "6,775",
+       "change": 0.15
+      }
+     ]
+    },
+    {
+     "name": "Global",
+     "rows": [
+      {
+       "label": "Brent, $ per barrel (February)",
+       "value": "89.89",
+       "change": -1.9
+      },
+      {
+       "label": "Gold, $ per ounce",
+       "value": "3,784.80",
+       "change": 0.04
+      },
+      {
+       "label": "Dollar index",
+       "value": "104.68",
+       "change": -0.26
+      },
+      {
+       "label": "Bitcoin, $",
+       "value": "47,515",
+       "change": 8.51
+      }
+     ]
+    }
+   ],
+   "note": "The EGX30 and EGX70 EWI are Monday's closes, after Sunday's session (EGX30 -0.19% to 50,810.81). The dollar rate is the central bank's selling rate at Monday's close (53.99 buy, 54.12 sell), its change against Thursday's 54.00. Gold 24K is Monday's retail price. Brent is the February contract's Monday settlement, gold in dollars the spot price and the dollar index Monday's close; Bitcoin is a Tuesday morning price."
+  },
+  "board": {
+   "horizon": "EGX sectors · next 1–4 weeks",
+   "helped": [
+    {
+     "name": "Banks: CIB",
+     "why": "Foreign institutions bought a net EGP 98.5m on Monday and the one-year bill is at 26.36% against a 20% deposit rate; CIB rose 1.1% to EGP 126.89 and led a EGP 10.02bn loan to Kased Kheir.",
+     "confidence": "medium"
+    },
+    {
+     "name": "Brokers: EFG Holding",
+     "why": "The IMF board on December 11 is the next trigger for foreign flows; EFG Holding rose 2.6% to EGP 27.30 on Monday.",
+     "confidence": "low"
+    }
+   ],
+   "hurt": [
+    {
+     "name": "Healthcare: Cleopatra",
+     "why": "Nine-month profit fell 22.8% to EGP 647.8m as third-quarter finance costs rose 185%; the stock fell 5.5% in two sessions to EGP 13.51.",
+     "confidence": "medium"
+    },
+    {
+     "name": "Fertilizers: Abu Qir, Mopco",
+     "why": "December LNG imports were cut about 36% and the merger study is early; Abu Qir gave back 2.2% to EGP 70.83 on Monday after a 5.0% Sunday rise, about 13% under its 50-day average.",
+     "confidence": "medium"
+    }
+   ]
+  },
+  "stocksNote": "<b>Cleopatra Hospital fell 2.9% to EGP 13.51 on Monday</b>, its second loss after nine-month profit fell 23%; Orascom Construction rose 3.8% to EGP 750, Talaat Moustafa and Palm Hills 3.0% each and Telecom Egypt 2.5%, while Abu Qir gave back 2.2% of Sunday's 5.0% rise.",
+  "week": [
+   {
+    "day": "Tue, Dec 8",
+    "event": "OCI's holders receive Orascom Construction's shares",
+    "impact": "medium",
+    "why": "The shares trade in Abu Dhabi from today; holders who did not choose them could sell after a 74% rise this year."
+   },
+   {
+    "day": "Wed, Dec 9",
+    "event": "Egypt's November inflation (2pm, expected)",
+    "impact": "high",
+    "why": "October's headline rate was 12.7% and core 13.1%; a rise strengthens the case for holding rates on December 17."
+   },
+   {
+    "day": "Wed, Dec 9",
+    "event": "Federal Reserve decision (9pm Cairo)",
+    "impact": "high",
+    "why": "All 93 economists in a Reuters poll expect a rise to 4.00–4.25%; its signal for 2027 sets the pressure on Egyptian bill yields."
+   },
+   {
+    "day": "Thu, Dec 10",
+    "event": "Treasury bill auction",
+    "impact": "medium",
+    "why": "The one-year bill cleared at 26.36% on December 3; a fall below 25% would signal a cut."
+   },
+   {
+    "day": "Fri, Dec 11",
+    "event": "IMF board on Egypt's final reviews",
+    "impact": "high",
+    "why": "Approval releases about $2.3bn four days before the program expires on December 15."
+   },
+   {
+    "day": "Sat, Dec 12",
+    "event": "The 2027–2030 economic program unveiled at Cairo University",
+    "impact": "medium",
+    "why": "The plan for the years after the IMF program; its targets for the deficit and state exits matter to foreign buyers."
+   },
+   {
+    "day": "Thu, Dec 17",
+    "event": "Central bank Monetary Policy Committee",
+    "impact": "high",
+    "why": "Deposit rate 20%; bills above 26% and a Fed hike eight days earlier argue for holding."
+   }
+  ],
+  "calls": [
+   {
+    "headline": "Foreign funds buy as the EGX30 regains 51,000 before a heavy week",
+    "body": "The EGX30 fell 0.19% to 50,810.81 on Sunday, its third straight loss, as Arab investors sold a net EGP 49.1m, then rose 1.01% to 51,325.30 on Monday (Youm7, Masrawy, Al Osboa). On Monday foreign investors bought a net EGP 94.4m, almost all of it institutions (EGP 98.5m), and Arabs EGP 13.7m, while Egyptians sold EGP 108.1m (Youm7, Al Osboa; Amwal Alghad gives the same directions with smaller sums). Turnover was about EGP 7.8bn, almost 28% below its 90-day average (EnterpriseAM). November inflation comes on December 9 (October: 12.7%), the Fed decides the same evening, the IMF board meets on December 11 on about $2.3bn, and the central bank on December 17 with rates at 20% and 21%.",
+    "view": "Foreign institutions buying on thin turnover is positioning for an IMF approval, not a broad bid. The desk expects the EGX30 to hold above 50,000 through the December 17 meeting, with banks and brokers leading, as the central bank holds and the IMF releases its last tranche. Medium confidence: a Fed that signals more hikes into 2027 could turn foreigners back into sellers of both bills and shares.",
+    "wrong": "The EGX30 closes below 50,000 before December 17, or the IMF board delays the review on December 11.",
+    "confidence": "medium",
+    "affects": [
+     {
+      "kind": "sector",
+      "dir": "up",
+      "name": "Banks"
+     },
+     {
+      "kind": "stock",
+      "dir": "up",
+      "t": "COMI",
+      "chg": 1.1
+     },
+     {
+      "kind": "sector",
+      "dir": "up",
+      "name": "Brokers"
+     },
+     {
+      "kind": "stock",
+      "dir": "up",
+      "t": "HRHO",
+      "chg": 2.6
+     },
+     {
+      "kind": "market",
+      "dir": "up",
+      "name": "EGX30"
+     },
+     {
+      "kind": "market",
+      "dir": "mixed",
+      "name": "Pound"
+     }
+    ]
+   },
+   {
+    "headline": "Economists all expect a Fed hike on Wednesday, squeezing the carry",
+    "line": "A rise to 4.00–4.25% leaves the central bank little room to cut on December 17.",
+    "body": "All 93 economists in a Reuters poll expect the Fed to raise its range by a quarter point to 4.00–4.25% on December 9, from 3.75–4.00%, and 52 of them see at least one more rise, mostly by the end of March (EnterpriseAM, citing Reuters); futures put the odds near 95% (FinanceFeeds). The 10-year Treasury yields about 5.01%. Egypt's one-year bill cleared at 26.36% on December 3 and the 273-day at 26.23% on December 6, against a 20% overnight deposit rate.",
+    "view": "A higher US rate narrows the gap that draws foreign money into Egyptian bills, so the central bank holds at 20% and 21% on December 17 and bill yields stay above 25%. That keeps bank margins wide and credit dear for developers. Medium confidence: a soft November inflation print on December 9 would revive talk of a cut.",
+    "wrong": "The central bank cuts on December 17, or a one-year bill auction clears below 25%.",
+    "confidence": "medium",
+    "affects": [
+     {
+      "kind": "sector",
+      "dir": "up",
+      "name": "Banks"
+     },
+     {
+      "kind": "stock",
+      "dir": "up",
+      "t": "COMI",
+      "chg": 1.1
+     },
+     {
+      "kind": "sector",
+      "dir": "down",
+      "name": "Real estate developers"
+     },
+     {
+      "kind": "market",
+      "dir": "up",
+      "name": "T-bill yields"
+     },
+     {
+      "kind": "market",
+      "dir": "down",
+      "name": "Rate-cut odds"
+     }
+    ]
+   },
+   {
+    "headline": "Cleopatra's nine-month profit falls 23% as finance costs nearly triple",
+    "line": "Revenue rose 31.5%, but debt and overheads ate the growth.",
+    "body": "Cleopatra Hospital's consolidated profit after minorities fell 22.8% to EGP 647.8m in the nine months to September from EGP 838.9m, though revenue rose 31.5% to EGP 6.998bn (Pioneers Misr, Mubasher, Alborsa, from the December 7 disclosure). Third-quarter profit fell 6.3% to EGP 252.0m as finance costs rose 185% to EGP 166.2m (Economy Plus). The stock fell 2.7% on Sunday and 2.9% on Monday to EGP 13.51, below its 50-day average, which is below the 200-day; on twelve-month profit it trades at about 25 times earnings.",
+    "view": "The hospital group is buying growth with debt at 20%-plus rates, and until finance costs stop rising faster than revenue the shares look dear at about 25 times earnings. The desk expects them to stay under pressure into the year end. Medium confidence: a rate cut in 2027 or a sale of a stake would change the sums.",
+    "wrong": "Cleopatra closes above EGP 15.00 before December 31.",
+    "confidence": "medium",
+    "affects": [
+     {
+      "kind": "sector",
+      "dir": "down",
+      "name": "Healthcare"
+     },
+     {
+      "kind": "stock",
+      "dir": "down",
+      "t": "CLHO",
+      "chg": -2.9
+     },
+     {
+      "kind": "market",
+      "dir": "mixed",
+      "name": "EGX30"
+     }
+    ]
+   },
+   {
+    "headline": "Trade deficit widens 42% to $5.3bn as Sokhna Port reopens",
+    "line": "More imports mean more dollar demand just as the IMF program ends.",
+    "body": "Egypt's trade deficit widened 42% to $5.3bn in September from $3.8bn a year earlier (CAPMAS via Daily News Egypt; Egypt Today). On Monday President Sisi opened the upgraded Sokhna Port on the Gulf of Suez, saying more than EGP 2tn has gone into transport since 2014 (Daily News Egypt, Splash247). A decree published on December 6 lets the Treasury take 15% of Mostakbal Misr's yearly surplus and 10% of the Sovereign Fund's real returns (EnterpriseAM).",
+    "view": "The wider gap is the pound's main structural pressure once the IMF money stops after December 15; remittances and the canal cover it for now, so the dollar stays below EGP 56.50 through December 17. The new port capacity helps Alexandria Containers' transit cargo only over years. Low confidence on the ports angle; medium on the pound.",
+    "wrong": "The central bank's dollar rate closes above EGP 56.50 before December 17.",
+    "confidence": "medium",
+    "affects": [
+     {
+      "kind": "sector",
+      "dir": "down",
+      "name": "Importers"
+     },
+     {
+      "kind": "sector",
+      "dir": "up",
+      "name": "Ports"
+     },
+     {
+      "kind": "stock",
+      "dir": "up",
+      "t": "ALCN",
+      "chg": -0.8
+     },
+     {
+      "kind": "market",
+      "dir": "down",
+      "name": "Pound"
+     }
+    ]
+   },
+   {
+    "headline": "OCI holders get Orascom Construction shares today after a 3.8% rise",
+    "line": "New holders abroad may sell once the shares land.",
+    "body": "Orascom Construction rose 3.8% to EGP 750 on Monday, after falling 2.1% on Sunday, and is up 74.4% this year. Its new shares from the OCI deal are credited to eligible OCI holders from December 8 and trade in Abu Dhabi from the same day; undistributed shares are held with Abu Dhabi's central depository (Mubasher).",
+    "view": "Holders who received shares rather than chose them tend to sell, and after a 74% rise this year the stock has little room for that. The desk expects it to give back part of Monday's gain this week. Low confidence: the share count and the size of OCI's foreign holder base are not yet clear.",
+    "wrong": "Orascom Construction closes above EGP 800 before December 31.",
+    "confidence": "low",
+    "affects": [
+     {
+      "kind": "sector",
+      "dir": "mixed",
+      "name": "Construction"
+     },
+     {
+      "kind": "stock",
+      "dir": "down",
+      "t": "ORAS",
+      "chg": 3.8
+     }
+    ]
+   }
+  ],
+  "flows": {
+   "title": "Who bought and who sold",
+   "sub": "Net EGX equity flows, Mon, Dec 7, EGP bn · Youm7 and Al Osboa; Amwal Alghad gives the same directions with smaller sums",
+   "confirmed": true,
+   "rows": [
+    {
+     "who": "Egyptian investors",
+     "net": -0.108
+    },
+    {
+     "who": "Arab investors",
+     "net": 0.0137
+    },
+    {
+     "who": "Foreign investors",
+     "net": 0.0944
+    }
+   ],
+   "read": "Foreign institutions bought a net EGP 98.5m and Arab institutions EGP 14.6m while Egyptian individuals sold EGP 81m, on about EGP 7.8bn of turnover with foreigners 8.5% of trading. On Sunday Arabs sold a net EGP 49.1m and Egyptians bought EGP 35.6m, with foreigners under 1% of trading. No offering or block trade distorted either session."
+  },
+  "views": [
+   {
+    "call": "The dollar stays below EGP 56.50 through the central bank's December 17 meeting",
+    "status": "on track",
+    "note": "From 54.76. Monday: 54.12, near its strongest in a year; the IMF board meets December 11. Wrong if it closes above EGP 56.50; judged December 17."
+   },
+   {
+    "call": "The one-year T-bill yield stays above 25% through the December 17 meeting",
+    "status": "on track",
+    "note": "From 26.36% at the December 3 auction; the 273-day cleared at 26.23% on December 6. Wrong if an auction clears below 25%; judged December 17."
+   },
+   {
+    "call": "Egypt Aluminium returns to EGP 335–345 by end of December",
+    "status": "open",
+    "note": "From EGP 317.00. Monday: EGP 294.09, EGP 4.09 above the EGP 290 test."
+   },
+   {
+    "call": "Palm Hills eases to EGP 10.20–10.80 by end of December",
+    "status": "open",
+    "note": "From EGP 11.47. Monday: EGP 11.43 (+3.0%). Wrong if it closes above EGP 12.50."
+   },
+   {
+    "call": "Brent stays below $100 through December 31",
+    "status": "on track",
+    "note": "From $91.63. Monday: $89.89, a third straight loss. Wrong if Brent settles above $100; judged December 31."
+   }
+  ]
+ },
+ "global": {
+  "finding": "Tesla's 10.4% fall after its SpaceX merger talks ended and Nvidia's fourth straight loss took the Nasdaq down 1.49% on Monday, a second losing day, before a Fed hike that all 93 economists in a Reuters poll expect on Wednesday.",
+  "next": "The Fed and Broadcom on December 9, US inflation and Costco on December 10, Oracle on December 14.",
+  "close": {
+   "title": "Monday's close",
+   "groups": [
+    {
+     "name": "USA",
+     "rows": [
+      {
+       "label": "S&P 500",
+       "value": "7,222.54",
+       "change": -1.02,
+       "lead": true
+      },
+      {
+       "label": "Nasdaq",
+       "value": "23,826.04",
+       "change": -1.49
+      },
+      {
+       "label": "Dow Jones",
+       "value": "50,420.61",
+       "change": -0.67
+      }
+     ]
+    },
+    {
+     "name": "Global",
+     "rows": [
+      {
+       "label": "Brent, $ per barrel (February)",
+       "value": "89.89",
+       "change": -1.9
+      },
+      {
+       "label": "Gold, $ per ounce",
+       "value": "3,784.80",
+       "change": 0.04
+      },
+      {
+       "label": "Dollar index",
+       "value": "104.68",
+       "change": -0.26
+      },
+      {
+       "label": "Bitcoin, $",
+       "value": "47,515",
+       "change": 8.51
+      }
+     ]
+    }
+   ],
+   "note": "Monday's closes. Brent is the February contract's Monday settlement, gold in dollars the spot price and the dollar index Monday's close; Bitcoin is a Tuesday morning price."
+  },
+  "board": {
+   "horizon": "US sectors · next 1–4 weeks",
+   "helped": [
+    {
+     "name": "AI applications: Meta, Microsoft",
+     "why": "Meta rose 4.0% on Muse's EU launch and Microsoft 1.9% on Monday as the chip makers fell.",
+     "confidence": "low"
+    },
+    {
+     "name": "Steady earners: Costco, Walmart",
+     "why": "Costco, at $1,096.83, reports on December 10 against a consensus of $4.94 a share, up from $4.50 (AlphaStreet; one source).",
+     "confidence": "low"
+    }
+   ],
+   "hurt": [
+    {
+     "name": "AI infrastructure: Nvidia, Broadcom, Intel",
+     "why": "Nvidia is 45% below its October record with its 10-Q late; Intel fell 4.9% and Broadcom 2.2% before its December 9 results.",
+     "confidence": "medium"
+    },
+    {
+     "name": "Pricey software: Rubrik, SailPoint",
+     "why": "Both fell about 10% on Monday after a WSJ column put the median cybersecurity stock above 67 times next year's earnings (TIKR).",
+     "confidence": "low"
+    }
+   ]
+  },
+  "stocksNote": "<b>Tesla fell 10.4% to $368.08 and Nvidia 5.8% to $130.82</b> on Monday; Intel lost 4.9% to $55.64 with the chip makers, while Meta rose 4.0% to $650.80 and Microsoft 1.9% to $458.72.",
+  "week": [
+   {
+    "day": "Wed, Dec 9",
+    "event": "Federal Reserve decision; Broadcom results (expected)",
+    "impact": "high",
+    "why": "A quarter-point rise is near 95% priced; Broadcom faces a consensus near $3.83 a share on $34.88bn of revenue, the test of AI spending."
+   },
+   {
+    "day": "Thu, Dec 10",
+    "event": "US November inflation; Costco results (expected)",
+    "impact": "high",
+    "why": "The first inflation reading after the Fed's expected rise; Costco's consensus is $4.94 a share on $74.85bn of revenue (AlphaStreet)."
+   },
+   {
+    "day": "Fri, Dec 11",
+    "event": "Walmart trades without its $0.2475 dividend",
+    "impact": "low",
+    "why": "A routine payout."
+   },
+   {
+    "day": "Mon, Dec 14",
+    "event": "Oracle results (expected); Meta trades without its $0.525 dividend",
+    "impact": "high",
+    "why": "Oracle's bookings and funding plans are the test of its OpenAI exposure after its CDS hit a record."
+   },
+   {
+    "day": "Thu, Dec 17",
+    "event": "European Central Bank and Bank of England decisions",
+    "impact": "medium",
+    "why": "Both decide the same day as Egypt's central bank; a hawkish turn would add to dollar strength."
+   }
+  ],
+  "calls": [
+   {
+    "headline": "Tesla sinks 10.4% as SpaceX merger talks end over valuation",
+    "body": "Tesla said on Monday it had ended merger talks with SpaceX after the two failed to agree on terms including valuation; special committees had been exploring a deal since October (Reuters via Yahoo Finance). At the December 4 close Tesla was worth $1.62tn and SpaceX $1.79tn. Tesla closed down 10.4% at $368.08, 18.2% lower this year, and the S&P 500 fell 1.02% to 7,222.54 (Yahoo Finance).",
+    "view": "The merger premium built over two months is gone and Tesla trades again on its car and robotaxi business, two days before a Fed hike that weighs on long-duration growth stocks. The desk does not expect it to regain its pre-collapse level this month. Medium confidence: Musk could reopen talks or announce another deal.",
+    "wrong": "Tesla closes back above $410, its level before the talks ended, before December 31.",
+    "confidence": "medium",
+    "affects": [
+     {
+      "kind": "sector",
+      "dir": "down",
+      "name": "Autos"
+     },
+     {
+      "kind": "stock",
+      "dir": "down",
+      "t": "TSLA",
+      "chg": -10.4
+     },
+     {
+      "kind": "market",
+      "dir": "down",
+      "name": "Nasdaq"
+     }
+    ]
+   },
+   {
+    "headline": "Nvidia's delayed filing extends its slide to a fourth day",
+    "line": "A governance discount sits on the market's largest AI name before Broadcom reports.",
+    "body": "Nvidia fell 5.8% to $130.82 on Monday, its fourth straight loss, leaving it 45% below its October record. It filed a late-filing notice on December 4 for the quarter to October 25, disclosed material weaknesses in its reporting controls during an independent board inquiry, and said earlier control conclusions should no longer be relied on (Yahoo Finance). Intel fell 4.9% to $55.64 and Broadcom 2.2% to $310.32 as chip stocks sold off (MarketBeat). Broadcom reports on December 9, with a consensus near $3.83 a share on $34.88bn of revenue (Gotrade, citing TipRanks).",
+    "view": "Until the 10-Q is filed with a clean audit opinion, Nvidia carries a governance discount on top of the worry over AI spending, and the chips trail the market. Medium confidence: a filing on time with no restatement would lift it quickly.",
+    "wrong": "Nvidia closes above $150 before December 31.",
+    "confidence": "medium",
+    "notice": "Semafor reported that some Nvidia directors want more time than the December 9 deadline; reported by one source, not confirmed; the view does not rely on it.",
+    "affects": [
+     {
+      "kind": "sector",
+      "dir": "down",
+      "name": "Semiconductors"
+     },
+     {
+      "kind": "stock",
+      "dir": "down",
+      "t": "NVDA",
+      "chg": -5.8
+     },
+     {
+      "kind": "stock",
+      "dir": "down",
+      "t": "INTC",
+      "chg": -4.9
+     },
+     {
+      "kind": "stock",
+      "dir": "down",
+      "t": "AVGO",
+      "chg": -2.2
+     },
+     {
+      "kind": "market",
+      "dir": "down",
+      "name": "Nasdaq"
+     }
+    ]
+   },
+   {
+    "headline": "All 93 economists expect a Fed hike to 4.00–4.25% on Wednesday",
+    "line": "The rise is priced; the signal for 2027 is not.",
+    "body": "All 93 economists in a Reuters poll expect a quarter-point rise on December 9, and 52 see at least one more, mostly by the end of March (EnterpriseAM, citing Reuters); futures put the odds near 95% despite President Trump demanding a \"giant\" cut (FinanceFeeds). November consumer prices follow on December 10. The 10-year Treasury yields about 5.01% and the VIX closed at 23.26.",
+    "view": "With the hike priced, the projections for 2027 decide the reaction: more rises would keep the 10-year above 5% and pressure the Nasdaq more than the Dow, which leans to banks and industrials. Medium confidence: a soft inflation print on Thursday could quickly reverse the yield move.",
+    "wrong": "The Fed holds on December 9, or the 10-year yield closes below 4.70% before December 31.",
+    "confidence": "medium",
+    "affects": [
+     {
+      "kind": "sector",
+      "dir": "down",
+      "name": "Technology"
+     },
+     {
+      "kind": "sector",
+      "dir": "mixed",
+      "name": "Banks"
+     },
+     {
+      "kind": "stock",
+      "dir": "mixed",
+      "t": "JPM",
+      "chg": 0.4
+     },
+     {
+      "kind": "market",
+      "dir": "up",
+      "name": "Treasury yields"
+     },
+     {
+      "kind": "market",
+      "dir": "down",
+      "name": "S&P 500"
+     }
+    ]
+   },
+   {
+    "headline": "Meta rises 4.0% as its Muse agent launches across the EU",
+    "line": "A product win on a day the AI hardware names fell.",
+    "body": "Meta opened its Muse personal AI agent to adults across the European Union on December 7 (9to5Mac; Tech Times) and closed up 4.0% at $650.80, outperforming the Nasdaq by about 5.5 points. Microsoft rose 1.9% and Apple 1.0% on the same day. Meta trades without its $0.525 dividend on December 14.",
+    "view": "The market is rewarding AI products that already reach users over the chips and data centers behind them, which favors Meta into Broadcom's and Oracle's results. Low confidence: one launch day, and EU privacy rules on training data are a risk.",
+    "wrong": "Meta closes below $600 before December 31.",
+    "confidence": "low",
+    "affects": [
+     {
+      "kind": "sector",
+      "dir": "up",
+      "name": "Internet"
+     },
+     {
+      "kind": "stock",
+      "dir": "up",
+      "t": "META",
+      "chg": 4.0
+     },
+     {
+      "kind": "stock",
+      "dir": "up",
+      "t": "MSFT",
+      "chg": 1.9
+     }
+    ]
+   }
+  ],
+  "views": [
+   {
+    "call": "The Nasdaq trails the Dow through December 31",
+    "status": "on track",
+    "note": "From 24,186.78 against 50,760.79. Monday: the Nasdaq 23,826.04 (-1.5% since), the Dow 50,420.61 (-0.7%). Wrong if the Nasdaq does better than the Dow by December 31."
+   }
+  ]
+ },
+ "pages": {
+  "egx": {
+   "finding": "The EGX30 rose 1.01% to 51,325.30 on Monday after Sunday's 0.19% fall to 50,810.81, with foreign institutions buying; the EGX70 EWI rose 0.23% to 17,381.40.",
+   "session": {
+    "turnover": 7.8,
+    "vs90": null,
+    "breadth": null
+   },
+   "outlook": {
+    "bull": {
+     "sectors": [
+      {
+       "name": "Banks",
+       "confidence": "medium",
+       "why": "The one-year bill is at 26.36% against a 20% deposit rate and a Fed hike on December 9 makes a cut on December 17 unlikely; foreign institutions bought a net EGP 98.5m on Monday and CIB rose to EGP 126.89."
+      }
+     ],
+     "stocks": [
+      {
+       "t": "EGAL",
+       "range": [
+        335,
+        345
+       ],
+       "dp": 0,
+       "by": "end of December",
+       "confidence": "low",
+       "why": "A return toward its 50-day average of about EGP 318 and above, backed by first-quarter profit of EGP 4.93bn (+104%). At EGP 294.09 it is only EGP 4.09 above the EGP 290 that would end the call.",
+       "wrong": "it closes below EGP 290."
+      }
+     ]
+    },
+    "bear": {
+     "sectors": [
+      {
+       "name": "Fertilizers",
+       "confidence": "medium",
+       "why": "Egypt cut December LNG imports about 36% from a year earlier and the Abu Qir–Mopco study is early; Abu Qir, at EGP 70.83, is about 13% under its 50-day average."
+      },
+      {
+       "name": "Healthcare",
+       "confidence": "medium",
+       "why": "Cleopatra's nine-month profit fell 22.8% as finance costs nearly tripled in the third quarter; the stock is at EGP 13.51, below its 50-day and 200-day averages."
+      },
+      {
+       "name": "Real estate developers",
+       "confidence": "low",
+       "why": "Bills above 26% keep credit dear for buyers and builders; Palm Hills rose 3.0% to EGP 11.43 on Monday but is still below its 50-day average."
+      }
+     ],
+     "stocks": [
+      {
+       "t": "PHDC",
+       "range": [
+        10.2,
+        10.8
+       ],
+       "dp": 1,
+       "by": "end of December",
+       "confidence": "low",
+       "why": "At EGP 11.43, below its 50-day average, which crossed below the 200-day in late November. Nine-month attributable profit fell 4.7% to EGP 3.37bn as the gross margin dropped to 35.1% from 40.8%; the Ras El-Hekma sales booked in the third quarter argue against a deeper fall.",
+       "wrong": "it closes above EGP 12.50."
+      }
+     ]
+    }
+   },
+   "news": [
+    {
+     "headline": "Cleopatra's nine-month profit falls 23% to EGP 648m",
+     "text": "Consolidated profit after minorities was EGP 647.8m against EGP 838.9m as revenue rose 31.5% to EGP 6.998bn; third-quarter finance costs rose 185% to EGP 166.2m. The stock fell 2.9% to EGP 13.51 on Monday.",
+     "source": "Pioneers Misr",
+     "url": "https://pioneersmisr.com/125186/",
+     "impact": "bearish",
+     "affects": [
+      {
+       "kind": "sector",
+       "dir": "down",
+       "name": "Healthcare"
+      },
+      {
+       "kind": "stock",
+       "dir": "down",
+       "t": "CLHO",
+       "chg": -2.9
+      }
+     ]
+    },
+    {
+     "headline": "CIB leads a EGP 10bn loan for Alexandria's coast defenses",
+     "text": "CIB led seven banks in a four-year EGP 10.02bn loan to Kased Kheir, putting up EGP 4.28bn; National Bank of Egypt lent EGP 2bn. CIB rose 1.1% to EGP 126.89.",
+     "source": "Daily News Egypt",
+     "url": "https://dailynewsegypt.com/2026/12/07/cib-leads-seven-bank-consortium-in-egp-10-02bn-loan-to-kased-kheir/",
+     "impact": "bullish",
+     "affects": [
+      {
+       "kind": "sector",
+       "dir": "up",
+       "name": "Banks"
+      },
+      {
+       "kind": "stock",
+       "dir": "up",
+       "t": "COMI",
+       "chg": 1.1
+      }
+     ]
+    },
+    {
+     "headline": "OCI holders receive Orascom Construction shares from today",
+     "text": "The shares are credited to eligible OCI holders and trade in Abu Dhabi from December 8. The stock rose 3.8% to EGP 750 on Monday, up 74.4% this year.",
+     "source": "Mubasher",
+     "url": "https://www.mubasher.info/news/21591639/",
+     "impact": "mixed",
+     "affects": [
+      {
+       "kind": "sector",
+       "dir": "mixed",
+       "name": "Construction"
+      },
+      {
+       "kind": "stock",
+       "dir": "mixed",
+       "t": "ORAS",
+       "chg": 3.8
+      }
+     ]
+    },
+    {
+     "headline": "Tanmiya jumps 15% in two days on a EGP 130m share call",
+     "text": "Tanmiya for Real Estate Investment rose 5.4% on Sunday and 8.8% on Monday to EGP 5.92 after asking shareholders for EGP 130m to turn its Wadi Hof land into an industrial complex.",
+     "source": "Youm7",
+     "url": "https://www.youm7.com/story/2026/12/6/تنمية-تطلب-130مليونا-من-المساهمين-لتحويل-أرض-وادي-حوف-لمجمع/7644775",
+     "impact": "bullish",
+     "affects": [
+      {
+       "kind": "sector",
+       "dir": "up",
+       "name": "Real estate"
+      },
+      {
+       "kind": "stock",
+       "dir": "up",
+       "t": "TANM",
+       "chg": 8.8,
+       "name": "Tanmiya"
+      }
+     ]
+    },
+    {
+     "headline": "Regulator cancels four brokers' licenses, including Beta Capital",
+     "text": "The Financial Regulatory Authority canceled the licenses of four securities firms for failing to fix violations and gave real estate valuers until March 31, 2027 to apply new standards.",
+     "source": "Al Mal",
+     "url": "https://almalnews.com/2152156/«الرقابة-المالية»-تقرر-إلغاء-تراخيص-4-شركات/",
+     "impact": "mixed",
+     "affects": [
+      {
+       "kind": "sector",
+       "dir": "mixed",
+       "name": "Brokers"
+      }
+     ]
+    }
+   ]
+  },
+  "egp": {
+   "finding": "The central bank's dollar rate closed Monday at 53.99 buy and 54.12 sell, up 0.23% from Thursday and within about 1.4% of the pound's strongest in a year, before November inflation and the Fed on Wednesday.",
+   "rates": [
+    {
+     "label": "Dollar, central bank (Monday close)",
+     "value": "53.99 buy / 54.12 sell"
+    },
+    {
+     "label": "6-month / 1-year T-bill (December 3 auction)",
+     "value": "25.69% / 26.36%"
+    },
+    {
+     "label": "91-day / 273-day T-bill (December 6 auction)",
+     "value": "25.13% / 26.23%"
+    },
+    {
+     "label": "Overnight deposit / lending",
+     "value": "20% / 21%, raised October 29; next meeting December 17"
+    },
+    {
+     "label": "Fed, December 9",
+     "value": "All 93 economists in a Reuters poll expect a rise to 4.00–4.25%"
+    }
+   ],
+   "drivers": [
+    {
+     "name": "The IMF's final review",
+     "confidence": "high",
+     "why": "The board meets on December 11 on the eighth and final review and the third resilience review, with about $2.3bn on the table, four days before the program expires on December 15 (EnterpriseAM, Al Borsa)."
+    },
+    {
+     "name": "The Saudi deposit pushed out",
+     "confidence": "high",
+     "why": "$5bn moved from short- to long-term liabilities, repaid monthly from April 2027 to September 2028; no new cash, but less near-term pressure on reserves of $57.5bn (Hapi, Masrawy, Asharq Bloomberg)."
+    },
+    {
+     "name": "Suez Canal's recovery",
+     "confidence": "high",
+     "why": "$780m in November, up 105% from $380m a year earlier (Zawya, Forbes Middle East); container capacity through the canal reached a post-crisis 3.4m TEU in October (WorldCargo News)."
+    },
+    {
+     "name": "Foreign debt outflows",
+     "confidence": "medium",
+     "why": "Foreigners sold a net $576m of Egyptian government debt on December 1 and $87m on December 2, after buying $842.2m the week before (Al-Ain, citing EGX data; EnterpriseAM), as a Fed hike narrows the carry."
+    },
+    {
+     "name": "A Fed hike",
+     "confidence": "medium",
+     "why": "All 93 economists in a Reuters poll expect a quarter-point rise to 4.00–4.25% on December 9, and 52 see another by March (EnterpriseAM); the dollar index eased 0.26% to 104.68 on Monday, still near its highest since March 2025."
+    },
+    {
+     "name": "A wider trade gap",
+     "confidence": "medium",
+     "why": "The September deficit widened 42% to $5.3bn from $3.8bn a year earlier (CAPMAS via Daily News Egypt, Egypt Today); Brent's fall to $89.89 trims the fuel bill."
+    },
+    {
+     "name": "Record remittances",
+     "confidence": "high",
+     "why": "$13bn in July–September, up 20.4%, and $38.2bn in nine months, the economy's largest single source of dollars (central bank via EnterpriseAM)."
+    },
+    {
+     "name": "Inflation outlook",
+     "confidence": "medium",
+     "why": "The central bank now forecasts 13% average inflation in 2026/27, down from 15.2%–17.8% (Business Today Egypt; one source), though November's PMI put input costs at an eight-year high."
+    }
+   ],
+   "view": {
+    "headline": "The IMF and foreign buying hold the dollar below EGP 56.50",
+    "confidence": "medium",
+    "body": "The pound held at 54.12 on Monday, within about 1.4% of its strongest in a year, and foreign institutions returned as net buyers of shares. The IMF's $2.3bn on December 11, canal revenue of $780m in November and bills above 26% should keep the dollar below EGP 56.50 through the December 17 meeting, despite a September trade gap of $5.3bn. The risk is a Fed that hikes on December 9 and signals more.",
+    "wrong": "The dollar closes above EGP 56.50 before December 17, or the IMF board delays the review.",
+    "affects": [
+     {
+      "kind": "sector",
+      "dir": "mixed",
+      "name": "Banks"
+     },
+     {
+      "kind": "sector",
+      "dir": "down",
+      "name": "Importers"
+     },
+     {
+      "kind": "sector",
+      "dir": "up",
+      "name": "Exporters"
+     },
+     {
+      "kind": "market",
+      "dir": "up",
+      "name": "Pound"
+     },
+     {
+      "kind": "market",
+      "dir": "mixed",
+      "name": "T-bill yields"
+     }
+    ]
+   },
+   "news": [
+    {
+     "headline": "Trade deficit widens 42% to $5.3bn in September",
+     "text": "The gap rose from $3.8bn a year earlier, CAPMAS figures released on Monday show, adding to dollar demand as the IMF program ends on December 15.",
+     "source": "Daily News Egypt",
+     "url": "https://dailynewsegypt.com/2026/12/07/egypts-trade-deficit-widens-42-to-5-3bn-in-september-2026-capmas/",
+     "impact": "bearish",
+     "affects": [
+      {
+       "kind": "sector",
+       "dir": "down",
+       "name": "Importers"
+      },
+      {
+       "kind": "market",
+       "dir": "down",
+       "name": "Pound"
+      }
+     ]
+    },
+    {
+     "headline": "Treasury to take 15% of Mostakbal Misr's yearly surplus",
+     "text": "Decree 536 of 2026, published on December 6, also gives the Treasury 10% of the Sovereign Fund of Egypt's real annual returns.",
+     "source": "EnterpriseAM",
+     "url": "https://enterpriseam.com/egypt/2026/12/08/the-treasury-will-take-an-automatic-annual-cut-of-mostakbal-misrs-development-zone-surplus-and-sovereign-fund-returns/",
+     "impact": "mixed",
+     "affects": [
+      {
+       "kind": "market",
+       "dir": "down",
+       "name": "Budget deficit"
+      }
+     ]
+    },
+    {
+     "headline": "Post-IMF economic program unveiled on December 12",
+     "text": "A conference at Cairo University will present the 2027–2030 National Economic Transformation Program, the plan for the years after the IMF program.",
+     "source": "Egypt Independent",
+     "url": "https://www.egyptindependent.com/details-of-egypts-post-imf-plan-to-be-announced-on-december-12/",
+     "impact": "mixed",
+     "affects": [
+      {
+       "kind": "market",
+       "dir": "mixed",
+       "name": "Pound"
+      }
+     ]
+    },
+    {
+     "headline": "Sisi opens the upgraded Sokhna Port after EGP 2tn transport drive",
+     "text": "The port on the Gulf of Suez was inaugurated on Monday; more than EGP 2tn has gone into transport since 2014.",
+     "source": "Daily News Egypt",
+     "url": "https://dailynewsegypt.com/2026/12/07/al-sisi-inaugurates-upgraded-sokhna-port-as-egypt-invests-egp-2trn-in-transport-infrastructure/",
+     "impact": "bullish",
+     "affects": [
+      {
+       "kind": "sector",
+       "dir": "up",
+       "name": "Ports"
+      }
+     ]
+    }
+   ]
+  },
+  "us": {
+   "finding": "The S&P 500 fell 1.02% to 7,222.54 and the Nasdaq 1.49% to 23,826.04 on Monday, a second straight loss, as Tesla sank 10.4% and Nvidia 5.8%.",
+   "rates": [
+    {
+     "label": "December 9 Fed decision",
+     "value": "All 93 economists in a Reuters poll expect a quarter-point rise to 4.00–4.25%; futures near 95%"
+    },
+    {
+     "label": "After December",
+     "value": "52 of the 93 expect at least one more rise, mostly by the end of March (EnterpriseAM, citing Reuters)"
+    },
+    {
+     "label": "US November CPI",
+     "value": "Thursday, December 10, 3:30pm Cairo"
+    }
+   ],
+   "afterBell": [
+    {
+     "name": "Asia, Tuesday",
+     "move": "Nikkei +0.7%, Kospi +0.6%",
+     "why": "Asian markets steadied in early trade after Nvidia's slide (MLQ)."
+    },
+    {
+     "name": "Bitcoin, Tuesday",
+     "move": "About $47,500",
+     "why": "Up from a weekend low near $41,000 after BlackRock and Coinbase backed upgrades against quantum-computing threats (Fortune)."
+    },
+    {
+     "name": "Hormuz",
+     "move": "Iran sets terms",
+     "why": "Iran says it will reopen the strait only once the US lifts its naval blockade and ends the war (WANA)."
+    }
+   ],
+   "outlook": {
+    "bull": {
+     "sectors": [
+      {
+       "name": "AI applications",
+       "confidence": "low",
+       "why": "Meta rose 4.0% on its Muse agent's EU launch and Microsoft 1.9% on Monday while the Nasdaq fell 1.49%."
+      },
+      {
+       "name": "Steady earners",
+       "confidence": "low",
+       "why": "Costco, at $1,096.83 before its December 10 results, faces a consensus of $4.94 a share against $4.50 a year earlier (AlphaStreet; one source)."
+      }
+     ],
+     "stocks": []
+    },
+    "bear": {
+     "sectors": [
+      {
+       "name": "AI infrastructure",
+       "confidence": "medium",
+       "why": "Nvidia is 45% below its October record with its 10-Q late and material weaknesses disclosed; Broadcom reports on December 9 after a 2.2% fall to $310.32."
+      },
+      {
+       "name": "Pricey software",
+       "confidence": "low",
+       "why": "Rubrik and SailPoint fell about 10% on Monday after a WSJ column put the median cybersecurity stock above 67 times next year's earnings."
+      }
+     ],
+     "stocks": []
+    }
+   },
+   "news": [
+    {
+     "headline": "Tesla ends SpaceX merger talks; shares sink 10.4%",
+     "text": "The two failed to agree on terms including valuation; Tesla was worth $1.62tn and SpaceX $1.79tn at the December 4 close. Tesla closed at $368.08.",
+     "source": "Reuters (via Yahoo Finance)",
+     "url": "https://finance.yahoo.com/news/factbox-tesla-spacex-end-merger-143811620.html",
+     "impact": "bearish",
+     "affects": [
+      {
+       "kind": "sector",
+       "dir": "down",
+       "name": "Autos"
+      },
+      {
+       "kind": "stock",
+       "dir": "down",
+       "t": "TSLA",
+       "chg": -10.4
+      }
+     ]
+    },
+    {
+     "headline": "Nvidia falls 5.8% for a fourth loss as its 10-Q runs late",
+     "text": "Nvidia disclosed material weaknesses in its reporting controls during a board inquiry and said earlier control conclusions should not be relied on; it is 45% below its October record.",
+     "source": "Yahoo Finance",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-delays-10-q-says-122219396.html",
+     "impact": "bearish",
+     "affects": [
+      {
+       "kind": "sector",
+       "dir": "down",
+       "name": "Semiconductors"
+      },
+      {
+       "kind": "stock",
+       "dir": "down",
+       "t": "NVDA",
+       "chg": -5.8
+      }
+     ]
+    },
+    {
+     "headline": "Intel drops 4.9% as chip stocks sell off",
+     "text": "Intel closed at $55.64 with no news of its own as AMD fell about 5% and the chip index slid.",
+     "source": "MarketBeat",
+     "url": "https://www.marketbeat.com/instant-alerts/price-intel-nasdaq-intc-shares-down-49-heres-why-2026-12-07/",
+     "impact": "bearish",
+     "affects": [
+      {
+       "kind": "stock",
+       "dir": "down",
+       "t": "INTC",
+       "chg": -4.9
+      }
+     ]
+    },
+    {
+     "headline": "Meta gains 4.0% as Muse launches across the EU",
+     "text": "Meta opened its Muse personal AI agent to adults across the European Union on December 7 and closed at $650.80.",
+     "source": "9to5Mac",
+     "url": "https://9to5mac.com/2026/12/07/metas-muse-ai-agent-expands-to-the-eu-following-us-charm-hardware-release/",
+     "impact": "bullish",
+     "affects": [
+      {
+       "kind": "sector",
+       "dir": "up",
+       "name": "Internet"
+      },
+      {
+       "kind": "stock",
+       "dir": "up",
+       "t": "META",
+       "chg": 4.0
+      }
+     ]
+    },
+    {
+     "headline": "Modexus jumps 32.6% on a reported $15bn Samsung bid",
+     "text": "The HVAC maker for data centers had been up almost 50% earlier on Monday as Samsung's rumored acquisition appeared imminent; no deal has been announced.",
+     "source": "Investor's Business Daily",
+     "url": "https://www.investors.com/news/samsung-modexus-modine-manufacturing-ai-data-center/",
+     "impact": "bullish",
+     "affects": [
+      {
+       "kind": "sector",
+       "dir": "up",
+       "name": "Industrials"
+      },
+      {
+       "kind": "stock",
+       "dir": "up",
+       "t": "MOD",
+       "chg": 32.6,
+       "name": "Modexus"
+      }
+     ]
+    },
+    {
+     "headline": "Bank of America upgrades Roblox, lifting it 8.0%",
+     "text": "Analyst Omar Dessouky moved the stock to Buy from Neutral and raised his target to $80 from $48, citing AI tools that cut the cost of making games.",
+     "source": "TIKR",
+     "url": "https://www.tikr.com/blog/bank-of-americas-80-target-says-robloxs-selloff-went-too-far",
+     "impact": "bullish",
+     "affects": [
+      {
+       "kind": "sector",
+       "dir": "up",
+       "name": "Gaming"
+      },
+      {
+       "kind": "stock",
+       "dir": "up",
+       "t": "RBLX",
+       "chg": 8.0,
+       "name": "Roblox"
+      }
+     ]
+    }
+   ]
+  },
+  "global": {
+   "finding": "Brent fell 1.9% to $89.89 on Monday, its third straight loss and lowest since November 23, on forecasts of a supply surplus, while Iran said it will reopen Hormuz only once the US lifts its blockade.",
+   "notes": {
+    "brent": "Egypt imports fuel and LNG: Brent's February contract settled at $89.89 on Monday, down 1.9% and about 3.3% below the last desk's close, as the IEA sees supply exceeding demand; Hormuz stays shut.",
+    "gold_usd": "Sets the base for Egyptian gold: $3,784.80 on Monday, little changed; the 24K gram rose to EGP 6,775.",
+    "dxy": "104.68 on Monday, down 0.26% and still near its highest since March 2025; the pound closed at 54.12.",
+    "btc": "A gauge of risk appetite: about $47,500 on Tuesday morning, up 8.5% from Saturday and from a weekend low near $41,000."
+   },
+   "news": [
+    {
+     "headline": "Brent falls 1.9% to $89.89, a third straight loss",
+     "text": "The February contract settled at its lowest since November 23 on forecasts of a supply surplus.",
+     "source": "Yahoo Finance",
+     "url": "https://finance.yahoo.com/energy/articles/oil-slips-third-session-concerns-005405197.html",
+     "impact": "bearish",
+     "affects": [
+      {
+       "kind": "market",
+       "dir": "down",
+       "name": "Brent"
+      }
+     ]
+    },
+    {
+     "headline": "Iran will reopen Hormuz only if the US lifts its blockade",
+     "text": "Foreign Ministry spokesman Esmaeil Baghaei said the strait reopens once the US ends its naval blockade and the war.",
+     "source": "WANA",
+     "url": "https://wanaen.com/lifting-the-naval-blockade-and-ending-the-war-are-tehrans-demands/",
+     "impact": "bullish",
+     "affects": [
+      {
+       "kind": "sector",
+       "dir": "down",
+       "name": "Shipping"
+      },
+      {
+       "kind": "market",
+       "dir": "up",
+       "name": "Brent"
+      }
+     ]
+    },
+    {
+     "headline": "China's November exports jump 30.2%, imports 41.8%",
+     "text": "Exports reached $429.7bn, leaving a $117.5bn surplus, customs data showed.",
+     "source": "South China Morning Post",
+     "url": "https://amp.scmp.com/economy/china-economy/article/3377216/china-exports-jump-302-imports-surge-418-november-trade-surplus-nears-record",
+     "impact": "bullish",
+     "affects": [
+      {
+       "kind": "market",
+       "dir": "up",
+       "name": "World markets"
+      }
+     ]
+    },
+    {
+     "headline": "Stoxx 600 slips 0.25% as Vestas sinks 18.5%",
+     "text": "The wind-turbine maker fell on a turbine blade failure; European shares edged lower with tech.",
+     "source": "AOL (Reuters)",
+     "url": "https://www.aol.com/articles/european-shares-edge-lower-tech-082525000.html",
+     "impact": "bearish",
+     "affects": [
+      {
+       "kind": "market",
+       "dir": "down",
+       "name": "European stocks"
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

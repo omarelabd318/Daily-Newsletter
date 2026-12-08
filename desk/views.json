@@ -28,7 +28,15 @@
     "AMOC"
    ],
    "status": "open",
-   "updates": []
+   "updates": [
+    {
+     "date": "2026-12-08",
+     "text": "Brent fell 1.9% to $89.89 on Monday, a third straight loss, on forecasts of a supply surplus.",
+     "source": "Yahoo Finance",
+     "url": "https://finance.yahoo.com/energy/articles/oil-slips-third-session-concerns-005405197.html",
+     "effect": "supports"
+    }
+   ]
   },
   {
    "id": "2026-12-05-nasdaq-lags-dow",
@@ -64,6 +72,13 @@
      "source": "Nvidia (SEC filing)",
      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm",
      "effect": "supports"
+    },
+    {
+     "date": "2026-12-08",
+     "text": "Tesla's 10.4% fall after its SpaceX talks ended and Nvidia's fourth straight loss took the Nasdaq down 1.49% on Monday against 0.67% for the Dow.",
+     "source": "Reuters (via Yahoo Finance)",
+     "url": "https://finance.yahoo.com/news/factbox-tesla-spacex-end-merger-143811620.html",
+     "effect": "supports"
     }
    ]
   },
@@ -93,7 +108,15 @@
     }
    ],
    "driver": "egp-rates",
-   "updates": []
+   "updates": [
+    {
+     "date": "2026-12-08",
+     "text": "The 273-day bill cleared at 26.23% on December 6, and a Fed rise expected by all 93 economists polled leaves little room for a cut on December 17.",
+     "source": "EnterpriseAM",
+     "url": "https://enterpriseam.com/egypt/2026/12/08/fed-us-inflation-data-and-imf-board-all-report-this-week-ahead-of-cbes-last-meeting-of-the-year/",
+     "effect": "supports"
+    }
+   ]
   },
   {
    "id": "2026-12-02-phdc-rates",
@@ -189,6 +212,13 @@
      "text": "The Saudi-led coalition launched an offensive on the Houthis after a missile hit Saudi Arabia's Farasan port on the Red Sea, a risk to the Suez recovery that is adding dollars.",
      "source": "DW",
      "url": "https://www.dw.com/en/yemen-saudi-coalition-launches-operation-against-houthis/a-80150972",
+     "effect": "against"
+    },
+    {
+     "date": "2026-12-08",
+     "text": "All 93 economists in a Reuters poll expect a Fed rise to 4.00–4.25% on December 9, narrowing the carry on Egyptian bills; the dollar closed Monday at 54.12.",
+     "source": "EnterpriseAM",
+     "url": "https://enterpriseam.com/egypt/2026/12/08/fed-us-inflation-data-and-imf-board-all-report-this-week-ahead-of-cbes-last-meeting-of-the-year/",
      "effect": "against"
     }
    ],

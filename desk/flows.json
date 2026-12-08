@@ -606,6 +606,62 @@
      "url": "https://www.youm7.com/story/2026/12/3/أخبار-البورصة-اليوم-الخميس-3-12-2026/7642044"
     }
    ]
+  },
+  {
+   "date": "2026-12-06",
+   "confirmed": true,
+   "rows": {
+    "Egyptian investors": 0.0356,
+    "Arab investors": -0.0491,
+    "Foreign investors": 0.0135
+   },
+   "sources": [
+    "Youm7",
+    "Masrawy"
+   ],
+   "turnover": 6.1,
+   "links": [
+    {
+     "source": "Youm7",
+     "url": "https://www.youm7.com/story/2026/12/6/أخبار-البورصة-اليوم-الأحد-6-12-2026/7645311"
+    },
+    {
+     "source": "Masrawy",
+     "url": "https://www.masrawy.com/news/news_economy/details/2026/12/6/3089876/"
+    },
+    {
+     "source": "Youlyou",
+     "url": "https://www.youlyou.com/110969"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-07",
+   "confirmed": true,
+   "rows": {
+    "Egyptian investors": -0.108,
+    "Arab investors": 0.0137,
+    "Foreign investors": 0.0944
+   },
+   "sources": [
+    "Youm7",
+    "Al Osboa"
+   ],
+   "turnover": 7.8,
+   "links": [
+    {
+     "source": "Youm7",
+     "url": "https://www.youm7.com/story/2026/12/7/أسعار-الأسهم-بالبورصة-المصرية-اليوم-الإثنين-7-12-2026/7646589"
+    },
+    {
+     "source": "Al Osboa",
+     "url": "https://www.elaosboa.com/3046347/"
+    },
+    {
+     "source": "Amwal Alghad",
+     "url": "https://amwalalghad.com/2026/12/07/ارتفاع-جماعي-لمؤشرات-البورصة-المصرية-167/"
+    }
+   ]
   }
  ]
 }

@@ -60,6 +60,12 @@
    ],
    "news": [
     {
+     "date": "2026-12-07",
+     "text": "Led seven banks in a four-year EGP 10.02bn loan to Kased Kheir for East Alexandria's coast defenses, putting up EGP 4.28bn.",
+     "source": "Daily News Egypt",
+     "url": "https://dailynewsegypt.com/2026/12/07/cib-leads-seven-bank-consortium-in-egp-10-02bn-loan-to-kased-kheir/"
+    },
+    {
      "date": "2026-11-12",
      "text": "Chief executive Hisham Ezz Al Arab said third-quarter operating profit rose about 18% excluding one-offs in last year's quarter, and expected-loss adjustments went to a special reserve.",
      "source": "Banky",
@@ -888,6 +894,12 @@
    "sector": "Semiconductors",
    "news": [
     {
+     "date": "2026-12-08",
+     "text": "Reports fiscal fourth-quarter results on December 9 against a consensus near $3.83 a share on $34.88bn of revenue; it guided to about $34.8bn in September.",
+     "source": "Gotrade (citing TipRanks)",
+     "url": "https://www.heygotrade.com/en/news/broadcom-earnings-preview-ai-revenue-guidance/"
+    },
+    {
      "date": "2026-12-04",
      "text": "Fell 7.9% to $316.91 on the report that OpenAI's revenue run rate is about $50bn, nearly 20% below its target; results are due December 9.",
      "source": "Stocks Down Under",
@@ -1333,6 +1345,12 @@
    },
    "news": [
     {
+     "date": "2026-12-08",
+     "text": "New shares from the OCI deal are credited to eligible OCI holders and trade in Abu Dhabi from December 8; the stock rose 3.8% to EGP 750 on December 7.",
+     "source": "Mubasher",
+     "url": "https://www.mubasher.info/news/21591639/"
+    },
+    {
      "date": "2026-12-03",
      "text": "Fell 3.0% to EGP 738 as OCI set 0.3953 Orascom Construction shares per OCI share after Dutch tax, to be credited around December 8; OCI's holders meet on December 15 on its dissolution.",
      "source": "OCI (via TradingView)",
@@ -1718,10 +1736,10 @@
     "source": "TradingView"
    },
    "valuation": {
-    "source": "TradingView",
+    "source": "Company filing (EGX disclosure via Pioneers Misr and Mubasher)",
     "asOf": "2026-12-08",
-    "period": "2026-06-30",
-    "basis": "results for the 12 months to June 2026",
+    "period": "2026-09-30",
+    "basis": "results for the 12 months to September 2026; book value from TradingView, to June 2026",
     "price": 13.51,
     "rows": [
      {
@@ -1730,7 +1748,7 @@
      },
      {
       "label": "P/E",
-      "value": "39.9"
+      "value": "25.5"
      },
      {
       "label": "P/B",
@@ -1738,7 +1756,7 @@
      },
      {
       "label": "Earnings per share (12 months)",
-      "value": "EGP 0.34"
+      "value": "EGP 0.53"
      },
      {
       "label": "Book value per share",
@@ -1786,12 +1804,44 @@
    },
    "news": [
     {
+     "date": "2026-12-07",
+     "text": "Nine-month consolidated profit after minorities fell 22.8% to EGP 647.8m as revenue rose 31.5% to EGP 6.998bn; third-quarter finance costs rose 185% to EGP 166.2m.",
+     "source": "Pioneers Misr",
+     "url": "https://pioneersmisr.com/125186/"
+    },
+    {
      "date": "2026-11-18",
      "text": "Said it will file its third-quarter statements later than scheduled, without giving a new date.",
      "source": "ad-hoc-news (Sigma Capital)",
      "url": "https://www.ad-hoc-news.de/boerse/news/nebenwerte/cleopatra-hospitals-stock-flags-delay-in-financial-statements/70544940"
     }
-   ]
+   ],
+   "filed": {
+    "period": "2026-09-30",
+    "eps_ttm": 0.5291,
+    "bvps": null,
+    "profit_ttm": 776676000.0,
+    "shares": 1467800000.0,
+    "how": "647,795,000 this year to date + 967,800,000 last year - 838,919,000 a year earlier",
+    "source": "EGX disclosure via Pioneers Misr and Mubasher",
+    "url": "https://pioneersmisr.com/125186/",
+    "recorded": "2026-12-08"
+   },
+   "lastResults": {
+    "date": "2026-12-07",
+    "period": "Third quarter 2026 (nine months to September)",
+    "verdict": "miss",
+    "headline": "Nine-month profit down 22.8% to EGP 647.8m on revenue up 31.5%; third quarter down 6.3% to EGP 252.0m",
+    "points": [
+     "Consolidated profit after minorities was EGP 647.8m in January–September against EGP 838.9m; revenue rose 31.5% to EGP 6.998bn from EGP 5.320bn.",
+     "Third-quarter profit fell 6.3% to EGP 252.0m from EGP 269.0m as revenue rose 38.8% to EGP 2.69bn.",
+     "Third-quarter finance costs rose 185% to EGP 166.2m from EGP 58.4m; nine-month general and administrative costs rose to EGP 1.20bn from EGP 750.8m.",
+     "On twelve-month profit of about EGP 777m the stock trades at about 25 times earnings."
+    ],
+    "thesis": "Growth is real but bought with debt at 20%-plus rates; the desk wants finance costs to stop outpacing revenue before the shares earn their multiple.",
+    "source": "Pioneers Misr",
+    "url": "https://pioneersmisr.com/125186/"
+   }
   },
   "JUFO": {
    "sector": "Food",
@@ -2189,6 +2239,12 @@
    },
    "news": [
     {
+     "date": "2026-12-07",
+     "text": "Fell 5.8% to $130.82, a fourth straight loss, after its late 10-Q notice disclosed material weaknesses in reporting controls during a board inquiry.",
+     "source": "Yahoo Finance",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-delays-10-q-says-122219396.html"
+    },
+    {
      "date": "2026-12-04",
      "text": "Its late-filing notice says the board is investigating chief executive Jensen Huang, former sales chief Ajay Puri and export-control compliance, and that it found material weaknesses in internal controls but no misstatement of past results.",
      "source": "Nvidia (SEC filing)",
@@ -2573,6 +2629,12 @@
    },
    "news": [
     {
+     "date": "2026-12-07",
+     "text": "Opened its Muse personal AI agent to adults across the EU; the stock rose 4.0% to $650.80.",
+     "source": "9to5Mac",
+     "url": "https://9to5mac.com/2026/12/07/metas-muse-ai-agent-expands-to-the-eu-following-us-charm-hardware-release/"
+    },
+    {
      "date": "2026-11-25",
      "text": "Rose 3.4% to $609.89 as Fortune reported repeated talks with Amazon on connecting its Muse shopping agent to Amazon's store; search results and advertising are the main issues.",
      "source": "Fortune",
@@ -2658,6 +2720,12 @@
     ]
    },
    "news": [
+    {
+     "date": "2026-12-07",
+     "text": "Ended merger talks with SpaceX after the two failed to agree on terms including valuation; the stock fell 10.4% to $368.08.",
+     "source": "Reuters (via Yahoo Finance)",
+     "url": "https://finance.yahoo.com/news/factbox-tesla-spacex-end-merger-143811620.html"
+    },
     {
      "date": "2026-11-29",
      "text": "The Wall Street Journal reported that Tesla and SpaceX are discussing an all-stock combination that could be agreed before the end of the year or shortly after; no terms were given.",
@@ -3756,6 +3824,12 @@
    },
    "news": [
     {
+     "date": "2026-12-08",
+     "text": "Reports first-quarter results on December 10; 26 analysts expect $4.94 a share on $74.85bn of revenue, against $4.50 and $67.31bn a year earlier.",
+     "source": "AlphaStreet",
+     "url": "https://news.alphastreet.com/costco-wholesale-cost-q1-2027-preview-eps-est-4-94-reports-december-10/"
+    },
+    {
      "date": "2026-11-11",
      "text": "Declared a $30 special dividend (about $13.3bn), payable December 4 to holders of record November 24, and a new $4bn buyback to November 2030.",
      "source": "Costco (SEC filing)",
@@ -3768,7 +3842,21 @@
      "url": "https://www.tradingview.com/news/zacks:593161f8a094b:0-costco-s-october-net-sales-jump-1"
     }
    ],
-   "next": []
+   "next": [],
+   "preview": {
+    "date": "2026-12-10",
+    "period": "First quarter of fiscal 2027",
+    "watch": [
+     "Earnings per share against a consensus of $4.94 from 26 analysts (range $4.76–$5.29), up from $4.50 a year earlier.",
+     "Revenue against $74.85bn expected, up from $67.31bn; monthly sales are already published, so the surprise is in margins.",
+     "Membership fee income and renewal rates, the bulk of its profit.",
+     "Gross margin as tariffs and a weak jobs market test pricing.",
+     "The valuation: at $1,096.83 the stock is about 1.5% below its 52-week high, leaving little room for a miss."
+    ],
+    "source": "AlphaStreet",
+    "url": "https://news.alphastreet.com/costco-wholesale-cost-q1-2027-preview-eps-est-4-94-reports-december-10/",
+    "written": "2026-12-08"
+   }
   },
   "EGAL": {
    "sector": "Metals",
@@ -4258,6 +4346,12 @@
   "INTC": {
    "sector": "Semiconductors",
    "news": [
+    {
+     "date": "2026-12-07",
+     "text": "Fell 4.9% to $55.64 with no company news as chip stocks sold off.",
+     "source": "MarketBeat",
+     "url": "https://www.marketbeat.com/instant-alerts/price-intel-nasdaq-intc-shares-down-49-heres-why-2026-12-07/"
+    },
     {
      "date": "2026-12-04",
      "text": "Fell 7.3% to $58.47 as doubts about AI spending hit chip stocks.",
