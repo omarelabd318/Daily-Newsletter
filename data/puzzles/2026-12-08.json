@@ -1,0 +1,595 @@
+{
+ "date": "2026-12-08",
+ "no": 26,
+ "crossword": {
+  "size": 11,
+  "grid": [
+   "#FUN###GOAL",
+   "DONOR##RULE",
+   "ELITE#WANTS",
+   "BIT#PRINCES",
+   "TOE##INNER#",
+   "###HANDY###",
+   "#PLANS##PAN",
+   "CHANNEL#AGO",
+   "HONDA#ANDES",
+   "ONCE##BORNE",
+   "WEED###WET#"
+  ],
+  "clues": {
+   "across": [
+    {
+     "n": 1,
+     "row": 0,
+     "col": 1,
+     "len": 3,
+     "answer": "FUN",
+     "clue": "Enjoyment at a fairground"
+    },
+    {
+     "n": 4,
+     "row": 0,
+     "col": 7,
+     "len": 4,
+     "answer": "GOAL",
+     "clue": "What a striker is paid to find, or an aim in life"
+    },
+    {
+     "n": 8,
+     "row": 1,
+     "col": 0,
+     "len": 5,
+     "answer": "DONOR",
+     "clue": "Giver of blood or a kidney"
+    },
+    {
+     "n": 10,
+     "row": 1,
+     "col": 7,
+     "len": 4,
+     "answer": "RULE",
+     "clue": "Reign, or what a sovereign does with a sceptre"
+    },
+    {
+     "n": 11,
+     "row": 2,
+     "col": 0,
+     "len": 5,
+     "answer": "ELITE",
+     "clue": "Top tier of society"
+    },
+    {
+     "n": 12,
+     "row": 2,
+     "col": 6,
+     "len": 5,
+     "answer": "WANTS",
+     "clue": "Desires, in the plural"
+    },
+    {
+     "n": 13,
+     "row": 3,
+     "col": 0,
+     "len": 3,
+     "answer": "BIT",
+     "clue": "Small piece, or past tense of what a snake did"
+    },
+    {
+     "n": 14,
+     "row": 3,
+     "col": 4,
+     "len": 7,
+     "answer": "PRINCES",
+     "clue": "Sons of kings, collectively"
+    },
+    {
+     "n": 16,
+     "row": 4,
+     "col": 0,
+     "len": 3,
+     "answer": "TOE",
+     "clue": "Part you stub on a table leg"
+    },
+    {
+     "n": 17,
+     "row": 4,
+     "col": 5,
+     "len": 5,
+     "answer": "INNER",
+     "clue": "Opposite of outer"
+    },
+    {
+     "n": 18,
+     "row": 5,
+     "col": 3,
+     "len": 5,
+     "answer": "HANDY",
+     "clue": "Conveniently near, or good with tools"
+    },
+    {
+     "n": 20,
+     "row": 6,
+     "col": 1,
+     "len": 5,
+     "answer": "PLANS",
+     "clue": "Blueprints for the future"
+    },
+    {
+     "n": 22,
+     "row": 6,
+     "col": 8,
+     "len": 3,
+     "answer": "PAN",
+     "clue": "Frying vessel, or a harsh review"
+    },
+    {
+     "n": 25,
+     "row": 7,
+     "col": 0,
+     "len": 7,
+     "answer": "CHANNEL",
+     "clue": "TV station, or water between England and France"
+    },
+    {
+     "n": 27,
+     "row": 7,
+     "col": 8,
+     "len": 3,
+     "answer": "AGO",
+     "clue": "Back in time, as in 'long ___'"
+    },
+    {
+     "n": 28,
+     "row": 8,
+     "col": 0,
+     "len": 5,
+     "answer": "HONDA",
+     "clue": "Japanese carmaker with the Civic"
+    },
+    {
+     "n": 29,
+     "row": 8,
+     "col": 6,
+     "len": 5,
+     "answer": "ANDES",
+     "clue": "South American range with Aconcagua"
+    },
+    {
+     "n": 31,
+     "row": 9,
+     "col": 0,
+     "len": 4,
+     "answer": "ONCE",
+     "clue": "A single time, or 'upon a time' opener"
+    },
+    {
+     "n": 32,
+     "row": 9,
+     "col": 6,
+     "len": 5,
+     "answer": "BORNE",
+     "clue": "Carried, like a burden"
+    },
+    {
+     "n": 33,
+     "row": 10,
+     "col": 0,
+     "len": 4,
+     "answer": "WEED",
+     "clue": "Garden pest you pull up"
+    },
+    {
+     "n": 34,
+     "row": 10,
+     "col": 7,
+     "len": 3,
+     "answer": "WET",
+     "clue": "Not dry"
+    }
+   ],
+   "down": [
+    {
+     "n": 1,
+     "row": 0,
+     "col": 1,
+     "len": 5,
+     "answer": "FOLIO",
+     "clue": "Large book page, or a sheet folded once"
+    },
+    {
+     "n": 2,
+     "row": 0,
+     "col": 2,
+     "len": 5,
+     "answer": "UNITE",
+     "clue": "Come together as one"
+    },
+    {
+     "n": 3,
+     "row": 0,
+     "col": 3,
+     "len": 3,
+     "answer": "NOT",
+     "clue": "Negation in logic"
+    },
+    {
+     "n": 4,
+     "row": 0,
+     "col": 7,
+     "len": 6,
+     "answer": "GRANNY",
+     "clue": "Knit-loving relative, nickname"
+    },
+    {
+     "n": 5,
+     "row": 0,
+     "col": 8,
+     "len": 5,
+     "answer": "OUNCE",
+     "clue": "Sixteenth of a pound in weight"
+    },
+    {
+     "n": 6,
+     "row": 0,
+     "col": 9,
+     "len": 5,
+     "answer": "ALTER",
+     "clue": "Change, as a tailor does"
+    },
+    {
+     "n": 7,
+     "row": 0,
+     "col": 10,
+     "len": 4,
+     "answer": "LESS",
+     "clue": "Fewer, loosely"
+    },
+    {
+     "n": 8,
+     "row": 1,
+     "col": 0,
+     "len": 4,
+     "answer": "DEBT",
+     "clue": "What a borrower owes"
+    },
+    {
+     "n": 9,
+     "row": 1,
+     "col": 4,
+     "len": 3,
+     "answer": "REP",
+     "clue": "Sales traveller, briefly"
+    },
+    {
+     "n": 12,
+     "row": 2,
+     "col": 6,
+     "len": 4,
+     "answer": "WIND",
+     "clue": "Breeze that turns turbines"
+    },
+    {
+     "n": 15,
+     "row": 3,
+     "col": 5,
+     "len": 5,
+     "answer": "RINSE",
+     "clue": "Wash off the soap"
+    },
+    {
+     "n": 18,
+     "row": 5,
+     "col": 3,
+     "len": 6,
+     "answer": "HANDED",
+     "clue": "Passed over, as a baton"
+    },
+    {
+     "n": 19,
+     "row": 5,
+     "col": 4,
+     "len": 4,
+     "answer": "ANNA",
+     "clue": "Frozen sister of Elsa"
+    },
+    {
+     "n": 20,
+     "row": 6,
+     "col": 1,
+     "len": 5,
+     "answer": "PHONE",
+     "clue": "Device in your pocket"
+    },
+    {
+     "n": 21,
+     "row": 6,
+     "col": 2,
+     "len": 5,
+     "answer": "LANCE",
+     "clue": "Jouster's weapon"
+    },
+    {
+     "n": 22,
+     "row": 6,
+     "col": 8,
+     "len": 5,
+     "answer": "PADRE",
+     "clue": "Military chaplain"
+    },
+    {
+     "n": 23,
+     "row": 6,
+     "col": 9,
+     "len": 5,
+     "answer": "AGENT",
+     "clue": "Spy or talent representative"
+    },
+    {
+     "n": 24,
+     "row": 6,
+     "col": 10,
+     "len": 4,
+     "answer": "NOSE",
+     "clue": "Organ that smells"
+    },
+    {
+     "n": 25,
+     "row": 7,
+     "col": 0,
+     "len": 4,
+     "answer": "CHOW",
+     "clue": "Food, slangily, or a fluffy dog breed"
+    },
+    {
+     "n": 26,
+     "row": 7,
+     "col": 6,
+     "len": 3,
+     "answer": "LAB",
+     "clue": "Place for experiments, or a retriever"
+    },
+    {
+     "n": 30,
+     "row": 8,
+     "col": 7,
+     "len": 3,
+     "answer": "NOW",
+     "clue": "At this moment"
+    }
+   ]
+  },
+  "news": []
+ },
+ "killer": {
+  "level": 2,
+  "solution": "538291746612547398749638251924875163861324975357169824273486519196753482485912637",
+  "cages": [
+   {
+    "sum": 14,
+    "cells": [
+     0,
+     1,
+     9
+    ]
+   },
+   {
+    "sum": 6,
+    "cells": [
+     45,
+     54,
+     63
+    ]
+   },
+   {
+    "sum": 14,
+    "cells": [
+     60,
+     61,
+     70
+    ]
+   },
+   {
+    "sum": 18,
+    "cells": [
+     5,
+     6,
+     7,
+     8
+    ]
+   },
+   {
+    "sum": 33,
+    "cells": [
+     23,
+     32,
+     41,
+     42,
+     43
+    ]
+   },
+   {
+    "sum": 15,
+    "cells": [
+     53,
+     62,
+     71
+    ]
+   },
+   {
+    "sum": 27,
+    "cells": [
+     65,
+     66,
+     74,
+     75
+    ]
+   },
+   {
+    "sum": 11,
+    "cells": [
+     13,
+     14
+    ]
+   },
+   {
+    "sum": 17,
+    "cells": [
+     58,
+     59,
+     68
+    ]
+   },
+   {
+    "sum": 12,
+    "cells": [
+     28,
+     37,
+     38,
+     39
+    ]
+   },
+   {
+    "sum": 17,
+    "cells": [
+     15,
+     16,
+     25
+    ]
+   },
+   {
+    "sum": 12,
+    "cells": [
+     17,
+     26,
+     35
+    ]
+   },
+   {
+    "sum": 16,
+    "cells": [
+     55,
+     64
+    ]
+   },
+   {
+    "sum": 16,
+    "cells": [
+     11,
+     12,
+     20
+    ]
+   },
+   {
+    "sum": 18,
+    "cells": [
+     21,
+     29,
+     30
+    ]
+   },
+   {
+    "sum": 19,
+    "cells": [
+     46,
+     47,
+     48,
+     49
+    ]
+   },
+   {
+    "sum": 24,
+    "cells": [
+     18,
+     27,
+     36
+    ]
+   },
+   {
+    "sum": 19,
+    "cells": [
+     50,
+     51,
+     52
+    ]
+   },
+   {
+    "sum": 12,
+    "cells": [
+     72,
+     73
+    ]
+   },
+   {
+    "sum": 19,
+    "cells": [
+     2,
+     3,
+     4
+    ]
+   },
+   {
+    "sum": 14,
+    "cells": [
+     67,
+     76,
+     77,
+     78
+    ]
+   },
+   {
+    "sum": 12,
+    "cells": [
+     22,
+     31,
+     40
+    ]
+   },
+   {
+    "sum": 3,
+    "cells": [
+     24,
+     33
+    ]
+   },
+   {
+    "sum": 5,
+    "cells": [
+     10,
+     19
+    ]
+   },
+   {
+    "sum": 7,
+    "cells": [
+     56,
+     57
+    ]
+   },
+   {
+    "sum": 10,
+    "cells": [
+     79,
+     80
+    ]
+   },
+   {
+    "sum": 4,
+    "cells": [
+     69
+    ]
+   },
+   {
+    "sum": 6,
+    "cells": [
+     34
+    ]
+   },
+   {
+    "sum": 5,
+    "cells": [
+     44
+    ]
+   }
+  ]
+ }
+}

@@ -14,8 +14,8 @@
    "drivers": [
     "oil"
    ],
-   "now": "Iran's Revolutionary Guards said on December 5 that five tankers were struck by explosions and fires in the Strait of Hormuz for breaking Iran's blockade, a claim with no independent confirmation, a day after a US F-16 went down near the strait. The Saudi-led coalition launched an offensive on the Houthis after an attack on Farasan port, and Egypt's foreign minister urged Washington and Tehran to resume talks at the Doha Forum.",
-   "now_date": "2026-12-06"
+   "now": "Iran says it will reopen the Strait of Hormuz only once the US lifts its naval blockade and ends the war, and Foreign Minister Abbas Araghchi visits Baghdad and Erbil on December 9. US Central Command said the F-16 lost near the strait on December 4 was hit through incorrect targeting by another US aircraft, while Saudi air defenses intercepted a Houthi missile fired toward Riyadh on December 8.",
+   "now_date": "2026-12-08"
   },
   {
    "id": "pound-cbe",
@@ -30,8 +30,8 @@
    "drivers": [
     "egp-rates"
    ],
-   "now": "The central bank's dollar rate closed the week of December 3 at EGP 53.86 buy and 54.00 sell, within about 1.2% of the pound's strongest level in a year. Rates stand at 20% and 21% before the December 17 meeting, and the one-year treasury bill yielded 26.36% on December 3.",
-   "now_date": "2026-12-06"
+   "now": "The central bank's dollar rate closed December 7 at EGP 53.99 buy and 54.12 sell, within about 1.4% of the pound's strongest level in a year. November inflation is due December 9, with a forecast near 13% after 12.7% in October, before the central bank's December 17 meeting with rates at 20% and 21%.",
+   "now_date": "2026-12-08"
   },
   {
    "id": "ai-chips",
@@ -46,8 +46,8 @@
    "drivers": [
     "ai-spending"
    ],
-   "now": "US chip stocks slid on December 4 after a report that OpenAI's revenue is about 20% below its fourth-quarter target and a delay to Nvidia's quarterly filing: Nvidia and Broadcom fell 7.9% and Oracle 9.5%, and the Nasdaq lost 2.37%. Amazon has unveiled Ergo, a 1.1-trillion-parameter model running on its own Trainium3 chips.",
-   "now_date": "2026-12-06"
+   "now": "Nvidia fell 5.8% on December 7, a fourth straight loss that leaves it 45% below its October record, amid a controversy around Jensen Huang and a delayed quarterly filing; Tesla lost 10.4% as SpaceX merger talks collapsed. The Nasdaq fell 1.49% to 23,826.04, and Anthropic shares dropped about 8% after its chief executive backed a global AI slowdown.",
+   "now_date": "2026-12-08"
   },
   {
    "id": "us-midterms",
@@ -103,8 +103,8 @@
     ]
    ],
    "drivers": [],
-   "now": "The IMF's Executive Board meets on December 11 on the final review of Egypt's  billion program, which expires on December 15. Central bank data show external debt rose to 64.8 billion at end-March 2026, up 2.2% from end-June 2025.",
-   "now_date": "2026-12-06"
+   "now": "The IMF board meets on December 11 on the final review of Egypt's program, which could release up to $2.3 billion before the program expires on December 15. A conference at Cairo University on December 12 unveils the 2027-2030 National Economic Transformation Program, and the Finance Ministry denied any plan to restructure debt.",
+   "now_date": "2026-12-08"
   },
   {
    "id": "gaza-lebanon",
@@ -151,6 +151,58 @@
   }
  ],
  "stories": [
+  {
+   "ed": "2026-12-08",
+   "id": "story-tesla-and-nvidia-drag-wall-street",
+   "lead": "Tesla and Nvidia drag Wall Street",
+   "sec": "Markets",
+   "text": "US stocks fell for a second session on Monday. The S&P 500 lost 1.02% to 7,222.54, the Nasdaq 1.49% to 23,826.04 and the Dow 0.67% to 50,420.61. Tesla plunged 10.4% after talks on a merger with SpaceX collapsed, according to the Financial…",
+   "topics": [
+    "ai-chips"
+   ]
+  },
+  {
+   "ed": "2026-12-08",
+   "id": "story-pound-steady-before-key-data",
+   "lead": "Pound steady before key data",
+   "sec": "Markets",
+   "text": "The central bank's dollar rate closed Monday at EGP 53.99 buy and 54.12 sell, within about 1.4% of the pound's strongest level in a year. November inflation is due Wednesday, with a forecast of about 13% after 12.7% in October, ahead of…",
+   "topics": [
+    "pound-cbe"
+   ]
+  },
+  {
+   "ed": "2026-12-08",
+   "id": "story-iran-sets-terms-on-hormuz",
+   "lead": "Iran sets terms on Hormuz",
+   "sec": "Regional and Gulf",
+   "text": "Iran says it will reopen the Strait of Hormuz only once the US lifts its naval blockade and ends the war, Foreign Ministry spokesman Esmaeil Baghaei said, as Foreign Minister Abbas Araghchi prepares to visit Baghdad and Erbil on Wednesday.…",
+   "topics": [
+    "iran-war"
+   ]
+  },
+  {
+   "ed": "2026-12-08",
+   "id": "story-egx30-climbs-1",
+   "lead": "EGX30 climbs 1%",
+   "sec": "Markets",
+   "text": "The EGX30 rose 1.01% to 51,325.30 on Monday, recovering Sunday's 0.19% loss, and is up about 22.7% this year. Breadth was positive, with 103 stocks up and 94 down, but turnover was thin at about EGP 7.7 billion, almost 28% below its 90-day…",
+   "topics": [],
+   "removed": [
+    "gas-fertilizer"
+   ],
+   "added": []
+  },
+  {
+   "ed": "2026-12-08",
+   "id": "story-economic-plan-after-the-imf",
+   "lead": "Economic plan after the IMF",
+   "sec": "Egypt News",
+   "text": "President Sisi has ordered a conference at Cairo University on Saturday, December 12, to unveil the 2027-2030 National Economic Transformation Program, the plan for the years after the IMF program, Egypt Independent reported. The IMF's…",
+   "topics": [
+    "imf"
+   ]
+  },
   {
    "ed": "2026-12-06",
    "id": "story-wall-street-s-ai-sell-off",
