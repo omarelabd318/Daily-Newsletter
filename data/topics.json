@@ -14,8 +14,8 @@
    "drivers": [
     "oil"
    ],
-   "now": "Iran says it will reopen the Strait of Hormuz only once the US lifts its naval blockade and ends the war, and Foreign Minister Abbas Araghchi visits Baghdad and Erbil on December 9. US Central Command said the F-16 lost near the strait on December 4 was hit through incorrect targeting by another US aircraft, while Saudi air defenses intercepted a Houthi missile fired toward Riyadh on December 8.",
-   "now_date": "2026-12-08"
+   "now": "A Houthi projectile hit the base of Riyadh's Kingdom Tower early on December 9, injuring 13, a day after Saudi defenses intercepted a missile over the capital. Iranian Foreign Minister Abbas Araghchi held talks in Baghdad and visits Erbil as Washington presses Iraq to curb ties with Tehran, while Iran keeps the Strait of Hormuz closed until the US lifts its blockade.",
+   "now_date": "2026-12-09"
   },
   {
    "id": "pound-cbe",
@@ -30,8 +30,8 @@
    "drivers": [
     "egp-rates"
    ],
-   "now": "The central bank's dollar rate closed December 7 at EGP 53.99 buy and 54.12 sell, within about 1.4% of the pound's strongest level in a year. November inflation is due December 9, with a forecast near 13% after 12.7% in October, before the central bank's December 17 meeting with rates at 20% and 21%.",
-   "now_date": "2026-12-08"
+   "now": "Net international reserves rose about $70 million in November to a record $57.57 billion. The central bank's dollar rate closed December 8 at EGP 53.95 buy and 54.09 sell, near the pound's strongest in a year, with November inflation due December 9 (poll: 13.1%) before the December 17 rate meeting, where rates stand at 20% and 21%.",
+   "now_date": "2026-12-09"
   },
   {
    "id": "ai-chips",
@@ -46,8 +46,8 @@
    "drivers": [
     "ai-spending"
    ],
-   "now": "Nvidia fell 5.8% on December 7, a fourth straight loss that leaves it 45% below its October record, amid a controversy around Jensen Huang and a delayed quarterly filing; Tesla lost 10.4% as SpaceX merger talks collapsed. The Nasdaq fell 1.49% to 23,826.04, and Anthropic shares dropped about 8% after its chief executive backed a global AI slowdown.",
-   "now_date": "2026-12-08"
+   "now": "Nvidia fell for a fifth straight session on December 8 to $129.86, about 46% below its 52-week high, even as the Nasdaq rebounded 0.84% to 24,026.10 led by software, with Microsoft up 4%. Samsung agreed to buy data center cooling firm Modexus for $14.5 billion, its largest acquisition.",
+   "now_date": "2026-12-09"
   },
   {
    "id": "us-midterms",
@@ -103,8 +103,8 @@
     ]
    ],
    "drivers": [],
-   "now": "The IMF board meets on December 11 on the final review of Egypt's program, which could release up to $2.3 billion before the program expires on December 15. A conference at Cairo University on December 12 unveils the 2027-2030 National Economic Transformation Program, and the Finance Ministry denied any plan to restructure debt.",
-   "now_date": "2026-12-08"
+   "now": "The IMF's executive board meets on December 11 on the final review of Egypt's Extended Fund Facility and the third review of its Resilience and Sustainability Facility, before the program expires on December 15. A Cairo University conference on December 12 unveils the 2027-2030 National Economic Transformation Program meant to guide policy after the IMF program.",
+   "now_date": "2026-12-09"
   },
   {
    "id": "gaza-lebanon",
@@ -112,8 +112,8 @@
    "match": "\\b(Gaza|Hamas|Hezbollah|Lebanon|Lebanese)\\b",
    "related": [],
    "drivers": [],
-   "now": "Israel said it killed Nafez Sabih, head of Hamas's military wing, in an overnight strike on December 6, as an international stabilization force prepares to deploy starting in Rafah. In Lebanon, Prime Minister Nawaf Salam refused to reverse the March 2 ban on Hezbollah's military activities as the group's protests continued.",
-   "now_date": "2026-12-06"
+   "now": "Hezbollah supporters blocked roads in Beirut on December 9, the ninth day of protests over the referral of an explosives case to the Judicial Council; Prime Minister Nawaf Salam says 115 security personnel have been injured. In Gaza, an international stabilization force prepares to deploy, starting in Rafah.",
+   "now_date": "2026-12-09"
   },
   {
    "id": "oil",
@@ -128,8 +128,8 @@
    "drivers": [
     "oil"
    ],
-   "now": "Brent fell 1.4% to $91.63 a barrel on December 4, and Saudi Aramco cut its January crude prices to Asia for a third month. Brent is still up about 50% this year.",
-   "now_date": "2026-12-06"
+   "now": "Brent eased to about $90.6 a barrel on December 9 as US crude stocks rose more than expected, after a three-session slide to $89.89 earlier in the week; the closure of the Strait of Hormuz keeps a floor under prices.",
+   "now_date": "2026-12-09"
   },
   {
    "id": "saudi-deployment",
@@ -144,13 +144,109 @@
    "id": "misr-life",
    "name": "Misr Life Insurance listing",
    "match": "Misr Life",
-   "now": "Misr Life Insurance closed its first session on December 3 up 2% at EGP 13.06, against an offer price of EGP 12.80, after a EGP 9.6 billion sale with the retail tranche covered 53.8 times. State asset sales now total about .2 billion against an IMF target of about .5 billion, and the next offering is planned for early January.",
-   "now_date": "2026-12-06",
+   "now": "Misr Life Insurance closed at EGP 12.64 on December 8, below its EGP 12.80 IPO price, after debuting at EGP 13.06. State social insurance funds now hold more than a third of the shares sold in the offering.",
+   "now_date": "2026-12-09",
    "related": [],
    "drivers": []
   }
  ],
  "stories": [
+  {
+   "ed": "2026-12-09",
+   "id": "story-wall-street-rebounds-before-the-fed",
+   "lead": "Wall Street rebounds before the Fed",
+   "sec": "Markets",
+   "text": "The S&P 500 rose 0.48% to 7,257.08, the Nasdaq 0.84% to 24,026.10 and the Dow 0.63% to 50,738.80 on Tuesday, as software and cybersecurity shares led a rebound. Microsoft jumped 4%, while Nvidia slipped to $129.86, its fifth straight loss,…",
+   "topics": [
+    "ai-chips"
+   ],
+   "added": [
+    "ai-chips"
+   ],
+   "removed": []
+  },
+  {
+   "ed": "2026-12-09",
+   "id": "story-samsung-s-record-deal",
+   "lead": "Samsung's record deal",
+   "sec": "Markets",
+   "text": "Samsung Electronics agreed to buy US data center cooling firm Modexus Solutions for $14.5 billion, the largest overseas acquisition by a South Korean company, as AI chips push heat limits in data centers.",
+   "topics": [
+    "ai-chips"
+   ]
+  },
+  {
+   "ed": "2026-12-09",
+   "id": "story-reserves-at-a-record",
+   "lead": "Reserves at a record",
+   "sec": "Markets",
+   "text": "Net international reserves rose about $70 million in November to a record $57.57 billion, the central bank said. The buffer gives the pound support as the IMF program ends, and the central bank's dollar rate closed Tuesday at EGP 53.95 buy…",
+   "topics": [
+    "pound-cbe"
+   ]
+  },
+  {
+   "ed": "2026-12-09",
+   "id": "story-oil-and-gold",
+   "lead": "Oil and gold",
+   "sec": "Markets",
+   "text": "Brent eased to about $90.6 a barrel as US crude stocks rose more than expected, though Hormuz risks keep a floor under prices. Gold held near $3,785 an ounce, up four sessions in a row.",
+   "topics": [
+    "oil"
+   ]
+  },
+  {
+   "ed": "2026-12-09",
+   "id": "story-misr-life-below-its-offer-price",
+   "lead": "Misr Life below its offer price",
+   "sec": "Markets",
+   "text": "Misr Life Insurance closed at EGP 12.64, under its EGP 12.80 offer price, after debuting at 13.06. State social insurance funds now hold more than a third of the shares sold, EnterpriseAM reported.",
+   "topics": [
+    "misr-life"
+   ]
+  },
+  {
+   "ed": "2026-12-09",
+   "id": "story-lebanon-protests",
+   "lead": "Lebanon protests",
+   "sec": "Regional and Gulf",
+   "text": "Hezbollah supporters blocked roads in Beirut on Wednesday, the ninth day of protests over the referral of an explosives case to the Judicial Council. Prime Minister Nawaf Salam said 115 security personnel have been injured.",
+   "topics": [
+    "gaza-lebanon"
+   ]
+  },
+  {
+   "ed": "2026-12-09",
+   "id": "story-iran-turns-to-iraq",
+   "lead": "Iran turns to Iraq",
+   "sec": "Regional and Gulf",
+   "text": "Iranian Foreign Minister Abbas Araghchi held talks in Baghdad and visits Erbil today as Washington presses Iraq to curb ties with Tehran. Turkish President Recep Tayyip Erdogan called a proposed Iraqi troop deployment to the Kurdistan…",
+   "topics": [
+    "iran-war"
+   ]
+  },
+  {
+   "ed": "2026-12-09",
+   "id": "story-final-imf-review-on-friday",
+   "lead": "Final IMF review on Friday",
+   "sec": "Egypt News",
+   "text": "The IMF's executive board meets on Friday, December 11, on the final review of Egypt's Extended Fund Facility, alongside the third review of its climate-focused Resilience and Sustainability Facility. The program expires on December 15. On…",
+   "topics": [
+    "imf"
+   ]
+  },
+  {
+   "ed": "2026-12-09",
+   "id": "story-egx30-slips",
+   "lead": "EGX30 slips",
+   "sec": "Markets",
+   "text": "The EGX30 fell 0.19% to 51,230.10 on Tuesday, giving back part of Monday's 1% gain; it is up about 22.5% this year. Selling hit small and mid caps harder, with the EGX70 equal-weight index down 0.98%, its fourth straight loss. Turnover was…",
+   "topics": [],
+   "removed": [
+    "gas-fertilizer"
+   ],
+   "added": []
+  },
   {
    "ed": "2026-12-08",
    "id": "story-tesla-and-nvidia-drag-wall-street",

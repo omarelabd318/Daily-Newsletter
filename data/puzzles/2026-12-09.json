@@ -1,0 +1,595 @@
+{
+ "date": "2026-12-09",
+ "no": 27,
+ "crossword": {
+  "size": 11,
+  "grid": [
+   "SAGA##ASS##",
+   "TURNS#REESE",
+   "IRENE#EATEN",
+   "RAW#ROASTED",
+   "###MUM#OLD#",
+   "##SOMEONE##",
+   "#HAN#GAS###",
+   "SALINAS#RAP",
+   "ALIKE#IMAGE",
+   "MOVES#SEVEN",
+   "##ART##NESS"
+  ],
+  "clues": {
+   "across": [
+    {
+     "n": 1,
+     "row": 0,
+     "col": 0,
+     "len": 4,
+     "answer": "SAGA",
+     "clue": "Long family epic, or an Icelandic tale"
+    },
+    {
+     "n": 5,
+     "row": 0,
+     "col": 6,
+     "len": 3,
+     "answer": "ASS",
+     "clue": "Stubborn beast, or a fool"
+    },
+    {
+     "n": 8,
+     "row": 1,
+     "col": 0,
+     "len": 5,
+     "answer": "TURNS",
+     "clue": "Takes a chance at a board game, or bends"
+    },
+    {
+     "n": 10,
+     "row": 1,
+     "col": 6,
+     "len": 5,
+     "answer": "REESE",
+     "clue": "Witherspoon of Legally Blonde"
+    },
+    {
+     "n": 13,
+     "row": 2,
+     "col": 0,
+     "len": 5,
+     "answer": "IRENE",
+     "clue": "Name meaning peace, in Greek"
+    },
+    {
+     "n": 14,
+     "row": 2,
+     "col": 6,
+     "len": 5,
+     "answer": "EATEN",
+     "clue": "Consumed, like the last biscuit"
+    },
+    {
+     "n": 15,
+     "row": 3,
+     "col": 0,
+     "len": 3,
+     "answer": "RAW",
+     "clue": "Uncooked, or sore to the touch"
+    },
+    {
+     "n": 16,
+     "row": 3,
+     "col": 4,
+     "len": 7,
+     "answer": "ROASTED",
+     "clue": "Cooked in the oven, or teased mercilessly at a comedy event"
+    },
+    {
+     "n": 18,
+     "row": 4,
+     "col": 3,
+     "len": 3,
+     "answer": "MUM",
+     "clue": "Keeping silent, or a mother"
+    },
+    {
+     "n": 19,
+     "row": 4,
+     "col": 7,
+     "len": 3,
+     "answer": "OLD",
+     "clue": "Past its prime"
+    },
+    {
+     "n": 20,
+     "row": 5,
+     "col": 2,
+     "len": 7,
+     "answer": "SOMEONE",
+     "clue": "A person unnamed"
+    },
+    {
+     "n": 22,
+     "row": 6,
+     "col": 1,
+     "len": 3,
+     "answer": "HAN",
+     "clue": "Solo in a galaxy far, far away"
+    },
+    {
+     "n": 23,
+     "row": 6,
+     "col": 5,
+     "len": 3,
+     "answer": "GAS",
+     "clue": "Fuel Egypt burns in power stations, which wind power helps cut"
+    },
+    {
+     "n": 24,
+     "row": 7,
+     "col": 0,
+     "len": 7,
+     "answer": "SALINAS",
+     "clue": "California city and Steinbeck's hometown"
+    },
+    {
+     "n": 26,
+     "row": 7,
+     "col": 8,
+     "len": 3,
+     "answer": "RAP",
+     "clue": "Hip-hop verse, or a knock on the door"
+    },
+    {
+     "n": 29,
+     "row": 8,
+     "col": 0,
+     "len": 5,
+     "answer": "ALIKE",
+     "clue": "Two peas in a pod are this"
+    },
+    {
+     "n": 30,
+     "row": 8,
+     "col": 6,
+     "len": 5,
+     "answer": "IMAGE",
+     "clue": "Picture, or public reputation"
+    },
+    {
+     "n": 32,
+     "row": 9,
+     "col": 0,
+     "len": 5,
+     "answer": "MOVES",
+     "clue": "Options on a chess turn"
+    },
+    {
+     "n": 33,
+     "row": 9,
+     "col": 6,
+     "len": 5,
+     "answer": "SEVEN",
+     "clue": "Lucky number of days in a week"
+    },
+    {
+     "n": 34,
+     "row": 10,
+     "col": 2,
+     "len": 3,
+     "answer": "ART",
+     "clue": "Museum contents"
+    },
+    {
+     "n": 35,
+     "row": 10,
+     "col": 7,
+     "len": 4,
+     "answer": "NESS",
+     "clue": "Loch with a legendary monster"
+    }
+   ],
+   "down": [
+    {
+     "n": 1,
+     "row": 0,
+     "col": 0,
+     "len": 4,
+     "answer": "STIR",
+     "clue": "Mix with a spoon, or cause a commotion"
+    },
+    {
+     "n": 2,
+     "row": 0,
+     "col": 1,
+     "len": 4,
+     "answer": "AURA",
+     "clue": "Glow said to surround a person"
+    },
+    {
+     "n": 3,
+     "row": 0,
+     "col": 2,
+     "len": 4,
+     "answer": "GREW",
+     "clue": "Got taller"
+    },
+    {
+     "n": 4,
+     "row": 0,
+     "col": 3,
+     "len": 3,
+     "answer": "ANN",
+     "clue": "Boleyn or Landers, for one"
+    },
+    {
+     "n": 5,
+     "row": 0,
+     "col": 6,
+     "len": 4,
+     "answer": "AREA",
+     "clue": "Length times width"
+    },
+    {
+     "n": 6,
+     "row": 0,
+     "col": 7,
+     "len": 7,
+     "answer": "SEASONS",
+     "clue": "Winter, spring, summer and fall"
+    },
+    {
+     "n": 7,
+     "row": 0,
+     "col": 8,
+     "len": 6,
+     "answer": "SETTLE",
+     "clue": "Reach an agreement, or sink to the bottom"
+    },
+    {
+     "n": 9,
+     "row": 1,
+     "col": 4,
+     "len": 5,
+     "answer": "SERUM",
+     "clue": "Face treatment, or antidote liquid"
+    },
+    {
+     "n": 11,
+     "row": 1,
+     "col": 9,
+     "len": 4,
+     "answer": "SEED",
+     "clue": "Sunflower's start"
+    },
+    {
+     "n": 12,
+     "row": 1,
+     "col": 10,
+     "len": 3,
+     "answer": "END",
+     "clue": "Finish line"
+    },
+    {
+     "n": 17,
+     "row": 3,
+     "col": 5,
+     "len": 5,
+     "answer": "OMEGA",
+     "clue": "Last letter of the Greek alphabet"
+    },
+    {
+     "n": 18,
+     "row": 4,
+     "col": 3,
+     "len": 7,
+     "answer": "MONIKER",
+     "clue": "Nickname"
+    },
+    {
+     "n": 20,
+     "row": 5,
+     "col": 2,
+     "len": 6,
+     "answer": "SALIVA",
+     "clue": "Mouth moisture"
+    },
+    {
+     "n": 21,
+     "row": 5,
+     "col": 6,
+     "len": 5,
+     "answer": "OASIS",
+     "clue": "Desert refuge with palms, or a Britpop band"
+    },
+    {
+     "n": 22,
+     "row": 6,
+     "col": 1,
+     "len": 4,
+     "answer": "HALO",
+     "clue": "Angel's ring"
+    },
+    {
+     "n": 24,
+     "row": 7,
+     "col": 0,
+     "len": 3,
+     "answer": "SAM",
+     "clue": "Uncle in red, white and blue"
+    },
+    {
+     "n": 25,
+     "row": 7,
+     "col": 4,
+     "len": 4,
+     "answer": "NEST",
+     "clue": "Bird's home"
+    },
+    {
+     "n": 26,
+     "row": 7,
+     "col": 8,
+     "len": 4,
+     "answer": "RAVE",
+     "clue": "Glowing review, or all-night dance"
+    },
+    {
+     "n": 27,
+     "row": 7,
+     "col": 9,
+     "len": 4,
+     "answer": "AGES",
+     "clue": "A very long time"
+    },
+    {
+     "n": 28,
+     "row": 7,
+     "col": 10,
+     "len": 4,
+     "answer": "PENS",
+     "clue": "Ink writers"
+    },
+    {
+     "n": 31,
+     "row": 8,
+     "col": 7,
+     "len": 3,
+     "answer": "MEN",
+     "clue": "Guys, or chess pieces besides the king"
+    }
+   ]
+  },
+  "news": []
+ },
+ "killer": {
+  "level": 3,
+  "solution": "658941273147532986932876541796458132524317698381269754473125869269784315815693427",
+  "cages": [
+   {
+    "sum": 9,
+    "cells": [
+     4,
+     13,
+     14
+    ]
+   },
+   {
+    "sum": 13,
+    "cells": [
+     33,
+     34,
+     43
+    ]
+   },
+   {
+    "sum": 22,
+    "cells": [
+     62,
+     70,
+     71,
+     80
+    ]
+   },
+   {
+    "sum": 19,
+    "cells": [
+     59,
+     60,
+     61
+    ]
+   },
+   {
+    "sum": 16,
+    "cells": [
+     51,
+     52,
+     53
+    ]
+   },
+   {
+    "sum": 24,
+    "cells": [
+     67,
+     68,
+     76,
+     77
+    ]
+   },
+   {
+    "sum": 19,
+    "cells": [
+     57,
+     66,
+     74,
+     75
+    ]
+   },
+   {
+    "sum": 3,
+    "cells": [
+     5,
+     6
+    ]
+   },
+   {
+    "sum": 17,
+    "cells": [
+     17,
+     26,
+     35,
+     44
+    ]
+   },
+   {
+    "sum": 22,
+    "cells": [
+     2,
+     3,
+     12
+    ]
+   },
+   {
+    "sum": 9,
+    "cells": [
+     40,
+     49,
+     58
+    ]
+   },
+   {
+    "sum": 20,
+    "cells": [
+     11,
+     19,
+     20,
+     21
+    ]
+   },
+   {
+    "sum": 22,
+    "cells": [
+     41,
+     42,
+     50
+    ]
+   },
+   {
+    "sum": 14,
+    "cells": [
+     45,
+     54,
+     55
+    ]
+   },
+   {
+    "sum": 26,
+    "cells": [
+     15,
+     16,
+     24,
+     25
+    ]
+   },
+   {
+    "sum": 9,
+    "cells": [
+     72,
+     73
+    ]
+   },
+   {
+    "sum": 10,
+    "cells": [
+     7,
+     8
+    ]
+   },
+   {
+    "sum": 11,
+    "cells": [
+     0,
+     1
+    ]
+   },
+   {
+    "sum": 26,
+    "cells": [
+     28,
+     29,
+     30,
+     31,
+     37
+    ]
+   },
+   {
+    "sum": 13,
+    "cells": [
+     38,
+     46,
+     47
+    ]
+   },
+   {
+    "sum": 8,
+    "cells": [
+     63,
+     64
+    ]
+   },
+   {
+    "sum": 21,
+    "cells": [
+     22,
+     23,
+     32
+    ]
+   },
+   {
+    "sum": 5,
+    "cells": [
+     39,
+     48
+    ]
+   },
+   {
+    "sum": 12,
+    "cells": [
+     56,
+     65
+    ]
+   },
+   {
+    "sum": 21,
+    "cells": [
+     18,
+     27,
+     36
+    ]
+   },
+   {
+    "sum": 5,
+    "cells": [
+     9,
+     10
+    ]
+   },
+   {
+    "sum": 4,
+    "cells": [
+     78
+    ]
+   },
+   {
+    "sum": 2,
+    "cells": [
+     79
+    ]
+   },
+   {
+    "sum": 3,
+    "cells": [
+     69
+    ]
+   }
+  ]
+ }
+}
