@@ -1573,7 +1573,7 @@
    "tickers": [
     "EGAL"
    ],
-   "status": "open",
+   "status": "wrong",
    "updates": [
     {
      "date": "2026-11-14",
@@ -1611,7 +1611,11 @@
      "level": 290
     }
    ],
-   "driver": "metals-earnings"
+   "driver": "metals-earnings",
+   "result": {
+    "date": "2026-12-09",
+    "text": "Egypt Aluminium closed at 289.29 on December 8, below the 290 that makes the call wrong."
+   }
   }
  ]
 }

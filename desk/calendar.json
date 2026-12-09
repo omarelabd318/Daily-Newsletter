@@ -1,6 +1,6 @@
 {
  "note": "The desk's stocks' coming results and dividends, from TradingView (fetch_calendar.py); for the US stocks, declared dividends and stock splits from Polygon. Results dates for Egyptian companies are often TradingView's estimate until the company announces one.",
- "fetched": "2026-12-08",
+ "fetched": "2026-12-09",
  "items": [
   {
    "t": "AVGO",
@@ -187,6 +187,15 @@
    "expected": true
   },
   {
+   "t": "LLY",
+   "market": "us",
+   "kind": "dividend",
+   "date": "2027-02-12",
+   "pay": "2027-03-10",
+   "amount": 1.99,
+   "cur": "$"
+  },
+  {
    "t": "MSFT",
    "market": "us",
    "kind": "dividend",
@@ -196,6 +205,15 @@
    "cur": "$",
    "declared": "2026-12-02",
    "src": "Polygon"
+  },
+  {
+   "t": "BRK.B",
+   "market": "us",
+   "kind": "results",
+   "date": "2027-02-22",
+   "period": "2026-12-31",
+   "time": null,
+   "expected": true
   }
  ],
  "recentSplits": [],
