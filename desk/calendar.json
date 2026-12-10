@@ -1,16 +1,7 @@
 {
  "note": "The desk's stocks' coming results and dividends, from TradingView (fetch_calendar.py); for the US stocks, declared dividends and stock splits from Polygon. Results dates for Egyptian companies are often TradingView's estimate until the company announces one.",
- "fetched": "2026-12-09",
+ "fetched": "2026-12-10",
  "items": [
-  {
-   "t": "AVGO",
-   "market": "us",
-   "kind": "results",
-   "date": "2026-12-09",
-   "period": "2026-10-31",
-   "time": "after the close",
-   "expected": true
-  },
   {
    "t": "COST",
    "market": "us",
@@ -50,15 +41,6 @@
    "period": "2026-11-30",
    "time": null,
    "expected": true
-  },
-  {
-   "t": "SKPC",
-   "market": "egx",
-   "kind": "dividend",
-   "date": "2026-12-29",
-   "pay": "2026-12-31",
-   "amount": 0.5,
-   "cur": "EGP"
   },
   {
    "t": "JPM",
@@ -187,15 +169,6 @@
    "expected": true
   },
   {
-   "t": "LLY",
-   "market": "us",
-   "kind": "dividend",
-   "date": "2027-02-12",
-   "pay": "2027-03-10",
-   "amount": 1.99,
-   "cur": "$"
-  },
-  {
    "t": "MSFT",
    "market": "us",
    "kind": "dividend",
@@ -211,6 +184,15 @@
    "market": "us",
    "kind": "results",
    "date": "2027-02-22",
+   "period": "2026-12-31",
+   "time": null,
+   "expected": true
+  },
+  {
+   "t": "PHDC",
+   "market": "egx",
+   "kind": "results",
+   "date": "2027-02-23",
    "period": "2026-12-31",
    "time": null,
    "expected": true
