@@ -662,6 +662,59 @@
      "url": "https://amwalalghad.com/2026/12/07/ارتفاع-جماعي-لمؤشرات-البورصة-المصرية-167/"
     }
    ]
+  },
+  {
+   "date": "2026-12-08",
+   "confirmed": false,
+   "rows": {
+    "Egyptian investors": -0.0161,
+    "Arab investors": 0.0204,
+    "Foreign investors": -0.0043
+   },
+   "sources": [
+    "Amwal Alghad"
+   ],
+   "turnover": 6.7,
+   "note": "Amwal Alghad's Arabic report; EnterpriseAM also has Arabs as the only net buyers, without figures. Amwal Alghad's English report gives different figures.",
+   "links": [
+    {
+     "source": "Amwal Alghad",
+     "url": "https://amwalalghad.com/2026/12/08/%d8%a7%d9%84%d8%a8%d9%88%d8%b1%d8%b5%d8%a9-%d8%a7%d9%84%d9%85%d8%b5%d8%b1%d9%8a%d8%a9-%d8%aa%d9%86%d9%87%d9%8a-%d8%aa%d8%b9%d8%a7%d9%85%d9%84%d8%a7%d8%aa-%d8%a7%d9%84%d8%ab%d9%84%d8%a7%d8%ab%d8%a7-5/"
+    },
+    {
+     "source": "EnterpriseAM",
+     "url": "https://enterpriseam.com/egypt/am-edition/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-09",
+   "confirmed": true,
+   "rows": {
+    "Egyptian investors": 1.758,
+    "Arab investors": -0.1784,
+    "Foreign investors": -1.58
+   },
+   "sources": [
+    "Masrawy",
+    "Alam Al Mal",
+    "Amwal Alghad"
+   ],
+   "turnover": 5.6,
+   "links": [
+    {
+     "source": "Masrawy",
+     "url": "https://www.masrawy.com/news/news_economy/details/2026/12/9/3091549/"
+    },
+    {
+     "source": "Alam Al Mal",
+     "url": "https://alamalmal.net/article/945391/السيولة-تدعم-البورصة-والمؤسسات-الأجنبية-تتجه-للتخارج"
+    },
+    {
+     "source": "Amwal Alghad",
+     "url": "https://en.amwalalghad.com/egypts-stocks-close-in-red-09-dec-2026/"
+    }
+   ]
   }
  ]
 }

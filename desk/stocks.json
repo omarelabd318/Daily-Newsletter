@@ -283,6 +283,12 @@
    "sector": "Fertilizers",
    "news": [
     {
+     "date": "2026-12-09",
+     "text": "Restarted its Abu Qir 2 plant after maintenance and equipment upgrades, after the shares fell 3.6% to EGP 68.25 on December 8, their lowest in more than three months.",
+     "source": "Masr Times",
+     "url": "https://www.masrtimes.com/787022"
+    },
+    {
      "date": "2026-12-03",
      "text": "Fell 2.2% to EGP 69.02, its lowest since July, after it told the EGX the merger study with Mopco is at an early stage with no binding decision.",
      "source": "Al Borsa",
@@ -664,6 +670,12 @@
    "sector": "Software",
    "news": [
     {
+     "date": "2026-12-09",
+     "text": "Fell 4.0% to $457.89, its worst day since June, after the European Commission named Azure and AWS the first cloud gatekeepers under the Digital Markets Act on December 8, with six months to comply; it had risen 4.0% on December 8.",
+     "source": "Computer Weekly",
+     "url": "https://www.computerweekly.com/news/366655687/EU-names-AWS-and-Azure-as-DMA-cloud-gatekeepers-in-six-month-push"
+    },
+    {
      "date": "2026-11-13",
      "text": "Outlook, Teams and other Microsoft 365 services were disrupted from Thursday into Friday; Microsoft ruled out a cyberattack.",
      "source": "Forbes",
@@ -894,6 +906,12 @@
    "sector": "Semiconductors",
    "news": [
     {
+     "date": "2026-12-09",
+     "text": "Fiscal fourth-quarter revenue rose 97% to $35.44bn and AI chip revenue 245% to $22.3bn; it guided to about $38.7bn next quarter, raised its dividend 11% to $0.72 and authorized up to $20bn of buybacks.",
+     "source": "Broadcom (SEC filing)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/avgo-11012026x8kxex99.htm"
+    },
+    {
      "date": "2026-12-08",
      "text": "Reports fiscal fourth-quarter results on December 9 against a consensus near $3.83 a share on $34.88bn of revenue; it guided to about $34.8bn in September.",
      "source": "Gotrade (citing TipRanks)",
@@ -1052,6 +1070,21 @@
     "source": "AlphaStreet",
     "url": "https://news.alphastreet.com/broadcom-avgo-q4-2026-preview-eps-est-3-83-reports-december-9/",
     "written": "2026-12-06"
+   },
+   "lastResults": {
+    "date": "2026-12-09",
+    "period": "Fourth quarter of fiscal 2026 (to November 1, 2026)",
+    "verdict": "beat",
+    "headline": "Revenue up 97% to $35.44bn against about $34.88bn expected; guided to about $38.7bn",
+    "points": [
+     "Revenue rose to $35.44bn from $18.02bn a year earlier; semiconductor solutions $26.53bn (+140%), infrastructure software $8.91bn (+28%).",
+     "AI semiconductor revenue rose 245% to $22.3bn; guidance for the quarter to January is about $26.0bn of AI chips within about $38.7bn of revenue.",
+     "GAAP net income rose 85% to $15.72bn, or $3.22 a share against $1.74; non-GAAP EPS $3.91 against $1.95 and a consensus near $3.83.",
+     "Dividend raised 11% to $0.72 a quarter; a new buyback of up to $20bn runs through December 2027."
+    ],
+    "thesis": "The guide doubles revenue on the year and backs the case that custom AI chips are taking share; the stock had risen only 1.4% to $316.41 before the report.",
+    "source": "Broadcom (SEC filing)",
+    "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/avgo-11012026x8kxex99.htm"
    }
   },
   "ETEL": {
@@ -1092,6 +1125,12 @@
     ]
    },
    "news": [
+    {
+     "date": "2026-12-10",
+     "text": "The board named Karim Eid deputy chief executive for retail commercial affairs and Mohamed Ahmed Sami deputy chief executive for human resources, and replaced its 2026 auditor; the stock rose 2.4% to EGP 137.99 on December 9.",
+     "source": "Youm7",
+     "url": "https://www.youm7.com/story/2026/12/10/المصرية-للاتصالات-تعين-كريم-عيد-نائبًا-للرئيس-التنفيذى-للشئون-التجارية/7649918"
+    },
     {
      "date": "2026-11-19",
      "text": "Fell 3.5% to EGP 137.02 with no company news as the EGX30 slipped 0.17%; still up 108% this year before MSCI adds it on November 30.",
@@ -1435,15 +1474,7 @@
      "url": "https://www.tradingview.com/news/tradingview:3032b0a026730:0-oci-n-v-shareholders-approve-orascom-construction-combination/"
     }
    ],
-   "next": [
-    {
-     "event": "New shares credited to OCI's eligible holders",
-     "when": "By Tue, Dec 8",
-     "date": "2026-12-08",
-     "why": "97.2 million new shares, nearly doubling the count to 207.4 million; some new holders may sell.",
-     "impact": "medium"
-    }
-   ],
+   "next": [],
    "brief": {
     "written": "2026-11-11",
     "business": "Orascom Construction builds infrastructure, industrial and commercial projects in Egypt, the Gulf and the United States, and is merging with OCI N.V. The board has allotted 97.2 million new shares to OCI, raising capital to $207.4m from $110.2m.",
@@ -2239,6 +2270,12 @@
    },
    "news": [
     {
+     "date": "2026-12-09",
+     "text": "Its delayed quarterly filing cut Jensen Huang's base salary to $1 from $1.5m, with no cash incentives or new awards through January 2028 and about $189m of unvested awards forfeited, and said export-control penalties are reasonably possible; the stock rose 2.3% to $132.82.",
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/economy/2026/12/10/nvidia-cuts-jensen-huangs-pay-to-1-warns-of-material-penalties-risk"
+    },
+    {
      "date": "2026-12-07",
      "text": "Fell 5.8% to $130.82, a fourth straight loss, after its late 10-Q notice disclosed material weaknesses in reporting controls during a board inquiry.",
      "source": "Yahoo Finance",
@@ -2495,6 +2532,12 @@
     ]
    },
    "news": [
+    {
+     "date": "2026-12-08",
+     "text": "The European Commission named AWS and Azure the first cloud gatekeepers under the Digital Markets Act, with six months to comply; Amazon plans to appeal.",
+     "source": "Computer Weekly",
+     "url": "https://www.computerweekly.com/news/366655687/EU-names-AWS-and-Azure-as-DMA-cloud-gatekeepers-in-six-month-push"
+    },
     {
      "date": "2026-12-01",
      "text": "Announced a proposed $13bn offering of convertible senior notes due 2030, with an option for $2bn more; proceeds go to capped calls and general purposes, including capital spending.",
@@ -3896,6 +3939,12 @@
     ]
    },
    "news": [
+    {
+     "date": "2026-12-08",
+     "text": "Closed at EGP 289.29 with no company news, below the EGP 290 that ended the desk's call for a return to EGP 335–345; EGP 288.39 on December 9.",
+     "source": "Amwal Alghad",
+     "url": "https://en.amwalalghad.com/egx-closes-mostly-red-on-8-december/"
+    },
     {
      "date": "2026-11-08",
      "text": "First-quarter net profit (July to September) more than doubled to EGP 4.93bn from EGP 2.41bn, on sales up 6.4% to EGP 12.05bn (Arab Finance, Power News). On the last 12 months the P/E falls to about 7.3.",
