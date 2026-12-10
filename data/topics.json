@@ -14,8 +14,8 @@
    "drivers": [
     "oil"
    ],
-   "now": "A Houthi projectile hit the base of Riyadh's Kingdom Tower early on December 9, injuring 13, a day after Saudi defenses intercepted a missile over the capital. Iranian Foreign Minister Abbas Araghchi held talks in Baghdad and visits Erbil as Washington presses Iraq to curb ties with Tehran, while Iran keeps the Strait of Hormuz closed until the US lifts its blockade.",
-   "now_date": "2026-12-09"
+   "now": "Saudi-led air strikes on Sanaa intensified after a Houthi missile hit Riyadh's Kingdom Tower on December 9, injuring 13; Yemen's government counted 133 strikes in 24 hours. Iran shut government offices and schools over gas shortages and a flu outbreak, and the US said sanctions evaders used UK-registered firms to run Iranian oil tankers.",
+   "now_date": "2026-12-10"
   },
   {
    "id": "pound-cbe",
@@ -30,8 +30,8 @@
    "drivers": [
     "egp-rates"
    ],
-   "now": "Net international reserves rose about $70 million in November to a record $57.57 billion. The central bank's dollar rate closed December 8 at EGP 53.95 buy and 54.09 sell, near the pound's strongest in a year, with November inflation due December 9 (poll: 13.1%) before the December 17 rate meeting, where rates stand at 20% and 21%.",
-   "now_date": "2026-12-09"
+   "now": "Egypt's annual urban inflation jumped to 14.3% in November from 12.7% in October, with prices up 1.7% in the month, ending three months of slowdown. Fuel prices rose about 10% on December 10, and the Federal Reserve raised US rates to 4.00-4.25%, adding pressure on the central bank before its December 17 meeting, with its rates at 20% and 21%. The central bank's dollar rate closed December 9 at EGP 54.06 buy and 54.19 sell.",
+   "now_date": "2026-12-10"
   },
   {
    "id": "ai-chips",
@@ -46,8 +46,8 @@
    "drivers": [
     "ai-spending"
    ],
-   "now": "Nvidia fell for a fifth straight session on December 8 to $129.86, about 46% below its 52-week high, even as the Nasdaq rebounded 0.84% to 24,026.10 led by software, with Microsoft up 4%. Samsung agreed to buy data center cooling firm Modexus for $14.5 billion, its largest acquisition.",
-   "now_date": "2026-12-09"
+   "now": "Nvidia cut Jensen Huang's base salary to $1 and warned that export-control penalties were reasonably possible in a delayed filing on December 9; its shares rose 2.3% to $132.82. Broadcom beat forecasts with revenue of $35.4 billion as AI chip sales rose 245%, while Microsoft fell 4% after the EU named Azure a gatekeeper.",
+   "now_date": "2026-12-10"
   },
   {
    "id": "us-midterms",
@@ -103,8 +103,8 @@
     ]
    ],
    "drivers": [],
-   "now": "The IMF's executive board meets on December 11 on the final review of Egypt's Extended Fund Facility and the third review of its Resilience and Sustainability Facility, before the program expires on December 15. A Cairo University conference on December 12 unveils the 2027-2030 National Economic Transformation Program meant to guide policy after the IMF program.",
-   "now_date": "2026-12-09"
+   "now": "The IMF board meets on December 11 on the final reviews of Egypt's program, which could release up to about $2.3 billion before the Extended Fund Facility expires on December 15. The final 2027-2030 economic program is now due to be unveiled at Cairo University on December 24.",
+   "now_date": "2026-12-10"
   },
   {
    "id": "gaza-lebanon",
@@ -112,8 +112,8 @@
    "match": "\\b(Gaza|Hamas|Hezbollah|Lebanon|Lebanese)\\b",
    "related": [],
    "drivers": [],
-   "now": "Hezbollah supporters blocked roads in Beirut on December 9, the ninth day of protests over the referral of an explosives case to the Judicial Council; Prime Minister Nawaf Salam says 115 security personnel have been injured. In Gaza, an international stabilization force prepares to deploy, starting in Rafah.",
-   "now_date": "2026-12-09"
+   "now": "Storms flooded more than 100,000 tents in Gaza, with at least 13 weather-linked deaths according to the health ministry. In Beirut, Hezbollah supporters clashed with riot police on December 9, the ninth day of protests over the referral of an explosives case, and 77 people were detained.",
+   "now_date": "2026-12-10"
   },
   {
    "id": "oil",
@@ -128,8 +128,8 @@
    "drivers": [
     "oil"
    ],
-   "now": "Brent eased to about $90.6 a barrel on December 9 as US crude stocks rose more than expected, after a three-session slide to $89.89 earlier in the week; the closure of the Strait of Hormuz keeps a floor under prices.",
-   "now_date": "2026-12-09"
+   "now": "Egypt raised pump prices about 10% from December 10, with octane 92 at EGP 24.50 a liter and diesel at EGP 22.50, citing Brent's average of about $110 a barrel in October and November. Brent hovered near $89-90 on December 10, and Nigeria's Dangote Group plans a 700,000-barrel-a-day refinery in Egypt.",
+   "now_date": "2026-12-10"
   },
   {
    "id": "saudi-deployment",
@@ -151,6 +151,150 @@
   }
  ],
  "stories": [
+  {
+   "ed": "2026-12-10",
+   "id": "story-sanaa-under-fire",
+   "lead": "Sanaa under fire",
+   "sec": "Regional and Gulf",
+   "text": "Saudi-led air strikes on Sanaa intensified after a Houthi missile hit Riyadh's Kingdom Tower, injuring 13 people, one of them Egyptian. Yemen's government counted 133 strikes in 24 hours, and Houthi officials said a strike on a power…",
+   "topics": [
+    "iran-war"
+   ],
+   "added": [
+    "iran-war"
+   ],
+   "removed": []
+  },
+  {
+   "ed": "2026-12-10",
+   "id": "story-pressure-on-the-central-bank",
+   "lead": "Pressure on the central bank",
+   "sec": "Markets",
+   "text": "November's jump in inflation to 14.3%, the fuel increase and the Fed's hike put the central bank in a tight spot before its December 17 meeting. With rates at 20% and 21% after October's 100-point rise, the real return on pound assets has…",
+   "topics": [
+    "pound-cbe"
+   ],
+   "added": [
+    "pound-cbe"
+   ],
+   "removed": []
+  },
+  {
+   "ed": "2026-12-10",
+   "id": "story-nvidia-s-1-chief",
+   "lead": "Nvidia's $1 chief",
+   "sec": "In Other News",
+   "text": "Nvidia cut Jensen Huang's base salary to $1 from $1.5 million, with no bonuses until 2028 and about $189 million of unvested shares forfeited, in a delayed quarterly filing. The company said penalties for breaching US export controls were…",
+   "topics": [
+    "ai-chips"
+   ]
+  },
+  {
+   "ed": "2026-12-10",
+   "id": "story-lebanon-protests",
+   "lead": "Lebanon protests",
+   "sec": "Regional and Gulf",
+   "text": "Hezbollah supporters clashed with riot police near the government headquarters in Beirut on the ninth day of protests, and 77 people were detained.",
+   "topics": [
+    "gaza-lebanon"
+   ]
+  },
+  {
+   "ed": "2026-12-10",
+   "id": "story-iranian-oil-via-uk-firms",
+   "lead": "Iranian oil via UK firms",
+   "sec": "Top World Headlines",
+   "text": "The US said networks evading sanctions used UK-registered companies to run tankers carrying Iranian oil, The National reported, putting pressure on London to tighten company rules.",
+   "topics": [
+    "iran-war"
+   ]
+  },
+  {
+   "ed": "2026-12-10",
+   "id": "story-iran-shuts-down",
+   "lead": "Iran shuts down",
+   "sec": "Regional and Gulf",
+   "text": "Iran closed government offices and schools over gas shortages and a severe flu outbreak, the BBC reported.",
+   "topics": [
+    "iran-war"
+   ]
+  },
+  {
+   "ed": "2026-12-10",
+   "id": "story-inflation-jumps",
+   "lead": "Inflation jumps",
+   "sec": "Egypt News",
+   "text": "Egypt's annual urban inflation jumped to 14.3% in November from 12.7% in October, ending three months of slowdown. Prices rose 1.7% in the month alone, against 0.7% in October, according to CAPMAS figures released on Thursday and reported…",
+   "topics": [
+    "pound-cbe"
+   ],
+   "added": [
+    "pound-cbe"
+   ],
+   "removed": []
+  },
+  {
+   "ed": "2026-12-10",
+   "id": "story-imf-board-on-friday",
+   "lead": "IMF board on Friday",
+   "sec": "Markets",
+   "text": "The IMF board meets on Friday on the final reviews of Egypt's program, which could release up to about $2.3 billion before the facility expires on December 15.",
+   "topics": [
+    "imf"
+   ]
+  },
+  {
+   "ed": "2026-12-10",
+   "id": "story-gold-oil-and-crypto",
+   "lead": "Gold, oil and crypto",
+   "sec": "Markets",
+   "text": "Gold slipped to about $3,770 an ounce on Thursday morning, down about 1.5%, as the dollar held near its 52-week high; Brent hovered near $89-90 a barrel, and Bitcoin traded around $48,500.",
+   "topics": [
+    "oil"
+   ],
+   "added": [
+    "oil"
+   ],
+   "removed": []
+  },
+  {
+   "ed": "2026-12-10",
+   "id": "story-gaza-storms",
+   "lead": "Gaza storms",
+   "sec": "Regional and Gulf",
+   "text": "Storms flooded more than 100,000 tents in Gaza, where at least 13 deaths have been linked to the weather, according to the health ministry; Al Jazeera put the toll at more than 15.",
+   "topics": [
+    "gaza-lebanon"
+   ]
+  },
+  {
+   "ed": "2026-12-10",
+   "id": "story-fuel-prices-rise",
+   "lead": "Fuel prices rise",
+   "sec": "Egypt News",
+   "text": "The fuel pricing committee raised pump prices from midnight on Thursday, three weeks before a freeze it had promised would last to the end of December. Octane 95 now costs EGP 26.50 a liter (from 24.00), octane 92 EGP 24.50 (from 22.25),…",
+   "topics": [
+    "oil"
+   ],
+   "added": [
+    "oil"
+   ],
+   "removed": []
+  },
+  {
+   "ed": "2026-12-10",
+   "id": "story-dangote-refinery",
+   "lead": "Dangote refinery",
+   "sec": "Markets",
+   "text": "Nigeria's Dangote Group plans a 700,000-barrel-a-day refinery in Egypt as part of at least $68 billion of investment across Africa by 2030, its chief strategy officer Aliyu Suleiman said. No site, cost or partner has been named; Aliko…",
+   "topics": [
+    "oil"
+   ],
+   "added": [
+    "oil"
+   ],
+   "removed": []
+  },
   {
    "ed": "2026-12-09",
    "id": "story-wall-street-rebounds-before-the-fed",

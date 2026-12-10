@@ -1,0 +1,602 @@
+{
+ "date": "2026-12-10",
+ "no": 28,
+ "crossword": {
+  "size": 11,
+  "grid": [
+   "MAT#HIS#ALL",
+   "ORE#ASK#LIE",
+   "DEN#RHYMING",
+   "ENDED##IVE#",
+   "LASTED#SEN#",
+   "###CRASH###",
+   "#ASH#SHARES",
+   "#BEE##APART",
+   "ABIDING#DIE",
+   "GEN#TAG#AKA",
+   "EYE#SPY#RAM"
+  ],
+  "clues": {
+   "across": [
+    {
+     "n": 1,
+     "row": 0,
+     "col": 0,
+     "len": 3,
+     "answer": "MAT",
+     "clue": "Yoga session essential, or what a welcome one lies on the doorstep"
+    },
+    {
+     "n": 4,
+     "row": 0,
+     "col": 4,
+     "len": 3,
+     "answer": "HIS",
+     "clue": "Belonging to him"
+    },
+    {
+     "n": 7,
+     "row": 0,
+     "col": 8,
+     "len": 3,
+     "answer": "ALL",
+     "clue": "Everything, or every last one"
+    },
+    {
+     "n": 10,
+     "row": 1,
+     "col": 0,
+     "len": 3,
+     "answer": "ORE",
+     "clue": "Rock mined for its metal"
+    },
+    {
+     "n": 11,
+     "row": 1,
+     "col": 4,
+     "len": 3,
+     "answer": "ASK",
+     "clue": "Pose a question"
+    },
+    {
+     "n": 12,
+     "row": 1,
+     "col": 8,
+     "len": 3,
+     "answer": "LIE",
+     "clue": "Fib, or recline"
+    },
+    {
+     "n": 13,
+     "row": 2,
+     "col": 0,
+     "len": 3,
+     "answer": "DEN",
+     "clue": "Fox's home, or a cozy study"
+    },
+    {
+     "n": 14,
+     "row": 2,
+     "col": 4,
+     "len": 7,
+     "answer": "RHYMING",
+     "clue": "Like 'moon' and 'June' as a pair"
+    },
+    {
+     "n": 16,
+     "row": 3,
+     "col": 0,
+     "len": 5,
+     "answer": "ENDED",
+     "clue": "What Egypt's fuel price freeze did this week, three weeks ahead of its promised December finish"
+    },
+    {
+     "n": 18,
+     "row": 3,
+     "col": 7,
+     "len": 3,
+     "answer": "IVE",
+     "clue": "Contraction of 'I have' without its apostrophe"
+    },
+    {
+     "n": 19,
+     "row": 4,
+     "col": 0,
+     "len": 6,
+     "answer": "LASTED",
+     "clue": "Endured, went the distance"
+    },
+    {
+     "n": 21,
+     "row": 4,
+     "col": 7,
+     "len": 3,
+     "answer": "SEN",
+     "clue": "Japanese coin worth a hundredth of a yen"
+    },
+    {
+     "n": 22,
+     "row": 5,
+     "col": 3,
+     "len": 5,
+     "answer": "CRASH",
+     "clue": "Sudden market plunge, or a car collision"
+    },
+    {
+     "n": 24,
+     "row": 6,
+     "col": 1,
+     "len": 3,
+     "answer": "ASH",
+     "clue": "Tree whose wood makes baseball bats"
+    },
+    {
+     "n": 26,
+     "row": 6,
+     "col": 5,
+     "len": 6,
+     "answer": "SHARES",
+     "clue": "Slices of company ownership, or what friends do with a pizza"
+    },
+    {
+     "n": 30,
+     "row": 7,
+     "col": 1,
+     "len": 3,
+     "answer": "BEE",
+     "clue": "Spelling contest insect"
+    },
+    {
+     "n": 31,
+     "row": 7,
+     "col": 6,
+     "len": 5,
+     "answer": "APART",
+     "clue": "Separated, in pieces"
+    },
+    {
+     "n": 32,
+     "row": 8,
+     "col": 0,
+     "len": 7,
+     "answer": "ABIDING",
+     "clue": "Lasting, or following the rules"
+    },
+    {
+     "n": 35,
+     "row": 8,
+     "col": 8,
+     "len": 3,
+     "answer": "DIE",
+     "clue": "One of a pair in craps"
+    },
+    {
+     "n": 36,
+     "row": 9,
+     "col": 0,
+     "len": 3,
+     "answer": "GEN",
+     "clue": "Short for the cohort after millennials, ___ Z"
+    },
+    {
+     "n": 37,
+     "row": 9,
+     "col": 4,
+     "len": 3,
+     "answer": "TAG",
+     "clue": "Playground chase game"
+    },
+    {
+     "n": 38,
+     "row": 9,
+     "col": 8,
+     "len": 3,
+     "answer": "AKA",
+     "clue": "Alias introducer, in short"
+    },
+    {
+     "n": 39,
+     "row": 10,
+     "col": 0,
+     "len": 3,
+     "answer": "EYE",
+     "clue": "Storm's calm center"
+    },
+    {
+     "n": 40,
+     "row": 10,
+     "col": 4,
+     "len": 3,
+     "answer": "SPY",
+     "clue": "Bond, for one"
+    },
+    {
+     "n": 41,
+     "row": 10,
+     "col": 8,
+     "len": 3,
+     "answer": "RAM",
+     "clue": "Male sheep, or computer memory"
+    }
+   ],
+   "down": [
+    {
+     "n": 1,
+     "row": 0,
+     "col": 0,
+     "len": 5,
+     "answer": "MODEL",
+     "clue": "Runway walker"
+    },
+    {
+     "n": 2,
+     "row": 0,
+     "col": 1,
+     "len": 5,
+     "answer": "ARENA",
+     "clue": "Stadium for gladiators"
+    },
+    {
+     "n": 3,
+     "row": 0,
+     "col": 2,
+     "len": 5,
+     "answer": "TENDS",
+     "clue": "Looks after, as a garden"
+    },
+    {
+     "n": 4,
+     "row": 0,
+     "col": 4,
+     "len": 6,
+     "answer": "HARDER",
+     "clue": "More difficult, like a sudoku at the weekend"
+    },
+    {
+     "n": 5,
+     "row": 0,
+     "col": 5,
+     "len": 3,
+     "answer": "ISH",
+     "clue": "Suffix meaning 'somewhat', as in 'sixty-odd'"
+    },
+    {
+     "n": 6,
+     "row": 0,
+     "col": 6,
+     "len": 3,
+     "answer": "SKY",
+     "clue": "Where kites fly"
+    },
+    {
+     "n": 7,
+     "row": 0,
+     "col": 8,
+     "len": 5,
+     "answer": "ALIVE",
+     "clue": "Not dead"
+    },
+    {
+     "n": 8,
+     "row": 0,
+     "col": 9,
+     "len": 5,
+     "answer": "LINEN",
+     "clue": "Fabric made from flax"
+    },
+    {
+     "n": 9,
+     "row": 0,
+     "col": 10,
+     "len": 3,
+     "answer": "LEG",
+     "clue": "Part of a relay race, or a table support"
+    },
+    {
+     "n": 15,
+     "row": 2,
+     "col": 7,
+     "len": 6,
+     "answer": "MISHAP",
+     "clue": "Minor accident"
+    },
+    {
+     "n": 17,
+     "row": 3,
+     "col": 3,
+     "len": 6,
+     "answer": "ETCHED",
+     "clue": "Engraved with acid"
+    },
+    {
+     "n": 20,
+     "row": 4,
+     "col": 5,
+     "len": 3,
+     "answer": "DAS",
+     "clue": "German 'the' before a neuter noun"
+    },
+    {
+     "n": 23,
+     "row": 5,
+     "col": 6,
+     "len": 6,
+     "answer": "SHAGGY",
+     "clue": "Unkempt, like a long-haired dog"
+    },
+    {
+     "n": 24,
+     "row": 6,
+     "col": 1,
+     "len": 5,
+     "answer": "ABBEY",
+     "clue": "Monks' home, or London's Road with a famous crossing"
+    },
+    {
+     "n": 25,
+     "row": 6,
+     "col": 2,
+     "len": 5,
+     "answer": "SEINE",
+     "clue": "Paris river"
+    },
+    {
+     "n": 27,
+     "row": 6,
+     "col": 8,
+     "len": 5,
+     "answer": "RADAR",
+     "clue": "Palindromic detection system"
+    },
+    {
+     "n": 28,
+     "row": 6,
+     "col": 9,
+     "len": 5,
+     "answer": "ERIKA",
+     "clue": "Storm of 2015 that hit Dominica, also a girl's name"
+    },
+    {
+     "n": 29,
+     "row": 6,
+     "col": 10,
+     "len": 5,
+     "answer": "STEAM",
+     "clue": "Hot vapor from a kettle"
+    },
+    {
+     "n": 32,
+     "row": 8,
+     "col": 0,
+     "len": 3,
+     "answer": "AGE",
+     "clue": "Number of birthdays"
+    },
+    {
+     "n": 33,
+     "row": 8,
+     "col": 4,
+     "len": 3,
+     "answer": "ITS",
+     "clue": "Possessive for a thing"
+    },
+    {
+     "n": 34,
+     "row": 8,
+     "col": 5,
+     "len": 3,
+     "answer": "NAP",
+     "clue": "Short daytime sleep"
+    }
+   ]
+  },
+  "news": []
+ },
+ "killer": {
+  "level": 4,
+  "solution": "786423519524619738193875462862194375479538126351762894935247681647981253218356947",
+  "cages": [
+   {
+    "sum": 18,
+    "cells": [
+     65,
+     72,
+     73,
+     74
+    ]
+   },
+   {
+    "sum": 28,
+    "cells": [
+     40,
+     41,
+     49,
+     58,
+     59
+    ]
+   },
+   {
+    "sum": 18,
+    "cells": [
+     68,
+     69,
+     77,
+     78
+    ]
+   },
+   {
+    "sum": 13,
+    "cells": [
+     47,
+     48,
+     56
+    ]
+   },
+   {
+    "sum": 16,
+    "cells": [
+     4,
+     5,
+     11,
+     12,
+     13
+    ]
+   },
+   {
+    "sum": 13,
+    "cells": [
+     23,
+     32,
+     33,
+     42
+    ]
+   },
+   {
+    "sum": 19,
+    "cells": [
+     20,
+     29,
+     38,
+     39
+    ]
+   },
+   {
+    "sum": 21,
+    "cells": [
+     1,
+     2,
+     9,
+     10
+    ]
+   },
+   {
+    "sum": 27,
+    "cells": [
+     7,
+     8,
+     16,
+     17,
+     25
+    ]
+   },
+   {
+    "sum": 25,
+    "cells": [
+     6,
+     14,
+     15,
+     24
+    ]
+   },
+   {
+    "sum": 24,
+    "cells": [
+     61,
+     70,
+     79,
+     80
+    ]
+   },
+   {
+    "sum": 25,
+    "cells": [
+     27,
+     28,
+     36,
+     37
+    ]
+   },
+   {
+    "sum": 8,
+    "cells": [
+     53,
+     62,
+     71
+    ]
+   },
+   {
+    "sum": 18,
+    "cells": [
+     45,
+     54,
+     63
+    ]
+   },
+   {
+    "sum": 25,
+    "cells": [
+     21,
+     22,
+     30,
+     31
+    ]
+   },
+   {
+    "sum": 25,
+    "cells": [
+     50,
+     51,
+     52,
+     60
+    ]
+   },
+   {
+    "sum": 12,
+    "cells": [
+     46,
+     55,
+     64
+    ]
+   },
+   {
+    "sum": 19,
+    "cells": [
+     57,
+     66,
+     67
+    ]
+   },
+   {
+    "sum": 10,
+    "cells": [
+     18,
+     19
+    ]
+   },
+   {
+    "sum": 4,
+    "cells": [
+     3
+    ]
+   },
+   {
+    "sum": 20,
+    "cells": [
+     34,
+     35,
+     43,
+     44
+    ]
+   },
+   {
+    "sum": 2,
+    "cells": [
+     26
+    ]
+   },
+   {
+    "sum": 8,
+    "cells": [
+     75,
+     76
+    ]
+   },
+   {
+    "sum": 7,
+    "cells": [
+     0
+    ]
+   }
+  ]
+ }
+}
