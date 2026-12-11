@@ -1,16 +1,7 @@
 {
  "note": "The desk's stocks' coming results and dividends, from TradingView (fetch_calendar.py); for the US stocks, declared dividends and stock splits from Polygon. Results dates for Egyptian companies are often TradingView's estimate until the company announces one.",
- "fetched": "2026-12-10",
+ "fetched": "2026-12-11",
  "items": [
-  {
-   "t": "COST",
-   "market": "us",
-   "kind": "results",
-   "date": "2026-12-10",
-   "period": "2026-11-30",
-   "time": "after the close",
-   "expected": true
-  },
   {
    "t": "WMT",
    "market": "us",
@@ -194,6 +185,24 @@
    "kind": "results",
    "date": "2027-02-23",
    "period": "2026-12-31",
+   "time": null,
+   "expected": true
+  },
+  {
+   "t": "COMI",
+   "market": "egx",
+   "kind": "results",
+   "date": "2027-02-24",
+   "period": "2026-12-31",
+   "time": null,
+   "expected": true
+  },
+  {
+   "t": "NVDA",
+   "market": "us",
+   "kind": "results",
+   "date": "2027-02-24",
+   "period": "2027-01-31",
    "time": null,
    "expected": true
   }
