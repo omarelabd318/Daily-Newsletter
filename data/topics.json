@@ -14,8 +14,8 @@
    "drivers": [
     "oil"
    ],
-   "now": "Saudi-led air strikes on Sanaa intensified after a Houthi missile hit Riyadh's Kingdom Tower on December 9, injuring 13; Yemen's government counted 133 strikes in 24 hours. Iran shut government offices and schools over gas shortages and a flu outbreak, and the US said sanctions evaders used UK-registered firms to run Iranian oil tankers.",
-   "now_date": "2026-12-10"
+   "now": "Saudi Crown Prince Mohammed bin Salman cancelled his trip to the Miami G20 summit and visits to Italy and Greece as Houthi attacks on the kingdom escalated, after a Houthi missile hit Riyadh's Kingdom Tower on December 9. Oil fell on December 11 as the war premium eased with Israel's new government.",
+   "now_date": "2026-12-11"
   },
   {
    "id": "pound-cbe",
@@ -30,8 +30,8 @@
    "drivers": [
     "egp-rates"
    ],
-   "now": "Egypt's annual urban inflation jumped to 14.3% in November from 12.7% in October, with prices up 1.7% in the month, ending three months of slowdown. Fuel prices rose about 10% on December 10, and the Federal Reserve raised US rates to 4.00-4.25%, adding pressure on the central bank before its December 17 meeting, with its rates at 20% and 21%. The central bank's dollar rate closed December 9 at EGP 54.06 buy and 54.19 sell.",
-   "now_date": "2026-12-10"
+   "now": "The one-year treasury bill yield rose to 26.44% at the December 10 auction, the highest since March 2024, after urban and core inflation both reached 14.3% in November. Six of nine banks polled by Asharq Business expect the central bank to hold rates at 20% and 21% on December 17; three expect a one-point rise. The central bank's dollar rate closed December 10 at EGP 54.19 buy and 54.33 sell.",
+   "now_date": "2026-12-11"
   },
   {
    "id": "ai-chips",
@@ -46,8 +46,8 @@
    "drivers": [
     "ai-spending"
    ],
-   "now": "Nvidia cut Jensen Huang's base salary to $1 and warned that export-control penalties were reasonably possible in a delayed filing on December 9; its shares rose 2.3% to $132.82. Broadcom beat forecasts with revenue of $35.4 billion as AI chip sales rose 245%, while Microsoft fell 4% after the EU named Azure a gatekeeper.",
-   "now_date": "2026-12-10"
+   "now": "Nscale paused work on its 8-gigawatt West Virginia campus meant to serve Anthropic while it seeks financing, and the news sent the S&P 500 down 2.91% and the Nasdaq 3.03% on December 10. Nvidia fell 5.5% to $125.51, its lowest since May 2025, and Asian chip stocks slid on December 11.",
+   "now_date": "2026-12-11"
   },
   {
    "id": "us-midterms",
@@ -103,8 +103,8 @@
     ]
    ],
    "drivers": [],
-   "now": "The IMF board meets on December 11 on the final reviews of Egypt's program, which could release up to about $2.3 billion before the Extended Fund Facility expires on December 15. The final 2027-2030 economic program is now due to be unveiled at Cairo University on December 24.",
-   "now_date": "2026-12-10"
+   "now": "The IMF board meets on December 11 on the eighth and final review of Egypt's Extended Fund Facility and the third review of its Resilience and Sustainability Facility, which together could release about $2.3 billion before the program expires on December 15. The finance minister said the 10% fuel increase on December 10 was unrelated to the review.",
+   "now_date": "2026-12-11"
   },
   {
    "id": "gaza-lebanon",
@@ -112,8 +112,8 @@
    "match": "\\b(Gaza|Hamas|Hezbollah|Lebanon|Lebanese)\\b",
    "related": [],
    "drivers": [],
-   "now": "Storms flooded more than 100,000 tents in Gaza, with at least 13 weather-linked deaths according to the health ministry. In Beirut, Hezbollah supporters clashed with riot police on December 9, the ninth day of protests over the referral of an explosives case, and 77 people were detained.",
-   "now_date": "2026-12-10"
+   "now": "Gadi Eisenkot replaced Benjamin Netanyahu as Israel's prime minister on December 10 after a 58-50 Knesset vote, opening possible room for diplomacy on Gaza. Winter storms have killed at least 15 people in Gaza, including an 11-day-old baby, and in Beirut Hezbollah protesters forced the cabinet to postpone its December 10 session.",
+   "now_date": "2026-12-11"
   },
   {
    "id": "oil",
@@ -128,8 +128,8 @@
    "drivers": [
     "oil"
    ],
-   "now": "Egypt raised pump prices about 10% from December 10, with octane 92 at EGP 24.50 a liter and diesel at EGP 22.50, citing Brent's average of about $110 a barrel in October and November. Brent hovered near $89-90 on December 10, and Nigeria's Dangote Group plans a 700,000-barrel-a-day refinery in Egypt.",
-   "now_date": "2026-12-10"
+   "now": "Brent settled at $90.18 on December 10 and fell about 5% to near $86 on December 11 as the Iran war premium eased. In Egypt, fuel prices rose about 10% on December 10, transport fares rose 10-15%, and subsidized bread stayed at EGP 0.20.",
+   "now_date": "2026-12-11"
   },
   {
    "id": "saudi-deployment",
@@ -151,6 +151,168 @@
   }
  ],
  "stories": [
+  {
+   "ed": "2026-12-11",
+   "id": "story-wall-street-s-ai-scare",
+   "lead": "Wall Street's AI scare",
+   "sec": "Markets",
+   "text": "The S&P 500 fell 2.91% to 7,046.57, the Nasdaq 3.03% to 23,334.34 and the Dow 3.13% to 49,148.59 on Thursday, after Nscale paused work on an 8-gigawatt West Virginia campus meant to serve Anthropic while it seeks financing, TechCrunch…",
+   "topics": [
+    "ai-chips"
+   ],
+   "added": [
+    "ai-chips"
+   ],
+   "removed": []
+  },
+  {
+   "ed": "2026-12-11",
+   "id": "story-raya-buys-data-centers",
+   "lead": "Raya buys data centers",
+   "sec": "Markets",
+   "text": "Raya Data Center, co-owned by Africa50, agreed to buy GPX Global Systems' Egyptian data center business for $145 million in cash plus up to $7 million tied to performance, according to the seller's adviser. Completion is expected in the…",
+   "topics": [],
+   "removed": [
+    "ai-chips"
+   ],
+   "added": []
+  },
+  {
+   "ed": "2026-12-11",
+   "id": "story-rate-call-split",
+   "lead": "Rate call split",
+   "sec": "Markets",
+   "text": "Six of nine investment banks polled by Asharq Business expect the central bank to hold rates at 20% and 21% on December 17, while three expect a one-point increase. November's inflation jumped to 14.3% in the cities, and core inflation,…",
+   "topics": [
+    "pound-cbe"
+   ],
+   "added": [
+    "pound-cbe"
+   ],
+   "removed": []
+  },
+  {
+   "ed": "2026-12-11",
+   "id": "story-oil-slides",
+   "lead": "Oil slides",
+   "sec": "Markets",
+   "text": "Brent settled at $90.18 on Thursday, then fell about 5% to near $86 on Friday morning as the Iran war premium eased with a new Israeli government.",
+   "topics": [
+    "oil"
+   ],
+   "added": [
+    "oil"
+   ],
+   "removed": []
+  },
+  {
+   "ed": "2026-12-11",
+   "id": "story-lebanon-cabinet-blocked",
+   "lead": "Lebanon cabinet blocked",
+   "sec": "Regional and Gulf",
+   "text": "Prime Minister Nawaf Salam called off Thursday's cabinet meeting after Hezbollah supporters blocked roads around government headquarters, on the tenth day of protests over the referral of an explosives case against 13 Hezbollah members.…",
+   "topics": [
+    "gaza-lebanon"
+   ]
+  },
+  {
+   "ed": "2026-12-11",
+   "id": "story-imf-board-today",
+   "lead": "IMF board today",
+   "sec": "Egypt News",
+   "text": "The IMF's executive board meets on Friday to consider the eighth and final review of Egypt's Extended Fund Facility and the third review of its climate-focused Resilience and Sustainability Facility, which together could release about $2.3…",
+   "topics": [
+    "imf"
+   ]
+  },
+  {
+   "ed": "2026-12-11",
+   "id": "story-government-defends-the-increase",
+   "lead": "Government defends the increase",
+   "sec": "Egypt News",
+   "text": "Finance Minister Ahmed Kouchouk said the fuel decision was \"unrelated to the IMF review\" and driven by global prices, at a news conference with Prime Minister Mostafa Madbouly on Thursday, Anadolu reported. Kouchouk said 49% of government…",
+   "topics": [
+    "oil"
+   ],
+   "added": [
+    "oil"
+   ],
+   "removed": []
+  },
+  {
+   "ed": "2026-12-11",
+   "id": "story-gaza-storms",
+   "lead": "Gaza storms",
+   "sec": "Regional and Gulf",
+   "text": "An 11-day-old baby died of cold in Khan Younis, the Gaza health ministry said, as winter storms swept the strip's displaced camps; Al Jazeera put the storm-linked toll at at least 15. Local estimates say more than 120,000 tents have been…",
+   "topics": [
+    "gaza-lebanon"
+   ]
+  },
+  {
+   "ed": "2026-12-11",
+   "id": "story-gaza-founded-health-startup",
+   "lead": "Gaza-founded health startup",
+   "sec": "In Other News",
+   "text": "CareVision, a Palestinian-founded healthtech startup, raised $500,000 from Qatar's GrowthX Capital to develop its AI-powered preventive screening technology, CairoScene reported.",
+   "topics": [],
+   "removed": [
+    "gaza-lebanon"
+   ],
+   "added": []
+  },
+  {
+   "ed": "2026-12-11",
+   "id": "story-fares-up-bread-held",
+   "lead": "Fares up, bread held",
+   "sec": "Egypt News",
+   "text": "Governorates raised public transport fares by 10% to 15% from Thursday, covering microbuses, buses, taxis and routes between governorates, after the fuel pricing committee lifted pump prices by about 10%. In Cairo, a white taxi now starts…",
+   "topics": [
+    "oil"
+   ],
+   "added": [
+    "oil"
+   ],
+   "removed": []
+  },
+  {
+   "ed": "2026-12-11",
+   "id": "story-eisenkot-takes-over",
+   "lead": "Eisenkot takes over",
+   "sec": "Regional and Gulf",
+   "text": "Gadi Eisenkot became Israel's 15th prime minister on Thursday after the Knesset approved his government by 58 votes to 50, with 11 abstentions, ending Benjamin Netanyahu's time in office. His coalition stretches from the right to the left,…",
+   "topics": [
+    "gaza-lebanon"
+   ]
+  },
+  {
+   "ed": "2026-12-11",
+   "id": "story-crown-prince-skips-g20",
+   "lead": "Crown prince skips G20",
+   "sec": "Regional and Gulf",
+   "text": "Saudi Crown Prince Mohammed bin Salman cancelled his trip to the G20 summit in Miami and planned visits to Italy and Greece, as Houthi attacks on the kingdom escalate, a senior regional official told Al-Monitor. Riyadh had hoped to press…",
+   "topics": [
+    "iran-war"
+   ],
+   "added": [
+    "iran-war"
+   ],
+   "removed": []
+  },
+  {
+   "ed": "2026-12-11",
+   "id": "story-bill-yields-at-a-high",
+   "lead": "Bill yields at a high",
+   "sec": "Markets",
+   "text": "The one-year treasury bill yield rose to 26.44% at Thursday's auction, the highest since March 2024, and the six-month yield to 25.72%, central bank data show. The Finance Ministry sought EGP 160 billion across the two tenors, Al Masraf…",
+   "topics": [
+    "pound-cbe"
+   ],
+   "added": [
+    "pound-cbe"
+   ],
+   "removed": []
+  },
   {
    "ed": "2026-12-10",
    "id": "story-sanaa-under-fire",

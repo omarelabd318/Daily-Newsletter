@@ -275,7 +275,17 @@
     "Adhanom": "ɑdˈhɑːnɒm",
     "Awady": "ɑwˈɑːdi",
     "El-Deeb": "ɛldˈiːb",
-    "Sailun": "saɪlˈʊn"
+    "Sailun": "saɪlˈʊn",
+    "Valle": "vˈɑːleɪ",
+    "Shousha": "ʃˈuːʃə",
+    "Asyut": "ɑsjˈuːt",
+    "Fenerbahce": "fɛnɛɹbˈɑːtʃɛ",
+    "Jubaity": "dʒubˈeɪti",
+    "Chahine": "ʃɑhˈiːn",
+    "Yousra": "jˈʊsɹɑ",
+    "Jablonec": "jˈɑblɔnɛts",
+    "Mokwena": "mɔkwˈɛnɑ",
+    "Eid": "ˈeɪd"
   },
   "prefix_re": [
     "financ",
@@ -1580,6 +1590,15 @@
     "Jan",
     "Coptic",
     "Christmas",
-    "Dividing"
+    "Dividing",
+    "Della",
+    "Mizuho",
+    "Censys",
+    "Rulani",
+    "Casgevy",
+    "Carthage",
+    "Tunis",
+    "Gazan",
+    "Samsung"
   ]
 }

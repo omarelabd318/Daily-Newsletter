@@ -1,0 +1,607 @@
+{
+ "date": "2026-12-11",
+ "no": 29,
+ "crossword": {
+  "size": 11,
+  "grid": [
+   "CARD##OPIUM",
+   "AWAIT#DONNA",
+   "TENTH#DECAY",
+   "###CUT#TOW#",
+   "ASTHMA##MAP",
+   "BAR#BID#ERA",
+   "SUE##LESSER",
+   "#SAT#SAW###",
+   "BASED#LEARN",
+   "AGONY#SPREE",
+   "DENSE##TEXT"
+  ],
+  "clues": {
+   "across": [
+    {
+     "n": 1,
+     "row": 0,
+     "col": 0,
+     "len": 4,
+     "answer": "CARD",
+     "clue": "Sent at Christmas, or shown by a referee"
+    },
+    {
+     "n": 5,
+     "row": 0,
+     "col": 6,
+     "len": 5,
+     "answer": "OPIUM",
+     "clue": "Poppy product once called the people's religion's cousin"
+    },
+    {
+     "n": 10,
+     "row": 1,
+     "col": 0,
+     "len": 5,
+     "answer": "AWAIT",
+     "clue": "Wait for"
+    },
+    {
+     "n": 12,
+     "row": 1,
+     "col": 6,
+     "len": 5,
+     "answer": "DONNA",
+     "clue": "Italian lady, or a Summer of disco"
+    },
+    {
+     "n": 13,
+     "row": 2,
+     "col": 0,
+     "len": 5,
+     "answer": "TENTH",
+     "clue": "The low end of Egypt's 10-15% fare rise this week, as a fraction"
+    },
+    {
+     "n": 14,
+     "row": 2,
+     "col": 6,
+     "len": 5,
+     "answer": "DECAY",
+     "clue": "What a tooth does when neglected"
+    },
+    {
+     "n": 15,
+     "row": 3,
+     "col": 3,
+     "len": 3,
+     "answer": "CUT",
+     "clue": "Director's call to stop filming"
+    },
+    {
+     "n": 17,
+     "row": 3,
+     "col": 7,
+     "len": 3,
+     "answer": "TOW",
+     "clue": "Haul a broken-down car"
+    },
+    {
+     "n": 18,
+     "row": 4,
+     "col": 0,
+     "len": 6,
+     "answer": "ASTHMA",
+     "clue": "Condition treated with an inhaler"
+    },
+    {
+     "n": 21,
+     "row": 4,
+     "col": 8,
+     "len": 3,
+     "answer": "MAP",
+     "clue": "Treasure hunter's guide"
+    },
+    {
+     "n": 23,
+     "row": 5,
+     "col": 0,
+     "len": 3,
+     "answer": "BAR",
+     "clue": "Where a lawyer is admitted, or a drinker is served"
+    },
+    {
+     "n": 24,
+     "row": 5,
+     "col": 4,
+     "len": 3,
+     "answer": "BID",
+     "clue": "Auction offer"
+    },
+    {
+     "n": 26,
+     "row": 5,
+     "col": 8,
+     "len": 3,
+     "answer": "ERA",
+     "clue": "Old Kingdom, for the Saqqara tombs just named a top 2026 find by Archaeology"
+    },
+    {
+     "n": 27,
+     "row": 6,
+     "col": 0,
+     "len": 3,
+     "answer": "SUE",
+     "clue": "Take to court"
+    },
+    {
+     "n": 28,
+     "row": 6,
+     "col": 5,
+     "len": 6,
+     "answer": "LESSER",
+     "clue": "Not as great"
+    },
+    {
+     "n": 30,
+     "row": 7,
+     "col": 1,
+     "len": 3,
+     "answer": "SAT",
+     "clue": "Took a seat"
+    },
+    {
+     "n": 32,
+     "row": 7,
+     "col": 5,
+     "len": 3,
+     "answer": "SAW",
+     "clue": "Carpenter's tool, or an old proverb"
+    },
+    {
+     "n": 33,
+     "row": 8,
+     "col": 0,
+     "len": 5,
+     "answer": "BASED",
+     "clue": "Headquartered"
+    },
+    {
+     "n": 35,
+     "row": 8,
+     "col": 6,
+     "len": 5,
+     "answer": "LEARN",
+     "clue": "Pick up knowledge"
+    },
+    {
+     "n": 39,
+     "row": 9,
+     "col": 0,
+     "len": 5,
+     "answer": "AGONY",
+     "clue": "Extreme pain"
+    },
+    {
+     "n": 40,
+     "row": 9,
+     "col": 6,
+     "len": 5,
+     "answer": "SPREE",
+     "clue": "Shopping binge"
+    },
+    {
+     "n": 41,
+     "row": 10,
+     "col": 0,
+     "len": 5,
+     "answer": "DENSE",
+     "clue": "Thick, or slow on the uptake"
+    },
+    {
+     "n": 42,
+     "row": 10,
+     "col": 7,
+     "len": 4,
+     "answer": "TEXT",
+     "clue": "Message sent by phone"
+    }
+   ],
+   "down": [
+    {
+     "n": 1,
+     "row": 0,
+     "col": 0,
+     "len": 3,
+     "answer": "CAT",
+     "clue": "Pet that purrs"
+    },
+    {
+     "n": 2,
+     "row": 0,
+     "col": 1,
+     "len": 3,
+     "answer": "AWE",
+     "clue": "Wonder felt at the pyramids"
+    },
+    {
+     "n": 3,
+     "row": 0,
+     "col": 2,
+     "len": 3,
+     "answer": "RAN",
+     "clue": "Operated, like a business"
+    },
+    {
+     "n": 4,
+     "row": 0,
+     "col": 3,
+     "len": 5,
+     "answer": "DITCH",
+     "clue": "Abandon, or a trench by the road"
+    },
+    {
+     "n": 5,
+     "row": 0,
+     "col": 6,
+     "len": 3,
+     "answer": "ODD",
+     "clue": "Not even"
+    },
+    {
+     "n": 6,
+     "row": 0,
+     "col": 7,
+     "len": 4,
+     "answer": "POET",
+     "clue": "Keats or Shelley"
+    },
+    {
+     "n": 7,
+     "row": 0,
+     "col": 8,
+     "len": 7,
+     "answer": "INCOMES",
+     "clue": "Salaries and wages, collectively"
+    },
+    {
+     "n": 8,
+     "row": 0,
+     "col": 9,
+     "len": 7,
+     "answer": "UNAWARE",
+     "clue": "Not in the know"
+    },
+    {
+     "n": 9,
+     "row": 0,
+     "col": 10,
+     "len": 3,
+     "answer": "MAY",
+     "clue": "Month before June"
+    },
+    {
+     "n": 11,
+     "row": 1,
+     "col": 4,
+     "len": 5,
+     "answer": "THUMB",
+     "clue": "Digit that hitchhikers stick out"
+    },
+    {
+     "n": 16,
+     "row": 3,
+     "col": 5,
+     "len": 5,
+     "answer": "TAILS",
+     "clue": "The other side of a coin flip"
+    },
+    {
+     "n": 18,
+     "row": 4,
+     "col": 0,
+     "len": 3,
+     "answer": "ABS",
+     "clue": "Sit-up targets, for short"
+    },
+    {
+     "n": 19,
+     "row": 4,
+     "col": 1,
+     "len": 7,
+     "answer": "SAUSAGE",
+     "clue": "Breakfast link"
+    },
+    {
+     "n": 20,
+     "row": 4,
+     "col": 2,
+     "len": 7,
+     "answer": "TREASON",
+     "clue": "Betraying one's country"
+    },
+    {
+     "n": 22,
+     "row": 4,
+     "col": 10,
+     "len": 3,
+     "answer": "PAR",
+     "clue": "Golfer's target score"
+    },
+    {
+     "n": 25,
+     "row": 5,
+     "col": 6,
+     "len": 5,
+     "answer": "DEALS",
+     "clue": "Hands out cards"
+    },
+    {
+     "n": 29,
+     "row": 6,
+     "col": 7,
+     "len": 5,
+     "answer": "SWEPT",
+     "clue": "Cleaned with a broom"
+    },
+    {
+     "n": 31,
+     "row": 7,
+     "col": 3,
+     "len": 4,
+     "answer": "TENS",
+     "clue": "Perfect scores from judges"
+    },
+    {
+     "n": 33,
+     "row": 8,
+     "col": 0,
+     "len": 3,
+     "answer": "BAD",
+     "clue": "Not good"
+    },
+    {
+     "n": 34,
+     "row": 8,
+     "col": 4,
+     "len": 3,
+     "answer": "DYE",
+     "clue": "Colour for hair or fabric"
+    },
+    {
+     "n": 36,
+     "row": 8,
+     "col": 8,
+     "len": 3,
+     "answer": "ARE",
+     "clue": "Form of 'to be' with 'you'"
+    },
+    {
+     "n": 37,
+     "row": 8,
+     "col": 9,
+     "len": 3,
+     "answer": "REX",
+     "clue": "Tyrannosaurus, familiarly"
+    },
+    {
+     "n": 38,
+     "row": 8,
+     "col": 10,
+     "len": 3,
+     "answer": "NET",
+     "clue": "Tennis court divider, or what remains after deductions"
+    }
+   ]
+  },
+  "news": []
+ },
+ "killer": {
+  "level": 5,
+  "solution": "857124963924736581136985274493617825561248397782359416648572139219463758375891642",
+  "cages": [
+   {
+    "sum": 17,
+    "cells": [
+     3,
+     4,
+     5,
+     12,
+     13
+    ]
+   },
+   {
+    "sum": 15,
+    "cells": [
+     51,
+     60,
+     61,
+     69
+    ]
+   },
+   {
+    "sum": 32,
+    "cells": [
+     65,
+     66,
+     67,
+     74,
+     75
+    ]
+   },
+   {
+    "sum": 16,
+    "cells": [
+     76,
+     77,
+     78
+    ]
+   },
+   {
+    "sum": 21,
+    "cells": [
+     1,
+     2,
+     10,
+     11,
+     19
+    ]
+   },
+   {
+    "sum": 18,
+    "cells": [
+     14,
+     23,
+     32
+    ]
+   },
+   {
+    "sum": 24,
+    "cells": [
+     20,
+     21,
+     22,
+     31
+    ]
+   },
+   {
+    "sum": 18,
+    "cells": [
+     7,
+     8,
+     16,
+     17
+    ]
+   },
+   {
+    "sum": 12,
+    "cells": [
+     30,
+     39,
+     40
+    ]
+   },
+   {
+    "sum": 22,
+    "cells": [
+     41,
+     49,
+     50
+    ]
+   },
+   {
+    "sum": 19,
+    "cells": [
+     25,
+     34,
+     43,
+     52
+    ]
+   },
+   {
+    "sum": 20,
+    "cells": [
+     37,
+     38,
+     47,
+     48,
+     56
+    ]
+   },
+   {
+    "sum": 16,
+    "cells": [
+     6,
+     15,
+     24
+    ]
+   },
+   {
+    "sum": 22,
+    "cells": [
+     26,
+     35,
+     44,
+     53
+    ]
+   },
+   {
+    "sum": 10,
+    "cells": [
+     72,
+     73
+    ]
+   },
+   {
+    "sum": 17,
+    "cells": [
+     57,
+     58,
+     59,
+     68
+    ]
+   },
+   {
+    "sum": 22,
+    "cells": [
+     62,
+     70,
+     71
+    ]
+   },
+   {
+    "sum": 11,
+    "cells": [
+     33,
+     42
+    ]
+   },
+   {
+    "sum": 18,
+    "cells": [
+     0,
+     9,
+     18
+    ]
+   },
+   {
+    "sum": 9,
+    "cells": [
+     54,
+     63,
+     64
+    ]
+   },
+   {
+    "sum": 6,
+    "cells": [
+     79,
+     80
+    ]
+   },
+   {
+    "sum": 4,
+    "cells": [
+     55
+    ]
+   },
+   {
+    "sum": 12,
+    "cells": [
+     36,
+     45
+    ]
+   },
+   {
+    "sum": 16,
+    "cells": [
+     27,
+     28,
+     29
+    ]
+   },
+   {
+    "sum": 8,
+    "cells": [
+     46
+    ]
+   }
+  ]
+ }
+}
