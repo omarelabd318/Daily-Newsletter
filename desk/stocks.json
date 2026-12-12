@@ -5,7 +5,7 @@
    "sector": "Banks",
    "valuation": {
     "source": "Company filing (Mubasher Banks (EGX disclosure))",
-    "asOf": "2026-12-11",
+    "asOf": "2026-12-12",
     "period": "2026-09-30",
     "basis": "results for the 12 months to September 2026; TradingView gives EGP 20.12 a share for the same period",
     "price": 125.5,
@@ -111,7 +111,7 @@
    "cap": {
     "value": 427.3,
     "currency": "EGP",
-    "date": "2026-12-11",
+    "date": "2026-12-12",
     "source": "TradingView"
    },
    "filed": {
@@ -207,12 +207,12 @@
    "cap": {
     "value": 180.6,
     "currency": "EGP",
-    "date": "2026-12-11",
+    "date": "2026-12-12",
     "source": "TradingView"
    },
    "valuation": {
     "source": "TradingView",
-    "asOf": "2026-12-11",
+    "asOf": "2026-12-12",
     "period": "2026-09-30",
     "basis": "results for the 12 months to September 2026",
     "price": 87.65,
@@ -364,12 +364,12 @@
    "cap": {
     "value": 86.8,
     "currency": "EGP",
-    "date": "2026-12-11",
+    "date": "2026-12-12",
     "source": "TradingView"
    },
    "valuation": {
     "source": "Company filing (Arab Finance (unaudited statement filed to the EGX 29 Oct); Al Borsa)",
-    "asOf": "2026-12-11",
+    "asOf": "2026-12-12",
     "period": "2026-09-30",
     "basis": "results for the 12 months to September 2026",
     "price": 68.79,
@@ -478,12 +478,12 @@
    "cap": {
     "value": 32.0,
     "currency": "EGP",
-    "date": "2026-12-11",
+    "date": "2026-12-12",
     "source": "TradingView"
    },
    "valuation": {
     "source": "TradingView",
-    "asOf": "2026-12-11",
+    "asOf": "2026-12-12",
     "period": "2026-09-30",
     "basis": "results for the 12 months to September 2026",
     "price": 11.19,
@@ -600,27 +600,27 @@
    "cap": {
     "value": 656.8,
     "currency": "USD",
-    "date": "2026-12-11",
+    "date": "2026-12-12",
     "source": "Nasdaq"
    },
    "valuation": {
     "source": "Nasdaq",
-    "asOf": "2026-12-11",
+    "asOf": "2026-12-12",
     "period": "2026-09-30",
     "basis": "the four quarters to Sep 2026",
-    "price": 161.01,
+    "price": 152.53,
     "rows": [
      {
       "label": "Market value",
-      "value": "$640.9bn"
+      "value": "$622.2bn"
      },
      {
       "label": "P/E (last 12 months)",
-      "value": "15.2"
+      "value": "14.4"
      },
      {
       "label": "Forecast P/E (fiscal 2026)",
-      "value": "12.1"
+      "value": "11.4"
      },
      {
       "label": "Earnings per share (12 months)",
@@ -721,27 +721,27 @@
    "cap": {
     "value": 3277.0,
     "currency": "USD",
-    "date": "2026-12-11",
+    "date": "2026-12-12",
     "source": "Nasdaq"
    },
    "valuation": {
     "source": "Nasdaq",
-    "asOf": "2026-12-11",
+    "asOf": "2026-12-12",
     "period": "2026-09-30",
     "basis": "the four quarters to Sep 2026",
-    "price": 441.28,
+    "price": 439.86,
     "rows": [
      {
       "label": "Market value",
-      "value": "$3.26tn"
+      "value": "$3.27tn"
      },
      {
       "label": "P/E (last 12 months)",
-      "value": "24.5"
+      "value": "24.4"
      },
      {
       "label": "Forecast P/E (fiscal 2027)",
-      "value": "22.2"
+      "value": "22.1"
      },
      {
       "label": "Earnings per share (12 months)",
@@ -749,7 +749,7 @@
      },
      {
       "label": "Dividend yield",
-      "value": "0.86%"
+      "value": "0.89%"
      },
      {
       "label": "Analysts' one-year target",
@@ -836,27 +836,27 @@
    "cap": {
     "value": 3342.7,
     "currency": "USD",
-    "date": "2026-12-11",
+    "date": "2026-12-12",
     "source": "Nasdaq"
    },
    "valuation": {
     "source": "Nasdaq",
-    "asOf": "2026-12-11",
+    "asOf": "2026-12-12",
     "period": "2026-09-30",
     "basis": "the four quarters to Sep 2026",
-    "price": 271.9,
+    "price": 268.765,
     "rows": [
      {
       "label": "Market value",
-      "value": "$3.31tn"
+      "value": "$3.30tn"
      },
      {
       "label": "P/E (last 12 months)",
-      "value": "14.2"
+      "value": "14.0"
      },
      {
       "label": "Forecast P/E (fiscal 2026)",
-      "value": "13.8"
+      "value": "13.6"
      },
      {
       "label": "Earnings per share (12 months)",
@@ -864,7 +864,7 @@
      },
      {
       "label": "Dividend yield",
-      "value": "0.31%"
+      "value": "0.32%"
      },
      {
       "label": "Analysts' one-year target",
@@ -993,27 +993,27 @@
    "cap": {
     "value": 1538.3,
     "currency": "USD",
-    "date": "2026-12-11",
+    "date": "2026-12-12",
     "source": "Nasdaq"
    },
    "valuation": {
     "source": "Nasdaq",
-    "asOf": "2026-12-11",
+    "asOf": "2026-12-12",
     "period": "2026-10-31",
     "basis": "the four quarters to Oct 2026",
-    "price": 322.24,
+    "price": 350.705,
     "rows": [
      {
       "label": "Market value",
-      "value": "$1.54tn"
+      "value": "$1.67tn"
      },
      {
       "label": "P/E (last 12 months)",
-      "value": "30.5"
+      "value": "33.2"
      },
      {
       "label": "Forecast P/E (fiscal 2027)",
-      "value": "18.6"
+      "value": "20.3"
      },
      {
       "label": "Earnings per share (12 months)",
@@ -1021,11 +1021,11 @@
      },
      {
       "label": "Dividend yield",
-      "value": "0.82%"
+      "value": "0.81%"
      },
      {
       "label": "Analysts' one-year target",
-      "value": "$507.50"
+      "value": "$500.00"
      }
     ]
    },
@@ -1092,12 +1092,12 @@
    "cap": {
     "value": 230.5,
     "currency": "EGP",
-    "date": "2026-12-11",
+    "date": "2026-12-12",
     "source": "TradingView"
    },
    "valuation": {
     "source": "Company filing (Telecom Egypt 9M 2026 release; Arab Finance for 2025 and 9M 2025)",
-    "asOf": "2026-12-11",
+    "asOf": "2026-12-12",
     "period": "2026-09-30",
     "basis": "results for the 12 months to September 2026; TradingView agrees; book value from TradingView, to September 2026",
     "price": 135.02,
@@ -1251,12 +1251,12 @@
    "cap": {
     "value": 243.9,
     "currency": "EGP",
-    "date": "2026-12-11",
+    "date": "2026-12-12",
     "source": "TradingView"
    },
    "valuation": {
     "source": "TradingView",
-    "asOf": "2026-12-11",
+    "asOf": "2026-12-12",
     "period": "2026-09-30",
     "basis": "results for the 12 months to September 2026",
     "price": 114.0,
@@ -1350,12 +1350,12 @@
    "cap": {
     "value": 86.9,
     "currency": "EGP",
-    "date": "2026-12-11",
+    "date": "2026-12-12",
     "source": "TradingView"
    },
    "valuation": {
     "source": "Company filing (Orascom Construction Q3 2026 results press release (USD 279.5m 12-month attributable profit x EGP 53.7))",
-    "asOf": "2026-12-11",
+    "asOf": "2026-12-12",
     "period": "2026-09-30",
     "basis": "results for the 12 months to September 2026; TradingView agrees; book value from TradingView, to September 2026",
     "price": 728.0,
@@ -1532,12 +1532,12 @@
    "cap": {
     "value": 63.0,
     "currency": "EGP",
-    "date": "2026-12-11",
+    "date": "2026-12-12",
     "source": "TradingView"
    },
    "valuation": {
     "source": "TradingView",
-    "asOf": "2026-12-11",
+    "asOf": "2026-12-12",
     "period": "2026-09-30",
     "basis": "results for the 12 months to September 2026",
     "price": 18.5,
@@ -1629,12 +1629,12 @@
    "cap": {
     "value": 37.9,
     "currency": "EGP",
-    "date": "2026-12-11",
+    "date": "2026-12-12",
     "source": "TradingView"
    },
    "valuation": {
     "source": "TradingView and Mubasher",
-    "asOf": "2026-12-11",
+    "asOf": "2026-12-12",
     "period": null,
     "basis": "per-share figures that do not match the price",
     "price": 26.4,
@@ -1763,12 +1763,12 @@
    "cap": {
     "value": 19.1,
     "currency": "EGP",
-    "date": "2026-12-11",
+    "date": "2026-12-12",
     "source": "TradingView"
    },
    "valuation": {
     "source": "Company filing (EGX disclosure via Pioneers Misr and Mubasher)",
-    "asOf": "2026-12-11",
+    "asOf": "2026-12-12",
     "period": "2026-09-30",
     "basis": "results for the 12 months to September 2026; book value from TradingView, to June 2026",
     "price": 13.0,
@@ -1879,12 +1879,12 @@
    "cap": {
     "value": 32.3,
     "currency": "EGP",
-    "date": "2026-12-11",
+    "date": "2026-12-12",
     "source": "TradingView"
    },
    "valuation": {
     "source": "TradingView",
-    "asOf": "2026-12-11",
+    "asOf": "2026-12-12",
     "period": "2026-09-30",
     "basis": "results for the 12 months to September 2026",
     "price": 21.98,
@@ -2007,12 +2007,12 @@
    "cap": {
     "value": 91.1,
     "currency": "EGP",
-    "date": "2026-12-11",
+    "date": "2026-12-12",
     "source": "TradingView"
    },
    "valuation": {
     "source": "TradingView",
-    "asOf": "2026-12-11",
+    "asOf": "2026-12-12",
     "period": "2026-06-30",
     "basis": "results for the 12 months to June 2026",
     "price": 30.58,
@@ -2123,27 +2123,27 @@
    "cap": {
     "value": 4961.1,
     "currency": "USD",
-    "date": "2026-12-11",
+    "date": "2026-12-12",
     "source": "Nasdaq"
    },
    "valuation": {
     "source": "Nasdaq",
-    "asOf": "2026-12-11",
+    "asOf": "2026-12-12",
     "period": "2026-09-30",
     "basis": "the four quarters to Sep 2026",
-    "price": 341.39,
+    "price": 338.45,
     "rows": [
      {
       "label": "Market value",
-      "value": "$4.96tn"
+      "value": "$4.92tn"
      },
      {
       "label": "P/E (last 12 months)",
-      "value": "38.8"
+      "value": "38.4"
      },
      {
       "label": "Forecast P/E (fiscal 2027)",
-      "value": "36.1"
+      "value": "35.8"
      },
      {
       "label": "Earnings per share (12 months)",
@@ -2151,7 +2151,7 @@
      },
      {
       "label": "Dividend yield",
-      "value": "0.31%"
+      "value": "0.32%"
      },
      {
       "label": "Analysts' one-year target",
@@ -2230,29 +2230,29 @@
   "NVDA": {
    "sector": "Semiconductors",
    "cap": {
-    "value": 3024.8,
+    "value": 3012.2,
     "currency": "USD",
-    "date": "2026-12-11",
+    "date": "2026-12-12",
     "source": "Nasdaq"
    },
    "valuation": {
     "source": "Nasdaq",
-    "asOf": "2026-12-11",
+    "asOf": "2026-12-12",
     "period": "2026-10-31",
     "basis": "the four quarters to Oct 2026",
-    "price": 125.51,
+    "price": 127.41,
     "rows": [
      {
       "label": "Market value",
-      "value": "$3.05tn"
+      "value": "$3.06tn"
      },
      {
       "label": "P/E (last 12 months)",
-      "value": "15.0"
+      "value": "15.3"
      },
      {
       "label": "Forecast P/E (fiscal 2027)",
-      "value": "13.1"
+      "value": "13.3"
      },
      {
       "label": "Earnings per share (12 months)",
@@ -2260,7 +2260,7 @@
      },
      {
       "label": "Dividend yield",
-      "value": "0.75%"
+      "value": "0.8%"
      },
      {
       "label": "Analysts' one-year target",
@@ -2495,27 +2495,27 @@
    "cap": {
     "value": 2702.2,
     "currency": "USD",
-    "date": "2026-12-11",
+    "date": "2026-12-12",
     "source": "Nasdaq"
    },
    "valuation": {
     "source": "Nasdaq",
-    "asOf": "2026-12-11",
+    "asOf": "2026-12-12",
     "period": "2026-09-30",
     "basis": "the four quarters to Sep 2026",
-    "price": 249.9,
+    "price": 252.22,
     "rows": [
      {
       "label": "Market value",
-      "value": "$2.69tn"
+      "value": "$2.73tn"
      },
      {
       "label": "P/E (last 12 months)",
-      "value": "34.3"
+      "value": "34.6"
      },
      {
       "label": "Forecast P/E (fiscal 2026)",
-      "value": "32.1"
+      "value": "32.4"
      },
      {
       "label": "Earnings per share (12 months)",
@@ -2634,27 +2634,27 @@
    "cap": {
     "value": 1659.9,
     "currency": "USD",
-    "date": "2026-12-11",
+    "date": "2026-12-12",
     "source": "Nasdaq"
    },
    "valuation": {
     "source": "Nasdaq",
-    "asOf": "2026-12-11",
+    "asOf": "2026-12-12",
     "period": "2026-09-30",
     "basis": "the four quarters to Sep 2026",
-    "price": 649.37,
+    "price": 687.68,
     "rows": [
      {
       "label": "Market value",
-      "value": "$1.64tn"
+      "value": "$1.76tn"
      },
      {
       "label": "P/E (last 12 months)",
-      "value": "21.8"
+      "value": "23.1"
      },
      {
       "label": "Forecast P/E (fiscal 2026)",
-      "value": "22.4"
+      "value": "23.7"
      },
      {
       "label": "Earnings per share (12 months)",
@@ -2726,27 +2726,27 @@
    "cap": {
     "value": 1374.8,
     "currency": "USD",
-    "date": "2026-12-11",
+    "date": "2026-12-12",
     "source": "Nasdaq"
    },
    "valuation": {
     "source": "Nasdaq",
-    "asOf": "2026-12-11",
+    "asOf": "2026-12-12",
     "period": "2026-09-30",
     "basis": "the four quarters to Sep 2026",
-    "price": 347.8,
+    "price": 349.08,
     "rows": [
      {
       "label": "Market value",
-      "value": "$1.36tn"
+      "value": "$1.38tn"
      },
      {
       "label": "P/E (last 12 months)",
-      "value": "476.4"
+      "value": "478.2"
      },
      {
       "label": "Forecast P/E (fiscal 2026)",
-      "value": "535.1"
+      "value": "537.0"
      },
      {
       "label": "Earnings per share (12 months)",
@@ -2830,19 +2830,19 @@
    "cap": {
     "value": 805.1,
     "currency": "USD",
-    "date": "2026-12-11",
+    "date": "2026-12-12",
     "source": "Nasdaq"
    },
    "valuation": {
     "source": "Nasdaq",
-    "asOf": "2026-12-11",
+    "asOf": "2026-12-12",
     "period": "2026-09-30",
     "basis": "the four quarters to Sep 2026",
-    "price": 303.16,
+    "price": 302.915,
     "rows": [
      {
       "label": "Market value",
-      "value": "$804.6bn"
+      "value": "$804.4bn"
      },
      {
       "label": "P/E (last 12 months)",
@@ -2880,15 +2880,15 @@
    "cap": {
     "value": 1243.5,
     "currency": "USD",
-    "date": "2026-12-11",
+    "date": "2026-12-12",
     "source": "Nasdaq"
    },
    "valuation": {
     "source": "Nasdaq",
-    "asOf": "2026-12-11",
+    "asOf": "2026-12-12",
     "period": "2026-09-30",
     "basis": "results for the 12 months to September 2026 (TradingView)",
-    "price": 563.59,
+    "price": 560.75,
     "rows": [
      {
       "label": "Market value",
@@ -2896,7 +2896,7 @@
      },
      {
       "label": "P/E (last 12 months)",
-      "value": "15.7"
+      "value": "15.6"
      },
      {
       "label": "P/B",
@@ -2956,27 +2956,27 @@
    "cap": {
     "value": 986.9,
     "currency": "USD",
-    "date": "2026-12-11",
+    "date": "2026-12-12",
     "source": "Nasdaq"
    },
    "valuation": {
     "source": "Nasdaq",
-    "asOf": "2026-12-11",
+    "asOf": "2026-12-12",
     "period": "2026-10-31",
     "basis": "the four quarters to Oct 2026",
-    "price": 124.63,
+    "price": 124.18,
     "rows": [
      {
       "label": "Market value",
-      "value": "$983.1bn"
+      "value": "$983.3bn"
      },
      {
       "label": "P/E (last 12 months)",
-      "value": "43.6"
+      "value": "43.4"
      },
      {
       "label": "Forecast P/E (fiscal 2027)",
-      "value": "43.1"
+      "value": "43.0"
      },
      {
       "label": "Earnings per share (12 months)",
@@ -2984,7 +2984,7 @@
      },
      {
       "label": "Dividend yield",
-      "value": "0.78%"
+      "value": "0.79%"
      },
      {
       "label": "Analysts' one-year target",
@@ -3026,12 +3026,12 @@
    "cap": {
     "value": 106.3,
     "currency": "EGP",
-    "date": "2026-12-11",
+    "date": "2026-12-12",
     "source": "TradingView"
    },
    "valuation": {
     "source": "TradingView",
-    "asOf": "2026-12-11",
+    "asOf": "2026-12-12",
     "period": "2026-09-30",
     "basis": "results for the 12 months to September 2026",
     "price": 37.05,
@@ -3153,12 +3153,12 @@
    "cap": {
     "value": 101.4,
     "currency": "EGP",
-    "date": "2026-12-11",
+    "date": "2026-12-12",
     "source": "TradingView"
    },
    "valuation": {
     "source": "TradingView",
-    "asOf": "2026-12-11",
+    "asOf": "2026-12-12",
     "period": "2026-09-30",
     "basis": "results for the 12 months to September 2026",
     "price": 33.81,
@@ -3263,12 +3263,12 @@
    "cap": {
     "value": 83.5,
     "currency": "EGP",
-    "date": "2026-12-11",
+    "date": "2026-12-12",
     "source": "TradingView"
    },
    "valuation": {
     "source": "TradingView",
-    "asOf": "2026-12-11",
+    "asOf": "2026-12-12",
     "period": "2026-09-30",
     "basis": "results for the 12 months to September 2026",
     "price": 24.08,
@@ -3385,12 +3385,12 @@
    "cap": {
     "value": 67.2,
     "currency": "EGP",
-    "date": "2026-12-11",
+    "date": "2026-12-12",
     "source": "TradingView"
    },
    "valuation": {
     "source": "Company filing (Mubasher; Hapi Journal for 2025)",
-    "asOf": "2026-12-11",
+    "asOf": "2026-12-12",
     "period": "2026-09-30",
     "basis": "results for the 12 months to September 2026",
     "price": 12.33,
@@ -3556,7 +3556,7 @@
    ],
    "valuation": {
     "source": "Company filing (Arab Finance)",
-    "asOf": "2026-12-11",
+    "asOf": "2026-12-12",
     "period": "2026-09-30",
     "basis": "results for the 12 months to September 2026",
     "price": 5.19,
@@ -3586,7 +3586,7 @@
    "cap": {
     "value": 79.1,
     "currency": "EGP",
-    "date": "2026-12-11",
+    "date": "2026-12-12",
     "source": "TradingView"
    },
    "lastResults": {
@@ -3645,27 +3645,27 @@
    "cap": {
     "value": 775.7,
     "currency": "USD",
-    "date": "2026-12-11",
+    "date": "2026-12-12",
     "source": "Nasdaq"
    },
    "valuation": {
     "source": "Nasdaq",
-    "asOf": "2026-12-11",
+    "asOf": "2026-12-12",
     "period": "2026-09-30",
     "basis": "the four quarters to Sep 2026",
-    "price": 430.24,
+    "price": 429.23,
     "rows": [
      {
       "label": "Market value",
-      "value": "$769.2bn"
+      "value": "$773.9bn"
      },
      {
       "label": "P/E (last 12 months)",
-      "value": "32.4"
+      "value": "32.3"
      },
      {
       "label": "Forecast P/E (fiscal 2027)",
-      "value": "28.7"
+      "value": "28.6"
      },
      {
       "label": "Earnings per share (12 months)",
@@ -3677,7 +3677,7 @@
      },
      {
       "label": "Analysts' one-year target",
-      "value": "$462.50"
+      "value": "$464.00"
      }
     ]
    },
@@ -3707,27 +3707,27 @@
    "cap": {
     "value": 292.9,
     "currency": "USD",
-    "date": "2026-12-11",
+    "date": "2026-12-12",
     "source": "Nasdaq"
    },
    "valuation": {
     "source": "Nasdaq",
-    "asOf": "2026-12-11",
+    "asOf": "2026-12-12",
     "period": "2026-08-31",
     "basis": "the four quarters to Aug 2026",
-    "price": 96.87,
+    "price": 97.17,
     "rows": [
      {
       "label": "Market value",
-      "value": "$290.1bn"
+      "value": "$293.8bn"
      },
      {
       "label": "P/E (last 12 months)",
-      "value": "14.2"
+      "value": "14.3"
      },
      {
       "label": "Forecast P/E (fiscal 2027)",
-      "value": "14.4"
+      "value": "14.5"
      },
      {
       "label": "Earnings per share (12 months)",
@@ -3827,37 +3827,37 @@
   "COST": {
    "sector": "Retail",
    "cap": {
-    "value": 472.9,
+    "value": 473.6,
     "currency": "USD",
-    "date": "2026-12-11",
+    "date": "2026-12-12",
     "source": "Nasdaq"
    },
    "valuation": {
     "source": "Nasdaq",
-    "asOf": "2026-12-11",
-    "period": "2026-08-31",
-    "basis": "the four quarters to Aug 2026",
-    "price": 1067.2,
+    "asOf": "2026-12-12",
+    "period": "2026-11-30",
+    "basis": "the four quarters to Nov 2026",
+    "price": 1048.15,
     "rows": [
      {
       "label": "Market value",
-      "value": "$472.8bn"
+      "value": "$465.2bn"
      },
      {
       "label": "P/E (last 12 months)",
-      "value": "52.2"
+      "value": "49.8"
      },
      {
       "label": "Forecast P/E (fiscal 2027)",
-      "value": "47.0"
+      "value": "46.1"
      },
      {
       "label": "Earnings per share (12 months)",
-      "value": "$20.45"
+      "value": "$21.04"
      },
      {
       "label": "Dividend yield",
-      "value": "0.54%"
+      "value": "0.55%"
      },
      {
       "label": "Analysts' one-year target",
@@ -3906,12 +3906,12 @@
    "cap": {
     "value": 118.9,
     "currency": "EGP",
-    "date": "2026-12-11",
+    "date": "2026-12-12",
     "source": "TradingView"
    },
    "valuation": {
     "source": "Company filing (Arab Finance (EGX filing); ekhbary24)",
-    "asOf": "2026-12-11",
+    "asOf": "2026-12-12",
     "period": "2026-09-30",
     "basis": "results for the 12 months to September 2026; book value from TradingView, to June 2026",
     "price": 288.19,
@@ -4038,12 +4038,12 @@
    "cap": {
     "value": 14.6,
     "currency": "EGP",
-    "date": "2026-12-11",
+    "date": "2026-12-12",
     "source": "TradingView"
    },
    "valuation": {
     "source": "TradingView",
-    "asOf": "2026-12-11",
+    "asOf": "2026-12-12",
     "period": "2026-09-30",
     "basis": "results for the 12 months to September 2026",
     "price": 11.29,
@@ -4129,12 +4129,12 @@
    "cap": {
     "value": 16.4,
     "currency": "EGP",
-    "date": "2026-12-11",
+    "date": "2026-12-12",
     "source": "TradingView"
    },
    "valuation": {
     "source": "TradingView",
-    "asOf": "2026-12-11",
+    "asOf": "2026-12-12",
     "period": "2026-09-30",
     "basis": "results for the 12 months to September 2026",
     "price": 14.5,
@@ -4206,12 +4206,12 @@
    "cap": {
     "value": 44.6,
     "currency": "EGP",
-    "date": "2026-12-11",
+    "date": "2026-12-12",
     "source": "TradingView"
    },
    "valuation": {
     "source": "TradingView",
-    "asOf": "2026-12-11",
+    "asOf": "2026-12-12",
     "period": "2026-09-30",
     "basis": "results for the 12 months to September 2026",
     "price": 21.3,
@@ -4354,22 +4354,22 @@
    "next": [],
    "valuation": {
     "source": "Nasdaq",
-    "asOf": "2026-12-11",
+    "asOf": "2026-12-12",
     "period": "2026-09-30",
     "basis": "the four quarters to Sep 2026",
-    "price": 60.0,
+    "price": 61.885,
     "rows": [
      {
       "label": "Market value",
-      "value": "$243.2bn"
+      "value": "$254.1bn"
      },
      {
       "label": "P/E (last 12 months)",
-      "value": "20.5"
+      "value": "21.1"
      },
      {
       "label": "Forecast P/E (fiscal 2026)",
-      "value": "16.8"
+      "value": "17.3"
      },
      {
       "label": "Earnings per share (12 months)",
@@ -4388,7 +4388,7 @@
    "cap": {
     "value": 246.4,
     "currency": "USD",
-    "date": "2026-12-11",
+    "date": "2026-12-12",
     "source": "Nasdaq"
    }
   },
@@ -4471,22 +4471,22 @@
    "next": [],
    "valuation": {
     "source": "Nasdaq",
-    "asOf": "2026-12-11",
+    "asOf": "2026-12-12",
     "period": "2026-09-30",
     "basis": "the four quarters to Sep 2026",
-    "price": 53.27,
+    "price": 54.635,
     "rows": [
      {
       "label": "Market value",
-      "value": "$285.2bn"
+      "value": "$290.4bn"
      },
      {
       "label": "P/E (last 12 months)",
-      "value": "57.9"
+      "value": "59.4"
      },
      {
       "label": "Forecast P/E (fiscal 2026)",
-      "value": "50.2"
+      "value": "51.5"
      },
      {
       "label": "Earnings per share (12 months)",
@@ -4505,7 +4505,7 @@
    "cap": {
     "value": 283.1,
     "currency": "USD",
-    "date": "2026-12-11",
+    "date": "2026-12-12",
     "source": "Nasdaq"
    }
   },
@@ -4528,10 +4528,10 @@
    "next": [],
    "valuation": {
     "source": "Nasdaq",
-    "asOf": "2026-12-11",
+    "asOf": "2026-12-12",
     "period": "2026-09-30",
     "basis": "the four quarters to Sep 2026",
-    "price": 1369.78,
+    "price": 1374.24,
     "rows": [
      {
       "label": "Market value",
@@ -4539,11 +4539,11 @@
      },
      {
       "label": "P/E (last 12 months)",
-      "value": "42.9"
+      "value": "43.0"
      },
      {
       "label": "Forecast P/E (fiscal 2026)",
-      "value": "38.4"
+      "value": "38.5"
      },
      {
       "label": "Earnings per share (12 months)",
@@ -4562,7 +4562,7 @@
    "cap": {
     "value": 1288.6,
     "currency": "USD",
-    "date": "2026-12-11",
+    "date": "2026-12-12",
     "source": "Nasdaq"
    }
   }

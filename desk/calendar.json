@@ -1,18 +1,7 @@
 {
  "note": "The desk's stocks' coming results and dividends, from TradingView (fetch_calendar.py); for the US stocks, declared dividends and stock splits from Polygon. Results dates for Egyptian companies are often TradingView's estimate until the company announces one.",
- "fetched": "2026-12-11",
+ "fetched": "2026-12-12",
  "items": [
-  {
-   "t": "WMT",
-   "market": "us",
-   "kind": "dividend",
-   "date": "2026-12-11",
-   "pay": "2027-01-04",
-   "amount": 0.2475,
-   "cur": "$",
-   "declared": "2026-02-19",
-   "src": "Polygon"
-  },
   {
    "t": "META",
    "market": "us",
