@@ -1,6 +1,12 @@
 {
   "editions": [
     {
+      "date": "2026-12-12",
+      "id": "2026-12-12-recap",
+      "label": "Weekly Recap",
+      "summary": "Egypt ends its IMF program as inflation jumps after a fuel rise; Eisenkot replaces Netanyahu; oil and Wall Street slide."
+    },
+    {
       "date": "2026-12-11",
       "summary": "IMF board weighs Egypt's final $2.3bn reviews, fares rise after fuel hike, and Wall Street sinks 2.9% on AI funding fears."
     },
