@@ -715,6 +715,31 @@
      "url": "https://en.amwalalghad.com/egypts-stocks-close-in-red-09-dec-2026/"
     }
    ]
+  },
+  {
+   "date": "2026-12-10",
+   "confirmed": false,
+   "rows": {
+    "Egyptian investors": 0.43896,
+    "Arab investors": 0.01082,
+    "Foreign investors": -0.44978
+   },
+   "sources": [
+    "Amwal Alghad",
+    "Al Osboa"
+   ],
+   "turnover": 5.8,
+   "note": "Amwal Alghad gives the figures; Al Osboa agrees on direction only. Masrawy and Misr El Gdeda reported foreigners buying a net EGP 3.3bn, which does not net to zero; set aside.",
+   "links": [
+    {
+     "source": "Amwal Alghad",
+     "url": "https://amwalalghad.com/2026/12/10/البورصة-المصرية-تنهي-تعاملات-الخميس-ع-3/"
+    },
+    {
+     "source": "Al Osboa",
+     "url": "https://www.elaosboa.com/3050325/"
+    }
+   ]
   }
  ]
 }

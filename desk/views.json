@@ -42,6 +42,13 @@
      "source": "Al-Monitor",
      "url": "https://www.al-monitor.com/originals/2026/12/ukraine-us-and-european-negotiators-discuss-further-peace-talks-security",
      "effect": "neutral"
+    },
+    {
+     "date": "2026-12-12",
+     "text": "Brent fell 6% to $84.77 on Friday, its lowest close since August, after the US House voted 213-208 to curb the Iran war and Israel changed prime minister.",
+     "source": "The Standard",
+     "url": "https://www.thestandard.com.hk/finance/article/351156/Oil-falls-after-US-House-vote-to-curb-Iran-war-Netanyahu-ouster",
+     "effect": "supports"
     }
    ]
   },
@@ -93,6 +100,13 @@
      "source": "Broadcom (SEC filing)",
      "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/avgo-11012026x8kxex99.htm",
      "effect": "against"
+    },
+    {
+     "date": "2026-12-12",
+     "text": "The Nasdaq fell 3.03% and the Dow 3.13% on December 10; on Friday the Nasdaq rose 1.09% on a chip rebound while the Dow fell 0.31% as energy sold off, putting the Nasdaq ahead since the view opened.",
+     "source": "Reuters (via Yahoo Finance)",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-inch-lower-104628627.html",
+     "effect": "against"
     }
    ]
   },
@@ -137,6 +151,13 @@
      "url": "https://www.banker.news/165541",
      "effect": "supports",
      "confidence": "high"
+    },
+    {
+     "date": "2026-12-12",
+     "text": "The one-year bill cleared at 26.44% on December 10, the highest since March 2024, and six of nine banks polled by Asharq Business expect a hold on December 17.",
+     "source": "Asharq Business",
+     "url": "https://asharqbusiness.com/economics/159976/تباين-توقعات-بنوك-الاستثمار-في-مصر-حول-الفائدة-هذا-الشهر/",
+     "effect": "supports"
     }
    ]
   },
@@ -256,6 +277,14 @@
      "source": "Banker.news",
      "url": "https://www.banker.news/165303",
      "effect": "supports"
+    },
+    {
+     "date": "2026-12-12",
+     "text": "The IMF completed the final reviews on December 11, releasing about $2.3bn and removing the main risk the view named; the central bank's rate held at 54.33 through Saturday.",
+     "source": "Reuters via Asharq Al-Awsat",
+     "url": "https://english.aawsat.com/business/5351802-egypt-gains-access-23-billion-after-imf-completes-final-reviews",
+     "effect": "supports",
+     "confidence": "high"
     }
    ],
    "wrongIf": [

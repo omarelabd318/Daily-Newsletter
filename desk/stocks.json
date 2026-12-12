@@ -567,6 +567,12 @@
    "sector": "Energy",
    "news": [
     {
+     "date": "2026-12-11",
+     "text": "Fell 5.3% to $152.53 as Brent dropped 6% and the S&P 500 energy sector 4.9%; no company news.",
+     "source": "Reuters (via Yahoo Finance)",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-inch-lower-104628627.html"
+    },
+    {
      "date": "2026-11-18",
      "text": "Fell 4.0% to $160.58 as WTI dropped 3.2% to $83.26 on a 3.4m-barrel US crude build; no company news.",
      "source": "MLQ.ai",
@@ -905,6 +911,12 @@
   "AVGO": {
    "sector": "Semiconductors",
    "news": [
+    {
+     "date": "2026-12-11",
+     "text": "Rose 8.8% to $350.71 as the semiconductor index rebounded 4.2% after Thursday's 4.7% fall; analysts at Susquehanna and JPMorgan suggest xAI may be its fifth custom-chip customer.",
+     "source": "Reuters (via Yahoo Finance)",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-inch-lower-104628627.html"
+    },
     {
      "date": "2026-12-09",
      "text": "Fiscal fourth-quarter revenue rose 97% to $35.44bn and AI chip revenue 245% to $22.3bn; it guided to about $38.7bn next quarter, raised its dividend 11% to $0.72 and authorized up to $20bn of buybacks.",
@@ -1383,6 +1395,12 @@
     ]
    },
    "news": [
+    {
+     "date": "2026-12-10",
+     "text": "Completed its combination with OCI, distributing 97.2m new shares on December 8; OCI's holders vote on its wind-up on December 15.",
+     "source": "Daily News Egypt",
+     "url": "https://dailynewsegypt.com/2026/12/10/efg-hermes-advises-orascom-construction-on-completed-oci-combination/"
+    },
     {
      "date": "2026-12-08",
      "text": "New shares from the OCI deal are credited to eligible OCI holders and trade in Abu Dhabi from December 8; the stock rose 3.8% to EGP 750 on December 7.",
@@ -2105,8 +2123,8 @@
     "basis": "outlet reports with the same wording (one source); the filing was not read"
    },
    "preview": {
-    "date": "2026-12-10",
-    "period": "The filing had not appeared by December 4; date to be confirmed",
+    "date": "2026-12-20",
+    "period": "The filing had not appeared by December 12; date to be confirmed",
     "watch": [
      "Whether the filing confirms the EGP 5.72bn profit (against EGP 4.96bn) on EGP 6.77bn of revenue that Al Mal reported on November 15, whose period and basis it did not state.",
      "How much of the profit is interest and currency income: profit at 84% of revenue points there, and a pound that firmed 0.76% to 54.08 on Tuesday trims gains on dollar holdings.",
@@ -2269,6 +2287,12 @@
     ]
    },
    "news": [
+    {
+     "date": "2026-12-10",
+     "text": "Fell 5.5% to $125.51, its lowest since May 2025, after Nscale paused a $45bn data center for Anthropic over financing; it rose 1.4% on Friday but lost more than 8% on the week.",
+     "source": "Reuters (via Yahoo Finance)",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/stocks-slide-ai-financing-worries-013122665.html"
+    },
     {
      "date": "2026-12-09",
      "text": "Its delayed quarterly filing cut Jensen Huang's base salary to $1 from $1.5m, with no cash incentives or new awards through January 2028 and about $189m of unvested awards forfeited, and said export-control penalties are reasonably possible; the stock rose 2.3% to $132.82.",
@@ -2671,6 +2695,12 @@
     ]
    },
    "news": [
+    {
+     "date": "2026-12-11",
+     "text": "Rose 5.9% to $687.68 after JPMorgan's Doug Anmuth named it a top internet pick for 2027, expecting hyperscalers' cash burn to peak next year.",
+     "source": "MarketBeat",
+     "url": "https://www.marketbeat.com/instant-alerts/price-meta-platforms-nasdaq-meta-shares-up-59-heres-what-happened-2026-12-11/"
+    },
     {
      "date": "2026-12-07",
      "text": "Opened its Muse personal AI agent to adults across the EU; the stock rose 4.0% to $650.80.",
@@ -3822,7 +3852,21 @@
      "source": "TheStreet",
      "url": "https://www.thestreet.com/investing/stocks/oracle-stock-sinks-as-wall-street-confronts-a-20-billion-ai-problem"
     }
-   ]
+   ],
+   "preview": {
+    "date": "2026-12-14",
+    "period": "Second quarter of fiscal 2027",
+    "watch": [
+     "Earnings per share against a consensus of $1.88 (company guide $1.85–$1.93), and revenue against $21.31bn, up 32.7%.",
+     "Remaining performance obligations, a record $664bn in the first quarter, about half thought to be OpenAI.",
+     "Capital spending ($28.5bn in the first quarter) against free cash flow (-$5.4bn) and how the buildout is funded; debt including leases is about $169bn.",
+     "Oracle Cloud Infrastructure revenue, $7.39bn (+121%) in the first quarter; Morningstar expects more than $9bn.",
+     "Credit: its five-year credit default swaps topped 400bp on December 7, and Nscale's pause puts AI borrowers in question."
+    ],
+    "source": "Morningstar",
+    "url": "https://www.morningstar.com/stocks/what-watch-oracle-earnings-amid-ai-financing-worries",
+    "written": "2026-12-12"
+   }
   },
   "COST": {
    "sector": "Retail",
@@ -3867,6 +3911,12 @@
    },
    "news": [
     {
+     "date": "2026-12-10",
+     "text": "First-quarter net income rose 25.6% to $2.51bn, or $5.66 a share against $4.94 expected, on revenue of $75.77bn; tax and tariff-refund gains added about $0.73 a share. The stock fell 1.8% on Friday.",
+     "source": "CEO Economy",
+     "url": "https://ceoeconomy.com/article/nyse-cost-costco-net-sales-rise-12-7-to-74-36-billion-in-fiscal-first"
+    },
+    {
      "date": "2026-12-08",
      "text": "Reports first-quarter results on December 10; 26 analysts expect $4.94 a share on $74.85bn of revenue, against $4.50 and $67.31bn a year earlier.",
      "source": "AlphaStreet",
@@ -3899,6 +3949,21 @@
     "source": "AlphaStreet",
     "url": "https://news.alphastreet.com/costco-wholesale-cost-q1-2027-preview-eps-est-4-94-reports-december-10/",
     "written": "2026-12-08"
+   },
+   "lastResults": {
+    "date": "2026-12-10",
+    "period": "First quarter of fiscal 2027 (12 weeks to November 22, 2026)",
+    "verdict": "beat",
+    "headline": "EPS $5.66 against $4.94 expected; one-offs worth about $0.73 a share",
+    "points": [
+     "Revenue rose 12.6% to $75.77bn from $67.31bn: net sales $74.36bn (+12.7%) and membership fees $1.41bn (from $1.33bn).",
+     "Net income rose 25.6% to $2.51bn from $2.00bn; diluted EPS $5.66 against $4.50.",
+     "Comparable sales rose 11.0%, or 7.7% without gasoline and currencies; US 12.2%, digital 19.6%.",
+     "One-offs: a $153m ($0.34) tax benefit from the special dividend, $0.26 of tariff refunds and a $56m ($0.13) stock-compensation tax benefit."
+    ],
+    "thesis": "Underlying comparable growth of 7.7% is steady, but more than a tenth of the quarter's EPS came from one-offs; at a P/E near 50 the shares fell 1.8% on Friday.",
+    "source": "CEO Economy (from the SEC filing)",
+    "url": "https://ceoeconomy.com/article/nyse-cost-costco-net-sales-rise-12-7-to-74-36-billion-in-fiscal-first"
    }
   },
   "EGAL": {
@@ -4345,6 +4410,12 @@
    "sector": "Streaming",
    "news": [
     {
+     "date": "2026-12-11",
+     "text": "Rose 3.1% to $61.89 despite Piper Sandler cutting it to Neutral with a $70 target, from $78, on weaker viewer engagement; it is reported to have won US streaming rights to the 2030 and 2034 World Cups, not confirmed by the company.",
+     "source": "Investor's Business Daily",
+     "url": "https://www.investors.com/news/technology/netflix-stock-downgraded-viewer-engagement-wanes/"
+    },
+    {
      "date": "2026-12-04",
      "text": "Fell 3.0% to $57.98 with the market; no company news found.",
      "source": "MarketBeat",
@@ -4395,6 +4466,12 @@
   "INTC": {
    "sector": "Semiconductors",
    "news": [
+    {
+     "date": "2026-12-10",
+     "text": "Fell 7.4% to $53.27 in the AI-funding selloff, with no company news; Citi cut its target to $90 from $100 and kept a Buy.",
+     "source": "TIKR",
+     "url": "https://www.tikr.com/blog/intel-lost-16-in-a-week-citi-just-cut-its-target-but-still-sees-69-upside"
+    },
     {
      "date": "2026-12-07",
      "text": "Fell 4.9% to $55.64 with no company news as chip stocks sold off.",
