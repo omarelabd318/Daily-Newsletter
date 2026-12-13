@@ -1,0 +1,641 @@
+{
+ "date": "2026-12-13",
+ "no": 31,
+ "crossword": {
+  "size": 11,
+  "grid": [
+   "##SPA#SCRAP",
+   "#STOP#AROMA",
+   "#COUP#NOSED",
+   "PARROT#PEN#",
+   "ARM#IRIS###",
+   "YES#NON#MEL",
+   "###ATOM#EVE",
+   "#TAN#PARTED",
+   "COMIC#TURN#",
+   "PRIMA#EDIT#",
+   "UNDER#SEC##"
+  ],
+  "clues": {
+   "across": [
+    {
+     "n": 1,
+     "row": 0,
+     "col": 2,
+     "len": 3,
+     "answer": "SPA",
+     "clue": "Place for a soak and a rubdown"
+    },
+    {
+     "n": 4,
+     "row": 0,
+     "col": 6,
+     "len": 5,
+     "answer": "SCRAP",
+     "clue": "Bit left over, or a fight"
+    },
+    {
+     "n": 9,
+     "row": 1,
+     "col": 1,
+     "len": 4,
+     "answer": "STOP",
+     "clue": "Red octagon's order"
+    },
+    {
+     "n": 10,
+     "row": 1,
+     "col": 6,
+     "len": 5,
+     "answer": "AROMA",
+     "clue": "Bakery's best advertisement"
+    },
+    {
+     "n": 11,
+     "row": 2,
+     "col": 1,
+     "len": 4,
+     "answer": "COUP",
+     "clue": "Overnight seizure of power"
+    },
+    {
+     "n": 12,
+     "row": 2,
+     "col": 6,
+     "len": 5,
+     "answer": "NOSED",
+     "clue": "Pried, as in others' business"
+    },
+    {
+     "n": 13,
+     "row": 3,
+     "col": 0,
+     "len": 6,
+     "answer": "PARROT",
+     "clue": "Pirate's shoulder squawker"
+    },
+    {
+     "n": 15,
+     "row": 3,
+     "col": 7,
+     "len": 3,
+     "answer": "PEN",
+     "clue": "Writer's tool, or a swan's mate"
+    },
+    {
+     "n": 16,
+     "row": 4,
+     "col": 0,
+     "len": 3,
+     "answer": "ARM",
+     "clue": "Sleeve filler"
+    },
+    {
+     "n": 17,
+     "row": 4,
+     "col": 4,
+     "len": 4,
+     "answer": "IRIS",
+     "clue": "Part of the eye, or a flag flower"
+    },
+    {
+     "n": 19,
+     "row": 5,
+     "col": 0,
+     "len": 3,
+     "answer": "YES",
+     "clue": "Opposite of nay"
+    },
+    {
+     "n": 20,
+     "row": 5,
+     "col": 4,
+     "len": 3,
+     "answer": "NON",
+     "clue": "French refusal"
+    },
+    {
+     "n": 21,
+     "row": 5,
+     "col": 8,
+     "len": 3,
+     "answer": "MEL",
+     "clue": "Gibson of Hollywood, to pals"
+    },
+    {
+     "n": 24,
+     "row": 6,
+     "col": 3,
+     "len": 4,
+     "answer": "ATOM",
+     "clue": "Once thought the smallest piece of matter"
+    },
+    {
+     "n": 25,
+     "row": 6,
+     "col": 8,
+     "len": 3,
+     "answer": "EVE",
+     "clue": "Night before the big day"
+    },
+    {
+     "n": 26,
+     "row": 7,
+     "col": 1,
+     "len": 3,
+     "answer": "TAN",
+     "clue": "Beach souvenir"
+    },
+    {
+     "n": 28,
+     "row": 7,
+     "col": 5,
+     "len": 6,
+     "answer": "PARTED",
+     "clue": "Split, like the Red Sea"
+    },
+    {
+     "n": 30,
+     "row": 8,
+     "col": 0,
+     "len": 5,
+     "answer": "COMIC",
+     "clue": "Stand-up performer"
+    },
+    {
+     "n": 32,
+     "row": 8,
+     "col": 6,
+     "len": 4,
+     "answer": "TURN",
+     "clue": "Your go in a game"
+    },
+    {
+     "n": 33,
+     "row": 9,
+     "col": 0,
+     "len": 5,
+     "answer": "PRIMA",
+     "clue": "___ donna"
+    },
+    {
+     "n": 34,
+     "row": 9,
+     "col": 6,
+     "len": 4,
+     "answer": "EDIT",
+     "clue": "Cut and polish a draft"
+    },
+    {
+     "n": 35,
+     "row": 10,
+     "col": 0,
+     "len": 5,
+     "answer": "UNDER",
+     "clue": "Beneath"
+    },
+    {
+     "n": 36,
+     "row": 10,
+     "col": 6,
+     "len": 3,
+     "answer": "SEC",
+     "clue": "Dry, to a Frenchman"
+    }
+   ],
+   "down": [
+    {
+     "n": 1,
+     "row": 0,
+     "col": 2,
+     "len": 6,
+     "answer": "STORMS",
+     "clue": "Squalls that batter coasts"
+    },
+    {
+     "n": 2,
+     "row": 0,
+     "col": 3,
+     "len": 4,
+     "answer": "POUR",
+     "clue": "Rain heavily"
+    },
+    {
+     "n": 3,
+     "row": 0,
+     "col": 4,
+     "len": 7,
+     "answer": "APPOINT",
+     "clue": "Name to a post"
+    },
+    {
+     "n": 4,
+     "row": 0,
+     "col": 6,
+     "len": 3,
+     "answer": "SAN",
+     "clue": "___ Francisco"
+    },
+    {
+     "n": 5,
+     "row": 0,
+     "col": 7,
+     "len": 5,
+     "answer": "CROPS",
+     "clue": "Farmers' harvests"
+    },
+    {
+     "n": 6,
+     "row": 0,
+     "col": 8,
+     "len": 4,
+     "answer": "ROSE",
+     "clue": "Thorny bloom, or went up"
+    },
+    {
+     "n": 7,
+     "row": 0,
+     "col": 9,
+     "len": 4,
+     "answer": "AMEN",
+     "clue": "Prayer's last word"
+    },
+    {
+     "n": 8,
+     "row": 0,
+     "col": 10,
+     "len": 3,
+     "answer": "PAD",
+     "clue": "Notebook, or a launch site"
+    },
+    {
+     "n": 9,
+     "row": 1,
+     "col": 1,
+     "len": 5,
+     "answer": "SCARE",
+     "clue": "Give a fright"
+    },
+    {
+     "n": 13,
+     "row": 3,
+     "col": 0,
+     "len": 3,
+     "answer": "PAY",
+     "clue": "Wages"
+    },
+    {
+     "n": 14,
+     "row": 3,
+     "col": 5,
+     "len": 5,
+     "answer": "TROOP",
+     "clue": "Scout unit"
+    },
+    {
+     "n": 18,
+     "row": 4,
+     "col": 6,
+     "len": 7,
+     "answer": "INMATES",
+     "clue": "Prison population"
+    },
+    {
+     "n": 21,
+     "row": 5,
+     "col": 8,
+     "len": 6,
+     "answer": "METRIC",
+     "clue": "Kilo-based system"
+    },
+    {
+     "n": 22,
+     "row": 5,
+     "col": 9,
+     "len": 5,
+     "answer": "EVENT",
+     "clue": "Olympic race, say"
+    },
+    {
+     "n": 23,
+     "row": 5,
+     "col": 10,
+     "len": 3,
+     "answer": "LED",
+     "clue": "Was in front"
+    },
+    {
+     "n": 24,
+     "row": 6,
+     "col": 3,
+     "len": 5,
+     "answer": "ANIME",
+     "clue": "Japanese animation"
+    },
+    {
+     "n": 26,
+     "row": 7,
+     "col": 1,
+     "len": 4,
+     "answer": "TORN",
+     "clue": "Ripped"
+    },
+    {
+     "n": 27,
+     "row": 7,
+     "col": 2,
+     "len": 4,
+     "answer": "AMID",
+     "clue": "Brent settled down about 6% on Friday, ___ easing fears of supply disruption"
+    },
+    {
+     "n": 29,
+     "row": 7,
+     "col": 7,
+     "len": 4,
+     "answer": "RUDE",
+     "clue": "Lacking manners"
+    },
+    {
+     "n": 30,
+     "row": 8,
+     "col": 0,
+     "len": 3,
+     "answer": "CPU",
+     "clue": "Computer's brain, for short"
+    },
+    {
+     "n": 31,
+     "row": 8,
+     "col": 4,
+     "len": 3,
+     "answer": "CAR",
+     "clue": "Four-wheeled commuter"
+    }
+   ]
+  },
+  "news": []
+ },
+ "killer": {
+  "level": 0,
+  "solution": "487216953291375846356894721932741685678539214145682379563127498829453167714968532",
+  "cages": [
+   {
+    "sum": 11,
+    "cells": [
+     40,
+     49
+    ]
+   },
+   {
+    "sum": 17,
+    "cells": [
+     55,
+     64,
+     65
+    ]
+   },
+   {
+    "sum": 17,
+    "cells": [
+     43,
+     52,
+     53
+    ]
+   },
+   {
+    "sum": 12,
+    "cells": [
+     30,
+     31,
+     32
+    ]
+   },
+   {
+    "sum": 10,
+    "cells": [
+     8,
+     17,
+     26
+    ]
+   },
+   {
+    "sum": 15,
+    "cells": [
+     63,
+     72
+    ]
+   },
+   {
+    "sum": 4,
+    "cells": [
+     56,
+     57
+    ]
+   },
+   {
+    "sum": 7,
+    "cells": [
+     58,
+     67
+    ]
+   },
+   {
+    "sum": 13,
+    "cells": [
+     22,
+     23
+    ]
+   },
+   {
+    "sum": 20,
+    "cells": [
+     37,
+     38,
+     39
+    ]
+   },
+   {
+    "sum": 8,
+    "cells": [
+     33,
+     42
+    ]
+   },
+   {
+    "sum": 14,
+    "cells": [
+     76,
+     77
+    ]
+   },
+   {
+    "sum": 23,
+    "cells": [
+     61,
+     70,
+     78,
+     79
+    ]
+   },
+   {
+    "sum": 17,
+    "cells": [
+     62,
+     71,
+     80
+    ]
+   },
+   {
+    "sum": 8,
+    "cells": [
+     18,
+     19
+    ]
+   },
+   {
+    "sum": 5,
+    "cells": [
+     28,
+     29
+    ]
+   },
+   {
+    "sum": 12,
+    "cells": [
+     13,
+     14
+    ]
+   },
+   {
+    "sum": 9,
+    "cells": [
+     24,
+     25
+    ]
+   },
+   {
+    "sum": 15,
+    "cells": [
+     46,
+     47,
+     48
+    ]
+   },
+   {
+    "sum": 12,
+    "cells": [
+     15,
+     16
+    ]
+   },
+   {
+    "sum": 14,
+    "cells": [
+     6,
+     7
+    ]
+   },
+   {
+    "sum": 15,
+    "cells": [
+     27,
+     36
+    ]
+   },
+   {
+    "sum": 13,
+    "cells": [
+     66,
+     75
+    ]
+   },
+   {
+    "sum": 7,
+    "cells": [
+     4,
+     5
+    ]
+   },
+   {
+    "sum": 19,
+    "cells": [
+     1,
+     9,
+     10
+    ]
+   },
+   {
+    "sum": 17,
+    "cells": [
+     34,
+     35,
+     44
+    ]
+   },
+   {
+    "sum": 11,
+    "cells": [
+     41,
+     50
+    ]
+   },
+   {
+    "sum": 4,
+    "cells": [
+     11,
+     12
+    ]
+   },
+   {
+    "sum": 14,
+    "cells": [
+     51,
+     59,
+     60
+    ]
+   },
+   {
+    "sum": 5,
+    "cells": [
+     73,
+     74
+    ]
+   },
+   {
+    "sum": 14,
+    "cells": [
+     20,
+     21
+    ]
+   },
+   {
+    "sum": 6,
+    "cells": [
+     45,
+     54
+    ]
+   },
+   {
+    "sum": 4,
+    "cells": [
+     68,
+     69
+    ]
+   },
+   {
+    "sum": 9,
+    "cells": [
+     2,
+     3
+    ]
+   },
+   {
+    "sum": 4,
+    "cells": [
+     0
+    ]
+   }
+  ]
+ }
+}

@@ -14,8 +14,8 @@
    "drivers": [
     "oil"
    ],
-   "now": "Iran shut offices and schools nationwide on December 12, its second closure in a week, to save gas amid shortages. The Houthis have named Jeddah port a legitimate target after their December 9 strike on Riyadh's Kingdom Tower, and Saudi Crown Prince Mohammed bin Salman canceled his trip to the G20 in Miami.",
-   "now_date": "2026-12-12"
+   "now": "The Houthis claimed strikes on Jeddah port, an East-West pipeline pumping station and a gas facility near Riyadh on December 12, after a strike on a Saada prison the group says killed 57; the claims are unverified. Iran has shut offices and schools twice in a week to save gas.",
+   "now_date": "2026-12-13"
   },
   {
    "id": "pound-cbe",
@@ -30,8 +30,8 @@
    "drivers": [
     "egp-rates"
    ],
-   "now": "The one-year treasury bill yield reached 26.44% on December 10, the highest since March 2024, after urban and core inflation both hit 14.3% in November. The central bank's dollar selling rate ended the week at EGP 54.33, and six of nine banks polled by Asharq Business expect rates to be held at 20% and 21% on December 17.",
-   "now_date": "2026-12-12"
+   "now": "Urban inflation jumped to 14.3% in November from 12.7%, before the December 10 fuel increase, and the one-year T-bill yield rose to 26.44% on December 10. The central bank holds rates at 20% and 21% ahead of its December 17 meeting, with analysts split between a hold and a one-point increase; its dollar selling rate stood at 54.33 pounds on December 10.",
+   "now_date": "2026-12-13"
   },
   {
    "id": "ai-chips",
@@ -46,8 +46,8 @@
    "drivers": [
     "ai-spending"
    ],
-   "now": "The S&P 500 lost 3.16% in the week to December 11 after Nscale paused its West Virginia data center campus, though Broadcom jumped 8.7% on December 11 on strong AI guidance. Nvidia cut Jensen Huang's base salary to $1 and warned of possible export-control penalties.",
-   "now_date": "2026-12-12"
+   "now": "The S&P 500 lost 3.2% in the week to December 11 after Nscale paused its West Virginia data center campus, though chipmakers rebounded on December 11 as Broadcom rose 8.8% on strong AI guidance. Nvidia closed at $127.41, near its 52-week low.",
+   "now_date": "2026-12-13"
   },
   {
    "id": "us-midterms",
@@ -103,8 +103,8 @@
     ]
    ],
    "drivers": [],
-   "now": "The IMF board completed the eighth and final review of Egypt's Extended Fund Facility and the third review of its Resilience and Sustainability Facility on December 11, releasing about $2.3 billion. The program, which disbursed about $9.5 billion under the two facilities, formally expires on December 15.",
-   "now_date": "2026-12-12"
+   "now": "The IMF board completed the eighth and final review of Egypt's Extended Fund Facility and the third review of its Resilience and Sustainability Facility on December 11, releasing about $2.3 billion and bringing total drawings to roughly $9.5 billion. The program formally expires on December 15, and the government has signaled it prefers technical support to a new loan.",
+   "now_date": "2026-12-13"
   },
   {
    "id": "gaza-lebanon",
@@ -112,8 +112,8 @@
    "match": "\\b(Gaza|Hamas|Hezbollah|Lebanon|Lebanese)\\b",
    "related": [],
    "drivers": [],
-   "now": "Gadi Eisenkot became Israel's prime minister on December 10, and Israeli strikes killed 10 people in Gaza on his first full day. At least 15 people have died in Gaza's winter storms, and in Lebanon Hezbollah protests forced the cabinet to postpone its December 10 session.",
-   "now_date": "2026-12-12"
+   "now": "Gadi Eisenkot became Israel's prime minister on December 10 and Israeli strikes killed 10 people in Gaza on his first full day, while rival rallies for and against his government filled Tel Aviv on December 12. President Sisi reaffirmed Egypt's commitment to the peace treaty and urged the new government to carry out the Gaza plan.",
+   "now_date": "2026-12-13"
   },
   {
    "id": "oil",
@@ -128,8 +128,8 @@
    "drivers": [
     "oil"
    ],
-   "now": "Brent settled at $84.77 on December 11, down about 6% on the day and 7.5% on the week, its lowest close since August, after the US House voted 213-208 to curb the Iran war and Gadi Eisenkot replaced Netanyahu. In Egypt, fuel prices rose about 10% on December 10 and transport fares 10-15%.",
-   "now_date": "2026-12-12"
+   "now": "Brent settled at $84.77 on December 11, down about 6% on the day and 7.5% on the week, its lowest close since August, after a US House vote to curb the Iran war and Israel's change of government. Houthi claims of strikes on Saudi oil sites over the weekend could revive the risk premium.",
+   "now_date": "2026-12-13"
   },
   {
    "id": "saudi-deployment",
@@ -151,6 +151,130 @@
   }
  ],
  "stories": [
+  {
+   "ed": "2026-12-13",
+   "id": "story-wall-street-ends-a-rough-week",
+   "lead": "Wall Street ends a rough week",
+   "sec": "Markets",
+   "text": "The S&P 500 rose 0.28% to 7,066.17, the Nasdaq 1.09% to 23,587.96 and the Dow Jones fell 0.31% to 48,993.88 on Friday, as chipmakers rebounded behind Broadcom's 8.8% jump on strong AI guidance. The week still cost the S&P 3.2% after a…",
+   "topics": [
+    "ai-chips"
+   ]
+  },
+  {
+   "ed": "2026-12-13",
+   "id": "story-sisi-on-the-peace-treaty",
+   "lead": "Sisi on the peace treaty",
+   "sec": "Egypt News",
+   "text": "President Abdel Fattah El-Sisi reaffirmed Egypt's \"continued commitment to achieving peace and stability in the Middle East, based on the Egyptian-Israeli Peace Treaty\" after Gadi Eisenkot became Israel's prime minister, and urged the new…",
+   "topics": [
+    "gaza-lebanon"
+   ],
+   "added": [
+    "gaza-lebanon"
+   ],
+   "removed": []
+  },
+  {
+   "ed": "2026-12-13",
+   "id": "story-saudi-crude-back-at-sidi-kerir",
+   "lead": "Saudi crude back at Sidi Kerir",
+   "sec": "Regional and Gulf",
+   "text": "Saudi crude is loading again at the SUMED pipeline's Sidi Kerir terminal near Alexandria after ten days without a cargo, with the first tanker loaded on December 10, according to EnterpriseAM. The route lets Gulf oil bypass the Red Sea and…",
+   "topics": [
+    "oil"
+   ]
+  },
+  {
+   "ed": "2026-12-13",
+   "id": "story-rate-decision-thursday",
+   "lead": "Rate decision Thursday",
+   "sec": "Markets",
+   "text": "The central bank's monetary policy committee meets on December 17 with rates at 20% and 21%, and November's inflation surprise has split analysts between a hold and a one-point increase. The one-year treasury bill yield rose to 26.44% at…",
+   "topics": [
+    "pound-cbe"
+   ],
+   "added": [
+    "pound-cbe"
+   ],
+   "removed": []
+  },
+  {
+   "ed": "2026-12-13",
+   "id": "story-oil-s-steep-fall",
+   "lead": "Oil's steep fall",
+   "sec": "Markets",
+   "text": "Brent settled at $84.77 on Friday, down $5.41 or about 6% and its lowest close since August, losing 7.5% over the week. A US House vote to curb the Iran war and Israel's change of government eased fears of supply disruption, but the…",
+   "topics": [
+    "oil"
+   ],
+   "added": [
+    "oil"
+   ],
+   "removed": []
+  },
+  {
+   "ed": "2026-12-13",
+   "id": "story-israel-s-rival-rallies",
+   "lead": "Israel's rival rallies",
+   "sec": "Regional and Gulf",
+   "text": "Right-wing protesters blocked Tel Aviv's Ayalon highway for about five hours on Saturday against Prime Minister Gadi Eisenkot's new government, with 24 to 30 arrests reported, while others rallied in its support. Benjamin Netanyahu, ousted…",
+   "topics": [
+    "gaza-lebanon"
+   ],
+   "added": [
+    "gaza-lebanon"
+   ],
+   "removed": []
+  },
+  {
+   "ed": "2026-12-13",
+   "id": "story-inflation-jumps-to-14-3",
+   "lead": "Inflation jumps to 14.3%",
+   "sec": "Egypt News",
+   "text": "Annual urban inflation rose to 14.3% in November from 12.7% in October, with prices up 1.7% in a single month and core inflation also at 14.3%. The reading beat the forecast of all 16 analysts in a Reuters poll, whose median was 13.1%,…",
+   "topics": [
+    "pound-cbe"
+   ],
+   "added": [
+    "pound-cbe"
+   ],
+   "removed": []
+  },
+  {
+   "ed": "2026-12-13",
+   "id": "story-imf-s-final-2-3-billion",
+   "lead": "IMF's final $2.3 billion",
+   "sec": "Egypt News",
+   "text": "The IMF released Egypt's final $2.3 billion after its board completed the loan program's last reviews. The executive board signed off on Friday on the eighth and final review of the Extended Fund Facility and the third review of the…",
+   "topics": [
+    "imf"
+   ]
+  },
+  {
+   "ed": "2026-12-13",
+   "id": "story-houthis-target-saudi-oil",
+   "lead": "Houthis target Saudi oil",
+   "sec": "Regional and Gulf",
+   "text": "The Houthis claimed five attacks on Saudi Arabia on Saturday, including Jeddah port, a pumping station on the East-West oil pipeline and a gas facility near Riyadh, claims that could not be verified and drew no Saudi comment. They followed…",
+   "topics": [
+    "iran-war"
+   ],
+   "added": [
+    "iran-war"
+   ],
+   "removed": []
+  },
+  {
+   "ed": "2026-12-13",
+   "id": "story-gaza-under-the-new-government",
+   "lead": "Gaza under the new government",
+   "sec": "Regional and Gulf",
+   "text": "Israeli strikes killed 10 people in Gaza on Eisenkot's first full day in office, The Guardian reported, and doctors delivered a baby alive from a mother killed in a strike, giving him a \"50-50\" chance. Winter storms continue to flood tents…",
+   "topics": [
+    "gaza-lebanon"
+   ]
+  },
   {
    "ed": "2026-12-12-recap",
    "id": "story-treasury-bill-auction",
