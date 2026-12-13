@@ -5,7 +5,7 @@
    "sector": "Banks",
    "valuation": {
     "source": "Company filing (Mubasher Banks (EGX disclosure))",
-    "asOf": "2026-12-12",
+    "asOf": "2026-12-13",
     "period": "2026-09-30",
     "basis": "results for the 12 months to September 2026; TradingView gives EGP 20.12 a share for the same period",
     "price": 125.5,
@@ -111,7 +111,7 @@
    "cap": {
     "value": 427.3,
     "currency": "EGP",
-    "date": "2026-12-12",
+    "date": "2026-12-13",
     "source": "TradingView"
    },
    "filed": {
@@ -207,12 +207,12 @@
    "cap": {
     "value": 180.6,
     "currency": "EGP",
-    "date": "2026-12-12",
+    "date": "2026-12-13",
     "source": "TradingView"
    },
    "valuation": {
     "source": "TradingView",
-    "asOf": "2026-12-12",
+    "asOf": "2026-12-13",
     "period": "2026-09-30",
     "basis": "results for the 12 months to September 2026",
     "price": 87.65,
@@ -364,12 +364,12 @@
    "cap": {
     "value": 86.8,
     "currency": "EGP",
-    "date": "2026-12-12",
+    "date": "2026-12-13",
     "source": "TradingView"
    },
    "valuation": {
     "source": "Company filing (Arab Finance (unaudited statement filed to the EGX 29 Oct); Al Borsa)",
-    "asOf": "2026-12-12",
+    "asOf": "2026-12-13",
     "period": "2026-09-30",
     "basis": "results for the 12 months to September 2026",
     "price": 68.79,
@@ -478,12 +478,12 @@
    "cap": {
     "value": 32.0,
     "currency": "EGP",
-    "date": "2026-12-12",
+    "date": "2026-12-13",
     "source": "TradingView"
    },
    "valuation": {
     "source": "TradingView",
-    "asOf": "2026-12-12",
+    "asOf": "2026-12-13",
     "period": "2026-09-30",
     "basis": "results for the 12 months to September 2026",
     "price": 11.19,
@@ -606,12 +606,12 @@
    "cap": {
     "value": 656.8,
     "currency": "USD",
-    "date": "2026-12-12",
+    "date": "2026-12-13",
     "source": "Nasdaq"
    },
    "valuation": {
     "source": "Nasdaq",
-    "asOf": "2026-12-12",
+    "asOf": "2026-12-13",
     "period": "2026-09-30",
     "basis": "the four quarters to Sep 2026",
     "price": 152.53,
@@ -727,12 +727,12 @@
    "cap": {
     "value": 3277.0,
     "currency": "USD",
-    "date": "2026-12-12",
+    "date": "2026-12-13",
     "source": "Nasdaq"
    },
    "valuation": {
     "source": "Nasdaq",
-    "asOf": "2026-12-12",
+    "asOf": "2026-12-13",
     "period": "2026-09-30",
     "basis": "the four quarters to Sep 2026",
     "price": 439.86,
@@ -842,12 +842,12 @@
    "cap": {
     "value": 3342.7,
     "currency": "USD",
-    "date": "2026-12-12",
+    "date": "2026-12-13",
     "source": "Nasdaq"
    },
    "valuation": {
     "source": "Nasdaq",
-    "asOf": "2026-12-12",
+    "asOf": "2026-12-13",
     "period": "2026-09-30",
     "basis": "the four quarters to Sep 2026",
     "price": 268.765,
@@ -1005,12 +1005,12 @@
    "cap": {
     "value": 1538.3,
     "currency": "USD",
-    "date": "2026-12-12",
+    "date": "2026-12-13",
     "source": "Nasdaq"
    },
    "valuation": {
     "source": "Nasdaq",
-    "asOf": "2026-12-12",
+    "asOf": "2026-12-13",
     "period": "2026-10-31",
     "basis": "the four quarters to Oct 2026",
     "price": 350.705,
@@ -1104,12 +1104,12 @@
    "cap": {
     "value": 230.5,
     "currency": "EGP",
-    "date": "2026-12-12",
+    "date": "2026-12-13",
     "source": "TradingView"
    },
    "valuation": {
     "source": "Company filing (Telecom Egypt 9M 2026 release; Arab Finance for 2025 and 9M 2025)",
-    "asOf": "2026-12-12",
+    "asOf": "2026-12-13",
     "period": "2026-09-30",
     "basis": "results for the 12 months to September 2026; TradingView agrees; book value from TradingView, to September 2026",
     "price": 135.02,
@@ -1263,12 +1263,12 @@
    "cap": {
     "value": 243.9,
     "currency": "EGP",
-    "date": "2026-12-12",
+    "date": "2026-12-13",
     "source": "TradingView"
    },
    "valuation": {
     "source": "TradingView",
-    "asOf": "2026-12-12",
+    "asOf": "2026-12-13",
     "period": "2026-09-30",
     "basis": "results for the 12 months to September 2026",
     "price": 114.0,
@@ -1362,12 +1362,12 @@
    "cap": {
     "value": 86.9,
     "currency": "EGP",
-    "date": "2026-12-12",
+    "date": "2026-12-13",
     "source": "TradingView"
    },
    "valuation": {
     "source": "Company filing (Orascom Construction Q3 2026 results press release (USD 279.5m 12-month attributable profit x EGP 53.7))",
-    "asOf": "2026-12-12",
+    "asOf": "2026-12-13",
     "period": "2026-09-30",
     "basis": "results for the 12 months to September 2026; TradingView agrees; book value from TradingView, to September 2026",
     "price": 728.0,
@@ -1550,12 +1550,12 @@
    "cap": {
     "value": 63.0,
     "currency": "EGP",
-    "date": "2026-12-12",
+    "date": "2026-12-13",
     "source": "TradingView"
    },
    "valuation": {
     "source": "TradingView",
-    "asOf": "2026-12-12",
+    "asOf": "2026-12-13",
     "period": "2026-09-30",
     "basis": "results for the 12 months to September 2026",
     "price": 18.5,
@@ -1647,12 +1647,12 @@
    "cap": {
     "value": 37.9,
     "currency": "EGP",
-    "date": "2026-12-12",
+    "date": "2026-12-13",
     "source": "TradingView"
    },
    "valuation": {
     "source": "TradingView and Mubasher",
-    "asOf": "2026-12-12",
+    "asOf": "2026-12-13",
     "period": null,
     "basis": "per-share figures that do not match the price",
     "price": 26.4,
@@ -1781,12 +1781,12 @@
    "cap": {
     "value": 19.1,
     "currency": "EGP",
-    "date": "2026-12-12",
+    "date": "2026-12-13",
     "source": "TradingView"
    },
    "valuation": {
     "source": "Company filing (EGX disclosure via Pioneers Misr and Mubasher)",
-    "asOf": "2026-12-12",
+    "asOf": "2026-12-13",
     "period": "2026-09-30",
     "basis": "results for the 12 months to September 2026; book value from TradingView, to June 2026",
     "price": 13.0,
@@ -1897,12 +1897,12 @@
    "cap": {
     "value": 32.3,
     "currency": "EGP",
-    "date": "2026-12-12",
+    "date": "2026-12-13",
     "source": "TradingView"
    },
    "valuation": {
     "source": "TradingView",
-    "asOf": "2026-12-12",
+    "asOf": "2026-12-13",
     "period": "2026-09-30",
     "basis": "results for the 12 months to September 2026",
     "price": 21.98,
@@ -2025,12 +2025,12 @@
    "cap": {
     "value": 91.1,
     "currency": "EGP",
-    "date": "2026-12-12",
+    "date": "2026-12-13",
     "source": "TradingView"
    },
    "valuation": {
     "source": "TradingView",
-    "asOf": "2026-12-12",
+    "asOf": "2026-12-13",
     "period": "2026-06-30",
     "basis": "results for the 12 months to June 2026",
     "price": 30.58,
@@ -2141,12 +2141,12 @@
    "cap": {
     "value": 4961.1,
     "currency": "USD",
-    "date": "2026-12-12",
+    "date": "2026-12-13",
     "source": "Nasdaq"
    },
    "valuation": {
     "source": "Nasdaq",
-    "asOf": "2026-12-12",
+    "asOf": "2026-12-13",
     "period": "2026-09-30",
     "basis": "the four quarters to Sep 2026",
     "price": 338.45,
@@ -2250,12 +2250,12 @@
    "cap": {
     "value": 3012.2,
     "currency": "USD",
-    "date": "2026-12-12",
+    "date": "2026-12-13",
     "source": "Nasdaq"
    },
    "valuation": {
     "source": "Nasdaq",
-    "asOf": "2026-12-12",
+    "asOf": "2026-12-13",
     "period": "2026-10-31",
     "basis": "the four quarters to Oct 2026",
     "price": 127.41,
@@ -2519,12 +2519,12 @@
    "cap": {
     "value": 2702.2,
     "currency": "USD",
-    "date": "2026-12-12",
+    "date": "2026-12-13",
     "source": "Nasdaq"
    },
    "valuation": {
     "source": "Nasdaq",
-    "asOf": "2026-12-12",
+    "asOf": "2026-12-13",
     "period": "2026-09-30",
     "basis": "the four quarters to Sep 2026",
     "price": 252.22,
@@ -2658,12 +2658,12 @@
    "cap": {
     "value": 1659.9,
     "currency": "USD",
-    "date": "2026-12-12",
+    "date": "2026-12-13",
     "source": "Nasdaq"
    },
    "valuation": {
     "source": "Nasdaq",
-    "asOf": "2026-12-12",
+    "asOf": "2026-12-13",
     "period": "2026-09-30",
     "basis": "the four quarters to Sep 2026",
     "price": 687.68,
@@ -2756,12 +2756,12 @@
    "cap": {
     "value": 1374.8,
     "currency": "USD",
-    "date": "2026-12-12",
+    "date": "2026-12-13",
     "source": "Nasdaq"
    },
    "valuation": {
     "source": "Nasdaq",
-    "asOf": "2026-12-12",
+    "asOf": "2026-12-13",
     "period": "2026-09-30",
     "basis": "the four quarters to Sep 2026",
     "price": 349.08,
@@ -2860,12 +2860,12 @@
    "cap": {
     "value": 805.1,
     "currency": "USD",
-    "date": "2026-12-12",
+    "date": "2026-12-13",
     "source": "Nasdaq"
    },
    "valuation": {
     "source": "Nasdaq",
-    "asOf": "2026-12-12",
+    "asOf": "2026-12-13",
     "period": "2026-09-30",
     "basis": "the four quarters to Sep 2026",
     "price": 302.915,
@@ -2910,12 +2910,12 @@
    "cap": {
     "value": 1243.5,
     "currency": "USD",
-    "date": "2026-12-12",
+    "date": "2026-12-13",
     "source": "Nasdaq"
    },
    "valuation": {
     "source": "Nasdaq",
-    "asOf": "2026-12-12",
+    "asOf": "2026-12-13",
     "period": "2026-09-30",
     "basis": "results for the 12 months to September 2026 (TradingView)",
     "price": 560.75,
@@ -2986,12 +2986,12 @@
    "cap": {
     "value": 986.9,
     "currency": "USD",
-    "date": "2026-12-12",
+    "date": "2026-12-13",
     "source": "Nasdaq"
    },
    "valuation": {
     "source": "Nasdaq",
-    "asOf": "2026-12-12",
+    "asOf": "2026-12-13",
     "period": "2026-10-31",
     "basis": "the four quarters to Oct 2026",
     "price": 124.18,
@@ -3056,12 +3056,12 @@
    "cap": {
     "value": 106.3,
     "currency": "EGP",
-    "date": "2026-12-12",
+    "date": "2026-12-13",
     "source": "TradingView"
    },
    "valuation": {
     "source": "TradingView",
-    "asOf": "2026-12-12",
+    "asOf": "2026-12-13",
     "period": "2026-09-30",
     "basis": "results for the 12 months to September 2026",
     "price": 37.05,
@@ -3183,12 +3183,12 @@
    "cap": {
     "value": 101.4,
     "currency": "EGP",
-    "date": "2026-12-12",
+    "date": "2026-12-13",
     "source": "TradingView"
    },
    "valuation": {
     "source": "TradingView",
-    "asOf": "2026-12-12",
+    "asOf": "2026-12-13",
     "period": "2026-09-30",
     "basis": "results for the 12 months to September 2026",
     "price": 33.81,
@@ -3293,12 +3293,12 @@
    "cap": {
     "value": 83.5,
     "currency": "EGP",
-    "date": "2026-12-12",
+    "date": "2026-12-13",
     "source": "TradingView"
    },
    "valuation": {
     "source": "TradingView",
-    "asOf": "2026-12-12",
+    "asOf": "2026-12-13",
     "period": "2026-09-30",
     "basis": "results for the 12 months to September 2026",
     "price": 24.08,
@@ -3415,12 +3415,12 @@
    "cap": {
     "value": 67.2,
     "currency": "EGP",
-    "date": "2026-12-12",
+    "date": "2026-12-13",
     "source": "TradingView"
    },
    "valuation": {
     "source": "Company filing (Mubasher; Hapi Journal for 2025)",
-    "asOf": "2026-12-12",
+    "asOf": "2026-12-13",
     "period": "2026-09-30",
     "basis": "results for the 12 months to September 2026",
     "price": 12.33,
@@ -3586,7 +3586,7 @@
    ],
    "valuation": {
     "source": "Company filing (Arab Finance)",
-    "asOf": "2026-12-12",
+    "asOf": "2026-12-13",
     "period": "2026-09-30",
     "basis": "results for the 12 months to September 2026",
     "price": 5.19,
@@ -3616,7 +3616,7 @@
    "cap": {
     "value": 79.1,
     "currency": "EGP",
-    "date": "2026-12-12",
+    "date": "2026-12-13",
     "source": "TradingView"
    },
    "lastResults": {
@@ -3675,12 +3675,12 @@
    "cap": {
     "value": 775.7,
     "currency": "USD",
-    "date": "2026-12-12",
+    "date": "2026-12-13",
     "source": "Nasdaq"
    },
    "valuation": {
     "source": "Nasdaq",
-    "asOf": "2026-12-12",
+    "asOf": "2026-12-13",
     "period": "2026-09-30",
     "basis": "the four quarters to Sep 2026",
     "price": 429.23,
@@ -3737,12 +3737,12 @@
    "cap": {
     "value": 292.9,
     "currency": "USD",
-    "date": "2026-12-12",
+    "date": "2026-12-13",
     "source": "Nasdaq"
    },
    "valuation": {
     "source": "Nasdaq",
-    "asOf": "2026-12-12",
+    "asOf": "2026-12-13",
     "period": "2026-08-31",
     "basis": "the four quarters to Aug 2026",
     "price": 97.17,
@@ -3873,12 +3873,12 @@
    "cap": {
     "value": 473.6,
     "currency": "USD",
-    "date": "2026-12-12",
+    "date": "2026-12-13",
     "source": "Nasdaq"
    },
    "valuation": {
     "source": "Nasdaq",
-    "asOf": "2026-12-12",
+    "asOf": "2026-12-13",
     "period": "2026-11-30",
     "basis": "the four quarters to Nov 2026",
     "price": 1048.15,
@@ -3971,12 +3971,12 @@
    "cap": {
     "value": 118.9,
     "currency": "EGP",
-    "date": "2026-12-12",
+    "date": "2026-12-13",
     "source": "TradingView"
    },
    "valuation": {
     "source": "Company filing (Arab Finance (EGX filing); ekhbary24)",
-    "asOf": "2026-12-12",
+    "asOf": "2026-12-13",
     "period": "2026-09-30",
     "basis": "results for the 12 months to September 2026; book value from TradingView, to June 2026",
     "price": 288.19,
@@ -4103,12 +4103,12 @@
    "cap": {
     "value": 14.6,
     "currency": "EGP",
-    "date": "2026-12-12",
+    "date": "2026-12-13",
     "source": "TradingView"
    },
    "valuation": {
     "source": "TradingView",
-    "asOf": "2026-12-12",
+    "asOf": "2026-12-13",
     "period": "2026-09-30",
     "basis": "results for the 12 months to September 2026",
     "price": 11.29,
@@ -4194,12 +4194,12 @@
    "cap": {
     "value": 16.4,
     "currency": "EGP",
-    "date": "2026-12-12",
+    "date": "2026-12-13",
     "source": "TradingView"
    },
    "valuation": {
     "source": "TradingView",
-    "asOf": "2026-12-12",
+    "asOf": "2026-12-13",
     "period": "2026-09-30",
     "basis": "results for the 12 months to September 2026",
     "price": 14.5,
@@ -4271,12 +4271,12 @@
    "cap": {
     "value": 44.6,
     "currency": "EGP",
-    "date": "2026-12-12",
+    "date": "2026-12-13",
     "source": "TradingView"
    },
    "valuation": {
     "source": "TradingView",
-    "asOf": "2026-12-12",
+    "asOf": "2026-12-13",
     "period": "2026-09-30",
     "basis": "results for the 12 months to September 2026",
     "price": 21.3,
@@ -4425,7 +4425,7 @@
    "next": [],
    "valuation": {
     "source": "Nasdaq",
-    "asOf": "2026-12-12",
+    "asOf": "2026-12-13",
     "period": "2026-09-30",
     "basis": "the four quarters to Sep 2026",
     "price": 61.885,
@@ -4459,7 +4459,7 @@
    "cap": {
     "value": 246.4,
     "currency": "USD",
-    "date": "2026-12-12",
+    "date": "2026-12-13",
     "source": "Nasdaq"
    }
   },
@@ -4548,7 +4548,7 @@
    "next": [],
    "valuation": {
     "source": "Nasdaq",
-    "asOf": "2026-12-12",
+    "asOf": "2026-12-13",
     "period": "2026-09-30",
     "basis": "the four quarters to Sep 2026",
     "price": 54.635,
@@ -4582,7 +4582,7 @@
    "cap": {
     "value": 283.1,
     "currency": "USD",
-    "date": "2026-12-12",
+    "date": "2026-12-13",
     "source": "Nasdaq"
    }
   },
@@ -4605,7 +4605,7 @@
    "next": [],
    "valuation": {
     "source": "Nasdaq",
-    "asOf": "2026-12-12",
+    "asOf": "2026-12-13",
     "period": "2026-09-30",
     "basis": "the four quarters to Sep 2026",
     "price": 1374.24,
@@ -4639,7 +4639,7 @@
    "cap": {
     "value": 1288.6,
     "currency": "USD",
-    "date": "2026-12-12",
+    "date": "2026-12-13",
     "source": "Nasdaq"
    }
   }

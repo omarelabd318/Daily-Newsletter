@@ -1,6 +1,6 @@
 {
  "note": "The desk's fair values for EGX stocks, against the rest of the EGX. Figures are rebuilt by fetch_fairvalue.py; `judgement` (normalised earnings, brokers' fair values and the desk's note per stock) is written by the run and kept.",
- "asOf": "2026-12-12",
+ "asOf": "2026-12-13",
  "count": 54,
  "cur": "EGP",
  "k": 16.7,
@@ -2557,7 +2557,7 @@
   }
  },
  "us": {
-  "asOf": "2026-12-12",
+  "asOf": "2026-12-13",
   "count": 216,
   "cur": "USD",
   "k": 10.4,
