@@ -60,6 +60,12 @@
    ],
    "news": [
     {
+     "date": "2026-12-12",
+     "text": "Is lending $75m of a $326m, 18-year syndicated loan for AMEA Power's Nefertiti and Horus battery storage projects, Egypt's first standalone batteries, due to start in May 2027.",
+     "source": "Daily News Egypt",
+     "url": "https://dailynewsegypt.com/2026/12/12/cib-joins-326m-syndicated-financing-for-amea-powers-egypt-battery-storage-projects/"
+    },
+    {
      "date": "2026-12-07",
      "text": "Led seven banks in a four-year EGP 10.02bn loan to Kased Kheir for East Alexandria's coast defenses, putting up EGP 4.28bn.",
      "source": "Daily News Egypt",
@@ -1669,6 +1675,12 @@
    },
    "news": [
     {
+     "date": "2026-12-13",
+     "text": "EFG Hermes is advising loyalty technology group Dsquares on a planned float of 30% of its shares on the EGX in the second half of 2027.",
+     "source": "EnterpriseAM",
+     "url": "https://enterpriseam.com/egypt/2026/12/13/loyalty-tech-group-dsquares-targets-a-30-egx-float-in-2h-2027-with-efg-hermes-as-advisor/"
+    },
+    {
      "date": "2026-12-03",
      "text": "EFG Hermes completed its advisory role on Misr Life Insurance's EGP 9.6bn offering, which began trading on Thursday.",
      "source": "Zawya",
@@ -2749,7 +2761,36 @@
      "source": "MarketScreener",
      "url": "https://www.marketscreener.com/quote/stock/META-PLATFORMS-INC-10547141/news/S-P-Global-revises-Meta-s-outlook-to-negative-on-AI-spending-cash-flow-worries-54619888/"
     }
-   ]
+   ],
+   "brief": {
+    "written": "2026-12-13",
+    "business": "Runs Facebook, Instagram, WhatsApp and Threads, earning almost all its revenue from advertising, and is spending heavily on AI data centers and its Muse personal agent. Market value $1.76tn, on earnings of $29.77 a share over the four quarters to September.",
+    "drivers": [
+     {
+      "name": "Muse",
+      "text": "The AI agent launched in September passed 10 million signups, JPMorgan said on December 11; it expects Muse to start earning money in the second half of 2027."
+     },
+     {
+      "name": "AI funding",
+      "text": "Sold $25bn of bonds in November and paused a planned $60bn sale of non-voting Class C shares while a Delaware suit proceeds, with trial set for April 19, 2027."
+     },
+     {
+      "name": "Credit",
+      "text": "S&P Global revised its outlook to negative on October 30 over AI spending and cash flow."
+     },
+     {
+      "name": "Analysts",
+      "text": "JPMorgan named it a top internet pick for 2027 on December 11 with a $775 target; the stock rose 5.9% to $687.68 that day."
+     }
+    ],
+    "value": "23.1 times the last 12 months' earnings and 23.7 times this year's forecast, against an average analysts' target of $850. The catch: those earnings now carry AI data-center spending funded partly with debt, and the share sale meant to fund it is on hold.",
+    "risks": [
+     "Capital spending outrunning cash flow, the worry behind S&P Global's negative outlook.",
+     "The Delaware suit over the Class C shares, which holds up a $60bn source of funding until at least the April 19, 2027 trial.",
+     "Muse failing to earn money by the second half of 2027, when JPMorgan expects it to start."
+    ],
+    "change": "Its next results, expected in late January: the 2027 capital spending guide and whether free cash flow can cover it without more borrowing."
+   }
   },
   "TSLA": {
    "sector": "Cars",
@@ -2853,7 +2894,36 @@
      "source": "CNBC",
      "url": "https://www.cnbc.com/2026/11/03/stock-market-today-live-updates.html"
     }
-   ]
+   ],
+   "brief": {
+    "written": "2026-12-13",
+    "business": "Makes electric cars and Megapack batteries, and is spending to build robotaxis and the Optimus robot. Market value $1.38tn, on earnings of $0.73 a share over the four quarters to September.",
+    "drivers": [
+     {
+      "name": "Capital spending",
+      "text": "Guided to about $20bn of capital spending this year, more than twice 2025's $8.5bn."
+     },
+     {
+      "name": "SpaceX",
+      "text": "Ended merger talks with SpaceX on December 7 after the two could not agree on terms, including valuation; the stock fell 10.4% to $368.08 that day."
+     },
+     {
+      "name": "Cybertruck",
+      "text": "Musk said Cybertruck production will run to the end of summer 2027 to clear a backlog."
+     },
+     {
+      "name": "2027 guidance",
+      "text": "Its 2027 spending guidance, due with results in late January, is the next figure the stock waits for."
+     }
+    ],
+    "value": "478 times the last 12 months' earnings of $0.73 a share, against an average analysts' target of $432.50. The catch: the price rests on robotaxis and Optimus rather than the car business, and the $20bn spending plan comes years before either pays.",
+    "risks": [
+     "About $20bn of spending this year draining free cash flow before robotaxis or Optimus earn money.",
+     "Car sales failing to grow, leaving the valuation on products not yet selling at scale.",
+     "The end of the SpaceX talks removing the support the stock rose on in November."
+    ],
+    "change": "Its fourth-quarter results in late January: a 2027 spending guide above this year's $20bn without a return to revenue growth would weaken the case."
+   }
   },
   "JPM": {
    "sector": "Banks",
@@ -3774,6 +3844,12 @@
     ]
    },
    "news": [
+    {
+     "date": "2026-12-12",
+     "text": "Reports fiscal second-quarter results on December 14 after the close; analysts expect about $21.3bn of revenue, up about 33%, and adjusted earnings of $1.89 a share against $2.26 a year earlier.",
+     "source": "TradingView",
+     "url": "https://www.tradingview.com/news/binance_news:3c728c122094b:0-oracle-earnings-preview-can-its-ai-infrastructure-boom-deliver-sustainable-returns/"
+    },
     {
      "date": "2026-12-04",
      "text": "Fell 9.5% to $97.46 after a report that OpenAI, its biggest cloud customer, ended November nearly 20% below its revenue target; its five-year CDS widened to a record 384.87bp.",

@@ -49,6 +49,13 @@
      "source": "The Standard",
      "url": "https://www.thestandard.com.hk/finance/article/351156/Oil-falls-after-US-House-vote-to-curb-Iran-war-Netanyahu-ouster",
      "effect": "supports"
+    },
+    {
+     "date": "2026-12-13",
+     "text": "The Houthis claimed strikes on a pumping station on Saudi Arabia's East-West pipeline and on Jeddah port on Saturday; Saudi Arabia has not commented and the claims are unverified.",
+     "source": "Anadolu",
+     "url": "https://aa.com.tr/en/middle-east/houthis-claim-attacks-on-saudi-oil-pipeline-riyadh-financial-district-jeddah-port/4157143",
+     "effect": "against"
     }
    ]
   },
