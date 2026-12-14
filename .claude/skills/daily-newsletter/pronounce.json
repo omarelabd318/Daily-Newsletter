@@ -303,7 +303,10 @@
     "Saint-Germain": "sˈæn ʒɛɹmˈæn",
     "Tabar": "tˈɑːbɑɹ",
     "Namira": "nɑmˈiːɹə",
-    "Mamelodi": "mɑmɛlˈoʊdi"
+    "Mamelodi": "mɑmɛlˈoʊdi",
+    "Hayat": "hɑjˈɑːt",
+    "Hengam": "hɛŋɡˈɑːm",
+    "Huining": "hwˈeɪnɪŋ"
   },
   "prefix_re": [
     "financ",
@@ -1654,6 +1657,18 @@
     "Reaping",
     "Hollywood",
     "Avengers",
-    "Doomsday"
+    "Doomsday",
+    "El-Sayed",
+    "Balad",
+    "Doral",
+    "Saber",
+    "Khalid",
+    "Bassem",
+    "Pharos",
+    "Tankan",
+    "Odegaard",
+    "Pulisic",
+    "Tanit",
+    "Carney"
   ]
 }
