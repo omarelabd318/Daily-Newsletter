@@ -14,8 +14,8 @@
    "drivers": [
     "oil"
    ],
-   "now": "Iran's Revolutionary Guards said on December 14 they struck a US drone communications center at Kuwait's Ali Al Salem air base after what Tehran called a US-Israeli attack on Hengam island, and claimed mines hit five tankers in Hormuz, which US Central Command called false. Trump has threatened to veto a defense bill that would limit the war.",
-   "now_date": "2026-12-14"
+   "now": "A US official said all Iranian drones launched at Kuwait's Ali Al Salem air base on December 14 were intercepted, rejecting Iran's claim of a hit. The Qatari-linked LNG carrier Al Kharsaah was damaged by an unidentified object in Hormuz the same day, the second Qatari-linked carrier hit this month, and Houthi missiles and drones have targeted Riyadh.",
+   "now_date": "2026-12-15"
   },
   {
    "id": "pound-cbe",
@@ -30,8 +30,8 @@
    "drivers": [
     "egp-rates"
    ],
-   "now": "The central bank meets on December 17 with rates at 20% and 21%; Goldman Sachs and EFG Hermes expect a one-point rise after urban inflation reached 14.3% in November, while Al Ahly Pharos expects a hold. The pound stood at 54.08 to the dollar at the central bank on December 13, near its strongest in a year.",
-   "now_date": "2026-12-14"
+   "now": "The central bank meets on December 17 with rates at 20% and 21%; four of six analysts polled by EnterpriseAM expect a one-point rise after urban inflation reached 14.3% in November, while Deutsche Bank, Emirates NBD and NBK expect a hold. The pound weakened to 54.40 to the dollar at the central bank on December 14 as the dollar index reached its highest since March 2025.",
+   "now_date": "2026-12-15"
   },
   {
    "id": "ai-chips",
@@ -46,8 +46,8 @@
    "drivers": [
     "ai-spending"
    ],
-   "now": "The S&P 500 lost 3.2% in the week to December 11 despite a Friday rebound in chipmakers led by Broadcom's 8.8% jump. Oracle reports quarterly results on December 14, with analysts expecting revenue up about 33% to $21.3 billion.",
-   "now_date": "2026-12-14"
+   "now": "The S&P 500 fell 1.15% to 6,984.58 on December 14 as AI stocks reversed early gains, with Nvidia down 3%. Oracle's quarterly revenue rose 38% to $22.1 billion, but its order backlog fell to $638 billion from $664 billion, and Asian chipmakers slid on December 15.",
+   "now_date": "2026-12-15"
   },
   {
    "id": "us-midterms",
@@ -103,8 +103,8 @@
     ]
    ],
    "drivers": [],
-   "now": "The IMF board completed the eighth and final review of Egypt's Extended Fund Facility and the third review of its Resilience and Sustainability Facility on December 11, releasing about $2.3 billion and bringing total drawings to roughly $9.5 billion. The program formally expires on December 15, and the government has signaled it prefers technical support to a new loan.",
-   "now_date": "2026-12-13"
+   "now": "Egypt's 48-month Extended Fund Facility formally expired on December 15, after the IMF board approved the final reviews on December 11 and released about $2.3 billion. Net international reserves stood at a record $57.6 billion at the end of November, and the government has signaled it prefers technical support to a new loan.",
+   "now_date": "2026-12-15"
   },
   {
    "id": "gaza-lebanon",
@@ -112,8 +112,8 @@
    "match": "\\b(Gaza|Hamas|Hezbollah|Lebanon|Lebanese)\\b",
    "related": [],
    "drivers": [],
-   "now": "Israeli Prime Minister Gadi Eisenkot said he would approve a state inquiry into the October 7 failures at the December 14 cabinet meeting. In Lebanon, Hezbollah supporters protested for a 13th day after the government referred a smuggled-explosives case to the top criminal court.",
-   "now_date": "2026-12-14"
+   "now": "Egypt said on December 13 that aid entering Gaza has not reached the 600 trucks a day set in the ceasefire agreement. Israel's cabinet approved a state commission of inquiry into the October 7 failures on December 14, days after Gadi Eisenkot took office as prime minister.",
+   "now_date": "2026-12-15"
   },
   {
    "id": "oil",
@@ -128,8 +128,8 @@
    "drivers": [
     "oil"
    ],
-   "now": "Brent settled at $84.77 on December 11, down about 6% on the day and 7.5% on the week, its lowest close since August, after a US House vote to curb the Iran war and Israel's change of government. Houthi claims of strikes on Saudi oil sites over the weekend could revive the risk premium.",
-   "now_date": "2026-12-13"
+   "now": "Brent settled at $84.78 on December 14, near a four-month low, as expectations of a 2027 supply surplus outweighed a Saudi output cut of more than 10% and attacks on shipping near Hormuz.",
+   "now_date": "2026-12-15"
   },
   {
    "id": "saudi-deployment",
@@ -151,6 +151,88 @@
   }
  ],
  "stories": [
+  {
+   "ed": "2026-12-15",
+   "id": "story-thursday-s-rate-call",
+   "lead": "Thursday's rate call",
+   "sec": "Markets",
+   "text": "Economists are divided over whether the central bank will raise rates again on Thursday. Four of six analysts polled by EnterpriseAM expect a one-point rise, taking the overnight deposit rate to 21% and lending to 22%, after urban…",
+   "topics": [
+    "pound-cbe"
+   ],
+   "added": [
+    "pound-cbe"
+   ],
+   "removed": []
+  },
+  {
+   "ed": "2026-12-15",
+   "id": "story-qatari-lng-carrier-hit",
+   "lead": "Qatari LNG carrier hit",
+   "sec": "Regional and Gulf",
+   "text": "The Qatari-linked LNG carrier Al Kharsaah was damaged by an \"unidentified object\" in the Strait of Hormuz, its operator Nakilat said on Monday, without saying who was responsible. No crew were hurt. A second Qatari-linked carrier, Umm…",
+   "topics": [
+    "iran-war"
+   ]
+  },
+  {
+   "ed": "2026-12-15",
+   "id": "story-oracle-s-results",
+   "lead": "Oracle's results",
+   "sec": "Markets",
+   "text": "Oracle's quarterly revenue rose 38% to $22.1 billion and its cloud infrastructure revenue 146% to $10.0 billion, beating forecasts. But its order backlog fell to $638 billion from $664 billion in the previous quarter, and the shares gave…",
+   "topics": [
+    "ai-chips"
+   ],
+   "added": [
+    "ai-chips"
+   ],
+   "removed": []
+  },
+  {
+   "ed": "2026-12-15",
+   "id": "story-oil-and-gold",
+   "lead": "Oil and gold",
+   "sec": "Markets",
+   "text": "Brent settled at $84.78 on Monday, near a four-month low, as expectations of a supply surplus in 2027 outweighed a Saudi output cut of more than 10% and the attacks near Hormuz. Gold fell 1.4% to about $3,690 an ounce, its fourth straight…",
+   "topics": [
+    "oil"
+   ],
+   "added": [
+    "oil"
+   ],
+   "removed": []
+  },
+  {
+   "ed": "2026-12-15",
+   "id": "story-iran-and-kuwait",
+   "lead": "Iran and Kuwait",
+   "sec": "Regional and Gulf",
+   "text": "A US official said every drone Iran launched at Kuwait's Ali Al Salem air base on Monday was intercepted and that \"all Iranian claims are false,\" after Iran's Revolutionary Guards said they had hit a US drone communications center there in…",
+   "topics": [
+    "iran-war"
+   ]
+  },
+  {
+   "ed": "2026-12-15",
+   "id": "story-imf-program-ends",
+   "lead": "IMF program ends",
+   "sec": "Egypt News",
+   "text": "Egypt's 48-month Extended Fund Facility with the IMF formally expires today, after the Fund's board approved the final reviews on December 11 and released about $2.3 billion. The government has signaled it prefers technical support to a…",
+   "topics": [
+    "imf"
+   ]
+  },
+  {
+   "ed": "2026-12-15",
+   "id": "story-gaza-aid-shortfall",
+   "lead": "Gaza aid shortfall",
+   "sec": "Egypt News",
+   "text": "Egypt said aid entering Gaza has not reached the 600 trucks a day set in the ceasefire agreement, Foreign Ministry spokesman Nader Zaki said on Sunday, according to Egypt Independent. He gave no figure for the trucks actually entering.…",
+   "topics": [
+    "gaza-lebanon"
+   ]
+  },
   {
    "ed": "2026-12-14",
    "id": "story-wall-street-s-friday-close",
