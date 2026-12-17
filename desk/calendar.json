@@ -1,6 +1,6 @@
 {
  "note": "The desk's stocks' coming results and dividends, from TradingView (fetch_calendar.py); for the US stocks, declared dividends and stock splits from Polygon. Results dates for Egyptian companies are often TradingView's estimate until the company announces one.",
- "fetched": "2026-12-15",
+ "fetched": "2026-12-17",
  "items": [
   {
    "t": "AVGO",
@@ -45,16 +45,16 @@
    "expected": true
   },
   {
-   "t": "MSFT",
+   "t": "NFLX",
    "market": "us",
    "kind": "results",
-   "date": "2027-01-26",
+   "date": "2027-01-21",
    "period": "2026-12-31",
-   "time": null,
+   "time": "after the close",
    "expected": true
   },
   {
-   "t": "NFLX",
+   "t": "MSFT",
    "market": "us",
    "kind": "results",
    "date": "2027-01-26",

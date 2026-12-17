@@ -115,9 +115,9 @@
     }
    ],
    "cap": {
-    "value": 427.3,
+    "value": 417.6,
     "currency": "EGP",
-    "date": "2026-12-15",
+    "date": "2026-12-17",
     "source": "TradingView"
    },
    "filed": {
@@ -211,9 +211,9 @@
     }
    ],
    "cap": {
-    "value": 180.6,
+    "value": 167.4,
     "currency": "EGP",
-    "date": "2026-12-15",
+    "date": "2026-12-17",
     "source": "TradingView"
    },
    "valuation": {
@@ -368,9 +368,9 @@
     }
    ],
    "cap": {
-    "value": 86.8,
+    "value": 85.8,
     "currency": "EGP",
-    "date": "2026-12-15",
+    "date": "2026-12-17",
     "source": "TradingView"
    },
    "valuation": {
@@ -482,9 +482,9 @@
     }
    ],
    "cap": {
-    "value": 32.0,
+    "value": 30.8,
     "currency": "EGP",
-    "date": "2026-12-15",
+    "date": "2026-12-17",
     "source": "TradingView"
    },
    "valuation": {
@@ -1108,9 +1108,9 @@
   "ETEL": {
    "sector": "Telecoms",
    "cap": {
-    "value": 230.5,
+    "value": 234.7,
     "currency": "EGP",
-    "date": "2026-12-15",
+    "date": "2026-12-17",
     "source": "TradingView"
    },
    "valuation": {
@@ -1267,9 +1267,9 @@
   "SWDY": {
    "sector": "Cables and electrical",
    "cap": {
-    "value": 243.9,
+    "value": 233.2,
     "currency": "EGP",
-    "date": "2026-12-15",
+    "date": "2026-12-17",
     "source": "TradingView"
    },
    "valuation": {
@@ -1366,9 +1366,9 @@
   "ORAS": {
    "sector": "Construction",
    "cap": {
-    "value": 86.9,
+    "value": 85.1,
     "currency": "EGP",
-    "date": "2026-12-15",
+    "date": "2026-12-17",
     "source": "TradingView"
    },
    "valuation": {
@@ -1554,9 +1554,9 @@
   "FWRY": {
    "sector": "Payments",
    "cap": {
-    "value": 63.0,
+    "value": 58.1,
     "currency": "EGP",
-    "date": "2026-12-15",
+    "date": "2026-12-17",
     "source": "TradingView"
    },
    "valuation": {
@@ -1651,9 +1651,9 @@
   "HRHO": {
    "sector": "Investment banking",
    "cap": {
-    "value": 37.9,
+    "value": 35.4,
     "currency": "EGP",
-    "date": "2026-12-15",
+    "date": "2026-12-17",
     "source": "TradingView"
    },
    "valuation": {
@@ -1791,9 +1791,9 @@
   "CLHO": {
    "sector": "Healthcare",
    "cap": {
-    "value": 19.1,
+    "value": 17.9,
     "currency": "EGP",
-    "date": "2026-12-15",
+    "date": "2026-12-17",
     "source": "TradingView"
    },
    "valuation": {
@@ -1907,9 +1907,9 @@
   "JUFO": {
    "sector": "Food",
    "cap": {
-    "value": 32.3,
+    "value": 29.8,
     "currency": "EGP",
-    "date": "2026-12-15",
+    "date": "2026-12-17",
     "source": "TradingView"
    },
    "valuation": {
@@ -2035,9 +2035,9 @@
   "ALCN": {
    "sector": "Ports",
    "cap": {
-    "value": 91.1,
+    "value": 87.0,
     "currency": "EGP",
-    "date": "2026-12-15",
+    "date": "2026-12-17",
     "source": "TradingView"
    },
    "valuation": {
@@ -3124,9 +3124,9 @@
   "MFPC": {
    "sector": "Fertilizers",
    "cap": {
-    "value": 106.3,
+    "value": 100.4,
     "currency": "EGP",
-    "date": "2026-12-15",
+    "date": "2026-12-17",
     "source": "TradingView"
    },
    "valuation": {
@@ -3251,9 +3251,9 @@
   "EAST": {
    "sector": "Tobacco",
    "cap": {
-    "value": 101.4,
+    "value": 100.3,
     "currency": "EGP",
-    "date": "2026-12-15",
+    "date": "2026-12-17",
     "source": "TradingView"
    },
    "valuation": {
@@ -3361,9 +3361,9 @@
   "EFIH": {
    "sector": "Payments",
    "cap": {
-    "value": 83.5,
+    "value": 84.7,
     "currency": "EGP",
-    "date": "2026-12-15",
+    "date": "2026-12-17",
     "source": "TradingView"
    },
    "valuation": {
@@ -3483,9 +3483,9 @@
   "EMFD": {
    "sector": "Real estate",
    "cap": {
-    "value": 67.2,
+    "value": 65.4,
     "currency": "EGP",
-    "date": "2026-12-15",
+    "date": "2026-12-17",
     "source": "TradingView"
    },
    "valuation": {
@@ -3684,9 +3684,9 @@
     ]
    },
    "cap": {
-    "value": 79.1,
+    "value": 77.8,
     "currency": "EGP",
-    "date": "2026-12-15",
+    "date": "2026-12-17",
     "source": "TradingView"
    },
    "lastResults": {
@@ -4045,9 +4045,9 @@
   "EGAL": {
    "sector": "Metals",
    "cap": {
-    "value": 118.9,
+    "value": 111.0,
     "currency": "EGP",
-    "date": "2026-12-15",
+    "date": "2026-12-17",
     "source": "TradingView"
    },
    "valuation": {
@@ -4177,9 +4177,9 @@
   "AMOC": {
    "sector": "Oil refining",
    "cap": {
-    "value": 14.6,
+    "value": 13.6,
     "currency": "EGP",
-    "date": "2026-12-15",
+    "date": "2026-12-17",
     "source": "TradingView"
    },
    "valuation": {
@@ -4268,9 +4268,9 @@
   "SKPC": {
    "sector": "Petrochemicals",
    "cap": {
-    "value": 16.4,
+    "value": 16.3,
     "currency": "EGP",
-    "date": "2026-12-15",
+    "date": "2026-12-17",
     "source": "TradingView"
    },
    "valuation": {
@@ -4345,9 +4345,9 @@
   "EFID": {
    "sector": "Food",
    "cap": {
-    "value": 44.6,
+    "value": 43.8,
     "currency": "EGP",
-    "date": "2026-12-15",
+    "date": "2026-12-17",
     "source": "TradingView"
    },
    "valuation": {
