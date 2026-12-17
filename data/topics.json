@@ -14,8 +14,8 @@
    "drivers": [
     "oil"
    ],
-   "now": "A US official said all Iranian drones launched at Kuwait's Ali Al Salem air base on December 14 were intercepted, rejecting Iran's claim of a hit. The Qatari-linked LNG carrier Al Kharsaah was damaged by an unidentified object in Hormuz the same day, the second Qatari-linked carrier hit this month, and Houthi missiles and drones have targeted Riyadh.",
-   "now_date": "2026-12-15"
+   "now": "Iran struck at least eight oil tankers in 24 hours, the most in a day since the war began in February, Reuters reported on December 17, and attacks have reached Iraqi waters. Former president Mohammad Khatami called for an end to the war, exposing rifts in Tehran. Brent rose to near $88.50 a barrel.",
+   "now_date": "2026-12-17"
   },
   {
    "id": "pound-cbe",
@@ -30,8 +30,8 @@
    "drivers": [
     "egp-rates"
    ],
-   "now": "The central bank meets on December 17 with rates at 20% and 21%; four of six analysts polled by EnterpriseAM expect a one-point rise after urban inflation reached 14.3% in November, while Deutsche Bank, Emirates NBD and NBK expect a hold. The pound weakened to 54.40 to the dollar at the central bank on December 14 as the dollar index reached its highest since March 2025.",
-   "now_date": "2026-12-15"
+   "now": "The central bank held its overnight deposit and lending rates at 20% and 21% on December 17, its last meeting of 2026, against wide expectations of a hike after urban inflation rose to 14.3% in November. The central bank's dollar rate stood at 54.22, near the pound's strongest level in a year, and remittances reached a record $42.5 billion in the first ten months of the year.",
+   "now_date": "2026-12-17"
   },
   {
    "id": "ai-chips",
@@ -46,8 +46,8 @@
    "drivers": [
     "ai-spending"
    ],
-   "now": "The S&P 500 fell 1.15% to 6,984.58 on December 14 as AI stocks reversed early gains, with Nvidia down 3%. Oracle's quarterly revenue rose 38% to $22.1 billion, but its order backlog fell to $638 billion from $664 billion, and Asian chipmakers slid on December 15.",
-   "now_date": "2026-12-15"
+   "now": "US stocks rebounded on December 16 as chipmakers rallied: Micron rose 7.9% on an $8.5 billion Apple supply deal and Nvidia gained 3.4% to $123.28, a day after its lowest close in more than a year. The S&P 500 rose 1.17% to 6,974.08.",
+   "now_date": "2026-12-17"
   },
   {
    "id": "us-midterms",
@@ -89,8 +89,8 @@
    "drivers": [
     "gas-supply"
    ],
-   "now": "Mopco fell 4.9% and Abu Qir Fertilizers 2.2% on December 3, a day after the state said it is studying merging the two companies, with no decision yet on which would acquire the other.",
-   "now_date": "2026-12-04"
+   "now": "The government is negotiating a trial change that would shift more of the cost of imported gas to fertilizer plants, Mada Masr reported on December 17, with imported cargoes above $32 per million BTU against a regulated $12.75. Abu Qir Fertilizers closed at EGP 68.90 on December 17.",
+   "now_date": "2026-12-17"
   },
   {
    "id": "imf",
@@ -112,8 +112,8 @@
    "match": "\\b(Gaza|Hamas|Hezbollah|Lebanon|Lebanese)\\b",
    "related": [],
    "drivers": [],
-   "now": "Egypt said on December 13 that aid entering Gaza has not reached the 600 trucks a day set in the ceasefire agreement. Israel's cabinet approved a state commission of inquiry into the October 7 failures on December 14, days after Gadi Eisenkot took office as prime minister.",
-   "now_date": "2026-12-15"
+   "now": "Egypt signed a deal with the US-led Board of Peace to train a new Gaza police force in Egypt, with a first group of about 400 recruits, while Israel gave preliminary clearance to about 6,000 candidates. Israel approved 3,028 West Bank settlement homes on December 16, the first expansion under the Eisenkot government.",
+   "now_date": "2026-12-17"
   },
   {
    "id": "oil",
@@ -151,6 +151,66 @@
   }
  ],
  "stories": [
+  {
+   "ed": "2026-12-17",
+   "id": "story-wall-street-rebounds",
+   "lead": "Wall Street rebounds",
+   "sec": "Markets",
+   "text": "US stocks snapped a losing run on Wednesday as chipmakers rallied. The S&P 500 rose 1.17% to 6,974.08, the Nasdaq 1.48% to 23,448.50 and the Dow 0.43% to 47,916.42. Micron jumped 7.9% after an $8.5 billion supply deal with Apple, and…",
+   "topics": [
+    "ai-chips"
+   ]
+  },
+  {
+   "ed": "2026-12-17",
+   "id": "story-tanker-attacks-widen",
+   "lead": "Tanker attacks widen",
+   "sec": "Regional and Gulf",
+   "text": "Iran struck at least eight oil tankers in 24 hours, the most in a single day since the war began in February, Reuters reported on Thursday, citing sources; six were carrying crude. Iran's Revolutionary Guards said on Wednesday that four…",
+   "topics": [
+    "iran-war"
+   ]
+  },
+  {
+   "ed": "2026-12-17",
+   "id": "story-rifts-in-tehran",
+   "lead": "Rifts in Tehran",
+   "sec": "Regional and Gulf",
+   "text": "Former Iranian president Mohammad Khatami called for political reform and an end to the war, The National reported, drawing attacks from hardliners and exposing divisions within Iran's leadership as the conflict enters its eleventh month.",
+   "topics": [
+    "iran-war"
+   ]
+  },
+  {
+   "ed": "2026-12-17",
+   "id": "story-rates-on-hold",
+   "lead": "Rates on hold",
+   "sec": "Markets",
+   "text": "The central bank kept its main interest rates unchanged on Thursday, against wide expectations of a hike. The overnight deposit rate stays at 20%, the lending rate at 21% and the main operation and discount rates at 20.5%, after a…",
+   "topics": [
+    "pound-cbe"
+   ]
+  },
+  {
+   "ed": "2026-12-17",
+   "id": "story-gaza-police-training",
+   "lead": "Gaza police training",
+   "sec": "Egypt News",
+   "text": "Egypt has signed a deal with the US-led Board of Peace to train a new Gaza police force on Egyptian soil, with a first group of about 400 recruits set for a ten-week course, Ynetnews reported, citing The New York Times. The National…",
+   "topics": [
+    "gaza-lebanon"
+   ]
+  },
+  {
+   "ed": "2026-12-17",
+   "id": "story-fertilizer-gas-costs",
+   "lead": "Fertilizer gas costs",
+   "sec": "Egypt News",
+   "text": "The government is negotiating a trial change to how fertilizer plants pay for natural gas, shifting more of the cost of imported gas to the factories, Mada Masr reported, citing three sector sources. Imported cargoes cost more than $32 per…",
+   "topics": [
+    "gas-fertilizer"
+   ]
+  },
   {
    "ed": "2026-12-15",
    "id": "story-thursday-s-rate-call",

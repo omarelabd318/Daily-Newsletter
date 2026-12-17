@@ -1,0 +1,637 @@
+{
+ "date": "2026-12-17",
+ "no": 34,
+ "crossword": {
+  "size": 11,
+  "grid": [
+   "#FLU##KODAK",
+   "CREST#NURSE",
+   "RENEW#ERASE",
+   "YET#AYE#MAN",
+   "###BIO#KAY#",
+   "##MINUTES##",
+   "#DOG#THY###",
+   "HER#SHE#HAM",
+   "ULTRA#SPICE",
+   "STAIN#EIGHT",
+   "HARMS##THE#"
+  ],
+  "clues": {
+   "across": [
+    {
+     "n": 1,
+     "row": 0,
+     "col": 1,
+     "len": 3,
+     "answer": "FLU",
+     "clue": "Winter bug that a jab is meant to head off"
+    },
+    {
+     "n": 4,
+     "row": 0,
+     "col": 6,
+     "len": 5,
+     "answer": "KODAK",
+     "clue": "Camera brand that went from film to bankruptcy"
+    },
+    {
+     "n": 9,
+     "row": 1,
+     "col": 0,
+     "len": 5,
+     "answer": "CREST",
+     "clue": "Top of a wave, or a family's heraldic badge"
+    },
+    {
+     "n": 11,
+     "row": 1,
+     "col": 6,
+     "len": 5,
+     "answer": "NURSE",
+     "clue": "Hospital ward mainstay, or to cradle a grudge"
+    },
+    {
+     "n": 12,
+     "row": 2,
+     "col": 0,
+     "len": 5,
+     "answer": "RENEW",
+     "clue": "Extend a library loan or a passport"
+    },
+    {
+     "n": 13,
+     "row": 2,
+     "col": 6,
+     "len": 5,
+     "answer": "ERASE",
+     "clue": "Rub out, as pencil"
+    },
+    {
+     "n": 14,
+     "row": 3,
+     "col": 0,
+     "len": 3,
+     "answer": "YET",
+     "clue": "Still to come, or nevertheless"
+    },
+    {
+     "n": 15,
+     "row": 3,
+     "col": 4,
+     "len": 3,
+     "answer": "AYE",
+     "clue": "Sailor's yes"
+    },
+    {
+     "n": 17,
+     "row": 3,
+     "col": 8,
+     "len": 3,
+     "answer": "MAN",
+     "clue": "Isle off Britain's west coast, or to staff a post"
+    },
+    {
+     "n": 18,
+     "row": 4,
+     "col": 3,
+     "len": 3,
+     "answer": "BIO",
+     "clue": "Short author blurb on a book flap"
+    },
+    {
+     "n": 19,
+     "row": 4,
+     "col": 7,
+     "len": 3,
+     "answer": "KAY",
+     "clue": "Letter spelled like a girl's name, between jay and ell"
+    },
+    {
+     "n": 20,
+     "row": 5,
+     "col": 2,
+     "len": 7,
+     "answer": "MINUTES",
+     "clue": "Record of a meeting, or sixty-second units"
+    },
+    {
+     "n": 22,
+     "row": 6,
+     "col": 1,
+     "len": 3,
+     "answer": "DOG",
+     "clue": "Man's best friend, in the proverb"
+    },
+    {
+     "n": 23,
+     "row": 6,
+     "col": 5,
+     "len": 3,
+     "answer": "THY",
+     "clue": "Old-fashioned 'your'"
+    },
+    {
+     "n": 24,
+     "row": 7,
+     "col": 0,
+     "len": 3,
+     "answer": "HER",
+     "clue": "Objective form of 'she'"
+    },
+    {
+     "n": 25,
+     "row": 7,
+     "col": 4,
+     "len": 3,
+     "answer": "SHE",
+     "clue": "Rider Haggard's immortal queen, in a novel title"
+    },
+    {
+     "n": 26,
+     "row": 7,
+     "col": 8,
+     "len": 3,
+     "answer": "HAM",
+     "clue": "Over-the-top actor, or Christmas roast"
+    },
+    {
+     "n": 29,
+     "row": 8,
+     "col": 0,
+     "len": 5,
+     "answer": "ULTRA",
+     "clue": "Beyond, as a prefix, or a marathon type of run"
+    },
+    {
+     "n": 31,
+     "row": 8,
+     "col": 6,
+     "len": 5,
+     "answer": "SPICE",
+     "clue": "Cumin or clove, say"
+    },
+    {
+     "n": 33,
+     "row": 9,
+     "col": 0,
+     "len": 5,
+     "answer": "STAIN",
+     "clue": "Red wine's mark on a white tablecloth"
+    },
+    {
+     "n": 34,
+     "row": 9,
+     "col": 6,
+     "len": 5,
+     "answer": "EIGHT",
+     "clue": "Number of oil tankers Iran struck in one day at least, Reuters reported this week"
+    },
+    {
+     "n": 35,
+     "row": 10,
+     "col": 0,
+     "len": 5,
+     "answer": "HARMS",
+     "clue": "Does damage to"
+    },
+    {
+     "n": 36,
+     "row": 10,
+     "col": 7,
+     "len": 3,
+     "answer": "THE",
+     "clue": "Most common word in English"
+    }
+   ],
+   "down": [
+    {
+     "n": 1,
+     "row": 0,
+     "col": 1,
+     "len": 4,
+     "answer": "FREE",
+     "clue": "Costing nothing, as a lunch never is"
+    },
+    {
+     "n": 2,
+     "row": 0,
+     "col": 2,
+     "len": 4,
+     "answer": "LENT",
+     "clue": "Forty days before Easter"
+    },
+    {
+     "n": 3,
+     "row": 0,
+     "col": 3,
+     "len": 3,
+     "answer": "USE",
+     "clue": "Put to work"
+    },
+    {
+     "n": 4,
+     "row": 0,
+     "col": 6,
+     "len": 4,
+     "answer": "KNEE",
+     "clue": "Joint a footballer may twist"
+    },
+    {
+     "n": 5,
+     "row": 0,
+     "col": 7,
+     "len": 3,
+     "answer": "OUR",
+     "clue": "Belonging to us"
+    },
+    {
+     "n": 6,
+     "row": 0,
+     "col": 8,
+     "len": 6,
+     "answer": "DRAMAS",
+     "clue": "Plays on stage or screen"
+    },
+    {
+     "n": 7,
+     "row": 0,
+     "col": 9,
+     "len": 5,
+     "answer": "ASSAY",
+     "clue": "Test the purity of gold"
+    },
+    {
+     "n": 8,
+     "row": 0,
+     "col": 10,
+     "len": 4,
+     "answer": "KEEN",
+     "clue": "Sharp, as eyesight, or an Irish lament"
+    },
+    {
+     "n": 9,
+     "row": 1,
+     "col": 0,
+     "len": 3,
+     "answer": "CRY",
+     "clue": "Shed a tear, or a baby's call for attention"
+    },
+    {
+     "n": 10,
+     "row": 1,
+     "col": 4,
+     "len": 5,
+     "answer": "TWAIN",
+     "clue": "Huckleberry Finn's author, Mark"
+    },
+    {
+     "n": 16,
+     "row": 3,
+     "col": 5,
+     "len": 5,
+     "answer": "YOUTH",
+     "clue": "Spring of life, they say, wasted on the young"
+    },
+    {
+     "n": 18,
+     "row": 4,
+     "col": 3,
+     "len": 3,
+     "answer": "BIG",
+     "clue": "Tom Hanks film in which a boy wakes up an adult"
+    },
+    {
+     "n": 19,
+     "row": 4,
+     "col": 7,
+     "len": 3,
+     "answer": "KEY",
+     "clue": "Piano part, or what a locksmith cuts"
+    },
+    {
+     "n": 20,
+     "row": 5,
+     "col": 2,
+     "len": 6,
+     "answer": "MORTAR",
+     "clue": "Bricklayer's paste, or the pestle's partner"
+    },
+    {
+     "n": 21,
+     "row": 5,
+     "col": 6,
+     "len": 5,
+     "answer": "THESE",
+     "clue": "Not those"
+    },
+    {
+     "n": 22,
+     "row": 6,
+     "col": 1,
+     "len": 5,
+     "answer": "DELTA",
+     "clue": "River mouth fan, or the fourth Greek letter"
+    },
+    {
+     "n": 24,
+     "row": 7,
+     "col": 0,
+     "len": 4,
+     "answer": "HUSH",
+     "clue": "Quiet, please!"
+    },
+    {
+     "n": 25,
+     "row": 7,
+     "col": 4,
+     "len": 4,
+     "answer": "SANS",
+     "clue": "French 'without', as in a type of serif"
+    },
+    {
+     "n": 26,
+     "row": 7,
+     "col": 8,
+     "len": 4,
+     "answer": "HIGH",
+     "clue": "Where the central bank kept rates, at 20%, when it held on Thursday"
+    },
+    {
+     "n": 27,
+     "row": 7,
+     "col": 9,
+     "len": 4,
+     "answer": "ACHE",
+     "clue": "Dull pain"
+    },
+    {
+     "n": 28,
+     "row": 7,
+     "col": 10,
+     "len": 3,
+     "answer": "MET",
+     "clue": "Came across, or New York's opera house for short"
+    },
+    {
+     "n": 30,
+     "row": 8,
+     "col": 3,
+     "len": 3,
+     "answer": "RIM",
+     "clue": "Edge of a cup"
+    },
+    {
+     "n": 32,
+     "row": 8,
+     "col": 7,
+     "len": 3,
+     "answer": "PIT",
+     "clue": "Orchestra's spot below the stage, or a peach's stone"
+    }
+   ]
+  },
+  "news": []
+ },
+ "killer": {
+  "level": 4,
+  "solution": "273584961916723584845196723329415876754968132168372459692847315437251698581639247",
+  "cages": [
+   {
+    "sum": 20,
+    "cells": [
+     7,
+     8,
+     15,
+     16
+    ]
+   },
+   {
+    "sum": 13,
+    "cells": [
+     17,
+     26,
+     35
+    ]
+   },
+   {
+    "sum": 13,
+    "cells": [
+     50,
+     59,
+     60,
+     68
+    ]
+   },
+   {
+    "sum": 21,
+    "cells": [
+     19,
+     20,
+     21,
+     28,
+     29
+    ]
+   },
+   {
+    "sum": 22,
+    "cells": [
+     56,
+     57,
+     58,
+     67,
+     76
+    ]
+   },
+   {
+    "sum": 18,
+    "cells": [
+     33,
+     34,
+     43
+    ]
+   },
+   {
+    "sum": 12,
+    "cells": [
+     63,
+     64,
+     72
+    ]
+   },
+   {
+    "sum": 16,
+    "cells": [
+     38,
+     39,
+     48
+    ]
+   },
+   {
+    "sum": 6,
+    "cells": [
+     31,
+     32
+    ]
+   },
+   {
+    "sum": 26,
+    "cells": [
+     3,
+     4,
+     5,
+     6
+    ]
+   },
+   {
+    "sum": 15,
+    "cells": [
+     23,
+     24,
+     25
+    ]
+   },
+   {
+    "sum": 14,
+    "cells": [
+     36,
+     45,
+     54
+    ]
+   },
+   {
+    "sum": 12,
+    "cells": [
+     0,
+     1,
+     2
+    ]
+   },
+   {
+    "sum": 23,
+    "cells": [
+     9,
+     10,
+     11,
+     12
+    ]
+   },
+   {
+    "sum": 11,
+    "cells": [
+     18,
+     27
+    ]
+   },
+   {
+    "sum": 10,
+    "cells": [
+     42,
+     51,
+     52
+    ]
+   },
+   {
+    "sum": 21,
+    "cells": [
+     40,
+     41,
+     49
+    ]
+   },
+   {
+    "sum": 17,
+    "cells": [
+     66,
+     73,
+     74,
+     75
+    ]
+   },
+   {
+    "sum": 11,
+    "cells": [
+     37,
+     46
+    ]
+   },
+   {
+    "sum": 14,
+    "cells": [
+     13,
+     14,
+     22
+    ]
+   },
+   {
+    "sum": 18,
+    "cells": [
+     61,
+     70,
+     71
+    ]
+   },
+   {
+    "sum": 4,
+    "cells": [
+     30
+    ]
+   },
+   {
+    "sum": 7,
+    "cells": [
+     80
+    ]
+   },
+   {
+    "sum": 16,
+    "cells": [
+     44,
+     53,
+     62
+    ]
+   },
+   {
+    "sum": 2,
+    "cells": [
+     78
+    ]
+   },
+   {
+    "sum": 4,
+    "cells": [
+     79
+    ]
+   },
+   {
+    "sum": 6,
+    "cells": [
+     69
+    ]
+   },
+   {
+    "sum": 9,
+    "cells": [
+     77
+    ]
+   },
+   {
+    "sum": 9,
+    "cells": [
+     55
+    ]
+   },
+   {
+    "sum": 7,
+    "cells": [
+     65
+    ]
+   },
+   {
+    "sum": 8,
+    "cells": [
+     47
+    ]
+   }
+  ]
+ }
+}
