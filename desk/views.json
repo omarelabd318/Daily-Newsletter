@@ -134,7 +134,7 @@
     "good": "up"
    },
    "tickers": [],
-   "status": "on track",
+   "status": "right",
    "wrongIf": [
     {
      "key": "tbill_364",
@@ -166,7 +166,11 @@
      "url": "https://asharqbusiness.com/economics/159976/تباين-توقعات-بنوك-الاستثمار-في-مصر-حول-الفائدة-هذا-الشهر/",
      "effect": "supports"
     }
-   ]
+   ],
+   "result": {
+    "date": "2026-12-18",
+    "text": "Judged on its date: 1-year T-bill yield at 26.54 from 26.36 (+0.7%)."
+   }
   },
   {
    "id": "2026-12-02-phdc-rates",
@@ -234,7 +238,7 @@
     "good": "down"
    },
    "tickers": [],
-   "status": "on track",
+   "status": "right",
    "updates": [
     {
      "date": "2026-11-27",
@@ -301,7 +305,11 @@
      "level": 56.5
     }
    ],
-   "driver": "imf-review"
+   "driver": "imf-review",
+   "result": {
+    "date": "2026-12-18",
+    "text": "Judged on its date: USD/EGP at 54.16 from 54.76 (-1.1%)."
+   }
   },
   {
    "id": "2026-11-12-etel-msci",

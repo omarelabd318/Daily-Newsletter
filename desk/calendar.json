@@ -1,6 +1,6 @@
 {
  "note": "The desk's stocks' coming results and dividends, from TradingView (fetch_calendar.py); for the US stocks, declared dividends and stock splits from Polygon. Results dates for Egyptian companies are often TradingView's estimate until the company announces one.",
- "fetched": "2026-12-17",
+ "fetched": "2026-12-18",
  "items": [
   {
    "t": "AVGO",
@@ -216,6 +216,78 @@
    "kind": "results",
    "date": "2027-02-24",
    "period": "2027-01-31",
+   "time": null,
+   "expected": true
+  },
+  {
+   "t": "ALCN",
+   "market": "egx",
+   "kind": "results",
+   "date": "2027-03-03",
+   "period": "2026-12-31",
+   "time": null,
+   "expected": true
+  },
+  {
+   "t": "AMOC",
+   "market": "egx",
+   "kind": "results",
+   "date": "2027-03-03",
+   "period": "2026-12-31",
+   "time": null,
+   "expected": true
+  },
+  {
+   "t": "EGAL",
+   "market": "egx",
+   "kind": "results",
+   "date": "2027-03-03",
+   "period": "2026-12-31",
+   "time": null,
+   "expected": true
+  },
+  {
+   "t": "EMFD",
+   "market": "egx",
+   "kind": "results",
+   "date": "2027-03-03",
+   "period": "2026-12-31",
+   "time": null,
+   "expected": true
+  },
+  {
+   "t": "FWRY",
+   "market": "egx",
+   "kind": "results",
+   "date": "2027-03-03",
+   "period": "2026-12-31",
+   "time": null,
+   "expected": true
+  },
+  {
+   "t": "MFPC",
+   "market": "egx",
+   "kind": "results",
+   "date": "2027-03-03",
+   "period": "2026-12-31",
+   "time": null,
+   "expected": true
+  },
+  {
+   "t": "SKPC",
+   "market": "egx",
+   "kind": "results",
+   "date": "2027-03-03",
+   "period": "2026-12-31",
+   "time": null,
+   "expected": true
+  },
+  {
+   "t": "TMGH",
+   "market": "egx",
+   "kind": "results",
+   "date": "2027-03-03",
+   "period": "2026-12-31",
    "time": null,
    "expected": true
   }
