@@ -10,6 +10,11 @@
    "session": "2026-11-30",
    "from": "January",
    "to": "February"
+  },
+  {
+   "session": "2026-12-18",
+   "from": "February",
+   "to": "March"
   }
  ]
 }
