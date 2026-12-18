@@ -14,8 +14,8 @@
    "drivers": [
     "oil"
    ],
-   "now": "Iran struck at least eight oil tankers in 24 hours, the most in a day since the war began in February, Reuters reported on December 17, and attacks have reached Iraqi waters. Former president Mohammad Khatami called for an end to the war, exposing rifts in Tehran. Brent rose to near $88.50 a barrel.",
-   "now_date": "2026-12-17"
+   "now": "Britain's foreign secretary joins European and Middle Eastern ministers in Berlin on December 18 for talks aimed at ending the war with Iran and reopening safe navigation through the Strait of Hormuz, while Qatar says it is still mediating between Washington and Tehran. The talks follow a record day of Iranian attacks on at least eight oil tankers this week.",
+   "now_date": "2026-12-18"
   },
   {
    "id": "pound-cbe",
@@ -30,8 +30,8 @@
    "drivers": [
     "egp-rates"
    ],
-   "now": "The central bank held its overnight deposit and lending rates at 20% and 21% on December 17, its last meeting of 2026, against wide expectations of a hike after urban inflation rose to 14.3% in November. The central bank's dollar rate stood at 54.22, near the pound's strongest level in a year, and remittances reached a record $42.5 billion in the first ten months of the year.",
-   "now_date": "2026-12-17"
+   "now": "The central bank held its overnight rates at 20% and 21% on December 17 and expects December inflation to rise before easing from early 2027, after urban inflation reached 14.3% in November. The one-year treasury bill yield rose to 26.54% at the December 17 auction, the highest since March 2024, and the central bank's dollar rate stands at 54.22.",
+   "now_date": "2026-12-18"
   },
   {
    "id": "ai-chips",
@@ -46,8 +46,8 @@
    "drivers": [
     "ai-spending"
    ],
-   "now": "US stocks rebounded on December 16 as chipmakers rallied: Micron rose 7.9% on an $8.5 billion Apple supply deal and Nvidia gained 3.4% to $123.28, a day after its lowest close in more than a year. The S&P 500 rose 1.17% to 6,974.08.",
-   "now_date": "2026-12-17"
+   "now": "US chip stocks rebounded sharply on December 17, with Nvidia up 11.9% and the Nasdaq up 4.14%, after a Senate hearing on chip exports to China and reports that Anthropic was discussing 7 billion of debt to buy Nvidia chips. Micron fell about 5% after hours despite beating forecasts.",
+   "now_date": "2026-12-18"
   },
   {
    "id": "us-midterms",
@@ -128,8 +128,8 @@
    "drivers": [
     "oil"
    ],
-   "now": "Brent settled at $84.78 on December 14, near a four-month low, as expectations of a 2027 supply surplus outweighed a Saudi output cut of more than 10% and attacks on shipping near Hormuz.",
-   "now_date": "2026-12-15"
+   "now": "Brent ended December 17 at $89.66 on the new front-month contract, lifted by a record run of Iranian attacks on tankers, and eased toward $88.65 on December 18. Prices near $90 keep pressure on Egypt's import bill and fuel subsidies.",
+   "now_date": "2026-12-18"
   },
   {
    "id": "saudi-deployment",
@@ -151,6 +151,82 @@
   }
  ],
  "stories": [
+  {
+   "ed": "2026-12-18",
+   "id": "story-what-the-hold-means",
+   "lead": "What the hold means",
+   "sec": "Markets",
+   "text": "The central bank, which kept its overnight rates at 20% and 21% on Thursday, expects fuel price rises and base effects to push December inflation higher before it eases again from the first quarter of 2027, Reuters reported. It sees growth…",
+   "topics": [
+    "pound-cbe"
+   ],
+   "added": [
+    "pound-cbe"
+   ],
+   "removed": []
+  },
+  {
+   "ed": "2026-12-18",
+   "id": "story-qatar-keeps-mediating",
+   "lead": "Qatar keeps mediating",
+   "sec": "Regional and Gulf",
+   "text": "Qatar's prime minister, Sheikh Mohammed bin Abdulrahman Al Thani, said Doha is still mediating between Washington and Tehran and seeks \"a comprehensive deal\" covering navigation and energy security, in an interview with the Qatar News…",
+   "topics": [
+    "iran-war"
+   ],
+   "added": [
+    "iran-war"
+   ],
+   "removed": []
+  },
+  {
+   "ed": "2026-12-18",
+   "id": "story-oil-gold-and-bitcoin",
+   "lead": "Oil, gold and Bitcoin",
+   "sec": "Markets",
+   "text": "Brent ended Thursday at $89.66 on the new front-month contract and eased toward $88.65 on Friday. Gold slipped to about $3,700 an ounce, and Bitcoin fell to $44,397, within 1.4% of its 52-week low and down about 49% this year. Oil near $90…",
+   "topics": [
+    "oil"
+   ],
+   "added": [
+    "oil"
+   ],
+   "removed": []
+  },
+  {
+   "ed": "2026-12-18",
+   "id": "story-chip-rally-on-wall-street",
+   "lead": "Chip rally on Wall Street",
+   "sec": "Markets",
+   "text": "US stocks posted their best day in months on Thursday. The S&P 500 gained 3.19% to 7,196.60, the Nasdaq 4.14% to 24,420.18 and the Dow 2.21% to 48,973.79. Nvidia jumped 11.9% after a Senate hearing on its chip sales to China produced no…",
+   "topics": [
+    "ai-chips"
+   ]
+  },
+  {
+   "ed": "2026-12-18",
+   "id": "story-bill-yields-keep-climbing",
+   "lead": "Bill yields keep climbing",
+   "sec": "Markets",
+   "text": "The average yield accepted at Thursday's one-year treasury bill auction rose to 26.54% from 26.44% a week earlier, its sixth rise in a row and the highest since March 2024, central bank data show. The six-month yield rose to 25.91%. The…",
+   "topics": [
+    "pound-cbe"
+   ],
+   "added": [
+    "pound-cbe"
+   ],
+   "removed": []
+  },
+  {
+   "ed": "2026-12-18",
+   "id": "story-berlin-talks-on-iran",
+   "lead": "Berlin talks on Iran",
+   "sec": "Regional and Gulf",
+   "text": "British Foreign Secretary Ed Miliband travels to Berlin on Friday for talks with European and Middle Eastern counterparts aimed at ending the war with Iran and restoring safe navigation through the Strait of Hormuz, Iran International…",
+   "topics": [
+    "iran-war"
+   ]
+  },
   {
    "ed": "2026-12-17",
    "id": "story-wall-street-rebounds",

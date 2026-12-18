@@ -1,0 +1,565 @@
+{
+ "date": "2026-12-18",
+ "no": 35,
+ "crossword": {
+  "size": 11,
+  "grid": [
+   "STUMP##BLOW",
+   "LINER#ARENA",
+   "AMINO#TONES",
+   "BET##STUDS#",
+   "#DEN#PIGS##",
+   "###EPOCH###",
+   "##MILO#TIL#",
+   "#EATEN##CAP",
+   "ALPHA#ADORE",
+   "ISLES#GANGS",
+   "DEER##ONSET"
+  ],
+  "clues": {
+   "across": [
+    {
+     "n": 1,
+     "row": 0,
+     "col": 0,
+     "len": 5,
+     "answer": "STUMP",
+     "clue": "Politician's campaign circuit, or what a tree leaves behind"
+    },
+    {
+     "n": 6,
+     "row": 0,
+     "col": 7,
+     "len": 4,
+     "answer": "BLOW",
+     "clue": "Ukraine's latest one to the Crimean Bridge this week halted traffic there"
+    },
+    {
+     "n": 10,
+     "row": 1,
+     "col": 0,
+     "len": 5,
+     "answer": "LINER",
+     "clue": "Ocean-going passenger ship, or eyeshadow's partner"
+    },
+    {
+     "n": 11,
+     "row": 1,
+     "col": 6,
+     "len": 5,
+     "answer": "ARENA",
+     "clue": "Where gladiators fought"
+    },
+    {
+     "n": 12,
+     "row": 2,
+     "col": 0,
+     "len": 5,
+     "answer": "AMINO",
+     "clue": "Kind of acid that builds proteins"
+    },
+    {
+     "n": 13,
+     "row": 2,
+     "col": 6,
+     "len": 5,
+     "answer": "TONES",
+     "clue": "Shades of colour or sound"
+    },
+    {
+     "n": 14,
+     "row": 3,
+     "col": 0,
+     "len": 3,
+     "answer": "BET",
+     "clue": "Put money on a horse"
+    },
+    {
+     "n": 15,
+     "row": 3,
+     "col": 5,
+     "len": 5,
+     "answer": "STUDS",
+     "clue": "Earring posts"
+    },
+    {
+     "n": 16,
+     "row": 4,
+     "col": 1,
+     "len": 3,
+     "answer": "DEN",
+     "clue": "Lion's lair"
+    },
+    {
+     "n": 18,
+     "row": 4,
+     "col": 5,
+     "len": 4,
+     "answer": "PIGS",
+     "clue": "Farmyard animals that oink"
+    },
+    {
+     "n": 19,
+     "row": 5,
+     "col": 3,
+     "len": 5,
+     "answer": "EPOCH",
+     "clue": "Geological time span, longer than a period"
+    },
+    {
+     "n": 21,
+     "row": 6,
+     "col": 2,
+     "len": 4,
+     "answer": "MILO",
+     "clue": "Venus de ___ (armless statue)"
+    },
+    {
+     "n": 22,
+     "row": 6,
+     "col": 7,
+     "len": 3,
+     "answer": "TIL",
+     "clue": "Short for 'up to the time that'"
+    },
+    {
+     "n": 25,
+     "row": 7,
+     "col": 1,
+     "len": 5,
+     "answer": "EATEN",
+     "clue": "Dinner, once finished"
+    },
+    {
+     "n": 26,
+     "row": 7,
+     "col": 8,
+     "len": 3,
+     "answer": "CAP",
+     "clue": "Baseball player's headwear, or an upper limit"
+    },
+    {
+     "n": 28,
+     "row": 8,
+     "col": 0,
+     "len": 5,
+     "answer": "ALPHA",
+     "clue": "First Greek letter"
+    },
+    {
+     "n": 29,
+     "row": 8,
+     "col": 6,
+     "len": 5,
+     "answer": "ADORE",
+     "clue": "Love dearly"
+    },
+    {
+     "n": 31,
+     "row": 9,
+     "col": 0,
+     "len": 5,
+     "answer": "ISLES",
+     "clue": "Small lands in the sea, in poetry"
+    },
+    {
+     "n": 32,
+     "row": 9,
+     "col": 6,
+     "len": 5,
+     "answer": "GANGS",
+     "clue": "Street crews"
+    },
+    {
+     "n": 33,
+     "row": 10,
+     "col": 0,
+     "len": 4,
+     "answer": "DEER",
+     "clue": "Antlered forest animal"
+    },
+    {
+     "n": 34,
+     "row": 10,
+     "col": 6,
+     "len": 5,
+     "answer": "ONSET",
+     "clue": "Start of an illness"
+    }
+   ],
+   "down": [
+    {
+     "n": 1,
+     "row": 0,
+     "col": 0,
+     "len": 4,
+     "answer": "SLAB",
+     "clue": "Thick flat piece of stone or cake"
+    },
+    {
+     "n": 2,
+     "row": 0,
+     "col": 1,
+     "len": 5,
+     "answer": "TIMED",
+     "clue": "Clocked, as a race"
+    },
+    {
+     "n": 3,
+     "row": 0,
+     "col": 2,
+     "len": 5,
+     "answer": "UNITE",
+     "clue": "Bring together"
+    },
+    {
+     "n": 4,
+     "row": 0,
+     "col": 3,
+     "len": 3,
+     "answer": "MEN",
+     "clue": "Gents"
+    },
+    {
+     "n": 5,
+     "row": 0,
+     "col": 4,
+     "len": 3,
+     "answer": "PRO",
+     "clue": "Opposite of con"
+    },
+    {
+     "n": 6,
+     "row": 0,
+     "col": 7,
+     "len": 7,
+     "answer": "BROUGHT",
+     "clue": "Carried along, past tense"
+    },
+    {
+     "n": 7,
+     "row": 0,
+     "col": 8,
+     "len": 5,
+     "answer": "LENDS",
+     "clue": "Lets someone borrow"
+    },
+    {
+     "n": 8,
+     "row": 0,
+     "col": 9,
+     "len": 4,
+     "answer": "ONES",
+     "clue": "Single digits, or the 'units' column"
+    },
+    {
+     "n": 9,
+     "row": 0,
+     "col": 10,
+     "len": 3,
+     "answer": "WAS",
+     "clue": "Past tense of 'is'"
+    },
+    {
+     "n": 11,
+     "row": 1,
+     "col": 6,
+     "len": 5,
+     "answer": "ATTIC",
+     "clue": "Room under the roof"
+    },
+    {
+     "n": 15,
+     "row": 3,
+     "col": 5,
+     "len": 5,
+     "answer": "SPOON",
+     "clue": "Cereal utensil, or to cuddle"
+    },
+    {
+     "n": 17,
+     "row": 4,
+     "col": 3,
+     "len": 7,
+     "answer": "NEITHER",
+     "clue": "Not one nor the other"
+    },
+    {
+     "n": 20,
+     "row": 5,
+     "col": 4,
+     "len": 5,
+     "answer": "PLEAS",
+     "clue": "Earnest requests"
+    },
+    {
+     "n": 21,
+     "row": 6,
+     "col": 2,
+     "len": 5,
+     "answer": "MAPLE",
+     "clue": "Syrup tree"
+    },
+    {
+     "n": 23,
+     "row": 6,
+     "col": 8,
+     "len": 5,
+     "answer": "ICONS",
+     "clue": "Famous symbols, or desktop pictures"
+    },
+    {
+     "n": 24,
+     "row": 6,
+     "col": 9,
+     "len": 5,
+     "answer": "LARGE",
+     "clue": "Big"
+    },
+    {
+     "n": 25,
+     "row": 7,
+     "col": 1,
+     "len": 4,
+     "answer": "ELSE",
+     "clue": "Otherwise, or additionally"
+    },
+    {
+     "n": 27,
+     "row": 7,
+     "col": 10,
+     "len": 4,
+     "answer": "PEST",
+     "clue": "Annoying nuisance"
+    },
+    {
+     "n": 28,
+     "row": 8,
+     "col": 0,
+     "len": 3,
+     "answer": "AID",
+     "clue": "Help"
+    },
+    {
+     "n": 29,
+     "row": 8,
+     "col": 6,
+     "len": 3,
+     "answer": "AGO",
+     "clue": "In the past, after a time"
+    },
+    {
+     "n": 30,
+     "row": 8,
+     "col": 7,
+     "len": 3,
+     "answer": "DAN",
+     "clue": "Black-belt grade in karate"
+    }
+   ]
+  },
+  "news": []
+ },
+ "killer": {
+  "level": 5,
+  "solution": "195372486847196235632584179916427853284635917753819624369258741421763598578941362",
+  "cages": [
+   {
+    "sum": 18,
+    "cells": [
+     36,
+     45,
+     54,
+     55
+    ]
+   },
+   {
+    "sum": 21,
+    "cells": [
+     38,
+     39,
+     47,
+     48
+    ]
+   },
+   {
+    "sum": 16,
+    "cells": [
+     42,
+     43,
+     52,
+     53
+    ]
+   },
+   {
+    "sum": 20,
+    "cells": [
+     28,
+     29,
+     37,
+     46
+    ]
+   },
+   {
+    "sum": 22,
+    "cells": [
+     61,
+     62,
+     70,
+     71
+    ]
+   },
+   {
+    "sum": 24,
+    "cells": [
+     26,
+     34,
+     35,
+     44
+    ]
+   },
+   {
+    "sum": 19,
+    "cells": [
+     10,
+     11,
+     12,
+     20,
+     21
+    ]
+   },
+   {
+    "sum": 22,
+    "cells": [
+     15,
+     23,
+     24,
+     25,
+     33
+    ]
+   },
+   {
+    "sum": 23,
+    "cells": [
+     56,
+     57,
+     58,
+     66
+    ]
+   },
+   {
+    "sum": 18,
+    "cells": [
+     63,
+     64,
+     72,
+     73
+    ]
+   },
+   {
+    "sum": 14,
+    "cells": [
+     75,
+     76,
+     77
+    ]
+   },
+   {
+    "sum": 21,
+    "cells": [
+     30,
+     31,
+     32,
+     40,
+     41
+    ]
+   },
+   {
+    "sum": 17,
+    "cells": [
+     5,
+     6,
+     7,
+     16
+    ]
+   },
+   {
+    "sum": 8,
+    "cells": [
+     2,
+     3
+    ]
+   },
+   {
+    "sum": 16,
+    "cells": [
+     69,
+     78,
+     79,
+     80
+    ]
+   },
+   {
+    "sum": 23,
+    "cells": [
+     49,
+     50,
+     51,
+     60
+    ]
+   },
+   {
+    "sum": 9,
+    "cells": [
+     65,
+     74
+    ]
+   },
+   {
+    "sum": 24,
+    "cells": [
+     0,
+     1,
+     9,
+     18
+    ]
+   },
+   {
+    "sum": 30,
+    "cells": [
+     4,
+     13,
+     14,
+     22
+    ]
+   },
+   {
+    "sum": 17,
+    "cells": [
+     59,
+     67,
+     68
+    ]
+   },
+   {
+    "sum": 11,
+    "cells": [
+     8,
+     17
+    ]
+   },
+   {
+    "sum": 3,
+    "cells": [
+     19
+    ]
+   },
+   {
+    "sum": 9,
+    "cells": [
+     27
+    ]
+   }
+  ]
+ }
+}
