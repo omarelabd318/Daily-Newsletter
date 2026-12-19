@@ -49,16 +49,14 @@
      }
     ]
    },
-   "next": [
-    {
-     "event": "Central bank, next rate meeting",
-     "when": "Thu, Dec 17",
-     "date": "2026-12-17",
-     "why": "The October 29 hike of 100 basis points widened lending margins; another move would matter as much.",
-     "impact": "medium"
-    }
-   ],
+   "next": [],
    "news": [
+    {
+     "date": "2026-12-17",
+     "text": "Rose 3.1% to EGP 126.47 on short selling's first day as banks ended a four-session fall, with the EGX30 up 2.09%.",
+     "source": "Al Osboa",
+     "url": "https://www.elaosboa.com/3058008/"
+    },
     {
      "date": "2026-12-12",
      "text": "Is lending $75m of a $326m, 18-year syndicated loan for AMEA Power's Nefertiti and Horus battery storage projects, Egypt's first standalone batteries, due to start in May 2027.",
@@ -179,6 +177,12 @@
   "TMGH": {
    "sector": "Real estate",
    "news": [
+    {
+     "date": "2026-12-17",
+     "text": "Rose 3.1% to EGP 83.80, leading real estate on short selling's first day, though it lost 4.4% on the week.",
+     "source": "Daily Forex",
+     "url": "https://arab.dailyforex.com/stocks-news/2026/12/التحليل-الفني-لسهم-طلعت-مصطفى-لماذا-تصدر-سهم-طلعت-مصطفى-ارتفاعات-الأسهم-العقارية-في-البورصة-المصرية-اليوم/252960"
+    },
     {
      "date": "2026-12-03",
      "text": "Rose 2.2% to EGP 87.50 after its hotel arm ICON signed with the Sovereign Fund of Egypt for three branded hotels with about 1,800 rooms on a 16,600 m² Nile site, with more than $1bn of investment.",
@@ -1590,6 +1594,12 @@
    },
    "news": [
     {
+     "date": "2026-12-17",
+     "text": "Led the EGX30 with a 4.9% rise to EGP 17.90 on short selling's first day; no company news found.",
+     "source": "Youlyou",
+     "url": "https://www.youlyou.com/121173"
+    },
+    {
      "date": "2026-11-17",
      "text": "Third-quarter consolidated net profit rose 37.5% to EGP 1.07bn from EGP 778.6m on revenue up 36.4% to EGP 3.13bn; the stock fell 1.7% to EGP 17.44 on Monday.",
      "source": "EnterpriseAM",
@@ -1864,6 +1874,12 @@
     "written": "2026-11-21"
    },
    "news": [
+    {
+     "date": "2026-12-14",
+     "text": "Fell 4.8% to its lowest since April, a seventh straight loss, as the EGX70 EWI dropped 3.68%; no company news found.",
+     "source": "CNews",
+     "url": "https://www.cnewsarab.com/البورصة-المصرية-تغلق-على-هبوط-0-90-egx30-عند-49667-ن/"
+    },
     {
      "date": "2026-12-07",
      "text": "Nine-month consolidated profit after minorities fell 22.8% to EGP 647.8m as revenue rose 31.5% to EGP 6.998bn; third-quarter finance costs rose 185% to EGP 166.2m.",
@@ -2299,6 +2315,12 @@
     ]
    },
    "news": [
+    {
+     "date": "2026-12-17",
+     "text": "Jumped 11.9% to $137.77 after Commerce Secretary Howard Lutnick's Senate hearing on chip sales to China turned up \"no smoking gun\"; the semiconductor index rose 8.7%.",
+     "source": "CNN",
+     "url": "https://www.cnn.com/2026/12/17/investing/dow-nvidia-lutnick-stocks"
+    },
     {
      "date": "2026-12-10",
      "text": "Fell 5.5% to $125.51, its lowest since May 2025, after Nscale paused a $45bn data center for Anthropic over financing; it rose 1.4% on Friday but lost more than 8% on the week.",
@@ -3845,6 +3867,12 @@
    },
    "news": [
     {
+     "date": "2026-12-15",
+     "text": "Fiscal second-quarter revenue rose 37.6% to $22.09bn, nearly $1bn above guidance, while net income fell 19.2% to $4.96bn and diluted EPS to $1.58 from $2.10; the order backlog fell to $638bn from $664bn. The stock rose 9.9% on the day.",
+     "source": "Oracle (SEC filing)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526497485/orcl-20261130.htm"
+    },
+    {
      "date": "2026-12-12",
      "text": "Reports fiscal second-quarter results on December 14 after the close; analysts expect about $21.3bn of revenue, up about 33%, and adjusted earnings of $1.89 a share against $2.26 a year earlier.",
      "source": "TradingView",
@@ -3942,6 +3970,21 @@
     "source": "Morningstar",
     "url": "https://www.morningstar.com/stocks/what-watch-oracle-earnings-amid-ai-financing-worries",
     "written": "2026-12-12"
+   },
+   "lastResults": {
+    "date": "2026-12-14",
+    "period": "Second quarter of fiscal 2027 (to November 30, 2026)",
+    "verdict": "beat",
+    "headline": "Revenue up 38% to $22.09bn, nearly $1bn above guidance; profit fell 19%",
+    "points": [
+     "Revenue rose to $22.09bn from $16.06bn a year earlier; cloud revenue rose 80% to $14.3bn.",
+     "Net income fell 19.2% to $4.96bn and diluted EPS to $1.58 from $2.10, as spending on data centers rose.",
+     "Remaining performance obligations fell to $638bn from $664bn the quarter before.",
+     "Guided to revenue growth of 36% to 40% next quarter."
+    ],
+    "thesis": "Growth is back in the price after the December rally, but negative free cash flow and the shrinking backlog cap it.",
+    "source": "Oracle (SEC filing)",
+    "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526497485/orcl-20261130.htm"
    }
   },
   "COST": {

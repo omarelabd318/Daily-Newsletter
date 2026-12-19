@@ -2,6 +2,34 @@
  "note": "Every view and projection the Markets Desk has made, newest first, with the news that bears on each, until it is right, wrong or closed. Never delete an entry: a wrong call stays on the record, marked wrong.",
  "views": [
   {
+   "id": "2026-12-19-dollar-below-55-50",
+   "opened": "2026-12-19",
+   "market": "egp",
+   "kind": "view",
+   "title": "The dollar stays below EGP 55.50 through January 31",
+   "confidence": "medium",
+   "detail": "Remittances reached a record $42.5bn in the ten months to October, up about 25%, the one-year bill cleared at 26.54% on December 17 against 14.3% inflation, and net reserves were a record $57.57bn at the end of November; the central bank's rate held between 54.08 and 54.40 through the end of the IMF program and the rate hold. Oil at $90, a dollar index near 106 and about 85% odds of a January Fed hike are the case against.",
+   "wrong": "The dollar closes above EGP 55.50 by January 31.",
+   "due": "2027-01-31",
+   "track": {
+    "key": "usd_egp",
+    "label": "USD/EGP",
+    "start": 54.22,
+    "good": "down"
+   },
+   "tickers": [],
+   "status": "on track",
+   "wrongIf": [
+    {
+     "key": "usd_egp",
+     "op": ">",
+     "level": 55.5
+    }
+   ],
+   "driver": "dollar-inflows",
+   "updates": []
+  },
+  {
    "id": "2026-12-06-brent-below-100",
    "opened": "2026-12-06",
    "market": "global",
@@ -55,6 +83,13 @@
      "text": "The Houthis claimed strikes on a pumping station on Saudi Arabia's East-West pipeline and on Jeddah port on Saturday; Saudi Arabia has not commented and the claims are unverified.",
      "source": "Anadolu",
      "url": "https://aa.com.tr/en/middle-east/houthis-claim-attacks-on-saudi-oil-pipeline-riyadh-financial-district-jeddah-port/4157143",
+     "effect": "against"
+    },
+    {
+     "date": "2026-12-19",
+     "text": "Iran hit at least eight tankers in 24 hours on December 16 and 17, the most in a day since the war began; Brent rose about 6% on the week to $90.02, narrowing the room below $100.",
+     "source": "TradingNEWS",
+     "url": "https://www.tradingnews.com/news/oil-price-forecast-wti-slips-to-80-36-brent-to-88-47-85-and-93-usd-targets-on-tanker-strikes",
      "effect": "against"
     }
    ]
@@ -114,6 +149,14 @@
      "source": "Reuters (via Yahoo Finance)",
      "url": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-inch-lower-104628627.html",
      "effect": "against"
+    },
+    {
+     "date": "2026-12-19",
+     "text": "Oracle's $22.1bn quarter and reports of Anthropic's $17bn debt talks eased the AI-funding fears the view rests on; the Nasdaq rose 5.5% on the week against the Dow's 1.2%, so confidence drops to low.",
+     "source": "CNN",
+     "url": "https://www.cnn.com/2026/12/17/investing/dow-nvidia-lutnick-stocks",
+     "effect": "against",
+     "confidence": "low"
     }
    ]
   },
@@ -170,6 +213,11 @@
    "result": {
     "date": "2026-12-18",
     "text": "Judged on its date: 1-year T-bill yield at 26.54 from 26.36 (+0.7%)."
+   },
+   "lesson": {
+    "date": "2026-12-19",
+    "text": "The one-year bill cleared at 26.54% on December 17, up from 26.36%, as the Fed's December 9 hike and November's jump in inflation to 14.3% left no room for a cut, as the view assumed. Nothing: the reasoning held.",
+    "tag": "reasoning-held"
    }
   },
   {
@@ -217,6 +265,13 @@
      "text": "November inflation at 14.3% and a 10% fuel rise make a rate cut on December 17 unlikely, keeping credit dear for developers; Palm Hills fell 1.7% to EGP 11.30 on Wednesday.",
      "source": "Banker.news",
      "url": "https://www.banker.news/165541",
+     "effect": "supports"
+    },
+    {
+     "date": "2026-12-19",
+     "text": "The central bank held at 20% on December 17 and expects disinflation only from the first quarter of 2027, keeping credit dear for developers; Palm Hills closed the week at EGP 10.86.",
+     "source": "Reuters via Zawya",
+     "url": "https://www.zawya.com/en/economy/egypt-central-bank-holds-rates-steady-as-inflation-accelerates-3030314",
      "effect": "supports"
     }
    ]
@@ -309,6 +364,11 @@
    "result": {
     "date": "2026-12-18",
     "text": "Judged on its date: USD/EGP at 54.16 from 54.76 (-1.1%)."
+   },
+   "lesson": {
+    "date": "2026-12-19",
+    "text": "The dollar ended at 54.22 on December 17, below the 54.76 start, as the IMF's last $2.3bn, record remittances and 26%-plus bills held the pound, the drivers the view named. Nothing: the reasoning held, though the 56.50 level never came close to being tested.",
+    "tag": "reasoning-held"
    }
   },
   {

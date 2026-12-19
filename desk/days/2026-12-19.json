@@ -1,0 +1,1168 @@
+{
+ "date": "2026-12-19",
+ "asOf": "2026-12-18",
+ "fetched": "Sat, Dec 19, 12:31 Cairo",
+ "egypt": {
+  "finding": "The central bank held rates at 20% and 21% on Thursday, December 17, as the one-year bill rose to 26.54%, and the EGX30 jumped 2.09% to 50,029.40 on short selling's first day after five straight losses. It still lost 1.37% on the week, and the EGX70 EWI 6.34%.",
+  "next": "T-bill auctions on December 20, MNT-Halan's new shares on December 22 and the 2027–2030 program on December 24.",
+  "close": {
+   "title": "Thursday's close",
+   "groups": [
+    {
+     "name": "Egypt",
+     "rows": [
+      {
+       "label": "EGX30",
+       "value": "50,029.40",
+       "change": 2.09,
+       "lead": true
+      },
+      {
+       "label": "EGX70 EWI",
+       "value": "15,981.20",
+       "change": -0.82
+      },
+      {
+       "label": "USD/EGP (central bank, sell)",
+       "value": "54.22",
+       "change": -0.19
+      },
+      {
+       "label": "Gold 24K, per gram",
+       "value": "6,640",
+       "change": -0.42
+      }
+     ]
+    },
+    {
+     "name": "Global",
+     "rows": [
+      {
+       "label": "Brent, $ per barrel (Friday)",
+       "value": "90.02",
+       "change": 0.4
+      },
+      {
+       "label": "Gold, $ per ounce",
+       "value": "3,677.90",
+       "change": -1.52
+      },
+      {
+       "label": "Dollar index",
+       "value": "106.44",
+       "change": 0.39
+      },
+      {
+       "label": "Bitcoin, $",
+       "value": "46,983",
+       "change": 5.82
+      }
+     ]
+    }
+   ],
+   "note": "The EGX30 and EGX70 EWI are Thursday's closes, December 17, the last session of the week; over the week the EGX30 fell 1.37% and the EGX70 EWI 6.34% (Mubasher). The dollar is the central bank's selling rate at Thursday's close (54.08 buy, 54.22 sell), unchanged on Saturday; its change is since the last desk's 54.33 on December 10. Gold 24K is Saturday's retail price, against Friday's. Brent and the dollar index are Friday's closes; gold in dollars and Bitcoin are Saturday morning prices, against Friday morning."
+  },
+  "board": {
+   "horizon": "EGX sectors · next 1–4 weeks",
+   "helped": [
+    {
+     "name": "Banks: CIB",
+     "why": "Rates held at 20% and the one-year bill rose to 26.54% on December 17, keeping bill income high; CIB rose 3.1% to EGP 126.47 on Thursday and 0.8% on the week.",
+     "confidence": "medium"
+    },
+    {
+     "name": "Telecoms: Telecom Egypt",
+     "why": "The only sector to rise on the week; Telecom Egypt gained 5.9% to EGP 143.00, up 117% this year, with no company news found behind the move.",
+     "confidence": "low"
+    }
+   ],
+   "hurt": [
+    {
+     "name": "Real estate developers: Talaat Moustafa, Palm Hills",
+     "why": "No cut before inflation turns in the first quarter of 2027; Talaat Moustafa lost 4.4% on the week to EGP 83.80 despite Thursday's 3.1%, and Palm Hills 2.9% to EGP 10.86.",
+     "confidence": "medium"
+    },
+    {
+     "name": "Food and consumer: Juhayna",
+     "why": "The central bank expects December inflation to rise after the 10% fuel increase; Juhayna fell 9.7% on the week to EGP 19.85, its 50-day average now below the 200-day and its RSI at 26.",
+     "confidence": "medium"
+    }
+   ]
+  },
+  "stocksNote": "<b>Juhayna fell 9.7% on the week to EGP 19.85</b>, the worst of the desk's Egyptian stocks with no company news found, ahead of Alexandria Mineral Oils (-7.0% to EGP 10.50), Egypt Aluminium (-6.4%) and Cleopatra Hospital (-6.2%); Telecom Egypt rose 5.9% to EGP 143.00. On Thursday, December 17, Fawry led with 4.9% to EGP 17.90, and CIB and Talaat Moustafa rose 3.1%.",
+  "week": [
+   {
+    "day": "Sun, Dec 20",
+    "event": "91-day and 273-day treasury bill auctions",
+    "impact": "medium",
+    "why": "The first short-dated auctions since the hold; the one-year cleared at 26.54% on December 17."
+   },
+   {
+    "day": "Tue, Dec 22",
+    "event": "MNT-Halan's 163.27m new shares list at EGP 24.50",
+    "impact": "low",
+    "why": "Lifts its parent's stake to 80.47%; a test of demand for fintech after the week's small-cap selling."
+   },
+   {
+    "day": "Wed, Dec 23",
+    "event": "US third-quarter GDP and November core PCE",
+    "impact": "medium",
+    "why": "Feeds bets on a January Fed hike, about 85% priced, which pull money from high-yield markets."
+   },
+   {
+    "day": "Thu, Dec 24",
+    "event": "The 2027–2030 economic program unveiled",
+    "impact": "medium",
+    "why": "The plan after the IMF program, targeting 6.8% growth by 2030; its deficit and state-exit targets matter to foreign buyers."
+   },
+   {
+    "day": "Thu, Jan 7",
+    "event": "Coptic Christmas: EGX closed (expected)",
+    "impact": "low",
+    "why": "A one-day closure."
+   }
+  ],
+  "calls": [
+   {
+    "headline": "Central bank holds at 20% as the one-year bill climbs to 26.54%",
+    "body": "The central bank kept its overnight deposit and lending rates at 20% and 21% on Thursday, December 17, after a one-point rise on October 29, and said fuel prices and base effects would push December inflation higher before disinflation resumes in the first quarter of 2027; it sees growth of about 5.1% in 2026/27 and flagged \"escalating regional hostilities\" (Reuters via Zawya; Egypt Independent). The same day the one-year bill cleared at 26.54% from 26.44%, its sixth rise and the highest since March 2024, and the six-month at 25.91%; the bank accepted EGP 22.7bn of one-year bills against EGP 90bn offered and EGP 113.4bn bid (central bank data). The dollar closed the week at 54.22.",
+    "view": "A hold with bills at 26.5% and inflation at 14.3% leaves a real yield of about 12 points: the carry stays wide, which supports the pound and banks' bill income. Taking less than a quarter of the bids says the central bank wants yields capped, not pushed higher, so the next move in bills is more likely sideways than up. A cut is off the table until inflation turns in the first quarter, so developers and consumer names keep waiting for cheaper credit.",
+    "wrong": "A one-year bill auction clears below 25%, or the dollar closes above EGP 55.50, by January 31.",
+    "confidence": "medium",
+    "affects": [
+     {
+      "kind": "sector",
+      "dir": "up",
+      "name": "Banks"
+     },
+     {
+      "kind": "stock",
+      "dir": "up",
+      "t": "COMI",
+      "chg": 3.1
+     },
+     {
+      "kind": "sector",
+      "dir": "down",
+      "name": "Real estate developers"
+     },
+     {
+      "kind": "stock",
+      "dir": "down",
+      "t": "TMGH"
+     },
+     {
+      "kind": "market",
+      "dir": "up",
+      "name": "Pound"
+     },
+     {
+      "kind": "market",
+      "dir": "up",
+      "name": "T-bill yields"
+     }
+    ]
+   },
+   {
+    "headline": "Short selling's first day lifts the EGX30 2.1% after five losses",
+    "line": "Foreigners bought a net EGP 150.7m on Thursday, but small caps lost 6.3% on the week.",
+    "body": "The EGX30 fell five sessions in a row, to 50,116.50 on Sunday, December 13 (-1.20%), 49,667.10 on Monday (-0.90%) and 49,005.85 on Wednesday (-1.3%), then rose 2.09% to 50,029.36 on Thursday as short selling began on 80 EGX100 securities (Al Osboa; Maspero). Foreigners bought a net EGP 150.7m (Al Osboa; Vetogate) on turnover of about EGP 5bn. Fawry rose 4.9% to EGP 17.90, and CIB and Talaat Moustafa 3.1%. Over the week the EGX30 lost 1.37%, the EGX70 EWI 6.34% and the EGX100 5.58%, and market value fell 2.99% to EGP 3.963tn (Mubasher; Maspero).",
+    "view": "Thursday's gain was in the blue chips that the new mechanism and the new June futures cover, on thin turnover, a day the rate hold removed the risk of a hike: relief, not a turn. The 6.3% fall in the EGX70 says local investors are cutting risk in small caps, and that can run further. The desk expects the EGX30 to hold roughly 48,000–52,500 into the 2027–2030 program on December 24. Low confidence: one session of a new tool tells little.",
+    "wrong": "The EGX30 closes below 48,000 before December 31.",
+    "confidence": "low",
+    "affects": [
+     {
+      "kind": "sector",
+      "dir": "up",
+      "name": "Banks"
+     },
+     {
+      "kind": "stock",
+      "dir": "up",
+      "t": "COMI",
+      "chg": 3.1
+     },
+     {
+      "kind": "stock",
+      "dir": "up",
+      "t": "TMGH",
+      "chg": 3.1
+     },
+     {
+      "kind": "stock",
+      "dir": "up",
+      "t": "FWRY",
+      "chg": 4.9
+     },
+     {
+      "kind": "market",
+      "dir": "up",
+      "name": "EGX30"
+     },
+     {
+      "kind": "market",
+      "dir": "down",
+      "name": "EGX70 EWI"
+     }
+    ]
+   },
+   {
+    "headline": "Remittances hit a record $42.5bn in ten months",
+    "line": "Up about 25% on the year, with October alone at $4.4bn; the Suez Canal sees $6.4bn for 2026.",
+    "body": "Remittances from Egyptians abroad reached about $42.5bn from January to October, up roughly 25% from $33.9bn a year earlier and already above any previous full year; October brought about $4.4bn, 20% more than a year before, the central bank said on Wednesday, December 16 (Egypt Independent; Nile News). The Suez Canal Authority's chairman, Osama Rabie, said on December 17 that revenue should reach $6.4bn in 2026 as lines return (Egypt Today; Asharq Business). Net reserves stood at $57.57bn at the end of November.",
+    "view": "The two largest dollar sources besides tourism are both rising, which is the floor under the pound now that the IMF program has ended on December 15: the central bank's rate held between 54.08 and 54.40 all week. The offset is oil at $90 and a strong dollar abroad. The desk opens a view that the dollar stays below EGP 55.50 through January.",
+    "wrong": "The dollar closes above EGP 55.50 by January 31.",
+    "confidence": "medium",
+    "affects": [
+     {
+      "kind": "sector",
+      "dir": "up",
+      "name": "Banks"
+     },
+     {
+      "kind": "sector",
+      "dir": "up",
+      "name": "Ports and shipping"
+     },
+     {
+      "kind": "stock",
+      "dir": "up",
+      "t": "ALCN"
+     },
+     {
+      "kind": "market",
+      "dir": "up",
+      "name": "Pound"
+     }
+    ]
+   },
+   {
+    "headline": "Iran's tanker strikes lift Brent back to $90",
+    "line": "Egypt's fuel bill rises again, a week after a 10% pump price rise.",
+    "body": "Iran hit at least eight oil tankers in 24 hours on December 16 and 17, six of them carrying crude, the most in a day since the war began, Reuters reported. Brent rose from $84.78 on Monday, December 14 to $89.66 on Thursday and $90.02 on Friday, about 6% on the week (TradingNEWS; UkrMedia). On Friday Egypt joined Saudi Arabia, Turkey, Germany, France, Britain and others in Berlin in calling for an end to attacks on ships in the Strait of Hormuz and the Bab el-Mandeb; the next round is due in Egypt early in 2027 (Marine Link).",
+    "view": "Oil back at $90 widens Egypt's import bill and keeps the central bank's warning of higher December inflation live; attacks reaching the Bab el-Mandeb also put Suez's $6.4bn at risk. Fertilizer exporters gain from firmer global prices. The desk keeps its view that Brent stays below $100 this month, now with less room: one more surge in attacks would test it.",
+    "wrong": "Brent settles above $100 before December 31.",
+    "confidence": "low",
+    "affects": [
+     {
+      "kind": "sector",
+      "dir": "up",
+      "name": "Fertilizers"
+     },
+     {
+      "kind": "stock",
+      "dir": "up",
+      "t": "ABUK"
+     },
+     {
+      "kind": "sector",
+      "dir": "mixed",
+      "name": "Ports and shipping"
+     },
+     {
+      "kind": "market",
+      "dir": "up",
+      "name": "Brent"
+     },
+     {
+      "kind": "market",
+      "dir": "down",
+      "name": "Pound"
+     }
+    ]
+   }
+  ],
+  "flows": {
+   "title": "Who bought and who sold",
+   "sub": "Net EGX equity flows, Thu, Dec 17, EGP bn · Al Osboa; Vetogate agrees on foreigners' EGP 150.7m",
+   "confirmed": false,
+   "rows": [
+    {
+     "who": "Egyptian investors",
+     "net": -0.1313
+    },
+    {
+     "who": "Arab investors",
+     "net": -0.0195
+    },
+    {
+     "who": "Foreign investors",
+     "net": 0.1507
+    }
+   ],
+   "read": "Foreigners bought a net EGP 150.7m on short selling's first day while Egyptians sold EGP 131.3m and Arabs EGP 19.5m, on turnover of about EGP 5bn; the figures net to zero, and Vetogate gives the same foreign figure but Arabs at EGP 17.7m. No block trade was reported. Al Bosla puts foreigners' net buying for the week at EGP 5.19bn and Arabs' net selling at EGP 5.63bn, which the sessions found do not explain (December 15 and 16 were not in the reports read), so the desk does not rely on it."
+  },
+  "views": [
+   {
+    "call": "The dollar stays below EGP 56.50 through the central bank's December 17 meeting",
+    "status": "right",
+    "note": "Judged December 17: 54.22 at the meeting, from 54.76 when opened; the IMF's last tranche and record remittances held it."
+   },
+   {
+    "call": "The one-year T-bill yield stays above 25% through the December 17 meeting",
+    "status": "right",
+    "note": "Judged December 17: the one-year bill cleared at 26.54%, from 26.36% when opened."
+   },
+   {
+    "call": "The dollar stays below EGP 55.50 through January 31",
+    "status": "open",
+    "note": "New. From 54.22: remittances at a record $42.5bn in ten months and bills at 26.54%. Wrong if it closes above EGP 55.50."
+   },
+   {
+    "call": "Palm Hills eases to EGP 10.20–10.80 by end of December",
+    "status": "open",
+    "note": "From EGP 11.47. Thursday: EGP 10.86, just above the range, after rates were held. Wrong if it closes above EGP 12.50."
+   },
+   {
+    "call": "Brent stays below $100 through December 31",
+    "status": "on track",
+    "note": "From $91.63. Friday: $90.02, up about 6% on the week as Iran hit at least eight tankers. Wrong if Brent settles above $100."
+   }
+  ]
+ },
+ "global": {
+  "finding": "Wall Street's strongest three days since April 2025 took the S&P 500 up 3.3% on the week to 7,301.33, after Monday's and Tuesday's losses: Nvidia jumped 11.9% on Thursday and the Nasdaq gained 5.5% on the week. Oracle rose 24% after its December 14 results.",
+  "next": "Broadcom's dividend date on December 21, then US GDP and core PCE on December 23 and the Christmas closure.",
+  "close": {
+   "title": "Friday's close",
+   "groups": [
+    {
+     "name": "USA",
+     "rows": [
+      {
+       "label": "S&P 500",
+       "value": "7,301.33",
+       "change": 1.46,
+       "lead": true
+      },
+      {
+       "label": "Nasdaq",
+       "value": "24,888.18",
+       "change": 1.92
+      },
+      {
+       "label": "Dow Jones",
+       "value": "49,574.63",
+       "change": 1.23
+      }
+     ]
+    },
+    {
+     "name": "Global",
+     "rows": [
+      {
+       "label": "Brent, $ per barrel (Friday)",
+       "value": "90.02",
+       "change": 0.4
+      },
+      {
+       "label": "Gold, $ per ounce",
+       "value": "3,677.90",
+       "change": -1.52
+      },
+      {
+       "label": "Dollar index",
+       "value": "106.44",
+       "change": 0.39
+      },
+      {
+       "label": "Bitcoin, $",
+       "value": "46,983",
+       "change": 5.82
+      }
+     ]
+    }
+   ],
+   "note": "Friday's closes. On the week the S&P 500 rose 3.3%, the Nasdaq 5.5% and the Dow 1.2%, after Monday (S&P 500 -1.15% to 6,984.58) and Tuesday (-1.3% to 6,893.43); Thursday's 3.19% rise was the S&P's best day in months. Gold in dollars and Bitcoin are Saturday morning prices, against Friday morning."
+  },
+  "board": {
+   "horizon": "US sectors · next 1–4 weeks",
+   "helped": [
+    {
+     "name": "AI chips: Nvidia, Broadcom",
+     "why": "The semiconductor index rose 8.7% on December 17; Nvidia gained 10.8% on the week to $141.22 and Broadcom 11.5% to $391.05, which trades without its $0.72 dividend on December 21.",
+     "confidence": "medium"
+    },
+    {
+     "name": "Oil producers: Exxon Mobil",
+     "why": "Brent rose about 6% on the week to $90.02 as Iran hit at least eight tankers; Exxon rose 1.2% to $154.31.",
+     "confidence": "low"
+    }
+   ],
+   "hurt": [
+    {
+     "name": "Sportswear: Nike",
+     "why": "Greater China sales fell 29% and the shares hit their lowest since 2013 on December 18.",
+     "confidence": "medium"
+    },
+    {
+     "name": "Memory chips: Micron",
+     "why": "A record $63.6bn quarter still sent Micron down 6.2%, with SanDisk and Western Digital also among the day's largest fallers.",
+     "confidence": "low"
+    }
+   ]
+  },
+  "stocksNote": "<b>Oracle rose 24% on the week to $120.46</b> after its December 14 results, the best of the desk's US stocks, ahead of Tesla (+12.7% to $393.33), Broadcom (+11.5% to $391.05) and Nvidia (+10.8% to $141.22, after 11.9% on Thursday alone). Eli Lilly fell 4.3% to $1,315.00 and Walmart 1.9% to $121.78; Tesla's 4.6% gain on Friday has no confirmed reason.",
+  "week": [
+   {
+    "day": "Mon, Dec 21",
+    "event": "Broadcom trades without its $0.72 dividend",
+    "impact": "low",
+    "why": "A routine date after an 11% rise in the quarterly dividend."
+   },
+   {
+    "day": "Tue, Dec 22",
+    "event": "US consumer confidence for December",
+    "impact": "medium",
+    "why": "A read on spending after Nike's miss."
+   },
+   {
+    "day": "Wed, Dec 23",
+    "event": "Final third-quarter GDP and November core PCE",
+    "impact": "high",
+    "why": "The Fed's preferred inflation gauge, with markets pricing about an 85% chance of a January hike."
+   },
+   {
+    "day": "Fri, Dec 25",
+    "event": "Christmas: US markets closed",
+    "impact": "low",
+    "why": "A short, thin week before the holiday."
+   }
+  ],
+  "calls": [
+   {
+    "headline": "Chips lead Wall Street's best three days since April 2025",
+    "body": "The S&P 500 rose 3.19% to 7,196.60 on Thursday, December 17, the Nasdaq 4.14% to 24,420.18 and the Dow 2.21% to 48,973.79, and on Friday the S&P added 1.46% to 7,301.33 and the Nasdaq 1.92% to 24,888.18 (CNN; Beinsure; Coinpaper). Nvidia jumped 11.9% to $137.77 on Thursday after Commerce Secretary Howard Lutnick's Senate hearing on chip sales to China turned up \"no smoking gun\" (CNN; Yahoo Finance), and the Philadelphia semiconductor index rose 8.7%; Broadcom gained 7.9% and Intel 9.2%. Reports that Anthropic was discussing $17bn of debt to buy Nvidia chips eased fears about AI funding. Over the week the S&P rose 3.3% and the Nasdaq 5.5%.",
+    "view": "The rally undoes the December 10–11 scare over Nscale's paused campus: what changed is evidence that AI buyers can still pay for capacity, from Oracle's $22.1bn quarter to Anthropic's debt talks. Micron's 6.2% fall on a record quarter shows how much is already priced, and a 10-year yield of 4.98% with about 85% odds of a January Fed hike caps valuations. The desk expects chips to hold their gains into year-end without leading by as much.",
+    "wrong": "The Nasdaq closes below 23,500 before December 31.",
+    "confidence": "medium",
+    "affects": [
+     {
+      "kind": "sector",
+      "dir": "up",
+      "name": "Semiconductors"
+     },
+     {
+      "kind": "stock",
+      "dir": "up",
+      "t": "NVDA",
+      "chg": 11.9
+     },
+     {
+      "kind": "stock",
+      "dir": "up",
+      "t": "AVGO",
+      "chg": 7.9
+     },
+     {
+      "kind": "stock",
+      "dir": "up",
+      "t": "INTC",
+      "chg": 9.2
+     },
+     {
+      "kind": "market",
+      "dir": "up",
+      "name": "Nasdaq"
+     },
+     {
+      "kind": "market",
+      "dir": "up",
+      "name": "S&P 500"
+     }
+    ]
+   },
+   {
+    "headline": "Oracle's 38% revenue jump revives the AI-capacity trade",
+    "line": "The shares rose 24% in four sessions, though profit fell and the backlog shrank.",
+    "body": "Oracle reported fiscal second-quarter revenue of $22.09bn on December 14, up 37.6% and nearly $1bn above its guidance, while net income fell 19.2% to $4.96bn and diluted earnings to $1.58 a share from $2.10 (10-Q filed December 15). Cloud revenue rose 80% to $14.3bn and it guided to 36–40% growth next quarter; its order backlog fell to $638bn from $664bn, and free cash flow was about -$24.4bn on heavy capital spending (Reuters via ad-hoc-news; TIKR). The stock rose 9.9% on December 15 and closed the week at $120.46, up 24% from $97.17.",
+    "view": "At $97 Oracle was priced as a casualty of AI financing; the revenue beat put growth back in the price and ignored the cash burn. The shrinking backlog, about half of it tied to OpenAI, and a debt load near $173bn are the cap, so the desk does not chase the move: low confidence either way.",
+    "wrong": "Oracle closes below $100 before January 31.",
+    "confidence": "low",
+    "affects": [
+     {
+      "kind": "sector",
+      "dir": "up",
+      "name": "Cloud and AI infrastructure"
+     },
+     {
+      "kind": "stock",
+      "dir": "up",
+      "t": "ORCL"
+     },
+     {
+      "kind": "market",
+      "dir": "up",
+      "name": "S&P 500"
+     }
+    ]
+   },
+   {
+    "headline": "Micron falls 6.2% despite a record $63.6bn quarter",
+    "line": "A thinner guidance beat outweighed a $36bn larger buyback; memory peers fell too.",
+    "body": "Micron reported record fiscal first-quarter revenue of $63.6bn after the close on December 17, above the $62.2bn analysts expected, and raised its buyback authorization by $36bn (24/7 Wall St.; Economic Times). The stock closed 6.2% lower on Friday after rising 183% this year; SanDisk and Western Digital were also among the day's largest fallers among US companies worth $10bn or more.",
+    "view": "Memory prices are still rising, but after a near tripling this year Micron needed more than a beat: AI hardware is now priced for upside surprises. The desk reads this as a cooling of the momentum trade in memory, not a break in AI demand; it does not change the case for Nvidia and Broadcom.",
+    "wrong": "Micron regains its December 17 close of $859.81 before January 15.",
+    "confidence": "low",
+    "affects": [
+     {
+      "kind": "sector",
+      "dir": "down",
+      "name": "Memory chips"
+     },
+     {
+      "kind": "stock",
+      "dir": "down",
+      "t": "MU",
+      "chg": -6.2,
+      "name": "Micron"
+     },
+     {
+      "kind": "stock",
+      "dir": "down",
+      "t": "SNDK",
+      "name": "SanDisk"
+     },
+     {
+      "kind": "stock",
+      "dir": "down",
+      "t": "WDC",
+      "name": "Western Digital"
+     },
+     {
+      "kind": "market",
+      "dir": "mixed",
+      "name": "Nasdaq"
+     }
+    ]
+   },
+   {
+    "headline": "Nike sinks to its lowest since 2013 on a China slump",
+    "line": "Sales fell 11% and Greater China 29%; the turnaround may take until fiscal 2029.",
+    "body": "Nike's fiscal second-quarter sales fell 11% to $11.02bn and net income 31% to $543m, or 37 cents a share; Greater China fell 29% to $1.01bn and North America 8% to $5.21bn, and it kept its outlook for a high-single-digit fall in revenue this year (GuruFocus via TradingView). Bloomberg reported a hiring freeze for the second half; the shares fell as much as 6.1% to $31.93 on Friday, the lowest since 2013 (Reuters via the Spokesman-Review), and closed 6.6% lower.",
+    "view": "The miss is mostly China and Nike's own product cycle, not the US consumer: jobless claims are near a 57-year low. The desk expects the stock to stay under pressure until China stabilizes; it says little about the desk's US consumer names, Walmart and Costco.",
+    "wrong": "Nike closes above $36 before January 31.",
+    "confidence": "medium",
+    "affects": [
+     {
+      "kind": "sector",
+      "dir": "down",
+      "name": "Sportswear"
+     },
+     {
+      "kind": "stock",
+      "dir": "down",
+      "t": "NKE",
+      "chg": -6.6,
+      "name": "Nike"
+     },
+     {
+      "kind": "market",
+      "dir": "mixed",
+      "name": "S&P 500"
+     }
+    ]
+   }
+  ],
+  "views": [
+   {
+    "call": "The Nasdaq trails the Dow through December 31",
+    "status": "open",
+    "note": "From 24,186.78 against 50,760.79. Friday: the Nasdaq 24,888.18 (+2.9% since), the Dow 49,574.63 (-2.3%): the chip rally has put the call behind. Wrong if the Nasdaq does better than the Dow by December 31."
+   }
+  ]
+ },
+ "pages": {
+  "egx": {
+   "finding": "The EGX30 rose 2.09% to 50,029.40 on Thursday, December 17, short selling's first day, ending five straight losses, but lost 1.37% on the week as the EGX70 EWI fell 6.34%.",
+   "session": {
+    "turnover": 5.0,
+    "vs90": null,
+    "breadth": null
+   },
+   "outlook": {
+    "bull": {
+     "sectors": [
+      {
+       "name": "Banks",
+       "confidence": "medium",
+       "why": "Rates held at 20% on December 17 with the one-year bill at 26.54%, keeping bill income high; CIB closed at EGP 126.47 on Thursday, up 0.8% on the week."
+      }
+     ],
+     "stocks": []
+    },
+    "bear": {
+     "sectors": [
+      {
+       "name": "Real estate developers",
+       "confidence": "medium",
+       "why": "No cut before inflation turns in the first quarter of 2027, by the central bank's own outlook; Talaat Moustafa lost 4.4% on the week to EGP 83.80 and Palm Hills 2.9% to EGP 10.86."
+      },
+      {
+       "name": "Food and consumer",
+       "confidence": "medium",
+       "why": "The central bank expects December inflation to rise after the 10% fuel increase; Juhayna fell 9.7% on the week to EGP 19.85, with its 50-day average below the 200-day."
+      }
+     ],
+     "stocks": [
+      {
+       "t": "PHDC",
+       "range": [
+        10.2,
+        10.8
+       ],
+       "dp": 1,
+       "by": "end of December",
+       "confidence": "low",
+       "why": "At EGP 10.86, below its 50-day average, which crossed below the 200-day in late November. Nine-month attributable profit fell 4.7% to EGP 3.37bn as the gross margin dropped to 35.1% from 40.8%, and the December 17 hold with bills at 26.54% puts a cut off until 2027.",
+       "wrong": "it closes above EGP 12.50."
+      }
+     ]
+    }
+   },
+   "news": [
+    {
+     "headline": "Short selling starts on 80 stocks as the EGX30 jumps 2.09%",
+     "text": "The FRA cleared 80 EGX100 securities for lending and short selling, live from Thursday, December 17, with new June 2027 futures on the EGX30, CIB and Talaat Moustafa; the index closed at 50,029.36.",
+     "source": "EnterpriseAM",
+     "url": "https://enterpriseam.com/egypt/2026/12/17/fra-clears-three-more-projects-for-its-regulatory-sandbox-taking-the-total-to-14/",
+     "impact": "bullish",
+     "affects": [
+      {
+       "kind": "market",
+       "dir": "up",
+       "name": "EGX30"
+      },
+      {
+       "kind": "stock",
+       "dir": "up",
+       "t": "COMI"
+      },
+      {
+       "kind": "stock",
+       "dir": "up",
+       "t": "TMGH"
+      }
+     ]
+    },
+    {
+     "headline": "Small caps fall 6.3% in a week; 15 of 16 sectors drop",
+     "text": "The EGX70 EWI lost 6.34% to 15,981 and the EGX100 5.58% in the week to December 17, while the EGX30 fell 1.37%; market value fell 2.99% to EGP 3.963tn.",
+     "source": "Mubasher",
+     "url": "https://www.mubasher.info/news/21593605/",
+     "impact": "bearish",
+     "affects": [
+      {
+       "kind": "market",
+       "dir": "down",
+       "name": "EGX70 EWI"
+      },
+      {
+       "kind": "market",
+       "dir": "down",
+       "name": "EGX30"
+      }
+     ]
+    },
+    {
+     "headline": "Foreigners buy a net EGP 150.7m on short selling's first day",
+     "text": "Egyptians sold a net EGP 131.3m and Arabs EGP 19.5m on turnover of about EGP 5bn on Thursday, December 17; market value rose EGP 36.6bn.",
+     "source": "Al Osboa",
+     "url": "https://www.elaosboa.com/3058008/",
+     "impact": "bullish",
+     "affects": [
+      {
+       "kind": "market",
+       "dir": "up",
+       "name": "EGX30"
+      }
+     ]
+    },
+    {
+     "headline": "MNT-Halan lists 163.27m new shares at EGP 24.50 on December 22",
+     "text": "The listing raises its parent's stake to 80.47% from 78.5%.",
+     "source": "EnterpriseAM",
+     "url": "https://enterpriseam.com/egypt/2026/12/17/arab-energy-funds-tender-offer-for-up-to-21-3-of-maridive-opens-today-at-usd-0-70-a-share/",
+     "impact": "mixed",
+     "affects": [
+      {
+       "kind": "sector",
+       "dir": "mixed",
+       "name": "Fintech"
+      }
+     ]
+    },
+    {
+     "headline": "Cleopatra Hospital hits its lowest since April after seven losses",
+     "text": "The stock fell 4.8% on Monday, December 14, its seventh straight fall, as the EGX70 EWI dropped 3.68%; it closed the week at EGP 12.20, down 6.2%, with no company news found.",
+     "source": "CNews",
+     "url": "https://www.cnewsarab.com/البورصة-المصرية-تغلق-على-هبوط-0-90-egx30-عند-49667-ن/",
+     "impact": "bearish",
+     "affects": [
+      {
+       "kind": "sector",
+       "dir": "down",
+       "name": "Healthcare"
+      },
+      {
+       "kind": "stock",
+       "dir": "down",
+       "t": "CLHO",
+       "chg": -4.8
+      }
+     ]
+    }
+   ]
+  },
+  "egp": {
+   "finding": "The central bank held rates at 20% and 21% on December 17 and its dollar rate ended the week at 54.22, little changed from 54.33, while the one-year bill rose to 26.54%, the highest since March 2024.",
+   "rates": [
+    {
+     "label": "Dollar, central bank (Thursday close, unchanged Saturday)",
+     "value": "54.08 buy / 54.22 sell"
+    },
+    {
+     "label": "Urban inflation, November",
+     "value": "14.3%, from 12.7% in October; core 14.3%, from 13.1%"
+    },
+    {
+     "label": "6-month / 1-year T-bill (December 17 auction)",
+     "value": "25.91% / 26.54%"
+    },
+    {
+     "label": "Overnight deposit / lending",
+     "value": "20% / 21%, held December 17 after a one-point rise on October 29"
+    },
+    {
+     "label": "Remittances, January–October",
+     "value": "$42.5bn, a record, up about 25% (central bank, December 16)"
+    },
+    {
+     "label": "Net reserves, end of November",
+     "value": "$57.57bn, a record"
+    }
+   ],
+   "drivers": [
+    {
+     "name": "Rates on hold",
+     "confidence": "high",
+     "why": "The central bank held at 20% and 21% on December 17 and expects December inflation to rise on fuel prices before easing from the first quarter of 2027 (Reuters via Zawya)."
+    },
+    {
+     "name": "Bills at a 2024 high",
+     "confidence": "high",
+     "why": "The one-year bill cleared at 26.54% on December 17, its sixth rise; the bank took EGP 22.7bn against EGP 113.4bn of bids, capping the yield (central bank data)."
+    },
+    {
+     "name": "Record remittances",
+     "confidence": "high",
+     "why": "$42.5bn from January to October, up about 25%, with October at $4.4bn (Egypt Independent; Nile News)."
+    },
+    {
+     "name": "Suez Canal",
+     "confidence": "medium",
+     "why": "The authority expects $6.4bn of revenue in 2026 as lines return (Egypt Today), but Iran's attacks on tankers and the Houthis' on Saudi Arabia keep the Red Sea route at risk."
+    },
+    {
+     "name": "Oil at $90",
+     "confidence": "medium",
+     "why": "Brent rose about 6% on the week to $90.02, raising the fuel import bill a week after a 10% pump price rise."
+    },
+    {
+     "name": "A strong dollar abroad",
+     "confidence": "medium",
+     "why": "The dollar index ended Friday at 106.44 with about 85% odds of a January Fed hike, and the Bank of Japan raised rates to 1.5%: both draw money from high-yield markets."
+    }
+   ],
+   "view": {
+    "headline": "Remittances and 26.5% bills hold the dollar below EGP 55.50",
+    "confidence": "medium",
+    "body": "The pound came through the end of the IMF program and the rate decision little changed, at 54.22, with remittances at a record and bills at 26.54% against 14.3% inflation. The central bank's hold keeps the carry wide, and its refusal to take most of the bids says it is comfortable where yields are. The risks are oil at $90, a dollar index near 106 and a January Fed hike, which together could push the dollar higher; the desk sees them slowing the pound, not breaking it.",
+    "wrong": "The dollar closes above EGP 55.50 by January 31.",
+    "affects": [
+     {
+      "kind": "sector",
+      "dir": "mixed",
+      "name": "Banks"
+     },
+     {
+      "kind": "sector",
+      "dir": "down",
+      "name": "Importers"
+     },
+     {
+      "kind": "market",
+      "dir": "up",
+      "name": "Pound"
+     },
+     {
+      "kind": "market",
+      "dir": "up",
+      "name": "T-bill yields"
+     }
+    ]
+   },
+   "news": [
+    {
+     "headline": "Central bank holds at 20%, sees December inflation rising",
+     "text": "Deposit and lending rates stay at 20% and 21%; the bank expects disinflation to resume in the first quarter of 2027 and growth of about 5.1% in 2026/27.",
+     "source": "Reuters via Zawya",
+     "url": "https://www.zawya.com/en/economy/egypt-central-bank-holds-rates-steady-as-inflation-accelerates-3030314",
+     "impact": "bullish",
+     "affects": [
+      {
+       "kind": "market",
+       "dir": "up",
+       "name": "Pound"
+      },
+      {
+       "kind": "market",
+       "dir": "up",
+       "name": "T-bill yields"
+      }
+     ]
+    },
+    {
+     "headline": "One-year bill yield rises to 26.54%, highest since March 2024",
+     "text": "The six-month bill cleared at 25.91% on December 17; the bank accepted EGP 22.7bn of one-year bills against EGP 90bn offered.",
+     "source": "Central Bank of Egypt",
+     "url": "https://www.cbe.org.eg/en/auctions/egp-t-bills",
+     "impact": "bullish",
+     "affects": [
+      {
+       "kind": "market",
+       "dir": "up",
+       "name": "T-bill yields"
+      }
+     ]
+    },
+    {
+     "headline": "Remittances reach a record $42.5bn in ten months",
+     "text": "Up about 25% from $33.9bn a year earlier, with October at $4.4bn, already above any previous full year.",
+     "source": "Egypt Independent",
+     "url": "https://www.egyptindependent.com/remittances-from-egyptians-abroad-hit-record-42-5-billion-in-first-10-months-of-2026/",
+     "impact": "bullish",
+     "affects": [
+      {
+       "kind": "market",
+       "dir": "up",
+       "name": "Pound"
+      }
+     ]
+    },
+    {
+     "headline": "Suez Canal expects $6.4bn of revenue in 2026",
+     "text": "Chairman Osama Rabie said on December 17 that shipping lines are returning to the canal.",
+     "source": "Egypt Today",
+     "url": "https://www.egypttoday.com/Article/1/151175/Suez-Canal-revenues-expected-to-reach-6-4-billion-by",
+     "impact": "bullish",
+     "affects": [
+      {
+       "kind": "market",
+       "dir": "up",
+       "name": "Pound"
+      }
+     ]
+    },
+    {
+     "headline": "Government targets 6.8% growth by 2030 in its new program",
+     "text": "The 2027–2030 program, due on December 24, also targets 3 million jobs, Planning Minister Ahmed Rostom told parliament.",
+     "source": "Arab Finance via Zawya",
+     "url": "https://www.zawya.com/en/economy/egypt-targets-6.8-economic-growth-by-2030-2998878",
+     "impact": "mixed",
+     "affects": [
+      {
+       "kind": "market",
+       "dir": "mixed",
+       "name": "Pound"
+      }
+     ]
+    }
+   ]
+  },
+  "us": {
+   "finding": "The S&P 500 rose 1.46% to 7,301.33 on Friday, a third straight gain and 3.3% on the week, as chip stocks rebounded from the AI-financing scare; Micron fell 6.2% despite record results and Nike 6.6%.",
+   "rates": [
+    {
+     "label": "Fed odds",
+     "value": "About 85% chance of another quarter-point rise in January, after the December 9 increase to 4.00–4.25%"
+    },
+    {
+     "label": "Jobless claims, week to December 12",
+     "value": "181,000, down 14,000; cyberattacks on state systems may have cut the count"
+    },
+    {
+     "label": "Housing starts, November",
+     "value": "-7.1% to 1.191m, below the 1.254m expected"
+    },
+    {
+     "label": "ECB and Bank of England, December 17",
+     "value": "ECB deposit rate raised to 2.75%; BoE held at 4% on a 5–4 vote"
+    },
+    {
+     "label": "Bank of Japan, December 18",
+     "value": "Raised to 1.5%, the highest since 1995, on a 7–2 vote"
+    }
+   ],
+   "afterBell": [
+    {
+     "name": "Oracle, December 14 after the bell",
+     "move": "Revenue $22.09bn, +38%",
+     "why": "Net income fell 19% to $4.96bn as spending rose; the stock rose 9.9% on December 15 and 24% over the week."
+    },
+    {
+     "name": "Micron, December 17 after the bell",
+     "move": "Revenue $63.6bn vs $62.2bn expected",
+     "why": "A record quarter and a $36bn larger buyback, but a thinner guidance beat; the stock fell 6.2% on Friday."
+    },
+    {
+     "name": "Nike, December 17 after the bell",
+     "move": "Sales -11% to $11.02bn",
+     "why": "Greater China fell 29%; the shares hit their lowest since 2013 on Friday and closed 6.6% lower."
+    }
+   ],
+   "outlook": {
+    "bull": {
+     "sectors": [
+      {
+       "name": "AI chips",
+       "confidence": "medium",
+       "why": "The semiconductor index rose 8.7% on December 17 after Nvidia's 11.9% jump; Broadcom has guided to about $38.7bn of revenue next quarter, with $26.0bn from AI chips."
+      }
+     ],
+     "stocks": []
+    },
+    "bear": {
+     "sectors": [
+      {
+       "name": "Sportswear",
+       "confidence": "medium",
+       "why": "Nike's Greater China sales fell 29% and it sees a recovery taking until fiscal 2029; the shares are near their lowest since 2013."
+      },
+      {
+       "name": "Memory chips",
+       "confidence": "low",
+       "why": "Micron fell 6.2% on a record $63.6bn quarter after rising 183% this year: the trade is crowded."
+      }
+     ],
+     "stocks": []
+    }
+   },
+   "news": [
+    {
+     "headline": "Nvidia jumps 11.9% as a Senate hearing finds 'no smoking gun'",
+     "text": "Commerce Secretary Howard Lutnick's testimony on chip sales to China lifted Nvidia to $137.77 on December 17; the Dow rose 1,057 points.",
+     "source": "CNN",
+     "url": "https://www.cnn.com/2026/12/17/investing/dow-nvidia-lutnick-stocks",
+     "impact": "bullish",
+     "affects": [
+      {
+       "kind": "sector",
+       "dir": "up",
+       "name": "Semiconductors"
+      },
+      {
+       "kind": "stock",
+       "dir": "up",
+       "t": "NVDA",
+       "chg": 11.9
+      }
+     ]
+    },
+    {
+     "headline": "Anthropic tops $2 trillion after a 12.8% jump on Friday",
+     "text": "The shares closed at $155.07, a record; JPMorgan estimates up to 15.2bn shares leave lockup by next November.",
+     "source": "Yahoo Finance",
+     "url": "https://finance.yahoo.com/markets/article/anthropic-market-cap-tops-2-trillion-as-stock-soars-to-record-high-221009618.html",
+     "impact": "bullish",
+     "affects": [
+      {
+       "kind": "sector",
+       "dir": "up",
+       "name": "AI"
+      },
+      {
+       "kind": "stock",
+       "dir": "up",
+       "t": "ANT",
+       "chg": 12.8,
+       "name": "Anthropic"
+      }
+     ]
+    },
+    {
+     "headline": "Quantum stocks jump on JPMorgan's encryption deadline",
+     "text": "Quantinuum rose 16.2% to $67.70 and IonQ about 11% on December 18 after JPMorgan set July 1, 2027 to prepare systems for post-quantum encryption, Reuters reported.",
+     "source": "Yahoo Finance",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/why-ionq-quantum-stock-popped-213906974.html",
+     "impact": "bullish",
+     "affects": [
+      {
+       "kind": "sector",
+       "dir": "up",
+       "name": "Quantum computing"
+      },
+      {
+       "kind": "stock",
+       "dir": "up",
+       "t": "QNT",
+       "chg": 16.2,
+       "name": "Quantinuum"
+      },
+      {
+       "kind": "stock",
+       "dir": "up",
+       "t": "IONQ",
+       "name": "IonQ"
+      },
+      {
+       "kind": "stock",
+       "dir": "mixed",
+       "t": "JPM"
+      }
+     ]
+    },
+    {
+     "headline": "AppLovin rises 9.2% with an ad-tech rebound",
+     "text": "No company news of its own on December 18; The Trade Desk rose 6% and Unity 5%.",
+     "source": "TIKR",
+     "url": "https://www.tikr.com/blog/applovin-soars-9-trade-desk-up-6-as-zacks-sees-ai-stocks-showing-encouraging-signs-of-life",
+     "impact": "bullish",
+     "affects": [
+      {
+       "kind": "sector",
+       "dir": "up",
+       "name": "Ad tech"
+      },
+      {
+       "kind": "stock",
+       "dir": "up",
+       "t": "APP",
+       "chg": 9.2,
+       "name": "AppLovin"
+      }
+     ]
+    },
+    {
+     "headline": "Four states sue nine AI firms over 'high-risk' models",
+     "text": "Kentucky, New Hampshire, New Mexico and Rhode Island sued OpenAI, Anthropic, Google, Meta and others in federal court.",
+     "source": "CBS News",
+     "url": "https://www.cbsnews.com/news/states-sue-ai-companies-high-risk-ai-openai-anthropic-google/",
+     "impact": "mixed",
+     "affects": [
+      {
+       "kind": "sector",
+       "dir": "mixed",
+       "name": "AI"
+      },
+      {
+       "kind": "stock",
+       "dir": "mixed",
+       "t": "GOOGL"
+      },
+      {
+       "kind": "stock",
+       "dir": "mixed",
+       "t": "META"
+      }
+     ]
+    },
+    {
+     "headline": "Jobless claims fall to 181,000, near a 57-year low",
+     "text": "Down 14,000 in the week to December 12; cyberattacks on unemployment systems in at least 17 states may account for part of the drop.",
+     "source": "Kitco (Reuters)",
+     "url": "https://www.kitco.com/news/off-the-wire/2026-12-17/cyberattacks-cloud-decline-us-weekly-jobless-claims-back-more-57-year",
+     "impact": "mixed",
+     "affects": [
+      {
+       "kind": "market",
+       "dir": "mixed",
+       "name": "Rate-hike odds"
+      }
+     ]
+    }
+   ]
+  },
+  "global": {
+   "finding": "Brent settled at $90.02 on Friday, up about 6% on the week, as Iran hit at least eight tankers in a day; the ECB raised rates to 2.75% and the Bank of Japan to 1.5%, and the dollar index ended at 106.44.",
+   "notes": {
+    "brent": "Egypt imports fuel and LNG: Brent settled at $90.02 on Friday, up about 6% on the week from $84.77, a week after Egypt raised pump prices about 10%.",
+    "gold_usd": "Sets the base for Egyptian gold: about $3,678 on Saturday morning, down about 1.8% on the week; the 24K gram eased to EGP 6,640 from EGP 6,790.",
+    "dxy": "106.44 on Friday, up from 105.49 a week earlier, near its 52-week high; the pound held at 54.22.",
+    "btc": "A gauge of risk appetite: about $46,983 on Saturday morning, down 1.5% on the week after a low near $44,300 on Tuesday."
+   },
+   "news": [
+    {
+     "headline": "Iran hits eight tankers in a day, the war's most yet",
+     "text": "Six of them carried crude, Reuters reported; Brent rose about 6% on the week to $90.02.",
+     "source": "TradingNEWS",
+     "url": "https://www.tradingnews.com/news/oil-price-forecast-wti-slips-to-80-36-brent-to-88-47-85-and-93-usd-targets-on-tanker-strikes",
+     "impact": "bullish",
+     "affects": [
+      {
+       "kind": "market",
+       "dir": "up",
+       "name": "Brent"
+      }
+     ]
+    },
+    {
+     "headline": "Eight nations in Berlin call for an end to attacks on ships",
+     "text": "Egypt, Saudi Arabia, Turkey, Germany, France, Britain and others urged safe passage through Hormuz and the Bab el-Mandeb; the next round is due in Egypt early in 2027.",
+     "source": "Marine Link",
+     "url": "https://www.marinelink.com/news/eight-countries-meet-berlin-discuss-545218",
+     "impact": "mixed",
+     "affects": [
+      {
+       "kind": "market",
+       "dir": "mixed",
+       "name": "Brent"
+      }
+     ]
+    },
+    {
+     "headline": "Bank of Japan lifts rates to 1.5%, highest since 1995",
+     "text": "A 7–2 vote on December 18, with a pledge to keep raising rates; higher Japanese yields can pull money out of high-yield markets.",
+     "source": "MLQ.ai",
+     "url": "https://mlq.ai/news/bank-of-japan-raises-rates-to-15-in-7-2-vote-and-signals-more-hikes/",
+     "impact": "bearish",
+     "affects": [
+      {
+       "kind": "market",
+       "dir": "down",
+       "name": "Global yields"
+      }
+     ]
+    },
+    {
+     "headline": "ECB raises its deposit rate to 2.75%; Bank of England holds",
+     "text": "The ECB hiked on December 17 and Europe's Stoxx 600 rose 1.18% as chipmakers rallied; the Bank of England held at 4% on a 5–4 vote.",
+     "source": "MLQ.ai",
+     "url": "https://mlq.ai/news/european-stocks-close-up-12-as-chipmakers-rally-and-the-ecb-hikes/",
+     "impact": "mixed",
+     "affects": [
+      {
+       "kind": "market",
+       "dir": "mixed",
+       "name": "Global yields"
+      }
+     ]
+    },
+    {
+     "headline": "Bitcoin rebounds 5.8% to about $47,000",
+     "text": "A recovery on Friday after a low near $44,300, within reach of its 52-week low; it is down about 49% this year.",
+     "source": "Crypto News",
+     "url": "https://crypto.news/bitcoin-price-weekly-analysis-christmas-50000/",
+     "impact": "bullish",
+     "affects": [
+      {
+       "kind": "market",
+       "dir": "up",
+       "name": "Bitcoin"
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

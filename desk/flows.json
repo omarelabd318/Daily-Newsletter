@@ -740,6 +740,75 @@
      "url": "https://www.elaosboa.com/3050325/"
     }
    ]
+  },
+  {
+   "date": "2026-12-13",
+   "confirmed": false,
+   "rows": {
+    "Egyptian institutions": 0.9961,
+    "Egyptian individuals": -0.9552,
+    "Foreign institutions": -0.0642
+   },
+   "sources": [
+    "Youm7"
+   ],
+   "turnover": 6.0,
+   "note": "Youm7 gives only these three lines; Arab investors and foreign individuals were not reported, so the rows do not net to zero. Foreigners were 1.77% of trading.",
+   "links": [
+    {
+     "source": "Youm7",
+     "url": "https://www.youm7.com/story/2026/12/13/أخبار-البورصة-اليوم-الأحد-13-12-2026/7653842"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-14",
+   "confirmed": true,
+   "rows": {
+    "Egyptian investors": -0.07346,
+    "Arab investors": 0.1027,
+    "Foreign investors": -0.02927
+   },
+   "sources": [
+    "CNews",
+    "Egypt Today"
+   ],
+   "turnover": 7.6,
+   "links": [
+    {
+     "source": "CNews",
+     "url": "https://www.cnewsarab.com/البورصة-المصرية-تغلق-على-هبوط-0-90-egx30-عند-49667-ن/"
+    },
+    {
+     "source": "Egypt Today",
+     "url": "https://www.egypttoday.com/Article/3/151132/EGX-closes-Monday-s-session-in-red"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-17",
+   "confirmed": false,
+   "rows": {
+    "Egyptian investors": -0.1313,
+    "Arab investors": -0.0195,
+    "Foreign investors": 0.1507
+   },
+   "sources": [
+    "Al Osboa",
+    "Vetogate"
+   ],
+   "turnover": 5.0,
+   "note": "Vetogate agrees on foreigners' EGP 150.7m but gives Arabs EGP 17.7m. First day of short selling.",
+   "links": [
+    {
+     "source": "Al Osboa",
+     "url": "https://www.elaosboa.com/3058008/"
+    },
+    {
+     "source": "Vetogate",
+     "url": "https://www.vetogate.com/5793815"
+    }
+   ]
   }
  ]
 }
