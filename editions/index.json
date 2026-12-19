@@ -1,6 +1,12 @@
 {
   "editions": [
     {
+      "date": "2026-12-19",
+      "id": "2026-12-19-recap",
+      "label": "Weekly Recap",
+      "summary": "Central bank holds rates as bill yields climb, Iran's tanker strikes lift oil to $90, Wall Street rebounds"
+    },
+    {
       "date": "2026-12-18",
       "summary": "Egypt targets 6.8% growth by 2030, bill yields hit 26.54%, Congress overrides Epstein veto, Nvidia leads Wall Street surge"
     },

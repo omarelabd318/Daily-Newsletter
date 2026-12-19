@@ -14,8 +14,8 @@
    "drivers": [
     "oil"
    ],
-   "now": "Britain's foreign secretary joins European and Middle Eastern ministers in Berlin on December 18 for talks aimed at ending the war with Iran and reopening safe navigation through the Strait of Hormuz, while Qatar says it is still mediating between Washington and Tehran. The talks follow a record day of Iranian attacks on at least eight oil tankers this week.",
-   "now_date": "2026-12-18"
+   "now": "Iran hit at least eight oil tankers in 24 hours on December 16 and 17, the most since the war began, and foreign ministers from eight countries, including Egypt, called in Berlin on December 18 for an end to attacks on shipping in Hormuz and the Bab el-Mandeb. Qatar is still mediating, and the next round of talks is due in Egypt early in 2027.",
+   "now_date": "2026-12-19"
   },
   {
    "id": "pound-cbe",
@@ -30,8 +30,8 @@
    "drivers": [
     "egp-rates"
    ],
-   "now": "The central bank held its overnight rates at 20% and 21% on December 17 and expects December inflation to rise before easing from early 2027, after urban inflation reached 14.3% in November. The one-year treasury bill yield rose to 26.54% at the December 17 auction, the highest since March 2024, and the central bank's dollar rate stands at 54.22.",
-   "now_date": "2026-12-18"
+   "now": "The central bank held its overnight rates at 20% and 21% on December 17 against expectations of a one-point rise, and expects December inflation to rise before easing from early 2027. The one-year treasury bill yield reached 26.54% at the December 17 auction, the highest since March 2024, while the central bank's dollar rate held near 54.22.",
+   "now_date": "2026-12-19"
   },
   {
    "id": "ai-chips",
@@ -46,8 +46,8 @@
    "drivers": [
     "ai-spending"
    ],
-   "now": "US chip stocks rebounded sharply on December 17, with Nvidia up 11.9% and the Nasdaq up 4.14%, after a Senate hearing on chip exports to China and reports that Anthropic was discussing 7 billion of debt to buy Nvidia chips. Micron fell about 5% after hours despite beating forecasts.",
-   "now_date": "2026-12-18"
+   "now": "US stocks rose for a third day on December 18, with the Nasdaq up 5.5% for the week after Nvidia's near 12% jump on December 17. Anthropic's market value passed $2 trillion after a 12.8% gain on December 18.",
+   "now_date": "2026-12-19"
   },
   {
    "id": "us-midterms",
@@ -103,8 +103,8 @@
     ]
    ],
    "drivers": [],
-   "now": "Egypt's 48-month Extended Fund Facility formally expired on December 15, after the IMF board approved the final reviews on December 11 and released about $2.3 billion. Net international reserves stood at a record $57.6 billion at the end of November, and the government has signaled it prefers technical support to a new loan.",
-   "now_date": "2026-12-15"
+   "now": "Egypt's 48-month IMF program expired on December 15 after a final $2.3 billion was released, and net international reserves stand at a record $57.6 billion. The government has said it prefers technical support to a new loan.",
+   "now_date": "2026-12-19"
   },
   {
    "id": "gaza-lebanon",
@@ -112,8 +112,8 @@
    "match": "\\b(Gaza|Hamas|Hezbollah|Lebanon|Lebanese)\\b",
    "related": [],
    "drivers": [],
-   "now": "Egypt signed a deal with the US-led Board of Peace to train a new Gaza police force in Egypt, with a first group of about 400 recruits, while Israel gave preliminary clearance to about 6,000 candidates. Israel approved 3,028 West Bank settlement homes on December 16, the first expansion under the Eisenkot government.",
-   "now_date": "2026-12-17"
+   "now": "The UN Security Council voted on December 18 to give UNIFIL a limited role during a withdrawal from Lebanon to be completed by December 31, 2027. Egypt signed a deal on December 17 to train a new Gaza police force, which Israeli Prime Minister Gadi Eisenkot approved while ruling out an early Israeli withdrawal from Gaza.",
+   "now_date": "2026-12-19"
   },
   {
    "id": "oil",
@@ -128,8 +128,8 @@
    "drivers": [
     "oil"
    ],
-   "now": "Brent ended December 17 at $89.66 on the new front-month contract, lifted by a record run of Iranian attacks on tankers, and eased toward $88.65 on December 18. Prices near $90 keep pressure on Egypt's import bill and fuel subsidies.",
-   "now_date": "2026-12-18"
+   "now": "Brent settled near $90.02 on December 18, up about 6% on the week, after Iran hit at least eight tankers in a day and eight foreign ministers meeting in Berlin called for an end to attacks on shipping. Prices near $90 keep pressure on Egypt's import bill and fuel subsidies.",
+   "now_date": "2026-12-19"
   },
   {
    "id": "saudi-deployment",
@@ -151,6 +151,94 @@
   }
  ],
  "stories": [
+  {
+   "ed": "2026-12-19-recap",
+   "id": "story-wall-street-s-third-day-up",
+   "lead": "Wall Street's third day up",
+   "sec": "Since Friday",
+   "text": "The S&P 500 rose 1.46% to 7,301.33 on Friday, the Nasdaq 1.92% to 24,888.18 and the Dow 1.23% to 49,574.63, the strongest three-day run since April 2025, Beinsure reported. Anthropic's shares jumped 12.8% to $155.07, taking its market…",
+   "topics": [
+    "ai-chips"
+   ],
+   "added": [
+    "ai-chips"
+   ],
+   "removed": []
+  },
+  {
+   "ed": "2026-12-19-recap",
+   "id": "story-un-peacekeepers-to-leave-lebanon",
+   "lead": "UN peacekeepers to leave Lebanon",
+   "sec": "Since Friday",
+   "text": "The UN Security Council voted 13-0 on Friday, with Russia and China abstaining, to give the UNIFIL force in Lebanon a limited role during a withdrawal that must be completed by December 31, 2027, after its mandate ends this month, Alhurra…",
+   "topics": [
+    "gaza-lebanon"
+   ]
+  },
+  {
+   "ed": "2026-12-19-recap",
+   "id": "story-rates-on-hold",
+   "lead": "Rates on hold",
+   "sec": "Egypt This Week",
+   "text": "The central bank kept its overnight deposit and lending rates at 20% and 21% and its main operation rate at 20.5% on December 17, after a one-point rise on October 29, Zawya and CNBC Arabia reported. It expects fuel price rises and base…",
+   "topics": [
+    "pound-cbe"
+   ],
+   "added": [
+    "pound-cbe"
+   ],
+   "removed": []
+  },
+  {
+   "ed": "2026-12-19-recap",
+   "id": "story-iran-s-war-on-shipping",
+   "lead": "Iran's war on shipping",
+   "sec": "Region and World",
+   "text": "Iran hit at least eight oil tankers in 24 hours on December 16 and 17, six of them carrying crude, the most in a single day since the war began, Reuters reported. Earlier in the week a drone struck Kuwait's Ali Al Salem air base and the…",
+   "topics": [
+    "iran-war"
+   ]
+  },
+  {
+   "ed": "2026-12-19-recap",
+   "id": "story-gaza-police-and-the-imf",
+   "lead": "Gaza police and the IMF",
+   "sec": "Egypt This Week",
+   "text": "Egypt signed a deal in Cairo on December 17 with the US-led Board of Peace to train a new Gaza police force, starting with about 400 recruits on a ten-week course from January, Al Jazeera and the BBC reported. The IMF's 48-month loan…",
+   "topics": [
+    "imf",
+    "gaza-lebanon"
+   ]
+  },
+  {
+   "ed": "2026-12-19-recap",
+   "id": "story-bill-yields-at-a-2024-high",
+   "lead": "Bill yields at a 2024 high",
+   "sec": "Egypt This Week",
+   "text": "The average accepted yield on one-year treasury bills rose to 26.54% on December 17 from 26.44% a week earlier, the highest since March 2024, central bank data show; the six-month yield rose to 25.91%. The next auctions are on Sunday.",
+   "topics": [
+    "pound-cbe"
+   ],
+   "added": [
+    "pound-cbe"
+   ],
+   "removed": []
+  },
+  {
+   "ed": "2026-12-19-recap",
+   "id": "story-berlin-talks-on-shipping",
+   "lead": "Berlin talks on shipping",
+   "sec": "Since Friday",
+   "text": "Foreign ministers from eight countries, among them Egypt, Saudi Arabia, Turkey, Pakistan, Germany, France, Britain and Italy, called in Berlin on Friday for an end to attacks on commercial vessels that are disrupting the Strait of Hormuz…",
+   "topics": [
+    "iran-war",
+    "oil"
+   ],
+   "added": [
+    "oil"
+   ],
+   "removed": []
+  },
   {
    "ed": "2026-12-18",
    "id": "story-what-the-hold-means",

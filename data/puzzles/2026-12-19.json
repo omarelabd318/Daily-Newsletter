@@ -1,0 +1,590 @@
+{
+ "date": "2026-12-19",
+ "no": 36,
+ "crossword": {
+  "size": 11,
+  "grid": [
+   "MACRO###WHO",
+   "APRON##CHEF",
+   "REESE#GUILT",
+   "#SAT#RIPPLE",
+   "##METER#SON",
+   "###RIFLE###",
+   "REV#MESSY##",
+   "ERASER#SAW#",
+   "NILES#CAROL",
+   "AKIN##HYDRO",
+   "LAD###ASSET"
+  ],
+  "clues": {
+   "across": [
+    {
+     "n": 1,
+     "row": 0,
+     "col": 0,
+     "len": 5,
+     "answer": "MACRO",
+     "clue": "Large-scale, as opposed to micro"
+    },
+    {
+     "n": 6,
+     "row": 0,
+     "col": 8,
+     "len": 3,
+     "answer": "WHO",
+     "clue": "Band fronted by Roger Daltrey"
+    },
+    {
+     "n": 9,
+     "row": 1,
+     "col": 0,
+     "len": 5,
+     "answer": "APRON",
+     "clue": "Cook's front cover"
+    },
+    {
+     "n": 10,
+     "row": 1,
+     "col": 7,
+     "len": 4,
+     "answer": "CHEF",
+     "clue": "Kitchen boss with a tall white hat"
+    },
+    {
+     "n": 11,
+     "row": 2,
+     "col": 0,
+     "len": 5,
+     "answer": "REESE",
+     "clue": "Witherspoon of Legally Blonde"
+    },
+    {
+     "n": 12,
+     "row": 2,
+     "col": 6,
+     "len": 5,
+     "answer": "GUILT",
+     "clue": "Feeling that nags after a wrong"
+    },
+    {
+     "n": 13,
+     "row": 3,
+     "col": 1,
+     "len": 3,
+     "answer": "SAT",
+     "clue": "Took a seat; past tense"
+    },
+    {
+     "n": 14,
+     "row": 3,
+     "col": 5,
+     "len": 6,
+     "answer": "RIPPLE",
+     "clue": "What Iran's record tanker strikes sent through oil, which climbed back to about $90"
+    },
+    {
+     "n": 15,
+     "row": 4,
+     "col": 2,
+     "len": 5,
+     "answer": "METER",
+     "clue": "Taxi's running tally"
+    },
+    {
+     "n": 17,
+     "row": 4,
+     "col": 8,
+     "len": 3,
+     "answer": "SON",
+     "clue": "Junior in a family firm"
+    },
+    {
+     "n": 18,
+     "row": 5,
+     "col": 3,
+     "len": 5,
+     "answer": "RIFLE",
+     "clue": "Search through drawers hastily"
+    },
+    {
+     "n": 20,
+     "row": 6,
+     "col": 0,
+     "len": 3,
+     "answer": "REV",
+     "clue": "Engine's rise in speed, briefly"
+    },
+    {
+     "n": 23,
+     "row": 6,
+     "col": 4,
+     "len": 5,
+     "answer": "MESSY",
+     "clue": "Like a teenager's bedroom, often"
+    },
+    {
+     "n": 25,
+     "row": 7,
+     "col": 0,
+     "len": 6,
+     "answer": "ERASER",
+     "clue": "Pencil's end-cap tool"
+    },
+    {
+     "n": 27,
+     "row": 7,
+     "col": 7,
+     "len": 3,
+     "answer": "SAW",
+     "clue": "Carpenter's toothy tool"
+    },
+    {
+     "n": 29,
+     "row": 8,
+     "col": 0,
+     "len": 5,
+     "answer": "NILES",
+     "clue": "Frasier's brother on TV"
+    },
+    {
+     "n": 30,
+     "row": 8,
+     "col": 6,
+     "len": 5,
+     "answer": "CAROL",
+     "clue": "Christmas song sung door to door"
+    },
+    {
+     "n": 32,
+     "row": 9,
+     "col": 0,
+     "len": 4,
+     "answer": "AKIN",
+     "clue": "Related in kind"
+    },
+    {
+     "n": 33,
+     "row": 9,
+     "col": 6,
+     "len": 5,
+     "answer": "HYDRO",
+     "clue": "Water-powered, as a dam's energy"
+    },
+    {
+     "n": 34,
+     "row": 10,
+     "col": 0,
+     "len": 3,
+     "answer": "LAD",
+     "clue": "Young fellow"
+    },
+    {
+     "n": 35,
+     "row": 10,
+     "col": 6,
+     "len": 5,
+     "answer": "ASSET",
+     "clue": "Opposite of liability"
+    }
+   ],
+   "down": [
+    {
+     "n": 1,
+     "row": 0,
+     "col": 0,
+     "len": 3,
+     "answer": "MAR",
+     "clue": "Spoil the finish of"
+    },
+    {
+     "n": 2,
+     "row": 0,
+     "col": 1,
+     "len": 4,
+     "answer": "APES",
+     "clue": "Mimics, or gorillas and chimps"
+    },
+    {
+     "n": 3,
+     "row": 0,
+     "col": 2,
+     "len": 5,
+     "answer": "CREAM",
+     "clue": "Coffee lightener that rises to the top"
+    },
+    {
+     "n": 4,
+     "row": 0,
+     "col": 3,
+     "len": 6,
+     "answer": "ROSTER",
+     "clue": "Team's list of players"
+    },
+    {
+     "n": 5,
+     "row": 0,
+     "col": 4,
+     "len": 3,
+     "answer": "ONE",
+     "clue": "First counting number"
+    },
+    {
+     "n": 6,
+     "row": 0,
+     "col": 8,
+     "len": 5,
+     "answer": "WHIPS",
+     "clue": "Beats eggs into peaks"
+    },
+    {
+     "n": 7,
+     "row": 0,
+     "col": 9,
+     "len": 5,
+     "answer": "HELLO",
+     "clue": "Greeting on a phone"
+    },
+    {
+     "n": 8,
+     "row": 0,
+     "col": 10,
+     "len": 5,
+     "answer": "OFTEN",
+     "clue": "Time and again"
+    },
+    {
+     "n": 10,
+     "row": 1,
+     "col": 7,
+     "len": 3,
+     "answer": "CUP",
+     "clue": "World football trophy, or a bra size"
+    },
+    {
+     "n": 12,
+     "row": 2,
+     "col": 6,
+     "len": 5,
+     "answer": "GIRLS",
+     "clue": "Lena Dunham's HBO series"
+    },
+    {
+     "n": 14,
+     "row": 3,
+     "col": 5,
+     "len": 5,
+     "answer": "REFER",
+     "clue": "Point to a source"
+    },
+    {
+     "n": 16,
+     "row": 4,
+     "col": 4,
+     "len": 5,
+     "answer": "TIMES",
+     "clue": "Multiplication signs, or newspaper names"
+    },
+    {
+     "n": 19,
+     "row": 5,
+     "col": 7,
+     "len": 6,
+     "answer": "ESSAYS",
+     "clue": "School writing assignments"
+    },
+    {
+     "n": 20,
+     "row": 6,
+     "col": 0,
+     "len": 5,
+     "answer": "RENAL",
+     "clue": "Of the kidneys"
+    },
+    {
+     "n": 21,
+     "row": 6,
+     "col": 1,
+     "len": 5,
+     "answer": "ERIKA",
+     "clue": "Female name meaning ever-ruler, spelled with a K"
+    },
+    {
+     "n": 22,
+     "row": 6,
+     "col": 2,
+     "len": 5,
+     "answer": "VALID",
+     "clue": "Still good, as a ticket"
+    },
+    {
+     "n": 24,
+     "row": 6,
+     "col": 8,
+     "len": 5,
+     "answer": "YARDS",
+     "clue": "Football gains, or gardens"
+    },
+    {
+     "n": 26,
+     "row": 7,
+     "col": 3,
+     "len": 3,
+     "answer": "SEN",
+     "clue": "Capitol Hill title, briefly"
+    },
+    {
+     "n": 28,
+     "row": 7,
+     "col": 9,
+     "len": 4,
+     "answer": "WORE",
+     "clue": "Had on"
+    },
+    {
+     "n": 30,
+     "row": 8,
+     "col": 6,
+     "len": 3,
+     "answer": "CHA",
+     "clue": "Dance partner of the rumba and mambo, in a trio"
+    },
+    {
+     "n": 31,
+     "row": 8,
+     "col": 10,
+     "len": 3,
+     "answer": "LOT",
+     "clue": "Parking space, or a great deal"
+    }
+   ]
+  },
+  "news": []
+ },
+ "killer": {
+  "level": 6,
+  "solution": "238946175765123948419587362391475826854632719672819534927354681583261497146798253",
+  "cages": [
+   {
+    "sum": 23,
+    "cells": [
+     14,
+     22,
+     23,
+     32
+    ]
+   },
+   {
+    "sum": 25,
+    "cells": [
+     47,
+     48,
+     56,
+     57,
+     58
+    ]
+   },
+   {
+    "sum": 19,
+    "cells": [
+     24,
+     33,
+     42,
+     43
+    ]
+   },
+   {
+    "sum": 17,
+    "cells": [
+     21,
+     29,
+     30,
+     31
+    ]
+   },
+   {
+    "sum": 30,
+    "cells": [
+     52,
+     59,
+     60,
+     61,
+     70
+    ]
+   },
+   {
+    "sum": 25,
+    "cells": [
+     36,
+     45,
+     54,
+     55
+    ]
+   },
+   {
+    "sum": 26,
+    "cells": [
+     1,
+     9,
+     10,
+     19,
+     20
+    ]
+   },
+   {
+    "sum": 24,
+    "cells": [
+     75,
+     76,
+     77
+    ]
+   },
+   {
+    "sum": 13,
+    "cells": [
+     67,
+     68,
+     69,
+     78
+    ]
+   },
+   {
+    "sum": 20,
+    "cells": [
+     40,
+     41,
+     49,
+     50,
+     51
+    ]
+   },
+   {
+    "sum": 15,
+    "cells": [
+     71,
+     79,
+     80
+    ]
+   },
+   {
+    "sum": 23,
+    "cells": [
+     63,
+     64,
+     73,
+     74
+    ]
+   },
+   {
+    "sum": 5,
+    "cells": [
+     65,
+     66
+    ]
+   },
+   {
+    "sum": 5,
+    "cells": [
+     53,
+     62
+    ]
+   },
+   {
+    "sum": 2,
+    "cells": [
+     0
+    ]
+   },
+   {
+    "sum": 22,
+    "cells": [
+     2,
+     3,
+     11
+    ]
+   },
+   {
+    "sum": 9,
+    "cells": [
+     28
+    ]
+   },
+   {
+    "sum": 22,
+    "cells": [
+     37,
+     38,
+     39,
+     46
+    ]
+   },
+   {
+    "sum": 7,
+    "cells": [
+     18,
+     27
+    ]
+   },
+   {
+    "sum": 1,
+    "cells": [
+     72
+    ]
+   },
+   {
+    "sum": 16,
+    "cells": [
+     7,
+     8,
+     16
+    ]
+   },
+   {
+    "sum": 2,
+    "cells": [
+     34
+    ]
+   },
+   {
+    "sum": 15,
+    "cells": [
+     35,
+     44
+    ]
+   },
+   {
+    "sum": 8,
+    "cells": [
+     17
+    ]
+   },
+   {
+    "sum": 7,
+    "cells": [
+     4,
+     12,
+     13
+    ]
+   },
+   {
+    "sum": 6,
+    "cells": [
+     5
+    ]
+   },
+   {
+    "sum": 10,
+    "cells": [
+     6,
+     15
+    ]
+   },
+   {
+    "sum": 8,
+    "cells": [
+     25,
+     26
+    ]
+   }
+  ]
+ }
+}
