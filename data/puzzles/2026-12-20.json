@@ -1,0 +1,642 @@
+{
+ "date": "2026-12-20",
+ "no": 37,
+ "crossword": {
+  "size": 11,
+  "grid": [
+   "SIR#COS#EGG",
+   "ICE#HUH#SEE",
+   "REALITY#TEN",
+   "EDDY###MAKE",
+   "###RABBITS#",
+   "##DISEASE##",
+   "#PACKERS###",
+   "BASS###ERIC",
+   "ISH#OFFSIDE",
+   "ATE#PAL#TON",
+   "SAD#TRY#ALT"
+  ],
+  "clues": {
+   "across": [
+    {
+     "n": 1,
+     "row": 0,
+     "col": 0,
+     "len": 3,
+     "answer": "SIR",
+     "clue": "Knight's title"
+    },
+    {
+     "n": 4,
+     "row": 0,
+     "col": 4,
+     "len": 3,
+     "answer": "COS",
+     "clue": "Crisp lettuce variety, or a trig function in short"
+    },
+    {
+     "n": 7,
+     "row": 0,
+     "col": 8,
+     "len": 3,
+     "answer": "EGG",
+     "clue": "Easter hunt find"
+    },
+    {
+     "n": 10,
+     "row": 1,
+     "col": 0,
+     "len": 3,
+     "answer": "ICE",
+     "clue": "Rink surface"
+    },
+    {
+     "n": 11,
+     "row": 1,
+     "col": 4,
+     "len": 3,
+     "answer": "HUH",
+     "clue": "Confused 'What?'"
+    },
+    {
+     "n": 12,
+     "row": 1,
+     "col": 8,
+     "len": 3,
+     "answer": "SEE",
+     "clue": "Bishop's domain"
+    },
+    {
+     "n": 13,
+     "row": 2,
+     "col": 0,
+     "len": 7,
+     "answer": "REALITY",
+     "clue": "What a dream is not"
+    },
+    {
+     "n": 15,
+     "row": 2,
+     "col": 8,
+     "len": 3,
+     "answer": "TEN",
+     "clue": "Barcelona played with this many men in beating Real Sociedad 3-0"
+    },
+    {
+     "n": 16,
+     "row": 3,
+     "col": 0,
+     "len": 4,
+     "answer": "EDDY",
+     "clue": "Small whirlpool"
+    },
+    {
+     "n": 17,
+     "row": 3,
+     "col": 7,
+     "len": 4,
+     "answer": "MAKE",
+     "clue": "Brand of a car, as opposed to model"
+    },
+    {
+     "n": 18,
+     "row": 4,
+     "col": 3,
+     "len": 7,
+     "answer": "RABBITS",
+     "clue": "Hat-trick props for magicians"
+    },
+    {
+     "n": 22,
+     "row": 5,
+     "col": 2,
+     "len": 7,
+     "answer": "DISEASE",
+     "clue": "Ebola, which the US CDC says has reached 13,423 cases in eastern Congo"
+    },
+    {
+     "n": 23,
+     "row": 6,
+     "col": 1,
+     "len": 7,
+     "answer": "PACKERS",
+     "clue": "Wisconsin's NFL team, or movers"
+    },
+    {
+     "n": 24,
+     "row": 7,
+     "col": 0,
+     "len": 4,
+     "answer": "BASS",
+     "clue": "Low singer, or a fish"
+    },
+    {
+     "n": 25,
+     "row": 7,
+     "col": 7,
+     "len": 4,
+     "answer": "ERIC",
+     "clue": "Idle of Monty Python"
+    },
+    {
+     "n": 29,
+     "row": 8,
+     "col": 0,
+     "len": 3,
+     "answer": "ISH",
+     "clue": "Suffix meaning 'sort of'"
+    },
+    {
+     "n": 30,
+     "row": 8,
+     "col": 4,
+     "len": 7,
+     "answer": "OFFSIDE",
+     "clue": "Flag-raising football call"
+    },
+    {
+     "n": 33,
+     "row": 9,
+     "col": 0,
+     "len": 3,
+     "answer": "ATE",
+     "clue": "Had for dinner"
+    },
+    {
+     "n": 34,
+     "row": 9,
+     "col": 4,
+     "len": 3,
+     "answer": "PAL",
+     "clue": "Buddy"
+    },
+    {
+     "n": 35,
+     "row": 9,
+     "col": 8,
+     "len": 3,
+     "answer": "TON",
+     "clue": "Heavy weight, or slang for 100"
+    },
+    {
+     "n": 36,
+     "row": 10,
+     "col": 0,
+     "len": 3,
+     "answer": "SAD",
+     "clue": "Down in the dumps"
+    },
+    {
+     "n": 37,
+     "row": 10,
+     "col": 4,
+     "len": 3,
+     "answer": "TRY",
+     "clue": "Rugby score, or give a go"
+    },
+    {
+     "n": 38,
+     "row": 10,
+     "col": 8,
+     "len": 3,
+     "answer": "ALT",
+     "clue": "Keyboard key beside the space bar"
+    }
+   ],
+   "down": [
+    {
+     "n": 1,
+     "row": 0,
+     "col": 0,
+     "len": 4,
+     "answer": "SIRE",
+     "clue": "Father a foal"
+    },
+    {
+     "n": 2,
+     "row": 0,
+     "col": 1,
+     "len": 4,
+     "answer": "ICED",
+     "clue": "Like a cold tea or a cake"
+    },
+    {
+     "n": 3,
+     "row": 0,
+     "col": 2,
+     "len": 4,
+     "answer": "READ",
+     "clue": "Pore over a book"
+    },
+    {
+     "n": 4,
+     "row": 0,
+     "col": 4,
+     "len": 3,
+     "answer": "CHI",
+     "clue": "Greek letter after phi"
+    },
+    {
+     "n": 5,
+     "row": 0,
+     "col": 5,
+     "len": 3,
+     "answer": "OUT",
+     "clue": "Not in"
+    },
+    {
+     "n": 6,
+     "row": 0,
+     "col": 6,
+     "len": 3,
+     "answer": "SHY",
+     "clue": "Timid"
+    },
+    {
+     "n": 7,
+     "row": 0,
+     "col": 8,
+     "len": 6,
+     "answer": "ESTATE",
+     "clue": "Large country property"
+    },
+    {
+     "n": 8,
+     "row": 0,
+     "col": 9,
+     "len": 5,
+     "answer": "GEEKS",
+     "clue": "Enthusiasts of tech or comics"
+    },
+    {
+     "n": 9,
+     "row": 0,
+     "col": 10,
+     "len": 4,
+     "answer": "GENE",
+     "clue": "Hereditary unit"
+    },
+    {
+     "n": 14,
+     "row": 2,
+     "col": 3,
+     "len": 6,
+     "answer": "LYRICS",
+     "clue": "A song's words"
+    },
+    {
+     "n": 17,
+     "row": 3,
+     "col": 7,
+     "len": 6,
+     "answer": "MISSES",
+     "clue": "Fails to hit"
+    },
+    {
+     "n": 19,
+     "row": 4,
+     "col": 4,
+     "len": 3,
+     "answer": "ASK",
+     "clue": "Pose a question"
+    },
+    {
+     "n": 20,
+     "row": 4,
+     "col": 5,
+     "len": 3,
+     "answer": "BEE",
+     "clue": "Spelling contest, or honey maker"
+    },
+    {
+     "n": 21,
+     "row": 4,
+     "col": 6,
+     "len": 3,
+     "answer": "BAR",
+     "clue": "Pub counter"
+    },
+    {
+     "n": 22,
+     "row": 5,
+     "col": 2,
+     "len": 6,
+     "answer": "DASHED",
+     "clue": "Ran quickly, or hopes ruined"
+    },
+    {
+     "n": 23,
+     "row": 6,
+     "col": 1,
+     "len": 5,
+     "answer": "PASTA",
+     "clue": "Penne or fusilli"
+    },
+    {
+     "n": 24,
+     "row": 7,
+     "col": 0,
+     "len": 4,
+     "answer": "BIAS",
+     "clue": "Unfair leaning"
+    },
+    {
+     "n": 26,
+     "row": 7,
+     "col": 8,
+     "len": 4,
+     "answer": "RITA",
+     "clue": "Hayworth of old Hollywood"
+    },
+    {
+     "n": 27,
+     "row": 7,
+     "col": 9,
+     "len": 4,
+     "answer": "IDOL",
+     "clue": "Worshipped figure"
+    },
+    {
+     "n": 28,
+     "row": 7,
+     "col": 10,
+     "len": 4,
+     "answer": "CENT",
+     "clue": "Penny"
+    },
+    {
+     "n": 30,
+     "row": 8,
+     "col": 4,
+     "len": 3,
+     "answer": "OPT",
+     "clue": "Choose"
+    },
+    {
+     "n": 31,
+     "row": 8,
+     "col": 5,
+     "len": 3,
+     "answer": "FAR",
+     "clue": "Not near"
+    },
+    {
+     "n": 32,
+     "row": 8,
+     "col": 6,
+     "len": 3,
+     "answer": "FLY",
+     "clue": "Soar like a bird"
+    }
+   ]
+  },
+  "news": []
+ },
+ "killer": {
+  "level": 0,
+  "solution": "315867492742391568986254173698735214174982356253416789569143827421678935837529641",
+  "cages": [
+   {
+    "sum": 12,
+    "cells": [
+     63,
+     72
+    ]
+   },
+   {
+    "sum": 30,
+    "cells": [
+     37,
+     38,
+     39,
+     40,
+     41
+    ]
+   },
+   {
+    "sum": 9,
+    "cells": [
+     6,
+     15
+    ]
+   },
+   {
+    "sum": 18,
+    "cells": [
+     1,
+     2,
+     3,
+     10
+    ]
+   },
+   {
+    "sum": 18,
+    "cells": [
+     4,
+     5,
+     14,
+     23
+    ]
+   },
+   {
+    "sum": 12,
+    "cells": [
+     12,
+     13
+    ]
+   },
+   {
+    "sum": 21,
+    "cells": [
+     53,
+     62,
+     71
+    ]
+   },
+   {
+    "sum": 20,
+    "cells": [
+     50,
+     51,
+     58,
+     59
+    ]
+   },
+   {
+    "sum": 5,
+    "cells": [
+     79,
+     80
+    ]
+   },
+   {
+    "sum": 13,
+    "cells": [
+     52,
+     61,
+     70
+    ]
+   },
+   {
+    "sum": 14,
+    "cells": [
+     46,
+     47,
+     55
+    ]
+   },
+   {
+    "sum": 17,
+    "cells": [
+     7,
+     8,
+     16
+    ]
+   },
+   {
+    "sum": 8,
+    "cells": [
+     31,
+     32
+    ]
+   },
+   {
+    "sum": 10,
+    "cells": [
+     56,
+     65
+    ]
+   },
+   {
+    "sum": 16,
+    "cells": [
+     11,
+     20,
+     29
+    ]
+   },
+   {
+    "sum": 5,
+    "cells": [
+     22
+    ]
+   },
+   {
+    "sum": 5,
+    "cells": [
+     64,
+     73
+    ]
+   },
+   {
+    "sum": 7,
+    "cells": [
+     57,
+     66
+    ]
+   },
+   {
+    "sum": 5,
+    "cells": [
+     48,
+     49
+    ]
+   },
+   {
+    "sum": 11,
+    "cells": [
+     17,
+     26
+    ]
+   },
+   {
+    "sum": 12,
+    "cells": [
+     74,
+     75
+    ]
+   },
+   {
+    "sum": 6,
+    "cells": [
+     24,
+     33,
+     42
+    ]
+   },
+   {
+    "sum": 15,
+    "cells": [
+     67,
+     68
+    ]
+   },
+   {
+    "sum": 23,
+    "cells": [
+     60,
+     69,
+     78
+    ]
+   },
+   {
+    "sum": 16,
+    "cells": [
+     27,
+     28,
+     36
+    ]
+   },
+   {
+    "sum": 10,
+    "cells": [
+     35,
+     44
+    ]
+   },
+   {
+    "sum": 11,
+    "cells": [
+     76,
+     77
+    ]
+   },
+   {
+    "sum": 9,
+    "cells": [
+     21,
+     30
+    ]
+   },
+   {
+    "sum": 10,
+    "cells": [
+     0,
+     9
+    ]
+   },
+   {
+    "sum": 17,
+    "cells": [
+     18,
+     19
+    ]
+   },
+   {
+    "sum": 7,
+    "cells": [
+     45,
+     54
+    ]
+   },
+   {
+    "sum": 13,
+    "cells": [
+     25,
+     34,
+     43
+    ]
+   }
+  ]
+ }
+}

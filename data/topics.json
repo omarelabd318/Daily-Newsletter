@@ -14,8 +14,8 @@
    "drivers": [
     "oil"
    ],
-   "now": "Iran hit at least eight oil tankers in 24 hours on December 16 and 17, the most since the war began, and foreign ministers from eight countries, including Egypt, called in Berlin on December 18 for an end to attacks on shipping in Hormuz and the Bab el-Mandeb. Qatar is still mediating, and the next round of talks is due in Egypt early in 2027.",
-   "now_date": "2026-12-19"
+   "now": "Iran hit at least eight oil tankers on December 16 and 17, the most since the war began, and eight countries including Egypt called in Berlin for an end to attacks on shipping. Yemen's Houthis have since claimed strikes on Saudi power stations in Jazan and declared Saudi Red Sea ports targets, and a Houthi drone hit a gas company in Jeddah on December 20.",
+   "now_date": "2026-12-20"
   },
   {
    "id": "pound-cbe",
@@ -30,8 +30,8 @@
    "drivers": [
     "egp-rates"
    ],
-   "now": "The central bank held its overnight rates at 20% and 21% on December 17 against expectations of a one-point rise, and expects December inflation to rise before easing from early 2027. The one-year treasury bill yield reached 26.54% at the December 17 auction, the highest since March 2024, while the central bank's dollar rate held near 54.22.",
-   "now_date": "2026-12-19"
+   "now": "The central bank held its overnight rates at 20% and 21% on December 17, saying October's one-point rise keeps policy tight as the fuel price increase feeds through, and expects inflation to ease from the first quarter of 2027. The one-year treasury bill yield reached 26.54% at the December 17 auction, the highest since March 2024, while the Treasury raised only EGP 50.65 billion of a EGP 140 billion target. The central bank's dollar rate held at 54.22.",
+   "now_date": "2026-12-20"
   },
   {
    "id": "ai-chips",
@@ -46,8 +46,8 @@
    "drivers": [
     "ai-spending"
    ],
-   "now": "US stocks rose for a third day on December 18, with the Nasdaq up 5.5% for the week after Nvidia's near 12% jump on December 17. Anthropic's market value passed $2 trillion after a 12.8% gain on December 18.",
-   "now_date": "2026-12-19"
+   "now": "US stocks rose for a third day on December 18, with the S&P 500 up about 3.3% and the Nasdaq 100 about 5.8% for the week, and Anthropic's market value passed $2 trillion. Nvidia told Congress its board consulted senior Trump administration officials before reinstating Jensen Huang as chief executive.",
+   "now_date": "2026-12-20"
   },
   {
    "id": "us-midterms",
@@ -103,8 +103,8 @@
     ]
    ],
    "drivers": [],
-   "now": "Egypt's 48-month IMF program expired on December 15 after a final $2.3 billion was released, and net international reserves stand at a record $57.6 billion. The government has said it prefers technical support to a new loan.",
-   "now_date": "2026-12-19"
+   "now": "Egypt's 48-month IMF program expired on December 15 after a final $2.3 billion was released, and net international reserves stand at a record $57.6 billion. The government prefers cheaper financing to a new loan: the African Development Bank approved a $500 million budget support loan, and Finance Minister Ahmed Kouchouk plans $2-3 billion of international bonds between January and June 2027.",
+   "now_date": "2026-12-20"
   },
   {
    "id": "gaza-lebanon",
@@ -112,8 +112,8 @@
    "match": "\\b(Gaza|Hamas|Hezbollah|Lebanon|Lebanese)\\b",
    "related": [],
    "drivers": [],
-   "now": "The UN Security Council voted on December 18 to give UNIFIL a limited role during a withdrawal from Lebanon to be completed by December 31, 2027. Egypt signed a deal on December 17 to train a new Gaza police force, which Israeli Prime Minister Gadi Eisenkot approved while ruling out an early Israeli withdrawal from Gaza.",
-   "now_date": "2026-12-19"
+   "now": "The UN Security Council voted on December 18 to give UNIFIL a limited role during a withdrawal from Lebanon to be completed by December 31, 2027. Israeli Prime Minister Gadi Eisenkot, who has ruled out an early withdrawal from Gaza, meets President Trump at Mar-a-Lago on December 22, as Netanyahu leads protests to bring down his government.",
+   "now_date": "2026-12-20"
   },
   {
    "id": "oil",
@@ -128,8 +128,8 @@
    "drivers": [
     "oil"
    ],
-   "now": "Brent settled near $90.02 on December 18, up about 6% on the week, after Iran hit at least eight tankers in a day and eight foreign ministers meeting in Berlin called for an end to attacks on shipping. Prices near $90 keep pressure on Egypt's import bill and fuel subsidies.",
-   "now_date": "2026-12-19"
+   "now": "Brent settled at $90.02 on December 18, up about 6% on the week after Iran's attacks on tankers, and up about 48% this year. Houthi threats against Saudi Red Sea ports add a new risk to supplies.",
+   "now_date": "2026-12-20"
   },
   {
    "id": "saudi-deployment",
@@ -151,6 +151,106 @@
   }
  ],
  "stories": [
+  {
+   "ed": "2026-12-20",
+   "id": "story-why-rates-held",
+   "lead": "Why rates held",
+   "sec": "Markets",
+   "text": "The central bank's statement after its December 17 hold at 20% and 21% said the one-point October rise keeps policy tight enough as the fuel price increase feeds through, with disinflation expected from the first quarter of 2027. Four of…",
+   "topics": [
+    "pound-cbe"
+   ],
+   "added": [
+    "pound-cbe"
+   ],
+   "removed": []
+  },
+  {
+   "ed": "2026-12-20",
+   "id": "story-oil-gold-and-bitcoin",
+   "lead": "Oil, gold and Bitcoin",
+   "sec": "Markets",
+   "text": "Brent settled at $90.02 on Friday, up about 6% on the week after Iran's attacks on tankers, a cost that feeds into Egypt's fuel import bill. Gold fell 1.5% to $3,677.90 as yields rose, and Bitcoin traded near $46,560 (unconfirmed), down…",
+   "topics": [
+    "oil"
+   ],
+   "added": [
+    "oil"
+   ],
+   "removed": []
+  },
+  {
+   "ed": "2026-12-20",
+   "id": "story-nvidia-and-the-white-house",
+   "lead": "Nvidia and the White House",
+   "sec": "In Other News",
+   "text": "Nvidia's board consulted senior Trump administration officials, including Treasury Secretary Scott Bessent, before reinstating Jensen Huang as chief executive, according to a company letter to Congress reported by MS NOW and NBC News.",
+   "topics": [
+    "ai-chips"
+   ]
+  },
+  {
+   "ed": "2026-12-20",
+   "id": "story-houthis-target-saudi-ports",
+   "lead": "Houthis target Saudi ports",
+   "sec": "Regional and Gulf",
+   "text": "Yemen's Houthis urged the evacuation of Saudi Red Sea ports on Saturday and declared them targets, after claiming strikes on power stations in the Jazan region. Saudi Arabia confirmed a hit on the Al Madaya station, and the Saudi-led…",
+   "topics": [
+    "iran-war"
+   ],
+   "added": [
+    "iran-war"
+   ],
+   "removed": []
+  },
+  {
+   "ed": "2026-12-20",
+   "id": "story-eurobond-plan",
+   "lead": "Eurobond plan",
+   "sec": "Markets",
+   "text": "Egypt aims to raise $2 billion to $3 billion from international bonds in two or three issues between January and June 2027, Finance Minister Ahmed Kouchouk said, after about $1 billion in the first half of the fiscal year. Al-Shorouk and…",
+   "topics": [
+    "imf"
+   ],
+   "added": [
+    "imf"
+   ],
+   "removed": []
+  },
+  {
+   "ed": "2026-12-20",
+   "id": "story-eisenkot-meets-trump",
+   "lead": "Eisenkot meets Trump",
+   "sec": "Regional and Gulf",
+   "text": "Eisenkot will meet Trump at Mar-a-Lago on Tuesday, December 22, at 4pm local time, earlier than the January date Israel had sought, Axios reported. Iran, Gaza, Lebanon, Syria and Saudi normalization are on the agenda.",
+   "topics": [
+    "gaza-lebanon"
+   ]
+  },
+  {
+   "ed": "2026-12-20",
+   "id": "story-bills-under-pressure",
+   "lead": "Bills under pressure",
+   "sec": "Markets",
+   "text": "The Treasury offers EGP 150 billion of 91-day and 273-day bills on Sunday. At Thursday's auction it raised only EGP 50.65 billion of a EGP 140 billion target despite bids above EGP 187 billion, rejecting offers it saw as too costly, even…",
+   "topics": [
+    "pound-cbe"
+   ],
+   "added": [
+    "pound-cbe"
+   ],
+   "removed": []
+  },
+  {
+   "ed": "2026-12-20",
+   "id": "story-african-development-bank-loan",
+   "lead": "African Development Bank loan",
+   "sec": "Egypt News",
+   "text": "The African Development Bank approved a $500 million concessional loan as the first phase of a two-year budget support program, EnterpriseAM reported. The program ties the money to reforms, including raising tax revenue to 14.5% of GDP by…",
+   "topics": [
+    "imf"
+   ]
+  },
   {
    "ed": "2026-12-19-recap",
    "id": "story-wall-street-s-third-day-up",
