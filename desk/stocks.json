@@ -178,6 +178,12 @@
    "sector": "Real estate",
    "news": [
     {
+     "date": "2026-12-19",
+     "text": "Opened Noor, its third city after Al Rehab and Madinaty, on about 5,000 feddans in Capital Gardens with Prime Minister Mostafa Madbouly; about EGP 240bn has been invested over four years in partnership with the state.",
+     "source": "Egypt Today",
+     "url": "https://www.egypttoday.com/Article/1/151218/Egypt-opens-Noor-residential-city-with-LE-240B-in-investments"
+    },
+    {
      "date": "2026-12-17",
      "text": "Rose 3.1% to EGP 83.80, leading real estate on short selling's first day, though it lost 4.4% on the week.",
      "source": "Daily Forex",
@@ -1307,6 +1313,12 @@
    },
    "news": [
     {
+     "date": "2026-12-20",
+     "text": "Electra Investment Holding sold 53.48m shares, 2.5% of the company, for EGP 5.76bn at an average EGP 107.71, cutting its stake from 18.87% to 16.37%, a disclosure published on Sunday showed; the stock closed at EGP 111.00 on December 17.",
+     "source": "Youm7",
+     "url": "https://www.youm7.com/story/2026/12/20/صفقة-بـ5-8-مليار-جنيه-إلكترا-تتخارج-جزئيًا-من-السويدي/7661736"
+    },
+    {
      "date": "2026-11-27",
      "text": "Elsewedy Cables Qatar, its joint venture with Aamal, won a contract above QAR500m from Kahramaa for the 400kV Semaisma-8 substation, part of a QAR3bn-plus package.",
      "source": "Ad-hoc News",
@@ -1684,6 +1696,12 @@
     ]
    },
    "news": [
+    {
+     "date": "2026-12-20",
+     "text": "EFG Hermes arranged Saib Bank's first bond, EGP 5bn over three years under a EGP 20bn program, rated A+ by MERIS.",
+     "source": "Al Mal",
+     "url": "https://almalnews.com/2155060/بنك-saib-يصدر-سندات-بقيمة-5-مليارات/"
+    },
     {
      "date": "2026-12-13",
      "text": "EFG Hermes is advising loyalty technology group Dsquares on a planned float of 30% of its shares on the EGX in the second half of 2027.",
@@ -2995,7 +3013,32 @@
      "source": "Yahoo Finance",
      "url": "https://finance.yahoo.com/markets/article/jpmorgan-visa-and-mastercard-disclose-cyberattack-on-third-party-vendors-190314490.html"
     }
-   ]
+   ],
+   "brief": {
+    "written": "2026-12-20",
+    "business": "The largest US bank, earning from lending and deposits, investment banking and trading, and asset and wealth management. Third-quarter 2026 net income rose 6% to $15.3bn, or $5.57 a share, on managed revenue of $50.9bn, up 8%.",
+    "drivers": [
+     {
+      "name": "Deals and trading",
+      "text": "Investment banking and equities trading drove the third quarter, while Bloomberg reported a surprise fall in fixed-income trading revenue."
+     },
+     {
+      "name": "Securities losses",
+      "text": "$658m of net investment securities losses cut third-quarter earnings to $5.57 a share from $5.75 without them, the figure analysts had expected."
+     },
+     {
+      "name": "Rates",
+      "text": "With the 10-year Treasury yield at 4.98% and a January Fed hike about 85% priced, deposit costs and loan demand set its interest income."
+     }
+    ],
+    "value": "About 13 times the last 12 months' earnings of $23.06 a share, against an average analysts' target of $370, about 22% above Friday's $304.23 close. The catch: that gap assumes deal and trading fees hold up as rates rise.",
+    "risks": [
+     "Higher Fed rates that lift deposit costs and slow loan demand, with a January hike about 85% priced.",
+     "Another fall in fixed-income trading, which surprised on the downside in the third quarter.",
+     "Vendor and cyber risk: a breach at a third-party vendor exposed some customer names and emails in November."
+    ],
+    "change": "Its fourth-quarter results in January: earnings below the third quarter's $5.75 a share before securities losses, or another fall in fixed-income trading, would weaken the case for the $370 target."
+   }
   },
   "BRK.B": {
    "sector": "Conglomerate",
@@ -3071,6 +3114,31 @@
     "thesis": "The buybacks matter more than the headline fall: Berkshire is buying its own shares, which puts a floor under the stock.",
     "source": "Berkshire Hathaway (Business Wire via Morningstar)",
     "url": "https://www.morningstar.com/news/business-wire/20261107409212/berkshire-hathaway-inc-news-release"
+   },
+   "brief": {
+    "written": "2026-12-20",
+    "business": "A conglomerate of insurance, the BNSF railroad, utilities, manufacturing and retail businesses, with a large stock portfolio. Third-quarter operating earnings fell 5.8% to $12.71bn as insurance underwriting weakened.",
+    "drivers": [
+     {
+      "name": "Insurance",
+      "text": "Weaker underwriting was the main reason operating earnings fell to $12.71bn from $13.49bn a year earlier; nine-month operating earnings still rose to $37.03bn from $34.29bn."
+     },
+     {
+      "name": "Investment gains",
+      "text": "Gains shrank to $9.4bn from $17.3bn, cutting net earnings attributable to shareholders 28% to $22.11bn; they swing with the stock market."
+     },
+     {
+      "name": "Buybacks and cash",
+      "text": "It bought back $9.6bn of stock in the third quarter and about $2bn more in October; cash reached $356.9bn."
+     }
+    ],
+    "value": "About 16 times the last 12 months' earnings of $35.83 a share and 1.6 times book value, against an average analysts' target of $582.50, about 1% above Friday's $576.17 close. The catch: reported profit swings with investment gains, so operating earnings and buybacks are the better guide.",
+    "risks": [
+     "Weaker insurance underwriting, which already cut third-quarter operating earnings 5.8%.",
+     "A stock-market fall, which turns investment gains into losses and cuts reported profit and book value.",
+     "Its $356.9bn of cash earning less if rates fall, or staying idle with no large deal."
+    ],
+    "change": "Its fourth-quarter results: operating earnings back above a year earlier, or buybacks stopping, would change the view; the analysts' target leaves little room above the price."
    }
   },
   "WMT": {
@@ -3418,6 +3486,12 @@
     ]
    },
    "news": [
+    {
+     "date": "2026-12-20",
+     "text": "The FRA cleared its disclosure on raising issued capital to EGP 4.43bn through EGP 2.494bn of bonus shares, about 1.38 for each share held; it also proposes raising authorized capital to EGP 8bn from EGP 4bn.",
+     "source": "YouLyou",
+     "url": "https://www.youlyou.com/123261"
+    },
     {
      "date": "2026-11-13",
      "text": "Its chairman told Asharq Bloomberg it aims to enter Lebanon in 2027 with government-payment systems; no contract value was given.",

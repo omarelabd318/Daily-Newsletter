@@ -27,7 +27,15 @@
     }
    ],
    "driver": "dollar-inflows",
-   "updates": []
+   "updates": [
+    {
+     "date": "2026-12-20",
+     "text": "Finance Minister Ahmed Kouchouk said Egypt plans $2–3bn of international bonds between January and June 2027, and the AfDB approved a $500m concessional loan: more dollar funding behind the pound, though at US yields near 5%.",
+     "source": "Al-Shorouk",
+     "url": "https://www.shorouknews.com/mobile/news/view.aspx?cdate=19122026&id=99771fb0-2c2b-4adf-a541-b8f9315c9590",
+     "effect": "supports"
+    }
+   ]
   },
   {
    "id": "2026-12-06-brent-below-100",
@@ -90,6 +98,13 @@
      "text": "Iran hit at least eight tankers in 24 hours on December 16 and 17, the most in a day since the war began; Brent rose about 6% on the week to $90.02, narrowing the room below $100.",
      "source": "TradingNEWS",
      "url": "https://www.tradingnews.com/news/oil-price-forecast-wti-slips-to-80-36-brent-to-88-47-85-and-93-usd-targets-on-tanker-strikes",
+     "effect": "against"
+    },
+    {
+     "date": "2026-12-20",
+     "text": "The Houthis declared Saudi Arabia's Red Sea ports targets on December 19 after claiming strikes on three power stations in Jazan, a new risk to supply on top of Iran's tanker attacks.",
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/19/houthis-claim-strikes-on-saudi-power-stations-urge-port-evacuations",
      "effect": "against"
     }
    ]
