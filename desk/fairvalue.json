@@ -1,25 +1,25 @@
 {
  "note": "The desk's fair values for EGX stocks, against the rest of the EGX. Figures are rebuilt by fetch_fairvalue.py; `judgement` (normalised earnings, brokers' fair values and the desk's note per stock) is written by the run and kept.",
- "asOf": "2026-12-19",
- "count": 55,
+ "asOf": "2026-12-20",
+ "count": 54,
  "cur": "EGP",
- "k": 17.0,
- "kBanks": 24.5,
+ "k": 17.2,
+ "kBanks": 24.3,
  "g": 10.0,
- "roeMedian": 27.3,
+ "roeMedian": 27.5,
  "peMedian": 9.0,
  "groupPE": {
   "Banks": 4.7,
-  "Consumer": 11.2,
-  "Healthcare": 22.6,
+  "Consumer": 10.9,
+  "Healthcare": 22.9,
   "Industrials": 11.1,
-  "Materials": 7.1,
-  "Real estate": 8.5,
-  "Technology": 14.4
+  "Materials": 6.8,
+  "Real estate": 8.7,
+  "Technology": 14.5
  },
  "market": {
-  "medianPE": 8.5,
-  "earningsYield": 11.8,
+  "medianPE": 8.6,
+  "earningsYield": 11.6,
   "tbillAfterTax": 21.23,
   "tbillKey": "tbill_364",
   "tbillDate": "2026-12-18"
@@ -34,7 +34,7 @@
    "sector": "Oil refining",
    "price": 10.5,
    "cap": 13560750000,
-   "traded": 79434317,
+   "traded": 77671623,
    "eps": 2.67,
    "epsNorm": 2.67,
    "epsBasis": "12 months",
@@ -44,24 +44,24 @@
    "roe": 55.3,
    "dy": 11.4,
    "tilt": 1.204,
-   "roeS": 44.1,
-   "fair": 21.94,
-   "upside": 109.0,
+   "roeS": 44.2,
+   "fair": 21.47,
+   "upside": 104.5,
    "est": {
-    "earnings": 24.33,
-    "assets": 28.7,
-    "analysts": 12.01
+    "earnings": 23.65,
+    "assets": 28.04,
+    "analysts": 11.99
    },
-   "peFair": 9.1,
+   "peFair": 8.9,
    "pe": 3.9,
    "pb": 1.8,
    "confidence": "low",
    "target": 12.7,
    "below200": false,
-   "perf6m": 33.8,
-   "rsi": 24,
-   "d1": -0.1,
-   "m1": -21.41,
+   "perf6m": 36.9,
+   "rsi": 28,
+   "d1": 1.33,
+   "m1": -19.76,
    "grades": {
     "profitability": "Good",
     "growth": "Great",
@@ -78,9 +78,9 @@
    "egx30": false,
    "group": "Real estate",
    "sector": "Finance",
-   "price": 5.86,
+   "price": 5.98,
    "cap": 12511100285,
-   "traded": 20420429,
+   "traded": 20130880,
    "eps": 1.32,
    "epsNorm": 1.32,
    "epsBasis": "12 months",
@@ -89,25 +89,25 @@
    "stale": false,
    "roe": 22.4,
    "dy": 2.6,
-   "tilt": 0.936,
-   "roeS": 24.3,
-   "fair": 11.36,
-   "upside": 93.8,
+   "tilt": 0.932,
+   "roeS": 24.4,
+   "fair": 11.33,
+   "upside": 89.5,
    "est": {
-    "earnings": 10.66,
-    "assets": 12.91,
-    "analysts": 10.75
+    "earnings": 10.79,
+    "assets": 12.67,
+    "analysts": 10.73
    },
-   "peFair": 8.1,
-   "pe": 4.4,
-   "pb": 0.9,
+   "peFair": 8.2,
+   "pe": 4.5,
+   "pb": 1.0,
    "confidence": "high",
    "target": 12.3,
    "below200": true,
-   "perf6m": -19.7,
-   "rsi": 33,
-   "d1": -1.01,
-   "m1": -13.7,
+   "perf6m": -17.4,
+   "rsi": 38,
+   "d1": 2.05,
+   "m1": -8.84,
    "grades": {
     "profitability": "Good",
     "growth": "Great",
@@ -124,9 +124,9 @@
    "egx30": false,
    "group": "Real estate",
    "sector": "Consumer Durables",
-   "price": 22.8,
+   "price": 23.16,
    "cap": 15164444537,
-   "traded": 15192150,
+   "traded": 14932557,
    "eps": 4.76,
    "epsNorm": 4.76,
    "epsBasis": "12 months",
@@ -135,25 +135,25 @@
    "stale": false,
    "roe": 15.8,
    "dy": 6.6,
-   "tilt": 0.977,
-   "roeS": 20.4,
-   "fair": 40.73,
-   "upside": 78.6,
+   "tilt": 0.973,
+   "roeS": 20.5,
+   "fair": 40.69,
+   "upside": 75.7,
    "est": {
-    "earnings": 40.19,
-    "assets": 48.52,
-    "analysts": 33.67
+    "earnings": 40.7,
+    "assets": 47.76,
+    "analysts": 33.61
    },
-   "peFair": 8.4,
-   "pe": 4.8,
+   "peFair": 8.5,
+   "pe": 4.9,
    "pb": 0.7,
    "confidence": "medium",
    "target": 37.2,
    "below200": true,
-   "perf6m": -1.6,
-   "rsi": 36,
-   "d1": 2.24,
-   "m1": -12.1,
+   "perf6m": 0.1,
+   "rsi": 42,
+   "d1": 1.58,
+   "m1": -7.66,
    "grades": {
     "profitability": "Fair",
     "growth": "Good",
@@ -170,7 +170,7 @@
    "sector": "Fertilizers",
    "price": 68.9,
    "cap": 86943239889,
-   "traded": 143092873,
+   "traded": 137773200,
    "eps": 13.32,
    "epsNorm": 13.32,
    "epsBasis": "12 months",
@@ -180,24 +180,24 @@
    "roe": 52.1,
    "dy": 12.0,
    "tilt": 1.083,
-   "roeS": 42.2,
-   "fair": 102.0,
-   "upside": 48.1,
+   "roeS": 42.3,
+   "fair": 99.98,
+   "upside": 45.1,
    "est": {
-    "earnings": 109.16,
-    "assets": 117.85,
-    "analysts": 76.75
+    "earnings": 106.14,
+    "assets": 115.15,
+    "analysts": 76.61
    },
-   "peFair": 8.2,
+   "peFair": 8.0,
    "pe": 5.2,
    "pb": 2.7,
    "confidence": "medium",
    "target": 80.5,
    "below200": true,
-   "perf6m": -3.2,
-   "rsi": 39,
-   "d1": 1.31,
-   "m1": -10.64,
+   "perf6m": 1.2,
+   "rsi": 40,
+   "d1": 0.73,
+   "m1": -8.94,
    "grades": {
     "profitability": "Excellent",
     "growth": "Weak",
@@ -214,9 +214,9 @@
    "egx30": true,
    "group": "Real estate",
    "sector": "Consumer Durables",
-   "price": 10,
+   "price": 10.15,
    "cap": 36501306152,
-   "traded": 85030614,
+   "traded": 83998940,
    "eps": 1.59,
    "epsNorm": 1.59,
    "epsBasis": "12 months",
@@ -225,25 +225,25 @@
    "stale": false,
    "roe": 32.7,
    "dy": 1.2,
-   "tilt": 1.005,
-   "roeS": 30.5,
-   "fair": 14.75,
-   "upside": 47.5,
+   "tilt": 0.998,
+   "roeS": 30.7,
+   "fair": 14.51,
+   "upside": 43.0,
    "est": {
-    "earnings": 13.83,
-    "assets": 16.44,
-    "analysts": 14.3
+    "earnings": 13.96,
+    "assets": 16.1,
+    "analysts": 13.67
    },
-   "peFair": 8.7,
-   "pe": 6.3,
+   "peFair": 8.8,
+   "pe": 6.4,
    "pb": 1.8,
    "confidence": "high",
-   "target": 16.6,
+   "target": 15.8,
    "below200": true,
-   "perf6m": -13.6,
-   "rsi": 40,
-   "d1": 1.01,
-   "m1": -4.49,
+   "perf6m": -16.2,
+   "rsi": 43,
+   "d1": 1.5,
+   "m1": -1.55,
    "grades": {
     "profitability": "Good",
     "growth": "Good",
@@ -260,9 +260,9 @@
    "egx30": false,
    "group": "Banks",
    "sector": "Finance",
-   "price": 12.94,
+   "price": 13,
    "cap": 23291999245,
-   "traded": 13669989,
+   "traded": 12789446,
    "eps": 3.64,
    "epsNorm": 3.64,
    "epsBasis": "12 months",
@@ -271,14 +271,14 @@
    "stale": false,
    "roe": 25.6,
    "dy": 0,
-   "tilt": 0.979,
-   "roeS": 26.3,
-   "fair": 18.45,
-   "upside": 42.6,
+   "tilt": 0.971,
+   "roeS": 26.4,
+   "fair": 18.5,
+   "upside": 42.3,
    "est": {
-    "earnings": 20.54,
-    "assets": 17.76,
-    "analysts": 14.26
+    "earnings": 20.39,
+    "assets": 18.08,
+    "analysts": 14.28
    },
    "peFair": 5.6,
    "pe": 3.6,
@@ -286,10 +286,10 @@
    "confidence": "medium",
    "target": 17.8,
    "below200": true,
-   "perf6m": -8.2,
-   "rsi": 31,
-   "d1": -1.22,
-   "m1": -11.61,
+   "perf6m": -6.7,
+   "rsi": 33,
+   "d1": 0.46,
+   "m1": -11.44,
    "grades": {
     "profitability": "Great",
     "growth": "Fair",
@@ -308,7 +308,7 @@
    "sector": "Real estate",
    "price": 12.0,
    "cap": 65363156250,
-   "traded": 49050054,
+   "traded": 47813688,
    "eps": 2.04,
    "epsNorm": 2.04,
    "epsBasis": "12 months",
@@ -318,76 +318,30 @@
    "roe": 14.6,
    "dy": 0,
    "tilt": 0.917,
-   "roeS": 19.7,
-   "fair": 16.95,
-   "upside": 41.3,
+   "roeS": 19.8,
+   "fair": 16.97,
+   "upside": 41.4,
    "est": {
-    "earnings": 16.15,
-    "assets": 19.35,
-    "analysts": 14.28
+    "earnings": 16.42,
+    "assets": 19.06,
+    "analysts": 14.26
    },
-   "peFair": 7.9,
+   "peFair": 8.1,
    "pe": 5.9,
    "pb": 0.9,
-   "confidence": "medium",
+   "confidence": "high",
    "target": 16.7,
    "below200": false,
-   "perf6m": -4,
-   "rsi": 40,
-   "d1": 0,
-   "m1": -6.25,
+   "perf6m": 3.5,
+   "rsi": 46,
+   "d1": 1.83,
+   "m1": -2.32,
    "grades": {
     "profitability": "Weak",
     "growth": null,
     "health": "Great",
     "cash": null
    }
-  },
-  {
-   "t": "EGAL",
-   "name": "Egypt Aluminum",
-   "desk": true,
-   "egx30": true,
-   "group": "Materials",
-   "sector": "Metals",
-   "price": 269.73,
-   "cap": 111263629532,
-   "traded": 50479862,
-   "eps": 43.65,
-   "epsNorm": 43.65,
-   "epsBasis": "12 months",
-   "bvps": 82.16,
-   "period": "2026-09-30",
-   "stale": false,
-   "roe": 55.1,
-   "dy": 5.9,
-   "tilt": 1.138,
-   "roeS": 43.9,
-   "fair": 377.5,
-   "upside": 39.9,
-   "est": {
-    "earnings": 375.88,
-    "assets": 399.67,
-    "analysts": 357.42
-   },
-   "peFair": 8.6,
-   "pe": 6.2,
-   "pb": 3.3,
-   "confidence": "high",
-   "target": 396.9,
-   "below200": true,
-   "perf6m": -9.8,
-   "rsi": 26,
-   "d1": 0.23,
-   "m1": -17.51,
-   "grades": {
-    "profitability": "Great",
-    "growth": "Good",
-    "health": "Great",
-    "cash": "Excellent"
-   },
-   "note": "Cheap on earnings made at a high aluminium price, so the gap narrows if the metal falls. The state is weighing a stake sale and the real free float is near 3%.",
-   "noted": "2026-11-11"
   },
   {
    "t": "ETEL",
@@ -398,7 +352,7 @@
    "sector": "Telecoms",
    "price": 143.0,
    "cap": 244111246704,
-   "traded": 444801705,
+   "traded": 442003748,
    "eps": 17.56,
    "epsNorm": 17.56,
    "epsBasis": "12 months",
@@ -407,25 +361,25 @@
    "stale": false,
    "roe": 42.3,
    "dy": 1.0,
-   "tilt": 1.123,
-   "roeS": 36.3,
-   "fair": 197.8,
-   "upside": 38.3,
+   "tilt": 1.116,
+   "roeS": 36.4,
+   "fair": 196.2,
+   "upside": 37.2,
    "est": {
-    "earnings": 257.81,
-    "assets": 182.47,
-    "analysts": 132.95
+    "earnings": 257.05,
+    "assets": 178.43,
+    "analysts": 132.73
    },
-   "peFair": 14.7,
+   "peFair": 14.6,
    "pe": 8.1,
    "pb": 3.0,
    "confidence": "low",
    "target": 154.1,
    "below200": false,
-   "perf6m": 53.8,
-   "rsi": 62,
-   "d1": 4,
-   "m1": 0,
+   "perf6m": 51.1,
+   "rsi": 63,
+   "d1": 0.56,
+   "m1": 1.3,
    "grades": {
     "profitability": "Great",
     "growth": "Good",
@@ -436,15 +390,61 @@
    "noted": "2026-11-11"
   },
   {
+   "t": "EGAL",
+   "name": "Egypt Aluminum",
+   "desk": true,
+   "egx30": true,
+   "group": "Materials",
+   "sector": "Metals",
+   "price": 269.73,
+   "cap": 111263629532,
+   "traded": 48005781,
+   "eps": 43.65,
+   "epsNorm": 43.65,
+   "epsBasis": "12 months",
+   "bvps": 82.16,
+   "period": "2026-09-30",
+   "stale": false,
+   "roe": 55.1,
+   "dy": 5.9,
+   "tilt": 1.132,
+   "roeS": 44.1,
+   "fair": 369.6,
+   "upside": 37.0,
+   "est": {
+    "earnings": 363.56,
+    "assets": 390.44,
+    "analysts": 356.81
+   },
+   "peFair": 8.3,
+   "pe": 6.2,
+   "pb": 3.3,
+   "confidence": "high",
+   "target": 396.9,
+   "below200": true,
+   "perf6m": -7.7,
+   "rsi": 31,
+   "d1": 1.23,
+   "m1": -11.13,
+   "grades": {
+    "profitability": "Great",
+    "growth": "Good",
+    "health": "Excellent",
+    "cash": "Excellent"
+   },
+   "note": "Cheap on earnings made at a high aluminium price, so the gap narrows if the metal falls. The state is weighing a stake sale and the real free float is near 3%.",
+   "noted": "2026-11-11"
+  },
+  {
    "t": "ENGC",
    "name": "Industrial Engineering Co. for Construction & Development",
    "desk": false,
    "egx30": false,
    "group": "Industrials",
    "sector": "Producer Manufacturing",
-   "price": 32.86,
+   "price": 33.59,
    "cap": 4781130089,
-   "traded": 12484127,
+   "traded": 12487518,
    "eps": 4.69,
    "epsNorm": 4.69,
    "epsBasis": "12 months",
@@ -453,29 +453,29 @@
    "stale": false,
    "roe": 25.1,
    "dy": 0,
-   "tilt": 0.882,
-   "roeS": 26.0,
-   "fair": 45.05,
-   "upside": 37.1,
+   "tilt": 0.879,
+   "roeS": 26.1,
+   "fair": 44.61,
+   "upside": 32.8,
    "est": {
-    "earnings": 43.83,
-    "assets": 46.68
+    "earnings": 43.73,
+    "assets": 45.77
    },
    "peFair": 9.3,
-   "pe": 7.0,
+   "pe": 7.2,
    "pb": 1.6,
    "confidence": "medium",
    "target": null,
    "below200": true,
-   "perf6m": -8.0,
-   "rsi": 33,
-   "d1": 0.06,
-   "m1": -17.87,
+   "perf6m": -9.2,
+   "rsi": 38,
+   "d1": 2.22,
+   "m1": -13.87,
    "grades": {
     "profitability": "Fair",
     "growth": "Weak",
     "health": "Fair",
-    "cash": "Fair"
+    "cash": "Good"
    }
   },
   {
@@ -485,9 +485,9 @@
    "egx30": true,
    "group": "Materials",
    "sector": "Non-Energy Minerals",
-   "price": 163.57,
+   "price": 165.5,
    "cap": 15702720703,
-   "traded": 31980977,
+   "traded": 31191024,
    "eps": 26.61,
    "epsNorm": 26.61,
    "epsBasis": "12 months",
@@ -496,25 +496,25 @@
    "stale": false,
    "roe": 71.7,
    "dy": 6.1,
-   "tilt": 1.181,
+   "tilt": 1.175,
    "roeS": 45.0,
-   "fair": 223.6,
-   "upside": 36.7,
+   "fair": 217.8,
+   "upside": 31.6,
    "est": {
-    "earnings": 237.78,
-    "assets": 222.61,
-    "analysts": 187.53
+    "earnings": 230.03,
+    "assets": 216.74,
+    "analysts": 187.21
    },
-   "peFair": 8.9,
-   "pe": 6.1,
+   "peFair": 8.6,
+   "pe": 6.2,
    "pb": 3.7,
    "confidence": "high",
    "target": 207.9,
    "below200": true,
-   "perf6m": -7.5,
-   "rsi": 38,
-   "d1": 0.96,
-   "m1": -12.59,
+   "perf6m": -5.7,
+   "rsi": 41,
+   "d1": 1.18,
+   "m1": -6.29,
    "grades": {
     "profitability": "Great",
     "growth": "Great",
@@ -531,7 +531,7 @@
    "sector": "Fertilizers",
    "price": 35.17,
    "cap": 100872483357,
-   "traded": 139514002,
+   "traded": 133524202,
    "eps": 5.46,
    "epsNorm": 5.46,
    "epsBasis": "12 months",
@@ -540,25 +540,25 @@
    "stale": false,
    "roe": 34.2,
    "dy": 11.2,
-   "tilt": 1.147,
-   "roeS": 31.4,
-   "fair": 46.04,
-   "upside": 30.9,
+   "tilt": 1.146,
+   "roeS": 31.5,
+   "fair": 45.16,
+   "upside": 28.4,
    "est": {
-    "earnings": 47.39,
-    "assets": 50.57,
-    "analysts": 39.73
+    "earnings": 46.04,
+    "assets": 49.5,
+    "analysts": 39.66
    },
-   "peFair": 8.7,
+   "peFair": 8.4,
    "pe": 6.4,
    "pb": 2.1,
    "confidence": "high",
    "target": 42.0,
    "below200": true,
-   "perf6m": -5.4,
-   "rsi": 36,
-   "d1": 0.49,
-   "m1": -9.89,
+   "perf6m": 1.5,
+   "rsi": 40,
+   "d1": 1.56,
+   "m1": -6.42,
    "grades": {
     "profitability": "Great",
     "growth": "Excellent",
@@ -569,146 +569,15 @@
    "noted": "2026-11-11"
   },
   {
-   "t": "SCEM",
-   "name": "Sinai Cement Co.",
-   "desk": false,
-   "egx30": false,
-   "group": "Materials",
-   "sector": "Non-Energy Minerals",
-   "price": 84,
-   "cap": 21908247437,
-   "traded": 42550575,
-   "eps": 11.84,
-   "epsNorm": 11.84,
-   "epsBasis": "12 months",
-   "bvps": 29.00648,
-   "period": "2026-06-30",
-   "stale": false,
-   "roe": 51.3,
-   "dy": 0,
-   "tilt": 1.027,
-   "roeS": 41.7,
-   "fair": 109.0,
-   "upside": 29.8,
-   "est": {
-    "earnings": 91.99,
-    "assets": 131.68
-   },
-   "peFair": 7.8,
-   "pe": 7.1,
-   "pb": 2.9,
-   "confidence": "medium",
-   "target": null,
-   "below200": false,
-   "perf6m": 35.1,
-   "rsi": 33,
-   "d1": -0.01,
-   "m1": -16.43,
-   "grades": {
-    "profitability": "Great",
-    "growth": "Good",
-    "health": "Excellent",
-    "cash": "Great"
-   }
-  },
-  {
-   "t": "ARCC",
-   "name": "Arabian Cement Company",
-   "desk": false,
-   "egx30": false,
-   "group": "Materials",
-   "sector": "Non-Energy Minerals",
-   "price": 59.24,
-   "cap": 22207147280,
-   "traded": 29711597,
-   "eps": 9.49,
-   "epsNorm": 9.49,
-   "epsBasis": "last full year",
-   "bvps": 15.09298,
-   "period": "2026-09-30",
-   "stale": false,
-   "roe": 62.9,
-   "dy": 5.0,
-   "tilt": 1.11,
-   "roeS": 45.0,
-   "fair": 76.72,
-   "upside": 29.5,
-   "est": {
-    "earnings": 79.74,
-    "assets": 75.71,
-    "analysts": 73.7
-   },
-   "peFair": 8.4,
-   "pe": 6.2,
-   "pb": 3.9,
-   "confidence": "high",
-   "target": 82.5,
-   "below200": true,
-   "perf6m": 5.6,
-   "rsi": 31,
-   "d1": 0.41,
-   "m1": -15.15,
-   "grades": {
-    "profitability": "Excellent",
-    "growth": "Great",
-    "health": "Great",
-    "cash": null
-   }
-  },
-  {
-   "t": "ISPH",
-   "name": "Ibnsina Pharma",
-   "desk": false,
-   "egx30": true,
-   "group": "Consumer",
-   "sector": "Distribution Services",
-   "price": 9.21,
-   "cap": 10315200043,
-   "traded": 40374707,
-   "eps": 0.97,
-   "epsNorm": 0.97,
-   "epsBasis": "12 months",
-   "bvps": 3.34998,
-   "period": "2026-09-30",
-   "stale": false,
-   "roe": 33.1,
-   "dy": 2.8,
-   "tilt": 1.075,
-   "roeS": 30.8,
-   "fair": 11.87,
-   "upside": 28.9,
-   "est": {
-    "earnings": 11.01,
-    "assets": 9.98,
-    "analysts": 14.92
-   },
-   "peFair": 11.4,
-   "pe": 9.5,
-   "pb": 2.7,
-   "confidence": "medium",
-   "target": 17.0,
-   "below200": true,
-   "perf6m": -23.7,
-   "rsi": 36,
-   "d1": 1.21,
-   "m1": -12.54,
-   "grades": {
-    "profitability": "Fair",
-    "growth": "Good",
-    "health": "Weak",
-    "cash": "Fair"
-   }
-  },
-  {
    "t": "ADIB",
    "name": "Abu Dhabi Islamic Bank-Egypt",
    "desk": false,
    "egx30": true,
    "group": "Banks",
    "sector": "Finance",
-   "price": 46.25,
+   "price": 46.46,
    "cap": 69375000000,
-   "traded": 49329692,
+   "traded": 47916998,
    "eps": 10.95,
    "epsNorm": 10.95,
    "epsBasis": "12 months",
@@ -717,14 +586,14 @@
    "stale": false,
    "roe": 37.4,
    "dy": 0,
-   "tilt": 1.066,
-   "roeS": 33.4,
-   "fair": 59.29,
-   "upside": 28.2,
+   "tilt": 1.059,
+   "roeS": 33.5,
+   "fair": 59.4,
+   "upside": 27.9,
    "est": {
-    "earnings": 67.26,
-    "assets": 51.0,
-    "analysts": 56.96
+    "earnings": 66.87,
+    "assets": 51.81,
+    "analysts": 57.03
    },
    "peFair": 6.1,
    "pe": 4.2,
@@ -732,10 +601,10 @@
    "confidence": "high",
    "target": 70.9,
    "below200": true,
-   "perf6m": -3.2,
-   "rsi": 47,
-   "d1": 4.35,
-   "m1": -5.15,
+   "perf6m": -0.3,
+   "rsi": 48,
+   "d1": 0.45,
+   "m1": -0.3,
    "grades": {
     "profitability": "Excellent",
     "growth": "Good",
@@ -752,7 +621,7 @@
    "sector": "Real estate",
    "price": 10.86,
    "cap": 31058668388,
-   "traded": 104007425,
+   "traded": 95163883,
    "eps": 1.43,
    "epsNorm": 1.43,
    "epsBasis": "12 months",
@@ -761,25 +630,25 @@
    "stale": false,
    "roe": 21.9,
    "dy": 0,
-   "tilt": 0.885,
-   "roeS": 24.1,
-   "fair": 13.88,
-   "upside": 27.8,
+   "tilt": 0.881,
+   "roeS": 24.2,
+   "fair": 13.85,
+   "upside": 27.5,
    "est": {
-    "earnings": 10.93,
-    "assets": 14.31,
-    "analysts": 17.39
+    "earnings": 11.06,
+    "assets": 14.04,
+    "analysts": 17.38
    },
-   "peFair": 7.6,
+   "peFair": 7.7,
    "pe": 7.6,
    "pb": 1.5,
    "confidence": "medium",
    "target": 15.7,
    "below200": true,
-   "perf6m": -31.3,
-   "rsi": 39,
-   "d1": 0.93,
-   "m1": -8.35,
+   "perf6m": -30.6,
+   "rsi": 43,
+   "d1": 1.29,
+   "m1": -4.35,
    "grades": {
     "profitability": "Fair",
     "growth": "Fair",
@@ -796,9 +665,9 @@
    "egx30": false,
    "group": "Banks",
    "sector": "Finance",
-   "price": 56.37,
+   "price": 56.5,
    "cap": 121467370098,
-   "traded": 10868027,
+   "traded": 10533685,
    "eps": 13.95,
    "epsNorm": 13.95,
    "epsBasis": "last full year",
@@ -809,11 +678,11 @@
    "dy": 3.5,
    "tilt": 1.0,
    "roeS": null,
-   "fair": 71.84,
-   "upside": 27.4,
+   "fair": 71.91,
+   "upside": 27.3,
    "est": {
-    "earnings": 80.38,
-    "analysts": 60.45
+    "earnings": 80.44,
+    "analysts": 60.53
    },
    "peFair": 5.8,
    "pe": 4.0,
@@ -821,10 +690,10 @@
    "confidence": "medium",
    "target": 73.1,
    "below200": false,
-   "perf6m": 5.8,
+   "perf6m": 5.6,
    "rsi": 54,
-   "d1": 2.86,
-   "m1": -0.23,
+   "d1": 0.23,
+   "m1": 0.77,
    "grades": {
     "profitability": null,
     "growth": "Weak",
@@ -841,7 +710,7 @@
    "sector": "Banks",
    "price": 5.11,
    "cap": 77927502036,
-   "traded": 102193903,
+   "traded": 97685491,
    "eps": 1.09,
    "epsNorm": 1.09,
    "epsBasis": "12 months",
@@ -852,11 +721,11 @@
    "dy": 0,
    "tilt": 1.0,
    "roeS": null,
-   "fair": 6.43,
-   "upside": 25.8,
+   "fair": 6.44,
+   "upside": 25.9,
    "est": {
     "earnings": 6.28,
-    "analysts": 6.83
+    "analysts": 6.84
    },
    "peFair": 5.8,
    "pe": 4.7,
@@ -864,15 +733,146 @@
    "confidence": "medium",
    "target": 8.5,
    "below200": false,
-   "perf6m": 27.8,
-   "rsi": 46,
-   "d1": 0.2,
-   "m1": -8.42,
+   "perf6m": 28.2,
+   "rsi": 47,
+   "d1": 0.39,
+   "m1": -6.39,
    "grades": {
     "profitability": null,
     "growth": null,
     "health": null,
     "cash": null
+   }
+  },
+  {
+   "t": "ARCC",
+   "name": "Arabian Cement Company",
+   "desk": false,
+   "egx30": false,
+   "group": "Materials",
+   "sector": "Non-Energy Minerals",
+   "price": 59.9,
+   "cap": 22207147280,
+   "traded": 29700065,
+   "eps": 9.49,
+   "epsNorm": 9.49,
+   "epsBasis": "last full year",
+   "bvps": 15.09298,
+   "period": "2026-09-30",
+   "stale": false,
+   "roe": 62.9,
+   "dy": 5.0,
+   "tilt": 1.109,
+   "roeS": 45.0,
+   "fair": 75.17,
+   "upside": 25.5,
+   "est": {
+    "earnings": 77.47,
+    "assets": 73.71,
+    "analysts": 73.57
+   },
+   "peFair": 8.2,
+   "pe": 6.3,
+   "pb": 4.0,
+   "confidence": "high",
+   "target": 82.5,
+   "below200": true,
+   "perf6m": 8.2,
+   "rsi": 34,
+   "d1": 1.11,
+   "m1": -12.49,
+   "grades": {
+    "profitability": "Excellent",
+    "growth": "Great",
+    "health": "Great",
+    "cash": null
+   }
+  },
+  {
+   "t": "ISPH",
+   "name": "Ibnsina Pharma",
+   "desk": false,
+   "egx30": true,
+   "group": "Consumer",
+   "sector": "Distribution Services",
+   "price": 9.35,
+   "cap": 10315200043,
+   "traded": 39815484,
+   "eps": 0.97,
+   "epsNorm": 0.97,
+   "epsBasis": "12 months",
+   "bvps": 3.34998,
+   "period": "2026-09-30",
+   "stale": false,
+   "roe": 33.1,
+   "dy": 2.8,
+   "tilt": 1.068,
+   "roeS": 30.9,
+   "fair": 11.7,
+   "upside": 25.1,
+   "est": {
+    "earnings": 10.75,
+    "assets": 9.77,
+    "analysts": 14.9
+   },
+   "peFair": 11.1,
+   "pe": 9.7,
+   "pb": 2.8,
+   "confidence": "medium",
+   "target": 17.0,
+   "below200": true,
+   "perf6m": -25.1,
+   "rsi": 39,
+   "d1": 1.52,
+   "m1": -10.44,
+   "grades": {
+    "profitability": "Fair",
+    "growth": "Good",
+    "health": "Weak",
+    "cash": "Fair"
+   }
+  },
+  {
+   "t": "SCEM",
+   "name": "Sinai Cement Co.",
+   "desk": false,
+   "egx30": false,
+   "group": "Materials",
+   "sector": "Non-Energy Minerals",
+   "price": 85,
+   "cap": 21908247437,
+   "traded": 39611862,
+   "eps": 11.84,
+   "epsNorm": 11.84,
+   "epsBasis": "12 months",
+   "bvps": 29.00648,
+   "period": "2026-06-30",
+   "stale": false,
+   "roe": 51.3,
+   "dy": 0,
+   "tilt": 1.021,
+   "roeS": 41.8,
+   "fair": 106.0,
+   "upside": 24.7,
+   "est": {
+    "earnings": 88.93,
+    "assets": 128.67
+   },
+   "peFair": 7.5,
+   "pe": 7.2,
+   "pb": 2.9,
+   "confidence": "medium",
+   "target": null,
+   "below200": false,
+   "perf6m": 37.3,
+   "rsi": 36,
+   "d1": 1.19,
+   "m1": -13.27,
+   "grades": {
+    "profitability": "Great",
+    "growth": "Good",
+    "health": "Excellent",
+    "cash": "Great"
    }
   },
   {
@@ -884,7 +884,7 @@
    "sector": "Tobacco",
    "price": 33.11,
    "cap": 99330001831,
-   "traded": 255565834,
+   "traded": 255307881,
    "eps": 3.94,
    "epsNorm": 3.94,
    "epsBasis": "12 months",
@@ -893,25 +893,25 @@
    "stale": false,
    "roe": 70.6,
    "dy": 13.0,
-   "tilt": 1.1,
+   "tilt": 1.095,
    "roeS": 45.0,
-   "fair": 41.34,
-   "upside": 24.9,
+   "fair": 40.67,
+   "upside": 22.8,
    "est": {
-    "earnings": 45.98,
-    "assets": 32.55,
-    "analysts": 43.95
+    "earnings": 45.0,
+    "assets": 31.7,
+    "analysts": 43.87
    },
-   "peFair": 11.7,
+   "peFair": 11.4,
    "pe": 8.4,
    "pb": 5.1,
    "confidence": "medium",
    "target": 45.7,
    "below200": true,
-   "perf6m": -15.1,
-   "rsi": 48,
-   "d1": -0.96,
-   "m1": -4.86,
+   "perf6m": -13.4,
+   "rsi": 50,
+   "d1": 0.88,
+   "m1": -2.0,
    "grades": {
     "profitability": "Great",
     "growth": "Good",
@@ -926,9 +926,9 @@
    "egx30": true,
    "group": "Consumer",
    "sector": "Distribution Services",
-   "price": 18.01,
+   "price": 18.33,
    "cap": 19549855248,
-   "traded": 60755827,
+   "traded": 59056101,
    "eps": 2.33,
    "epsNorm": 2.33,
    "epsBasis": "12 months",
@@ -937,24 +937,24 @@
    "stale": false,
    "roe": 8.2,
    "dy": 1.9,
-   "tilt": 0.784,
-   "roeS": 15.8,
-   "fair": 22.44,
-   "upside": 24.6,
+   "tilt": 0.785,
+   "roeS": 15.9,
+   "fair": 22.18,
+   "upside": 21.0,
    "est": {
-    "earnings": 19.34,
-    "assets": 26.57
+    "earnings": 19.04,
+    "assets": 26.38
    },
-   "peFair": 8.3,
-   "pe": 7.7,
+   "peFair": 8.2,
+   "pe": 7.9,
    "pb": 0.6,
    "confidence": "medium",
    "target": null,
    "below200": true,
-   "perf6m": -36.4,
-   "rsi": 19,
-   "d1": -2.12,
-   "m1": -21.46,
+   "perf6m": -41.4,
+   "rsi": 24,
+   "d1": 1.78,
+   "m1": -17.88,
    "grades": {
     "profitability": "Weak",
     "growth": "Fair",
@@ -969,9 +969,9 @@
    "egx30": false,
    "group": "Banks",
    "sector": "Finance",
-   "price": 22.8,
+   "price": 22.9,
    "cap": 28462500572,
-   "traded": 8420823,
+   "traded": 7998448,
    "eps": 5.11,
    "epsNorm": 5.11,
    "epsBasis": "12 months",
@@ -980,14 +980,14 @@
    "stale": false,
    "roe": 27.8,
    "dy": 14.6,
-   "tilt": 0.936,
-   "roeS": 27.6,
-   "fair": 26.86,
-   "upside": 17.8,
+   "tilt": 0.929,
+   "roeS": 27.7,
+   "fair": 26.93,
+   "upside": 17.6,
    "est": {
-    "earnings": 27.57,
-    "assets": 23.44,
-    "analysts": 29.35
+    "earnings": 27.38,
+    "assets": 23.85,
+    "analysts": 29.39
    },
    "peFair": 5.4,
    "pe": 4.5,
@@ -995,10 +995,10 @@
    "confidence": "high",
    "target": 32.2,
    "below200": true,
-   "perf6m": -4.6,
-   "rsi": 44,
-   "d1": 0.04,
-   "m1": -2.61,
+   "perf6m": -6.1,
+   "rsi": 45,
+   "d1": 0.44,
+   "m1": -1.34,
    "grades": {
     "profitability": "Great",
     "growth": "Weak",
@@ -1013,9 +1013,9 @@
    "egx30": false,
    "group": "Industrials",
    "sector": "Transportation",
-   "price": 33.47,
+   "price": 33.54,
    "cap": 10041000366,
-   "traded": 8378102,
+   "traded": 8082539,
    "eps": 3.73,
    "epsNorm": 3.73,
    "epsBasis": "last full year",
@@ -1024,13 +1024,13 @@
    "stale": false,
    "roe": 49.1,
    "dy": 8.7,
-   "tilt": 1.07,
-   "roeS": 40.3,
-   "fair": 38.3,
-   "upside": 14.4,
+   "tilt": 1.069,
+   "roeS": 40.5,
+   "fair": 37.98,
+   "upside": 13.2,
    "est": {
-    "earnings": 42.24,
-    "assets": 33.04
+    "earnings": 42.25,
+    "assets": 32.29
    },
    "peFair": 11.3,
    "pe": 9.0,
@@ -1038,10 +1038,10 @@
    "confidence": "medium",
    "target": null,
    "below200": true,
-   "perf6m": 6.7,
+   "perf6m": 7.4,
    "rsi": 39,
-   "d1": -2.76,
-   "m1": -7.03,
+   "d1": 0.21,
+   "m1": -6.42,
    "grades": {
     "profitability": "Great",
     "growth": "Excellent",
@@ -1058,7 +1058,7 @@
    "sector": "Banks",
    "price": 126.47,
    "cap": 430647861112,
-   "traded": 312098741,
+   "traded": 306785028,
    "eps": 26.79,
    "epsNorm": 26.79,
    "epsBasis": "12 months",
@@ -1067,14 +1067,14 @@
    "stale": false,
    "roe": 29.2,
    "dy": 4.7,
-   "tilt": 0.971,
-   "roeS": 28.4,
-   "fair": 140.3,
-   "upside": 11.0,
+   "tilt": 0.968,
+   "roeS": 28.6,
+   "fair": 140.8,
+   "upside": 11.3,
    "est": {
-    "earnings": 149.86,
-    "assets": 106.0,
-    "analysts": 162.02
+    "earnings": 149.52,
+    "assets": 107.82,
+    "analysts": 162.24
    },
    "peFair": 5.6,
    "pe": 4.7,
@@ -1082,10 +1082,10 @@
    "confidence": "medium",
    "target": 194.0,
    "below200": true,
-   "perf6m": -5.2,
-   "rsi": 53,
-   "d1": 3.11,
-   "m1": -1.82,
+   "perf6m": -7.2,
+   "rsi": 51,
+   "d1": -0.39,
+   "m1": -1.58,
    "grades": {
     "profitability": "Great",
     "growth": "Fair",
@@ -1096,49 +1096,6 @@
    "noted": "2026-11-11"
   },
   {
-   "t": "OCDI",
-   "name": "Six of October Development & Investment (SODIC)",
-   "desk": false,
-   "egx30": false,
-   "group": "Real estate",
-   "sector": "Finance",
-   "price": 22.6,
-   "cap": 29138035380,
-   "traded": 22971386,
-   "eps": 2.65,
-   "epsNorm": 2.65,
-   "epsBasis": "12 months",
-   "bvps": 13.28068,
-   "period": "2026-09-30",
-   "stale": false,
-   "roe": 22.2,
-   "dy": 0,
-   "tilt": 1.03,
-   "roeS": 24.2,
-   "fair": 25.08,
-   "upside": 11.0,
-   "est": {
-    "earnings": 23.59,
-    "assets": 27.07
-   },
-   "peFair": 8.9,
-   "pe": 8.5,
-   "pb": 1.7,
-   "confidence": "medium",
-   "target": null,
-   "below200": true,
-   "perf6m": 9.1,
-   "rsi": 36,
-   "d1": -1.74,
-   "m1": -12.57,
-   "grades": {
-    "profitability": "Fair",
-    "growth": "Excellent",
-    "health": "Weak",
-    "cash": "Weak"
-   }
-  },
-  {
    "t": "JUFO",
    "name": "Juhayna Food Industries",
    "desk": true,
@@ -1147,7 +1104,7 @@
    "sector": "Food",
    "price": 19.85,
    "cap": 29198269860,
-   "traded": 19165824,
+   "traded": 18649331,
    "eps": 1.82,
    "epsNorm": 1.82,
    "epsBasis": "12 months",
@@ -1156,25 +1113,25 @@
    "stale": false,
    "roe": 31.9,
    "dy": 2.6,
-   "tilt": 1.13,
-   "roeS": 30.0,
-   "fair": 21.99,
-   "upside": 10.8,
+   "tilt": 1.132,
+   "roeS": 30.1,
+   "fair": 21.73,
+   "upside": 9.5,
    "est": {
-    "earnings": 21.82,
-    "assets": 18.3,
-    "analysts": 25.9
+    "earnings": 21.49,
+    "assets": 17.92,
+    "analysts": 25.85
    },
-   "peFair": 12.0,
+   "peFair": 11.8,
    "pe": 10.9,
    "pb": 3.1,
    "confidence": "medium",
    "target": 29.6,
    "below200": true,
-   "perf6m": -19.4,
-   "rsi": 26,
-   "d1": -2.02,
-   "m1": -16.95,
+   "perf6m": -21.2,
+   "rsi": 28,
+   "d1": 0.76,
+   "m1": -14.24,
    "grades": {
     "profitability": "Good",
     "growth": "Great",
@@ -1185,6 +1142,49 @@
    "noted": "2026-11-11"
   },
   {
+   "t": "OCDI",
+   "name": "Six of October Development & Investment (SODIC)",
+   "desk": false,
+   "egx30": false,
+   "group": "Real estate",
+   "sector": "Finance",
+   "price": 23.1,
+   "cap": 29138035380,
+   "traded": 22465313,
+   "eps": 2.65,
+   "epsNorm": 2.65,
+   "epsBasis": "12 months",
+   "bvps": 13.28068,
+   "period": "2026-09-30",
+   "stale": false,
+   "roe": 22.2,
+   "dy": 0,
+   "tilt": 1.026,
+   "roeS": 24.3,
+   "fair": 25.04,
+   "upside": 8.4,
+   "est": {
+    "earnings": 23.9,
+    "assets": 26.57
+   },
+   "peFair": 9.0,
+   "pe": 8.7,
+   "pb": 1.7,
+   "confidence": "medium",
+   "target": null,
+   "below200": true,
+   "perf6m": 2.0,
+   "rsi": 41,
+   "d1": 2.21,
+   "m1": -9.77,
+   "grades": {
+    "profitability": "Fair",
+    "growth": "Excellent",
+    "health": "Weak",
+    "cash": "Weak"
+   }
+  },
+  {
    "t": "FWRY",
    "name": "Fawry For Banking Technology And Electronic Payment",
    "desk": true,
@@ -1193,7 +1193,7 @@
    "sector": "Payments",
    "price": 17.9,
    "cap": 60976763862,
-   "traded": 96894850,
+   "traded": 95629274,
    "eps": 1.04,
    "epsNorm": 1.04,
    "epsBasis": "12 months",
@@ -1202,13 +1202,13 @@
    "stale": false,
    "roe": 41.6,
    "dy": 0,
-   "tilt": 1.102,
-   "roeS": 35.9,
-   "fair": 19.27,
-   "upside": 7.7,
+   "tilt": 1.096,
+   "roeS": 36.0,
+   "fair": 19.24,
+   "upside": 7.5,
    "est": {
-    "earnings": 14.98,
-    "analysts": 24.99
+    "earnings": 14.95,
+    "analysts": 24.97
    },
    "peFair": 14.4,
    "pe": 17.2,
@@ -1216,10 +1216,10 @@
    "confidence": "low",
    "target": 25,
    "below200": true,
-   "perf6m": -5.2,
+   "perf6m": -7.3,
    "rsi": 51,
-   "d1": 4.92,
-   "m1": 2.64,
+   "d1": 0,
+   "m1": 5.85,
    "grades": {
     "profitability": "Great",
     "growth": "Great",
@@ -1236,9 +1236,9 @@
    "egx30": true,
    "group": "Financials",
    "sector": "Finance",
-   "price": 5.55,
+   "price": 5.63,
    "cap": 21118627398,
-   "traded": 324903857,
+   "traded": 325533890,
    "eps": 0.66,
    "epsNorm": 0.66,
    "epsBasis": "12 months",
@@ -1249,157 +1249,27 @@
    "dy": 0,
    "tilt": 1.0,
    "roeS": null,
-   "fair": 5.93,
-   "upside": 6.9,
+   "fair": 5.94,
+   "upside": 5.5,
    "est": {
-    "earnings": 5.91,
-    "analysts": 5.98
+    "earnings": 5.92,
+    "analysts": 5.97
    },
    "peFair": 9.0,
-   "pe": 8.4,
+   "pe": 8.6,
    "pb": null,
    "confidence": "medium",
    "target": 7,
    "below200": false,
-   "perf6m": 10.1,
-   "rsi": 46,
-   "d1": 0.36,
-   "m1": -8.8,
+   "perf6m": 9.7,
+   "rsi": 49,
+   "d1": 1.44,
+   "m1": -5.65,
    "grades": {
     "profitability": "Weak",
     "growth": "Great",
     "health": "Weak",
     "cash": "Excellent"
-   }
-  },
-  {
-   "t": "MICH",
-   "name": "Misr Chemical Industries Ltd.",
-   "desk": false,
-   "egx30": false,
-   "group": "Materials",
-   "sector": "Process Industries",
-   "price": 41.17,
-   "cap": 4515834174,
-   "traded": 11586182,
-   "eps": 4.91,
-   "epsNorm": 4.91,
-   "epsBasis": "12 months",
-   "bvps": 12.27412,
-   "period": "2026-09-30",
-   "stale": false,
-   "roe": 40.0,
-   "dy": 7.9,
-   "tilt": 1.16,
-   "roeS": 34.9,
-   "fair": 43.43,
-   "upside": 5.5,
-   "est": {
-    "earnings": 43.12,
-    "assets": 43.84
-   },
-   "peFair": 8.8,
-   "pe": 8.4,
-   "pb": 3.4,
-   "confidence": "medium",
-   "target": null,
-   "below200": false,
-   "perf6m": 8.9,
-   "rsi": 38,
-   "d1": 0.41,
-   "m1": -10.93,
-   "grades": {
-    "profitability": "Excellent",
-    "growth": "Excellent",
-    "health": "Great",
-    "cash": null
-   }
-  },
-  {
-   "t": "EFID",
-   "name": "Edita Food Industries SAE",
-   "desk": true,
-   "egx30": true,
-   "group": "Consumer",
-   "sector": "Food",
-   "price": 21.6,
-   "cap": 45242018182,
-   "traded": 39329804,
-   "eps": 1.66,
-   "epsNorm": 1.66,
-   "epsBasis": "12 months",
-   "bvps": 3.32,
-   "period": "2026-09-30",
-   "stale": false,
-   "roe": 59.2,
-   "dy": 2.7,
-   "tilt": 1.184,
-   "roeS": 45.0,
-   "fair": 22.38,
-   "upside": 3.6,
-   "est": {
-    "earnings": 20.85,
-    "analysts": 24.42
-   },
-   "peFair": 12.6,
-   "pe": 13.0,
-   "pb": 6.5,
-   "confidence": "medium",
-   "target": 27.9,
-   "below200": false,
-   "perf6m": 14.1,
-   "rsi": 58,
-   "d1": 3.35,
-   "m1": 4.55,
-   "grades": {
-    "profitability": "Great",
-    "growth": "Great",
-    "health": "Good",
-    "cash": "Good"
-   }
-  },
-  {
-   "t": "HDBK",
-   "name": "Housing & Development Bank",
-   "desk": false,
-   "egx30": false,
-   "group": "Banks",
-   "sector": "Finance",
-   "price": 93.11,
-   "cap": 98938684375,
-   "traded": 39205390,
-   "eps": 18.73,
-   "epsNorm": 18.73,
-   "epsBasis": "12 months",
-   "bvps": 43.90971,
-   "period": "2026-06-30",
-   "stale": false,
-   "roe": 49.7,
-   "dy": 4.3,
-   "tilt": 1.083,
-   "roeS": 40.7,
-   "fair": 96.08,
-   "upside": 3.2,
-   "est": {
-    "earnings": 116.84,
-    "assets": 93.11,
-    "analysts": 71.39
-   },
-   "peFair": 6.2,
-   "pe": 5.0,
-   "pb": 2.1,
-   "confidence": "medium",
-   "target": 85.8,
-   "below200": false,
-   "perf6m": 25.7,
-   "rsi": 36,
-   "d1": 0.41,
-   "m1": -14.27,
-   "grades": {
-    "profitability": "Excellent",
-    "growth": "Good",
-    "health": "Fair",
-    "cash": null
    }
   },
   {
@@ -1411,7 +1281,7 @@
    "sector": "Investment banking",
    "price": 24.88,
    "cap": 35725015250,
-   "traded": 128279453,
+   "traded": 127347457,
    "eps": 2.83,
    "epsNorm": 2.83,
    "epsBasis": "last full year",
@@ -1420,14 +1290,14 @@
    "stale": false,
    "roe": 11.2,
    "dy": 1.1,
-   "tilt": 0.899,
-   "roeS": 17.6,
-   "fair": 25.66,
-   "upside": 3.1,
+   "tilt": 0.9,
+   "roeS": 17.8,
+   "fair": 25.57,
+   "upside": 2.8,
    "est": {
-    "earnings": 22.81,
-    "assets": 27.56,
-    "analysts": 27.53
+    "earnings": 22.89,
+    "assets": 27.24,
+    "analysts": 27.49
    },
    "peFair": 8.1,
    "pe": 8.8,
@@ -1435,10 +1305,10 @@
    "confidence": "high",
    "target": 31.9,
    "below200": true,
-   "perf6m": -10.8,
-   "rsi": 44,
-   "d1": 1.02,
-   "m1": 3.24,
+   "perf6m": -8.6,
+   "rsi": 46,
+   "d1": 0.84,
+   "m1": -0.83,
    "grades": {
     "profitability": "Weak",
     "growth": "Fair",
@@ -1449,45 +1319,175 @@
    "noted": "2026-11-11"
   },
   {
-   "t": "MPRC",
-   "name": "Egyptian Media Production City",
-   "desk": false,
-   "egx30": false,
+   "t": "EFID",
+   "name": "Edita Food Industries SAE",
+   "desk": true,
+   "egx30": true,
    "group": "Consumer",
-   "sector": "Consumer Services",
-   "price": 29.07,
-   "cap": 6540749931,
-   "traded": 18631237,
-   "eps": 3.1,
-   "epsNorm": 3.1,
-   "epsBasis": "last full year",
-   "bvps": 18.3347,
+   "sector": "Food",
+   "price": 21.6,
+   "cap": 45242018182,
+   "traded": 38018877,
+   "eps": 1.66,
+   "epsNorm": 1.66,
+   "epsBasis": "12 months",
+   "bvps": 3.32,
    "period": "2026-09-30",
    "stale": false,
-   "roe": 16.9,
-   "dy": 1.4,
-   "tilt": 0.93,
-   "roeS": 21.1,
-   "fair": 29.96,
-   "upside": 3.1,
+   "roe": 59.2,
+   "dy": 2.7,
+   "tilt": 1.184,
+   "roeS": 45.0,
+   "fair": 22.16,
+   "upside": 2.6,
    "est": {
-    "earnings": 30.63,
-    "assets": 29.07
+    "earnings": 20.5,
+    "analysts": 24.38
    },
-   "peFair": 9.9,
-   "pe": 9.4,
-   "pb": 1.6,
+   "peFair": 12.3,
+   "pe": 13.0,
+   "pb": 6.5,
+   "confidence": "medium",
+   "target": 27.9,
+   "below200": false,
+   "perf6m": 14.9,
+   "rsi": 57,
+   "d1": -0.42,
+   "m1": 5.44,
+   "grades": {
+    "profitability": "Great",
+    "growth": "Great",
+    "health": "Good",
+    "cash": "Good"
+   }
+  },
+  {
+   "t": "MICH",
+   "name": "Misr Chemical Industries Ltd.",
+   "desk": false,
+   "egx30": false,
+   "group": "Materials",
+   "sector": "Process Industries",
+   "price": 41.4,
+   "cap": 4515834174,
+   "traded": 10884815,
+   "eps": 4.91,
+   "epsNorm": 4.91,
+   "epsBasis": "12 months",
+   "bvps": 12.27412,
+   "period": "2026-09-30",
+   "stale": false,
+   "roe": 40.0,
+   "dy": 7.9,
+   "tilt": 1.159,
+   "roeS": 35.0,
+   "fair": 42.31,
+   "upside": 2.2,
+   "est": {
+    "earnings": 41.89,
+    "assets": 42.87
+   },
+   "peFair": 8.5,
+   "pe": 8.4,
+   "pb": 3.4,
    "confidence": "medium",
    "target": null,
-   "below200": true,
-   "perf6m": 6.9,
-   "rsi": 46,
-   "d1": 1.79,
-   "m1": -10.8,
+   "below200": false,
+   "perf6m": 8.1,
+   "rsi": 39,
+   "d1": 0.56,
+   "m1": -9.01,
    "grades": {
-    "profitability": "Fair",
+    "profitability": "Excellent",
+    "growth": "Excellent",
+    "health": "Great",
+    "cash": null
+   }
+  },
+  {
+   "t": "HDBK",
+   "name": "Housing & Development Bank",
+   "desk": false,
+   "egx30": false,
+   "group": "Banks",
+   "sector": "Finance",
+   "price": 94.48,
+   "cap": 98938684375,
+   "traded": 38870653,
+   "eps": 18.73,
+   "epsNorm": 18.73,
+   "epsBasis": "12 months",
+   "bvps": 43.90971,
+   "period": "2026-06-30",
+   "stale": false,
+   "roe": 49.7,
+   "dy": 4.3,
+   "tilt": 1.076,
+   "roeS": 40.8,
+   "fair": 96.26,
+   "upside": 1.9,
+   "est": {
+    "earnings": 116.17,
+    "assets": 94.48,
+    "analysts": 71.48
+   },
+   "peFair": 6.2,
+   "pe": 5.0,
+   "pb": 2.2,
+   "confidence": "medium",
+   "target": 85.8,
+   "below200": false,
+   "perf6m": 11.7,
+   "rsi": 40,
+   "d1": 1.47,
+   "m1": -13.06,
+   "grades": {
+    "profitability": "Excellent",
+    "growth": "Good",
+    "health": "Fair",
+    "cash": null
+   }
+  },
+  {
+   "t": "SAUD",
+   "name": "Al Baraka Bank Egypt",
+   "desk": false,
+   "egx30": false,
+   "group": "Banks",
+   "sector": "Finance",
+   "price": 23.5,
+   "cap": 17007783085,
+   "traded": 50918380,
+   "eps": 4.62,
+   "epsNorm": 4.62,
+   "epsBasis": "12 months",
+   "bvps": 22.2324,
+   "period": "2026-06-30",
+   "stale": false,
+   "roe": 22.7,
+   "dy": 4.7,
+   "tilt": 0.926,
+   "roeS": 24.6,
+   "fair": 23.83,
+   "upside": 1.4,
+   "est": {
+    "earnings": 24.68,
+    "assets": 22.69
+   },
+   "peFair": 5.3,
+   "pe": 5.1,
+   "pb": 1.1,
+   "confidence": "medium",
+   "target": null,
+   "below200": false,
+   "perf6m": 9.3,
+   "rsi": 58,
+   "d1": 0.47,
+   "m1": 2.17,
+   "grades": {
+    "profitability": "Good",
     "growth": "Fair",
-    "health": "Excellent",
+    "health": "Weak",
     "cash": null
    }
   },
@@ -1498,9 +1498,9 @@
    "egx30": true,
    "group": "Technology",
    "sector": "Technology Services",
-   "price": 5.66,
+   "price": 5.71,
    "cap": 24232145187,
-   "traded": 38362983,
+   "traded": 38264838,
    "eps": 0.49,
    "epsNorm": 0.49,
    "epsBasis": "12 months",
@@ -1509,24 +1509,24 @@
    "stale": false,
    "roe": 34.3,
    "dy": 0.7,
-   "tilt": 0.991,
-   "roeS": 31.5,
-   "fair": 5.82,
-   "upside": 2.8,
+   "tilt": 0.984,
+   "roeS": 31.6,
+   "fair": 5.76,
+   "upside": 0.8,
    "est": {
-    "earnings": 6.29,
-    "assets": 5.19
+    "earnings": 6.26,
+    "assets": 5.08
    },
-   "peFair": 13.0,
-   "pe": 11.7,
+   "peFair": 12.9,
+   "pe": 11.8,
    "pb": 3.4,
    "confidence": "medium",
    "target": null,
    "below200": true,
-   "perf6m": -19.3,
-   "rsi": 41,
-   "d1": 1.07,
-   "m1": -3.25,
+   "perf6m": -23.7,
+   "rsi": 42,
+   "d1": 0.88,
+   "m1": -0.35,
    "grades": {
     "profitability": "Fair",
     "growth": "Fair",
@@ -1535,45 +1535,45 @@
    }
   },
   {
-   "t": "SAUD",
-   "name": "Al Baraka Bank Egypt",
+   "t": "MPRC",
+   "name": "Egyptian Media Production City",
    "desk": false,
    "egx30": false,
-   "group": "Banks",
-   "sector": "Finance",
-   "price": 23.39,
-   "cap": 17007783085,
-   "traded": 51749366,
-   "eps": 4.62,
-   "epsNorm": 4.62,
-   "epsBasis": "12 months",
-   "bvps": 22.2324,
-   "period": "2026-06-30",
+   "group": "Consumer",
+   "sector": "Consumer Services",
+   "price": 29.65,
+   "cap": 6540749931,
+   "traded": 15472472,
+   "eps": 3.1,
+   "epsNorm": 3.1,
+   "epsBasis": "last full year",
+   "bvps": 18.3347,
+   "period": "2026-09-30",
    "stale": false,
-   "roe": 22.7,
-   "dy": 4.7,
-   "tilt": 0.93,
-   "roeS": 24.5,
-   "fair": 23.7,
-   "upside": 1.3,
+   "roe": 16.9,
+   "dy": 1.4,
+   "tilt": 0.931,
+   "roeS": 21.2,
+   "fair": 29.48,
+   "upside": -0.6,
    "est": {
-    "earnings": 24.76,
-    "assets": 22.27
+    "earnings": 30.14,
+    "assets": 28.59
    },
-   "peFair": 5.4,
-   "pe": 5.1,
-   "pb": 1.1,
+   "peFair": 9.7,
+   "pe": 9.6,
+   "pb": 1.6,
    "confidence": "medium",
    "target": null,
-   "below200": false,
-   "perf6m": 6.5,
-   "rsi": 57,
-   "d1": 2.36,
-   "m1": 3.5,
+   "below200": true,
+   "perf6m": 3.4,
+   "rsi": 48,
+   "d1": 2.0,
+   "m1": -8.95,
    "grades": {
-    "profitability": "Good",
+    "profitability": "Fair",
     "growth": "Fair",
-    "health": "Weak",
+    "health": "Excellent",
     "cash": null
    }
   },
@@ -1584,9 +1584,9 @@
    "egx30": false,
    "group": "Healthcare",
    "sector": "Health Technology",
-   "price": 93.16,
+   "price": 95,
    "cap": 15721286527,
-   "traded": 37869549,
+   "traded": 37295790,
    "eps": 6.46,
    "epsNorm": 6.46,
    "epsBasis": "12 months",
@@ -1595,30 +1595,30 @@
    "stale": false,
    "roe": 17.5,
    "dy": 3.8,
-   "tilt": 0.861,
-   "roeS": 21.4,
-   "fair": 89.96,
-   "upside": -3.4,
+   "tilt": 0.856,
+   "roeS": 21.5,
+   "fair": 89.79,
+   "upside": -5.5,
    "est": {
-    "earnings": 106.78,
-    "assets": 60.64,
-    "analysts": 103.74
+    "earnings": 107.24,
+    "assets": 59.63,
+    "analysts": 103.57
    },
-   "peFair": 16.5,
-   "pe": 14.4,
-   "pb": 2.5,
+   "peFair": 16.6,
+   "pe": 14.7,
+   "pb": 2.6,
    "confidence": "medium",
    "target": 117.5,
    "below200": true,
-   "perf6m": 10.9,
-   "rsi": 35,
-   "d1": -0.58,
-   "m1": -12.11,
+   "perf6m": 5.9,
+   "rsi": 40,
+   "d1": 1.98,
+   "m1": -10.39,
    "grades": {
     "profitability": "Fair",
     "growth": "Weak",
     "health": "Weak",
-    "cash": "Weak"
+    "cash": "Fair"
    }
   },
   {
@@ -1630,7 +1630,7 @@
    "sector": "Ports",
    "price": 29.22,
    "cap": 87061187700,
-   "traded": 8485332,
+   "traded": 8182632,
    "eps": 2.16,
    "epsNorm": 2.16,
    "epsBasis": "12 months",
@@ -1639,29 +1639,29 @@
    "stale": false,
    "roe": 81.7,
    "dy": 10.1,
-   "tilt": 1.044,
+   "tilt": 1.039,
    "roeS": 45.0,
-   "fair": 25.97,
-   "upside": -11.1,
+   "fair": 25.9,
+   "upside": -11.4,
    "est": {
-    "earnings": 23.88,
-    "analysts": 28.76
+    "earnings": 23.8,
+    "analysts": 28.71
    },
-   "peFair": 11.1,
+   "peFair": 11.0,
    "pe": 13.5,
    "pb": 10.7,
    "confidence": "medium",
    "target": 27.9,
    "below200": true,
-   "perf6m": 2.1,
-   "rsi": 38,
-   "d1": 0.07,
-   "m1": -11.35,
+   "perf6m": 3.2,
+   "rsi": 37,
+   "d1": -0.58,
+   "m1": -9.84,
    "grades": {
     "profitability": "Excellent",
-    "growth": "Fair",
+    "growth": "Weak",
     "health": "Great",
-    "cash": "Great"
+    "cash": "Excellent"
    },
    "note": "A fine business at a full price: 15 times earnings and 12 times book. Naeem's EGP 33.60 target is where it trades now.",
    "noted": "2026-11-11"
@@ -1675,7 +1675,7 @@
    "sector": "Finance",
    "price": 6.19,
    "cap": 6259835513,
-   "traded": 11948668,
+   "traded": 11598228,
    "eps": 0.59,
    "epsNorm": 0.59,
    "epsBasis": "12 months",
@@ -1685,71 +1685,28 @@
    "roe": 8.5,
    "dy": 1.6,
    "tilt": 0.998,
-   "roeS": 16.0,
-   "fair": 5.44,
-   "upside": -12.0,
+   "roeS": 16.1,
+   "fair": 5.47,
+   "upside": -11.6,
    "est": {
-    "earnings": 5.07,
-    "assets": 5.95
+    "earnings": 5.15,
+    "assets": 5.9
    },
-   "peFair": 8.6,
+   "peFair": 8.8,
    "pe": 10.5,
    "pb": 0.9,
    "confidence": "medium",
    "target": null,
    "below200": true,
-   "perf6m": -20.8,
+   "perf6m": -10.3,
    "rsi": 43,
-   "d1": 0.32,
-   "m1": -4.77,
+   "d1": 0,
+   "m1": -6.78,
    "grades": {
     "profitability": "Weak",
     "growth": "Great",
     "health": "Weak",
     "cash": "Excellent"
-   }
-  },
-  {
-   "t": "MTIE",
-   "name": "MM Group for Industry & International Trade",
-   "desk": false,
-   "egx30": false,
-   "group": "Consumer",
-   "sector": "Distribution Services",
-   "price": 6.35,
-   "cap": 14388656400,
-   "traded": 34282242,
-   "eps": 0.56,
-   "epsNorm": 0.56,
-   "epsBasis": "last full year",
-   "bvps": 2.23262,
-   "period": "2026-06-30",
-   "stale": false,
-   "roe": 24.9,
-   "dy": 0,
-   "tilt": 0.978,
-   "roeS": 25.9,
-   "fair": 5.48,
-   "upside": -13.7,
-   "est": {
-    "earnings": 5.78,
-    "assets": 5.08
-   },
-   "peFair": 10.4,
-   "pe": 11.4,
-   "pb": 2.8,
-   "confidence": "medium",
-   "target": null,
-   "below200": true,
-   "perf6m": -17.6,
-   "rsi": 39,
-   "d1": -2.46,
-   "m1": -7.7,
-   "grades": {
-    "profitability": "Good",
-    "growth": "Excellent",
-    "health": "Great",
-    "cash": null
    }
   },
   {
@@ -1759,9 +1716,9 @@
    "egx30": false,
    "group": "Materials",
    "sector": "Process Industries",
-   "price": 9.14,
+   "price": 9.25,
    "cap": 18157332555,
-   "traded": 22261732,
+   "traded": 21510942,
    "eps": 0.9,
    "epsNorm": 0.9,
    "epsBasis": "last full year",
@@ -1771,23 +1728,23 @@
    "roe": 4.9,
    "dy": 0,
    "tilt": 0.882,
-   "roeS": 13.8,
-   "fair": 7.8,
-   "upside": -14.7,
+   "roeS": 14.0,
+   "fair": 7.71,
+   "upside": -16.6,
    "est": {
-    "earnings": 6.03,
-    "assets": 10.16
+    "earnings": 5.86,
+    "assets": 10.18
    },
-   "peFair": 6.7,
-   "pe": 10.1,
+   "peFair": 6.5,
+   "pe": 10.2,
    "pb": 0.5,
    "confidence": "low",
    "target": null,
    "below200": true,
-   "perf6m": -33.5,
-   "rsi": 32,
-   "d1": -0.65,
-   "m1": -15.37,
+   "perf6m": -30.0,
+   "rsi": 34,
+   "d1": 1.2,
+   "m1": -10.19,
    "grades": {
     "profitability": "Weak",
     "growth": "Great",
@@ -1796,46 +1753,46 @@
    }
   },
   {
-   "t": "MHOT",
-   "name": "Misr Hotels Co.",
+   "t": "MTIE",
+   "name": "MM Group for Industry & International Trade",
    "desk": false,
    "egx30": false,
    "group": "Consumer",
-   "sector": "Consumer Services",
-   "price": 15.14,
-   "cap": 11990880272,
-   "traded": 5320630,
-   "eps": 1.28,
-   "epsNorm": 1.28,
-   "epsBasis": "12 months",
-   "bvps": 4.34638,
-   "period": "2026-09-30",
+   "sector": "Distribution Services",
+   "price": 6.44,
+   "cap": 14388656400,
+   "traded": 34389544,
+   "eps": 0.56,
+   "epsNorm": 0.56,
+   "epsBasis": "last full year",
+   "bvps": 2.23262,
+   "period": "2026-06-30",
    "stale": false,
-   "roe": 32.5,
-   "dy": 7.9,
-   "tilt": 0.941,
-   "roeS": 30.4,
-   "fair": 12.77,
-   "upside": -15.7,
+   "roe": 24.9,
+   "dy": 0,
+   "tilt": 0.975,
+   "roeS": 26.0,
+   "fair": 5.37,
+   "upside": -16.6,
    "est": {
-    "earnings": 12.81,
-    "assets": 12.72
+    "earnings": 5.66,
+    "assets": 4.98
    },
-   "peFair": 10.0,
-   "pe": 11.8,
-   "pb": 3.5,
+   "peFair": 10.2,
+   "pe": 11.6,
+   "pb": 2.9,
    "confidence": "medium",
    "target": null,
    "below200": true,
-   "perf6m": 1.4,
-   "rsi": 44,
-   "d1": 0.87,
-   "m1": -7.4,
+   "perf6m": -15.4,
+   "rsi": 42,
+   "d1": 1.42,
+   "m1": -2.57,
    "grades": {
-    "profitability": "Great",
-    "growth": "Weak",
+    "profitability": "Good",
+    "growth": "Excellent",
     "health": "Great",
-    "cash": "Excellent"
+    "cash": null
    }
   },
   {
@@ -1847,7 +1804,7 @@
    "sector": "Real estate",
    "price": 83.8,
    "cap": 172682795449,
-   "traded": 250238395,
+   "traded": 243822578,
    "eps": 7.58,
    "epsNorm": 7.58,
    "epsBasis": "12 months",
@@ -1856,28 +1813,28 @@
    "stale": false,
    "roe": 17.6,
    "dy": 0.4,
-   "tilt": 0.92,
-   "roeS": 21.5,
+   "tilt": 0.915,
+   "roeS": 21.6,
    "targetOut": true,
-   "fair": 68.8,
-   "upside": -17.9,
+   "fair": 68.62,
+   "upside": -18.1,
    "est": {
-    "earnings": 60.2,
-    "assets": 80.27
+    "earnings": 60.89,
+    "assets": 78.93
    },
-   "peFair": 7.9,
+   "peFair": 8.0,
    "pe": 11.1,
    "pb": 1.7,
    "confidence": "medium",
    "target": 146.7,
    "below200": true,
-   "perf6m": -12.3,
-   "rsi": 48,
-   "d1": 3.14,
-   "m1": -0.1,
+   "perf6m": -12.2,
+   "rsi": 50,
+   "d1": 1.31,
+   "m1": 2.91,
    "grades": {
     "profitability": "Good",
-    "growth": "Great",
+    "growth": "Good",
     "health": "Fair",
     "cash": "Good"
    },
@@ -1891,9 +1848,9 @@
    "egx30": false,
    "group": "Real estate",
    "sector": "Finance",
-   "price": 6.11,
+   "price": 6.23,
    "cap": 6110000134,
-   "traded": 77113697,
+   "traded": 75970224,
    "eps": 0.54,
    "epsNorm": 0.54,
    "epsBasis": "12 months",
@@ -1902,29 +1859,29 @@
    "stale": false,
    "roe": 21.9,
    "dy": 4.1,
-   "tilt": 1.055,
-   "roeS": 24.1,
-   "fair": 5.01,
-   "upside": -18.0,
+   "tilt": 1.056,
+   "roeS": 24.2,
+   "fair": 5.02,
+   "upside": -19.4,
    "est": {
-    "earnings": 4.91,
-    "assets": 5.15
+    "earnings": 5.0,
+    "assets": 5.05
    },
-   "peFair": 9.1,
-   "pe": 11.3,
+   "peFair": 9.3,
+   "pe": 11.6,
    "pb": 2.4,
    "confidence": "medium",
    "target": null,
    "below200": true,
-   "perf6m": -1.0,
-   "rsi": 40,
-   "d1": 0.99,
-   "m1": -11.45,
+   "perf6m": -2.4,
+   "rsi": 43,
+   "d1": 1.96,
+   "m1": -7.15,
    "grades": {
     "profitability": "Great",
     "growth": "Excellent",
     "health": "Great",
-    "cash": "Weak"
+    "cash": "Fair"
    }
   },
   {
@@ -1936,7 +1893,7 @@
    "sector": "Cables and electrical",
    "price": 111.0,
    "cap": 237468484131,
-   "traded": 237146287,
+   "traded": 234678479,
    "eps": 8.36,
    "epsNorm": 8.36,
    "epsBasis": "12 months",
@@ -1945,14 +1902,14 @@
    "stale": false,
    "roe": 25.9,
    "dy": 1.7,
-   "tilt": 0.994,
-   "roeS": 26.5,
-   "fair": 88.86,
-   "upside": -19.9,
+   "tilt": 0.986,
+   "roeS": 26.6,
+   "fair": 88.08,
+   "upside": -20.6,
    "est": {
-    "earnings": 88.01,
-    "assets": 82.94,
-    "analysts": 95.91
+    "earnings": 87.4,
+    "assets": 81.31,
+    "analysts": 95.76
    },
    "peFair": 10.5,
    "pe": 13.3,
@@ -1960,10 +1917,10 @@
    "confidence": "high",
    "target": 110.6,
    "below200": false,
-   "perf6m": 28.9,
-   "rsi": 43,
-   "d1": 1.83,
-   "m1": -8.94,
+   "perf6m": 27.6,
+   "rsi": 46,
+   "d1": 1.33,
+   "m1": -4.65,
    "grades": {
     "profitability": "Fair",
     "growth": "Good",
@@ -1982,7 +1939,7 @@
    "sector": "Healthcare",
    "price": 12.2,
    "cap": 17907330091,
-   "traded": 25064743,
+   "traded": 24501190,
    "eps": 0.53,
    "epsNorm": 0.53,
    "epsBasis": "12 months",
@@ -1991,25 +1948,25 @@
    "stale": false,
    "roe": 12.5,
    "dy": 0,
-   "tilt": 0.796,
-   "roeS": 18.4,
-   "fair": 8.89,
-   "upside": -27.1,
+   "tilt": 0.797,
+   "roeS": 18.5,
+   "fair": 8.91,
+   "upside": -27.0,
    "est": {
-    "earnings": 8.1,
-    "assets": 3.14,
-    "analysts": 15.7
+    "earnings": 8.2,
+    "assets": 3.1,
+    "analysts": 15.68
    },
-   "peFair": 15.3,
+   "peFair": 15.5,
    "pe": 23.0,
    "pb": 4.7,
    "confidence": "low",
    "target": 18.4,
    "below200": true,
-   "perf6m": -21.7,
-   "rsi": 29,
-   "d1": 0.25,
-   "m1": -13.41,
+   "perf6m": -20.8,
+   "rsi": 31,
+   "d1": 0.82,
+   "m1": -10.93,
    "grades": {
     "profitability": "Weak",
     "growth": "Fair",
@@ -2026,9 +1983,9 @@
    "egx30": false,
    "group": "Banks",
    "sector": "Finance",
-   "price": 30.94,
+   "price": 31.15,
    "cap": 46319998741,
-   "traded": 16787618,
+   "traded": 16244859,
    "eps": 4.09,
    "epsNorm": 4.09,
    "epsBasis": "12 months",
@@ -2037,24 +1994,24 @@
    "stale": false,
    "roe": 30.9,
    "dy": 0,
-   "tilt": 0.981,
-   "roeS": 29.4,
-   "fair": 22.07,
+   "tilt": 0.978,
+   "roeS": 29.5,
+   "fair": 22.19,
    "upside": -28.7,
    "est": {
-    "earnings": 23.1,
-    "assets": 20.71
+    "earnings": 23.05,
+    "assets": 21.06
    },
-   "peFair": 5.7,
+   "peFair": 5.6,
    "pe": 7.6,
    "pb": 2.0,
    "confidence": "medium",
    "target": null,
    "below200": false,
-   "perf6m": 24.7,
-   "rsi": 41,
-   "d1": 0.42,
-   "m1": -4.77,
+   "perf6m": 26.4,
+   "rsi": 43,
+   "d1": 0.68,
+   "m1": -3.23,
    "grades": {
     "profitability": "Great",
     "growth": "Good",
@@ -2071,9 +2028,9 @@
    "egx30": true,
    "group": "Healthcare",
    "sector": "Health Technology",
-   "price": 4.8,
+   "price": 4.85,
    "cap": 9757523825,
-   "traded": 17066132,
+   "traded": 15433254,
    "eps": 0.19,
    "epsNorm": 0.19,
    "epsBasis": "12 months",
@@ -2082,25 +2039,25 @@
    "stale": false,
    "roe": 15.7,
    "dy": 0.6,
-   "tilt": 0.951,
-   "roeS": 20.3,
+   "tilt": 0.946,
+   "roeS": 20.5,
    "fair": 3.36,
-   "upside": -29.9,
+   "upside": -30.8,
    "est": {
-    "earnings": 3.41,
-    "assets": 1.85,
-    "analysts": 4.81
+    "earnings": 3.43,
+    "assets": 1.82,
+    "analysts": 4.8
    },
-   "peFair": 18.3,
-   "pe": 25.7,
+   "peFair": 18.4,
+   "pe": 25.9,
    "pb": 3.9,
    "confidence": "low",
    "target": 5.6,
    "below200": true,
-   "perf6m": -5.7,
-   "rsi": 35,
-   "d1": -0.62,
-   "m1": -11.28,
+   "perf6m": -4.9,
+   "rsi": 39,
+   "d1": 1.04,
+   "m1": -6.91,
    "grades": {
     "profitability": "Fair",
     "growth": "Great",
@@ -2117,9 +2074,9 @@
    "egx30": false,
    "group": "Healthcare",
    "sector": "Health Services",
-   "price": 13.14,
+   "price": 13.44,
    "cap": 3942000103,
-   "traded": 7994885,
+   "traded": 7996318,
    "eps": 0.59,
    "epsNorm": 0.59,
    "epsBasis": "12 months",
@@ -2128,24 +2085,24 @@
    "stale": false,
    "roe": 23.4,
    "dy": 0,
-   "tilt": 0.967,
-   "roeS": 24.9,
-   "fair": 8.87,
-   "upside": -32.5,
+   "tilt": 0.963,
+   "roeS": 25.1,
+   "fair": 8.86,
+   "upside": -34.1,
    "est": {
-    "earnings": 10.98,
-    "assets": 6.05
+    "earnings": 11.05,
+    "assets": 5.93
    },
-   "peFair": 18.6,
-   "pe": 22.2,
-   "pb": 4.7,
+   "peFair": 18.7,
+   "pe": 22.7,
+   "pb": 4.8,
    "confidence": "low",
    "target": null,
    "below200": true,
-   "perf6m": -25.7,
-   "rsi": 31,
-   "d1": -0.15,
-   "m1": -18.33,
+   "perf6m": -22.1,
+   "rsi": 36,
+   "d1": 2.28,
+   "m1": -15.1,
    "grades": {
     "profitability": "Good",
     "growth": "Fair",
@@ -2162,7 +2119,7 @@
    "sector": "Petrochemicals",
    "price": 14.42,
    "cap": 16352280087,
-   "traded": 33959265,
+   "traded": 33441089,
    "eps": 0.78,
    "epsNorm": 0.78,
    "epsBasis": "12 months",
@@ -2172,72 +2129,29 @@
    "roe": 11.4,
    "dy": 0,
    "tilt": 0.787,
-   "roeS": 17.8,
-   "fair": 8.51,
-   "upside": -41.0,
+   "roeS": 17.9,
+   "fair": 8.42,
+   "upside": -41.6,
    "est": {
-    "earnings": 4.65,
-    "assets": 7.63,
-    "analysts": 14.53
+    "earnings": 4.52,
+    "assets": 7.53,
+    "analysts": 14.51
    },
-   "peFair": 6.0,
+   "peFair": 5.8,
    "pe": 18.5,
    "pb": 2.1,
    "confidence": "low",
    "target": 17,
    "below200": true,
-   "perf6m": -11.3,
-   "rsi": 42,
-   "d1": 0.14,
-   "m1": -3.93,
+   "perf6m": -9.4,
+   "rsi": 47,
+   "d1": 1.25,
+   "m1": -0.82,
    "grades": {
     "profitability": "Weak",
     "growth": "Weak",
     "health": "Great",
     "cash": "Great"
-   }
-  },
-  {
-   "t": "TALM",
-   "name": "Taaleem Management Services S.A.E",
-   "desk": false,
-   "egx30": false,
-   "group": "Consumer",
-   "sector": "Consumer Services",
-   "price": 18.91,
-   "cap": 13954046778,
-   "traded": 8126149,
-   "eps": 0.84,
-   "epsNorm": 0.84,
-   "epsBasis": "12 months",
-   "bvps": 3.06977,
-   "period": "2026-05-31",
-   "stale": false,
-   "roe": 29.1,
-   "dy": 0,
-   "tilt": 0.929,
-   "roeS": 28.4,
-   "fair": 11.03,
-   "upside": -41.7,
-   "est": {
-    "earnings": 8.24,
-    "analysts": 18.47
-   },
-   "peFair": 9.9,
-   "pe": 22.6,
-   "pb": 6.2,
-   "confidence": "low",
-   "target": 21.6,
-   "below200": false,
-   "perf6m": 16.7,
-   "rsi": 35,
-   "d1": -1.77,
-   "m1": -5.92,
-   "grades": {
-    "profitability": "Good",
-    "growth": "Good",
-    "health": "Fair",
-    "cash": "Fair"
    }
   },
   {
@@ -2247,9 +2161,9 @@
    "egx30": false,
    "group": "Financials",
    "sector": "Finance",
-   "price": 14.3,
+   "price": 14.43,
    "cap": 7301159057,
-   "traded": 9392881,
+   "traded": 9312976,
    "eps": 0.82,
    "epsNorm": 0.82,
    "epsBasis": "12 months",
@@ -2258,27 +2172,113 @@
    "stale": false,
    "roe": 28.7,
    "dy": 0.7,
-   "tilt": 1.077,
-   "roeS": 28.1,
-   "fair": 8.31,
-   "upside": -41.9,
+   "tilt": 1.069,
+   "roeS": 28.2,
+   "fair": 8.21,
+   "upside": -43.1,
    "est": {
-    "earnings": 7.93,
-    "assets": 8.83
+    "earnings": 7.88,
+    "assets": 8.65
    },
-   "peFair": 9.7,
-   "pe": 17.4,
+   "peFair": 9.6,
+   "pe": 17.6,
    "pb": 4.2,
    "confidence": "medium",
    "target": null,
    "below200": false,
-   "perf6m": 56.3,
-   "rsi": 29,
-   "d1": -2.46,
-   "m1": -16.47,
+   "perf6m": 63.4,
+   "rsi": 32,
+   "d1": 0.91,
+   "m1": -15.12,
    "grades": {
     "profitability": "Good",
     "growth": "Good",
+    "health": "Weak",
+    "cash": "Weak"
+   }
+  },
+  {
+   "t": "TALM",
+   "name": "Taaleem Management Services S.A.E",
+   "desk": false,
+   "egx30": false,
+   "group": "Consumer",
+   "sector": "Consumer Services",
+   "price": 19.26,
+   "cap": 13954046778,
+   "traded": 8000525,
+   "eps": 0.84,
+   "epsNorm": 0.84,
+   "epsBasis": "12 months",
+   "bvps": 3.06977,
+   "period": "2026-05-31",
+   "stale": false,
+   "roe": 29.1,
+   "dy": 0,
+   "tilt": 0.926,
+   "roeS": 28.5,
+   "fair": 10.9,
+   "upside": -43.4,
+   "est": {
+    "earnings": 8.07,
+    "analysts": 18.44
+   },
+   "peFair": 9.7,
+   "pe": 23.0,
+   "pb": 6.3,
+   "confidence": "low",
+   "target": 21.6,
+   "below200": false,
+   "perf6m": 20.4,
+   "rsi": 41,
+   "d1": 1.85,
+   "m1": -4.32,
+   "grades": {
+    "profitability": "Good",
+    "growth": "Fair",
+    "health": "Fair",
+    "cash": "Fair"
+   }
+  },
+  {
+   "t": "VALU",
+   "name": "U Consumer Finance S.A.E",
+   "desk": false,
+   "egx30": false,
+   "group": "Financials",
+   "sector": "Finance",
+   "price": 8.45,
+   "cap": 17798711561,
+   "traded": 8265893,
+   "eps": 0.42,
+   "epsNorm": 0.42,
+   "epsBasis": "12 months",
+   "bvps": 1.43156,
+   "period": "2026-09-30",
+   "stale": false,
+   "roe": 29.1,
+   "dy": 0,
+   "tilt": 1.085,
+   "roeS": 28.5,
+   "fair": 3.9,
+   "upside": -53.8,
+   "est": {
+    "earnings": 4.06,
+    "assets": 3.69
+   },
+   "peFair": 9.8,
+   "pe": 20.3,
+   "pb": 5.9,
+   "confidence": "medium",
+   "target": null,
+   "below200": true,
+   "perf6m": -30.7,
+   "rsi": 35,
+   "d1": -0.12,
+   "m1": -10.96,
+   "grades": {
+    "profitability": "Good",
+    "growth": "Excellent",
     "health": "Weak",
     "cash": "Weak"
    }
@@ -2290,9 +2290,9 @@
    "egx30": false,
    "group": "Financials",
    "sector": "Finance",
-   "price": 25.31,
+   "price": 25.79,
    "cap": 6580599861,
-   "traded": 6273838,
+   "traded": 6298109,
    "eps": 1.12,
    "epsNorm": 1.12,
    "epsBasis": "last full year",
@@ -2301,24 +2301,24 @@
    "stale": false,
    "roe": 13.6,
    "dy": 0,
-   "tilt": 0.912,
-   "roeS": 19.0,
-   "fair": 9.81,
-   "upside": -61.3,
+   "tilt": 0.913,
+   "roeS": 19.2,
+   "fair": 9.76,
+   "upside": -62.2,
    "est": {
-    "earnings": 9.15,
-    "assets": 10.68
+    "earnings": 9.18,
+    "assets": 10.53
    },
    "peFair": 8.2,
-   "pe": 22.6,
+   "pe": 23.1,
    "pb": 3.1,
    "confidence": "medium",
    "target": null,
    "below200": true,
-   "perf6m": 4.0,
-   "rsi": 30,
-   "d1": -2.77,
-   "m1": -19.7,
+   "perf6m": 9.7,
+   "rsi": 33,
+   "d1": 1.9,
+   "m1": -19.13,
    "grades": {
     "profitability": "Weak",
     "growth": "Excellent",
@@ -2329,58 +2329,15 @@
    "noted": "2026-11-11"
   },
   {
-   "t": "VALU",
-   "name": "U Consumer Finance S.A.E",
-   "desk": false,
-   "egx30": false,
-   "group": "Financials",
-   "sector": "Finance",
-   "price": 8.46,
-   "cap": 17798711561,
-   "traded": 8460559,
-   "eps": 0.36,
-   "epsNorm": 0.36,
-   "epsBasis": "last full year",
-   "bvps": 1.43156,
-   "period": "2026-09-30",
-   "stale": false,
-   "roe": 24.9,
-   "dy": 0,
-   "tilt": 0.974,
-   "roeS": 25.8,
-   "fair": 3.17,
-   "upside": -62.5,
-   "est": {
-    "earnings": 3.12,
-    "assets": 3.25
-   },
-   "peFair": 8.7,
-   "pe": 23.7,
-   "pb": 5.9,
-   "confidence": "medium",
-   "target": null,
-   "below200": true,
-   "perf6m": -29.0,
-   "rsi": 35,
-   "d1": 0.12,
-   "m1": -11.87,
-   "grades": {
-    "profitability": "Good",
-    "growth": "Excellent",
-    "health": "Weak",
-    "cash": null
-   }
-  },
-  {
    "t": "BTFH",
    "name": "Beltone Holding",
    "desk": false,
    "egx30": true,
    "group": "Financials",
    "sector": "Finance",
-   "price": 2.04,
+   "price": 2.07,
    "cap": 21864938732,
-   "traded": 74354640,
+   "traded": 70947303,
    "eps": 0.08,
    "epsNorm": 0.08,
    "epsBasis": "12 months",
@@ -2390,23 +2347,23 @@
    "roe": 3.7,
    "dy": 0,
    "tilt": 0.755,
-   "roeS": 13.1,
-   "fair": 0.74,
-   "upside": -63.6,
+   "roeS": 13.2,
+   "fair": 0.75,
+   "upside": -63.9,
    "est": {
     "earnings": 0.55,
-    "assets": 1.0
+    "assets": 1.01
    },
    "peFair": 6.8,
-   "pe": 25.2,
+   "pe": 25.6,
    "pb": 0.9,
    "confidence": "low",
    "target": null,
    "below200": true,
-   "perf6m": -31.8,
-   "rsi": 30,
-   "d1": -0.49,
-   "m1": -15.0,
+   "perf6m": -33.0,
+   "rsi": 35,
+   "d1": 1.47,
+   "m1": -9.21,
    "grades": {
     "profitability": "Weak",
     "growth": "Good",
@@ -2423,9 +2380,9 @@
    "egx30": false,
    "group": "Real estate",
    "sector": "Finance",
-   "price": 0.279,
+   "price": 0.285,
    "cap": 6668927528,
-   "traded": 110548326,
+   "traded": 109072905,
    "eps": 0.01,
    "epsNorm": 0.01,
    "epsBasis": "12 months",
@@ -2435,23 +2392,23 @@
    "roe": 5.1,
    "dy": 0,
    "tilt": 0.791,
-   "roeS": 13.9,
+   "roeS": 14.1,
    "fair": 0.07,
-   "upside": -75.7,
+   "upside": -76.0,
    "est": {
     "earnings": 0.06,
     "assets": 0.08
    },
-   "peFair": 6.8,
-   "pe": 31.3,
+   "peFair": 6.9,
+   "pe": 32.0,
    "pb": 2.1,
    "confidence": "medium",
    "target": null,
    "below200": false,
-   "perf6m": 29.2,
-   "rsi": 59,
-   "d1": -3.12,
-   "m1": 10.71,
+   "perf6m": 35.1,
+   "rsi": 61,
+   "d1": 2.15,
+   "m1": 12.2,
    "grades": {
     "profitability": "Weak",
     "growth": "Weak",
@@ -2471,7 +2428,7 @@
   {
    "t": "BONY",
    "name": "Bonyan for Development and Trade",
-   "price": 3.59,
+   "price": 3.66,
    "period": "2026-06-30",
    "why": "its reported profit (EGP 2.0bn in 2025) is more than twice its rental revenue (EGP 752m), so most of it is not rent and a P/E does not describe it"
   }
@@ -2600,10 +2557,10 @@
   }
  },
  "us": {
-  "asOf": "2026-12-19",
-  "count": 212,
+  "asOf": "2026-12-20",
+  "count": 213,
   "cur": "USD",
-  "k": 10.3,
+  "k": 10.4,
   "kBanks": 13.5,
   "g": 6.0,
   "roeMedian": 21.3,
@@ -2652,11 +2609,11 @@
     "tilt": 1.116,
     "roeS": 45.0,
     "targetOut": true,
-    "fair": 343.2,
-    "upside": 271.7,
+    "fair": 342.9,
+    "upside": 271.5,
     "est": {
      "earnings": 477.75,
-     "assets": 141.37
+     "assets": 140.75
     },
     "peFair": 28.9,
     "pe": 5.6,
@@ -2668,6 +2625,50 @@
     "rsi": 45,
     "d1": -4.38,
     "m1": -8.35,
+    "grades": {
+     "profitability": "Excellent",
+     "growth": "Excellent",
+     "health": "Excellent",
+     "cash": "Excellent"
+    }
+   },
+   {
+    "t": "MU",
+    "name": "Micron Technology, Inc.",
+    "desk": false,
+    "egx30": false,
+    "group": "Electronic Technology",
+    "sector": "Electronic Technology",
+    "price": 806.37,
+    "cap": 911726388887,
+    "traded": 31733863853,
+    "eps": 112.28,
+    "epsNorm": 112.28,
+    "epsBasis": "12 months",
+    "bvps": 162.28811,
+    "period": "2026-11-30",
+    "stale": false,
+    "roe": 104.5,
+    "dy": 0.1,
+    "tilt": 1.22,
+    "roeS": 45.0,
+    "fair": 1983.1,
+    "upside": 145.9,
+    "est": {
+     "earnings": 3544.92,
+     "assets": 1451.05,
+     "analysts": 1258.78
+    },
+    "peFair": 31.6,
+    "pe": 7.2,
+    "pb": 5.0,
+    "confidence": "low",
+    "target": 1388.3,
+    "below200": false,
+    "perf6m": -27.2,
+    "rsi": 55,
+    "d1": -6.22,
+    "m1": 12.23,
     "grades": {
      "profitability": "Excellent",
      "growth": "Excellent",
@@ -2695,12 +2696,12 @@
     "dy": 1.7,
     "tilt": 1.104,
     "roeS": 31.9,
-    "fair": 545.8,
-    "upside": 113.0,
+    "fair": 545.1,
+    "upside": 112.7,
     "est": {
      "earnings": 905.33,
-     "assets": 725.45,
-     "analysts": 258.15
+     "assets": 722.25,
+     "analysts": 258.11
     },
     "peFair": 20.3,
     "pe": 5.7,
@@ -2739,12 +2740,12 @@
     "dy": 3.4,
     "tilt": 1.055,
     "roeS": 17.2,
-    "fair": 144.7,
-    "upside": 83.2,
+    "fair": 144.6,
+    "upside": 83.0,
     "est": {
      "earnings": 206.19,
-     "assets": 161.66,
-     "analysts": 101.07
+     "assets": 160.95,
+     "analysts": 101.06
     },
     "peFair": 23.8,
     "pe": 9.1,
@@ -2783,12 +2784,12 @@
     "dy": 2.7,
     "tilt": 1.055,
     "roeS": 31.7,
-    "fair": 397.3,
-    "upside": 74.6,
+    "fair": 396.9,
+    "upside": 74.5,
     "est": {
      "earnings": 642.86,
-     "assets": 418.71,
-     "analysts": 241.42
+     "assets": 416.86,
+     "analysts": 241.38
     },
     "peFair": 27.3,
     "pe": 9.7,
@@ -2831,7 +2832,7 @@
     "upside": 69.5,
     "est": {
      "earnings": 295.77,
-     "analysts": 205.48
+     "analysts": 205.45
     },
     "peFair": 31.7,
     "pe": 15.1,
@@ -2870,12 +2871,12 @@
     "dy": 4.6,
     "tilt": 1.142,
     "roeS": 35.0,
-    "fair": 92.73,
-    "upside": 68.7,
+    "fair": 92.66,
+    "upside": 68.5,
     "est": {
      "earnings": 157.54,
-     "assets": 76.38,
-     "analysts": 60.39
+     "assets": 76.04,
+     "analysts": 60.38
     },
     "peFair": 34.8,
     "pe": 12.1,
@@ -2918,7 +2919,7 @@
     "upside": 68.3,
     "est": {
      "earnings": 276.17,
-     "analysts": 111.26
+     "analysts": 111.24
     },
     "peFair": 27.8,
     "pe": 10.3,
@@ -2957,12 +2958,12 @@
     "dy": 1.1,
     "tilt": 1.203,
     "roeS": 45.0,
-    "fair": 590.9,
-    "upside": 64.2,
+    "fair": 590.2,
+    "upside": 64.0,
     "est": {
      "earnings": 801.3,
-     "assets": 757.94,
-     "analysts": 397.91
+     "assets": 754.6,
+     "analysts": 397.84
     },
     "peFair": 15.6,
     "pe": 7.0,
@@ -3001,12 +3002,12 @@
     "dy": 2.1,
     "tilt": 1.169,
     "roeS": 33.2,
-    "fair": 385.8,
-    "upside": 56.5,
+    "fair": 385.3,
+    "upside": 56.3,
     "est": {
      "earnings": 477.28,
-     "assets": 550.26,
-     "analysts": 265.04
+     "assets": 547.84,
+     "analysts": 265.0
     },
     "peFair": 15.2,
     "pe": 7.8,
@@ -3045,12 +3046,12 @@
     "dy": 5.0,
     "tilt": 0.805,
     "roeS": 15.7,
-    "fair": 41.55,
-    "upside": 56.1,
+    "fair": 41.5,
+    "upside": 55.9,
     "est": {
      "earnings": 53.17,
-     "assets": 58.19,
-     "analysts": 27.93
+     "assets": 57.93,
+     "analysts": 27.92
     },
     "peFair": 16.8,
     "pe": 8.4,
@@ -3089,12 +3090,12 @@
     "dy": 1.3,
     "tilt": 1.185,
     "roeS": 38.5,
-    "fair": 541.1,
-    "upside": 51.4,
+    "fair": 540.4,
+    "upside": 51.2,
     "est": {
      "earnings": 684.27,
-     "assets": 750.11,
-     "analysts": 371.51
+     "assets": 746.81,
+     "analysts": 371.44
     },
     "peFair": 15.4,
     "pe": 8.0,
@@ -3133,11 +3134,11 @@
     "dy": 0.7,
     "tilt": 1.11,
     "roeS": null,
-    "fair": 525.2,
+    "fair": 525.1,
     "upside": 48.2,
     "est": {
      "earnings": 692.41,
-     "analysts": 424.81
+     "analysts": 424.73
     },
     "peFair": 28.7,
     "pe": 14.7,
@@ -3176,12 +3177,12 @@
     "dy": 2.1,
     "tilt": 1.191,
     "roeS": 40.2,
-    "fair": 249.5,
-    "upside": 47.8,
+    "fair": 249.3,
+    "upside": 47.7,
     "est": {
      "earnings": 394.32,
-     "assets": 223.45,
-     "analysts": 173.11
+     "assets": 222.47,
+     "analysts": 173.08
     },
     "peFair": 30.8,
     "pe": 13.2,
@@ -3221,10 +3222,10 @@
     "tilt": 1.112,
     "roeS": 45.0,
     "fair": 229.7,
-    "upside": 47.0,
+    "upside": 46.9,
     "est": {
      "earnings": 268.32,
-     "analysts": 206.6
+     "analysts": 206.56
     },
     "peFair": 28.8,
     "pe": 16.8,
@@ -3263,12 +3264,12 @@
     "dy": 1.2,
     "tilt": 1.077,
     "roeS": 18.7,
-    "fair": 68.68,
-    "upside": 42.1,
+    "fair": 68.62,
+    "upside": 42.0,
     "est": {
      "earnings": 90.11,
-     "assets": 61.3,
-     "analysts": 58.77
+     "assets": 61.03,
+     "analysts": 58.76
     },
     "peFair": 27.9,
     "pe": 14.9,
@@ -3307,12 +3308,12 @@
     "dy": 1.2,
     "tilt": 1.087,
     "roeS": 25.0,
-    "fair": 532.6,
-    "upside": 40.1,
+    "fair": 532.0,
+    "upside": 39.9,
     "est": {
      "earnings": 775.17,
-     "assets": 620.07,
-     "analysts": 352.1
+     "assets": 617.34,
+     "analysts": 352.04
     },
     "peFair": 20.0,
     "pe": 9.8,
@@ -3351,12 +3352,12 @@
     "dy": 2.9,
     "tilt": 1.085,
     "roeS": 24.0,
-    "fair": 196.1,
-    "upside": 38.6,
+    "fair": 195.8,
+    "upside": 38.4,
     "est": {
      "earnings": 219.45,
-     "assets": 264.3,
-     "analysts": 154.72
+     "assets": 263.13,
+     "analysts": 154.69
     },
     "peFair": 14.1,
     "pe": 9.1,
@@ -3395,11 +3396,11 @@
     "dy": 7.1,
     "tilt": 0.955,
     "roeS": 18.0,
-    "fair": 26.13,
-    "upside": 37.1,
+    "fair": 26.1,
+    "upside": 37.0,
     "est": {
      "earnings": 30.27,
-     "assets": 25.71,
+     "assets": 25.6,
      "analysts": 23.8
     },
     "peFair": 19.9,
@@ -3439,12 +3440,12 @@
     "dy": 0.3,
     "tilt": 1.161,
     "roeS": 35.1,
-    "fair": 386.5,
-    "upside": 36.8,
+    "fair": 386.2,
+    "upside": 36.7,
     "est": {
      "earnings": 463.18,
-     "assets": 359.51,
-     "analysts": 351.38
+     "assets": 357.93,
+     "analysts": 351.32
     },
     "peFair": 23.9,
     "pe": 14.6,
@@ -3483,12 +3484,12 @@
     "dy": 1.1,
     "tilt": 1.029,
     "roeS": 20.0,
-    "fair": 214.5,
-    "upside": 36.1,
+    "fair": 214.3,
+    "upside": 36.0,
     "est": {
      "earnings": 239.42,
-     "assets": 165.32,
-     "analysts": 219.25
+     "assets": 164.59,
+     "analysts": 219.21
     },
     "peFair": 21.2,
     "pe": 13.9,
@@ -3531,7 +3532,7 @@
     "upside": 35.8,
     "est": {
      "earnings": 372.41,
-     "analysts": 489.72
+     "analysts": 489.64
     },
     "peFair": 29.3,
     "pe": 25.8,
@@ -3547,7 +3548,7 @@
      "profitability": "Great",
      "growth": "Great",
      "health": "Excellent",
-     "cash": "Good"
+     "cash": "Fair"
     }
    },
    {
@@ -3570,12 +3571,12 @@
     "dy": 2.2,
     "tilt": 1.016,
     "roeS": 19.2,
-    "fair": 1108.4,
-    "upside": 34.7,
+    "fair": 1107.3,
+    "upside": 34.6,
     "est": {
      "earnings": 1321.08,
-     "assets": 1160.17,
-     "analysts": 960.07
+     "assets": 1155.06,
+     "analysts": 959.9
     },
     "peFair": 18.7,
     "pe": 11.6,
@@ -3614,12 +3615,12 @@
     "dy": 2.4,
     "tilt": 0.862,
     "roeS": 17.0,
-    "fair": 343.0,
-    "upside": 34.7,
+    "fair": 342.6,
+    "upside": 34.5,
     "est": {
      "earnings": 338.55,
-     "assets": 415.38,
-     "analysts": 316.72
+     "assets": 413.55,
+     "analysts": 316.67
     },
     "peFair": 14.9,
     "pe": 11.2,
@@ -3658,12 +3659,12 @@
     "dy": 2.6,
     "tilt": 1.037,
     "roeS": 20.6,
-    "fair": 120.0,
-    "upside": 34.4,
+    "fair": 119.9,
+    "upside": 34.2,
     "est": {
      "earnings": 147.49,
-     "assets": 118.03,
-     "analysts": 104.32
+     "assets": 117.51,
+     "analysts": 104.31
     },
     "peFair": 19.1,
     "pe": 11.6,
@@ -3702,12 +3703,12 @@
     "dy": 2.1,
     "tilt": 1.046,
     "roeS": 16.4,
-    "fair": 66.77,
-    "upside": 33.2,
+    "fair": 66.69,
+    "upside": 33.0,
     "est": {
      "earnings": 59.88,
-     "assets": 83.45,
-     "analysts": 64.24
+     "assets": 83.08,
+     "analysts": 64.23
     },
     "peFair": 13.6,
     "pe": 11.4,
@@ -3750,7 +3751,7 @@
     "upside": 31.6,
     "est": {
      "earnings": 383.94,
-     "analysts": 201.62
+     "analysts": 201.58
     },
     "peFair": 21.0,
     "pe": 11.2,
@@ -3789,12 +3790,12 @@
     "dy": 6.0,
     "tilt": 0.978,
     "roeS": 21.7,
-    "fair": 48.68,
-    "upside": 31.6,
+    "fair": 48.63,
+    "upside": 31.5,
     "est": {
      "earnings": 61.59,
-     "assets": 50.87,
-     "analysts": 40.06
+     "assets": 50.65,
+     "analysts": 40.05
     },
     "peFair": 20.4,
     "pe": 12.3,
@@ -3833,11 +3834,11 @@
     "dy": 0.2,
     "tilt": 1.219,
     "roeS": 45.0,
-    "fair": 1074.8,
+    "fair": 1074.6,
     "upside": 31.4,
     "est": {
      "earnings": 1217.33,
-     "analysts": 989.21
+     "analysts": 989.04
     },
     "peFair": 31.6,
     "pe": 21.2,
@@ -3876,12 +3877,12 @@
     "dy": 1.0,
     "tilt": 1.048,
     "roeS": 24.6,
-    "fair": 138.5,
-    "upside": 30.6,
+    "fair": 138.4,
+    "upside": 30.4,
     "est": {
      "earnings": 163.01,
-     "assets": 146.69,
-     "analysts": 120.6
+     "assets": 146.04,
+     "analysts": 120.58
     },
     "peFair": 18.9,
     "pe": 12.3,
@@ -3924,7 +3925,7 @@
     "upside": 30.2,
     "est": {
      "earnings": 206.76,
-     "analysts": 195.12
+     "analysts": 195.08
     },
     "peFair": 22.2,
     "pe": 16.5,
@@ -4008,10 +4009,10 @@
     "tilt": 1.225,
     "roeS": 45.0,
     "fair": 449.6,
-    "upside": 27.8,
+    "upside": 27.7,
     "est": {
      "earnings": 598.93,
-     "analysts": 360.03
+     "analysts": 359.97
     },
     "peFair": 33.3,
     "pe": 19.6,
@@ -4050,11 +4051,11 @@
     "dy": 0,
     "tilt": 1.141,
     "roeS": 40.6,
-    "fair": 78.17,
+    "fair": 78.16,
     "upside": 27.0,
     "est": {
      "earnings": 82.67,
-     "analysts": 75.46
+     "analysts": 75.45
     },
     "peFair": 23.5,
     "pe": 17.5,
@@ -4093,11 +4094,11 @@
     "dy": 1.1,
     "tilt": 1.107,
     "roeS": 42.2,
-    "fair": 724.7,
+    "fair": 724.6,
     "upside": 26.9,
     "est": {
      "earnings": 734.39,
-     "analysts": 718.89
+     "analysts": 718.76
     },
     "peFair": 28.7,
     "pe": 22.3,
@@ -4113,7 +4114,7 @@
      "profitability": "Great",
      "growth": "Great",
      "health": "Fair",
-     "cash": "Good"
+     "cash": "Fair"
     }
    },
    {
@@ -4136,12 +4137,12 @@
     "dy": 2.6,
     "tilt": 1.001,
     "roeS": 19.3,
-    "fair": 211.9,
-    "upside": 26.0,
+    "fair": 211.7,
+    "upside": 25.9,
     "est": {
      "earnings": 234.84,
-     "assets": 210.71,
-     "analysts": 198.7
+     "assets": 209.78,
+     "analysts": 198.67
     },
     "peFair": 18.4,
     "pe": 13.2,
@@ -4180,11 +4181,11 @@
     "dy": 4.7,
     "tilt": 0.812,
     "roeS": 15.8,
-    "fair": 29.74,
-    "upside": 25.9,
+    "fair": 29.7,
+    "upside": 25.8,
     "est": {
      "earnings": 32.04,
-     "assets": 35.76,
+     "assets": 35.61,
      "analysts": 25.94
     },
     "peFair": 17.3,
@@ -4224,12 +4225,12 @@
     "dy": 6.1,
     "tilt": 0.994,
     "roeS": 28.5,
-    "fair": 284.3,
-    "upside": 25.7,
+    "fair": 284.0,
+    "upside": 25.6,
     "est": {
      "earnings": 364.0,
-     "assets": 308.24,
-     "analysts": 226.87
+     "assets": 306.88,
+     "analysts": 226.82
     },
     "peFair": 18.3,
     "pe": 11.4,
@@ -4269,11 +4270,11 @@
     "tilt": 0.993,
     "roeS": 16.9,
     "fair": 117.1,
-    "upside": 25.7,
+    "upside": 25.6,
     "est": {
      "earnings": 157.94,
-     "assets": 96.43,
-     "analysts": 100.96
+     "assets": 96.0,
+     "analysts": 100.95
     },
     "peFair": 30.2,
     "pe": 17.8,
@@ -4312,12 +4313,12 @@
     "dy": 1.9,
     "tilt": 1.031,
     "roeS": 24.2,
-    "fair": 539.3,
-    "upside": 24.5,
+    "fair": 538.9,
+    "upside": 24.4,
     "est": {
      "earnings": 642.74,
-     "assets": 407.9,
-     "analysts": 529.87
+     "assets": 406.1,
+     "analysts": 529.78
     },
     "peFair": 26.7,
     "pe": 18.0,
@@ -4357,11 +4358,11 @@
     "tilt": 1.083,
     "roeS": 20.6,
     "fair": 101.2,
-    "upside": 23.1,
+    "upside": 23.0,
     "est": {
      "earnings": 122.93,
-     "assets": 98.61,
-     "analysts": 89.29
+     "assets": 98.17,
+     "analysts": 89.28
     },
     "peFair": 22.0,
     "pe": 14.7,
@@ -4400,12 +4401,12 @@
     "dy": 4.8,
     "tilt": 0.979,
     "roeS": 19.3,
-    "fair": 110.2,
-    "upside": 22.8,
+    "fair": 110.1,
+    "upside": 22.7,
     "est": {
      "earnings": 131.69,
-     "assets": 113.11,
-     "analysts": 96.19
+     "assets": 112.61,
+     "analysts": 96.17
     },
     "peFair": 20.4,
     "pe": 13.9,
@@ -4444,12 +4445,12 @@
     "dy": 7.8,
     "tilt": 0.94,
     "roeS": 26.9,
-    "fair": 68.89,
-    "upside": 21.3,
+    "fair": 68.83,
+    "upside": 21.2,
     "est": {
      "earnings": 83.88,
-     "assets": 66.85,
-     "analysts": 60.72
+     "assets": 66.56,
+     "analysts": 60.71
     },
     "peFair": 19.6,
     "pe": 13.3,
@@ -4488,12 +4489,12 @@
     "dy": 1.1,
     "tilt": 0.939,
     "roeS": 17.8,
-    "fair": 428.5,
-    "upside": 20.8,
+    "fair": 428.0,
+    "upside": 20.7,
     "est": {
      "earnings": 497.22,
-     "assets": 520.94,
-     "analysts": 350.23
+     "assets": 518.64,
+     "analysts": 350.17
     },
     "peFair": 17.3,
     "pe": 12.3,
@@ -4532,12 +4533,12 @@
     "dy": 2.6,
     "tilt": 0.904,
     "roeS": 20.1,
-    "fair": 197.8,
-    "upside": 19.9,
+    "fair": 197.6,
+    "upside": 19.8,
     "est": {
      "earnings": 199.56,
-     "assets": 172.54,
-     "analysts": 206.83
+     "assets": 171.78,
+     "analysts": 206.79
     },
     "peFair": 19.2,
     "pe": 15.9,
@@ -4576,12 +4577,12 @@
     "dy": 3.4,
     "tilt": 0.968,
     "roeS": 14.2,
-    "fair": 92.58,
-    "upside": 18.7,
+    "fair": 92.48,
+    "upside": 18.6,
     "est": {
      "earnings": 92.22,
-     "assets": 96.71,
-     "analysts": 91.13
+     "assets": 96.28,
+     "analysts": 91.12
     },
     "peFair": 19.7,
     "pe": 16.7,
@@ -4664,12 +4665,12 @@
     "dy": 5.6,
     "tilt": 0.856,
     "roeS": 17.9,
-    "fair": 59.29,
-    "upside": 18.3,
+    "fair": 59.23,
+    "upside": 18.2,
     "est": {
      "earnings": 71.41,
-     "assets": 69.89,
-     "analysts": 47.79
+     "assets": 69.58,
+     "analysts": 47.78
     },
     "peFair": 18.2,
     "pe": 12.8,
@@ -4708,12 +4709,12 @@
     "dy": 1.8,
     "tilt": 0.885,
     "roeS": 17.4,
-    "fair": 101.1,
-    "upside": 17.8,
+    "fair": 101.0,
+    "upside": 17.7,
     "est": {
      "earnings": 85.06,
-     "assets": 98.36,
-     "analysts": 111.81
+     "assets": 97.92,
+     "analysts": 111.79
     },
     "peFair": 16.0,
     "pe": 16.1,
@@ -4756,7 +4757,7 @@
     "upside": 17.4,
     "est": {
      "earnings": 215.6,
-     "analysts": 245.08
+     "analysts": 245.03
     },
     "peFair": 24.9,
     "pe": 23.0,
@@ -4795,11 +4796,11 @@
     "dy": 2.3,
     "tilt": 1.177,
     "roeS": 45.0,
-    "fair": 704.9,
-    "upside": 17.3,
+    "fair": 704.8,
+    "upside": 17.2,
     "est": {
      "earnings": 861.21,
-     "analysts": 611.08
+     "analysts": 610.97
     },
     "peFair": 30.5,
     "pe": 21.3,
@@ -4838,12 +4839,12 @@
     "dy": 2.8,
     "tilt": 1.061,
     "roeS": 25.9,
-    "fair": 195.7,
-    "upside": 17.3,
+    "fair": 195.6,
+    "upside": 17.2,
     "est": {
      "earnings": 259.5,
-     "assets": 186.33,
-     "analysts": 161.23
+     "assets": 185.51,
+     "analysts": 161.2
     },
     "peFair": 24.0,
     "pe": 15.4,
@@ -4882,12 +4883,12 @@
     "dy": 1.4,
     "tilt": 1.1,
     "roeS": 23.5,
-    "fair": 251.3,
-    "upside": 17.2,
+    "fair": 251.1,
+    "upside": 17.1,
     "est": {
      "earnings": 317.52,
-     "assets": 189.85,
-     "analysts": 236.22
+     "assets": 189.01,
+     "analysts": 236.18
     },
     "peFair": 28.5,
     "pe": 19.2,
@@ -4926,12 +4927,12 @@
     "dy": 0,
     "tilt": 0.961,
     "roeS": 17.1,
-    "fair": 52.73,
-    "upside": 17.1,
+    "fair": 52.68,
+    "upside": 17.0,
     "est": {
      "earnings": 69.5,
-     "assets": 45.21,
-     "analysts": 45.67
+     "assets": 45.01,
+     "analysts": 45.66
     },
     "peFair": 29.3,
     "pe": 19.0,
@@ -4974,7 +4975,7 @@
     "upside": 16.8,
     "est": {
      "earnings": 214.82,
-     "analysts": 131.66
+     "analysts": 131.63
     },
     "peFair": 26.9,
     "pe": 17.5,
@@ -5013,11 +5014,11 @@
     "dy": 0.8,
     "tilt": 1.089,
     "roeS": 29.1,
-    "fair": 524.8,
-    "upside": 16.1,
+    "fair": 524.7,
+    "upside": 16.0,
     "est": {
      "earnings": 430.31,
-     "analysts": 581.44
+     "analysts": 581.34
     },
     "peFair": 22.4,
     "pe": 23.5,
@@ -5056,12 +5057,12 @@
     "dy": 1.8,
     "tilt": 1.003,
     "roeS": 23.9,
-    "fair": 322.2,
-    "upside": 16.0,
+    "fair": 322.0,
+    "upside": 15.9,
     "est": {
      "earnings": 361.84,
-     "assets": 284.36,
-     "analysts": 313.63
+     "assets": 283.11,
+     "analysts": 313.57
     },
     "peFair": 20.6,
     "pe": 15.8,
@@ -5100,12 +5101,12 @@
     "dy": 1.0,
     "tilt": 0.853,
     "roeS": 18.1,
-    "fair": 94.64,
-    "upside": 15.9,
+    "fair": 94.55,
+    "upside": 15.8,
     "est": {
      "earnings": 93.66,
-     "assets": 95.2,
-     "analysts": 95.01
+     "assets": 94.78,
+     "analysts": 94.99
     },
     "peFair": 18.6,
     "pe": 16.2,
@@ -5118,7 +5119,7 @@
     "d1": 1.92,
     "m1": -3.22,
     "grades": {
-     "profitability": "Fair",
+     "profitability": "Weak",
      "growth": "Fair",
      "health": "Fair",
      "cash": "Good"
@@ -5188,12 +5189,12 @@
     "dy": 1.7,
     "tilt": 0.986,
     "roeS": 24.2,
-    "fair": 643.9,
-    "upside": 14.9,
+    "fair": 643.4,
+    "upside": 14.8,
     "est": {
      "earnings": 811.85,
-     "assets": 550.41,
-     "analysts": 580.61
+     "assets": 547.98,
+     "analysts": 580.51
     },
     "peFair": 25.5,
     "pe": 17.6,
@@ -5280,7 +5281,7 @@
     "upside": 14.0,
     "est": {
      "earnings": 63.2,
-     "analysts": 54.06
+     "analysts": 54.05
     },
     "peFair": 21.9,
     "pe": 17.5,
@@ -5297,50 +5298,6 @@
      "growth": "Excellent",
      "health": "Good",
      "cash": "Great"
-    }
-   },
-   {
-    "t": "FDX",
-    "name": "FedEx Corporation",
-    "desk": false,
-    "egx30": false,
-    "group": "Transportation",
-    "sector": "Transportation",
-    "price": 301.16,
-    "cap": 70531478934,
-    "traded": 386375511,
-    "eps": 18.67,
-    "epsNorm": 18.67,
-    "epsBasis": "12 months",
-    "bvps": 147.7265,
-    "period": "2026-09-30",
-    "stale": false,
-    "roe": 12.6,
-    "dy": 1.9,
-    "tilt": 0.883,
-    "roeS": 16.1,
-    "fair": 342.9,
-    "upside": 13.9,
-    "est": {
-     "earnings": 358.99,
-     "assets": 344.01,
-     "analysts": 332.86
-    },
-    "peFair": 19.2,
-    "pe": 16.1,
-    "pb": 2.0,
-    "confidence": "high",
-    "target": 360.9,
-    "below200": true,
-    "perf6m": -8.7,
-    "rsi": 45,
-    "d1": 0.5,
-    "m1": -5.15,
-    "grades": {
-     "profitability": "Weak",
-     "growth": "Fair",
-     "health": "Fair",
-     "cash": "Good"
     }
    },
    {
@@ -5363,11 +5320,11 @@
     "dy": 0.6,
     "tilt": 1.134,
     "roeS": 32.5,
-    "fair": 89.46,
+    "fair": 89.45,
     "upside": 13.8,
     "est": {
      "earnings": 70.75,
-     "analysts": 100.69
+     "analysts": 100.67
     },
     "peFair": 29.3,
     "pe": 32.6,
@@ -5384,6 +5341,50 @@
      "growth": "Excellent",
      "health": "Good",
      "cash": "Fair"
+    }
+   },
+   {
+    "t": "FDX",
+    "name": "FedEx Corporation",
+    "desk": false,
+    "egx30": false,
+    "group": "Transportation",
+    "sector": "Transportation",
+    "price": 301.16,
+    "cap": 70531478934,
+    "traded": 386375511,
+    "eps": 18.67,
+    "epsNorm": 18.67,
+    "epsBasis": "12 months",
+    "bvps": 147.7265,
+    "period": "2026-09-30",
+    "stale": false,
+    "roe": 12.6,
+    "dy": 1.9,
+    "tilt": 0.883,
+    "roeS": 16.1,
+    "fair": 342.6,
+    "upside": 13.8,
+    "est": {
+     "earnings": 358.99,
+     "assets": 342.49,
+     "analysts": 332.8
+    },
+    "peFair": 19.2,
+    "pe": 16.1,
+    "pb": 2.0,
+    "confidence": "high",
+    "target": 360.9,
+    "below200": true,
+    "perf6m": -8.7,
+    "rsi": 45,
+    "d1": 0.5,
+    "m1": -5.15,
+    "grades": {
+     "profitability": "Weak",
+     "growth": "Fair",
+     "health": "Fair",
+     "cash": "Good"
     }
    },
    {
@@ -5406,12 +5407,12 @@
     "dy": 1.4,
     "tilt": 1.027,
     "roeS": 21.2,
-    "fair": 104.3,
-    "upside": 12.4,
+    "fair": 104.2,
+    "upside": 12.3,
     "est": {
      "earnings": 111.12,
-     "assets": 91.75,
-     "analysts": 105.19
+     "assets": 91.34,
+     "analysts": 105.17
     },
     "peFair": 18.9,
     "pe": 15.8,
@@ -5450,12 +5451,12 @@
     "dy": 3.0,
     "tilt": 0.997,
     "roeS": 25.0,
-    "fair": 248.5,
-    "upside": 11.9,
+    "fair": 248.3,
+    "upside": 11.8,
     "est": {
      "earnings": 291.46,
-     "assets": 235.86,
-     "analysts": 227.87
+     "assets": 234.82,
+     "analysts": 227.83
     },
     "peFair": 20.5,
     "pe": 15.6,
@@ -5494,12 +5495,12 @@
     "dy": 0.8,
     "tilt": 0.919,
     "roeS": 12.2,
-    "fair": 94.92,
-    "upside": 11.5,
+    "fair": 94.82,
+    "upside": 11.4,
     "est": {
      "earnings": 87.84,
-     "assets": 105.74,
-     "analysts": 94.84
+     "assets": 105.28,
+     "analysts": 94.82
     },
     "peFair": 19.5,
     "pe": 18.9,
@@ -5582,12 +5583,12 @@
     "dy": 1.9,
     "tilt": 0.833,
     "roeS": 15.5,
-    "fair": 412.9,
-    "upside": 11.3,
+    "fair": 412.4,
+    "upside": 11.2,
     "est": {
      "earnings": 338.21,
-     "assets": 451.73,
-     "analysts": 442.09
+     "assets": 449.74,
+     "analysts": 442.01
     },
     "peFair": 14.4,
     "pe": 15.7,
@@ -5626,12 +5627,12 @@
     "dy": 1.6,
     "tilt": 0.966,
     "roeS": 17.5,
-    "fair": 156.1,
-    "upside": 11.0,
+    "fair": 156.0,
+    "upside": 10.9,
     "est": {
      "earnings": 162.52,
-     "assets": 154.86,
-     "analysts": 152.75
+     "assets": 154.18,
+     "analysts": 152.73
     },
     "peFair": 17.8,
     "pe": 15.4,
@@ -5670,11 +5671,11 @@
     "dy": 1.0,
     "tilt": 1.133,
     "roeS": 34.7,
-    "fair": 355.0,
+    "fair": 354.9,
     "upside": 10.9,
     "est": {
      "earnings": 382.58,
-     "analysts": 338.39
+     "analysts": 338.33
     },
     "peFair": 20.8,
     "pe": 17.4,
@@ -5713,12 +5714,12 @@
     "dy": 0,
     "tilt": 1.11,
     "roeS": 25.0,
-    "fair": 292.8,
-    "upside": 10.8,
+    "fair": 292.6,
+    "upside": 10.7,
     "est": {
      "earnings": 314.11,
-     "assets": 248.07,
-     "analysts": 297.92
+     "assets": 246.97,
+     "analysts": 297.87
     },
     "peFair": 25.1,
     "pe": 21.1,
@@ -5735,50 +5736,6 @@
      "growth": "Great",
      "health": "Great",
      "cash": "Weak"
-    }
-   },
-   {
-    "t": "FCX",
-    "name": "Freeport-McMoRan, Inc.",
-    "desk": false,
-    "egx30": false,
-    "group": "Non-Energy Minerals",
-    "sector": "Non-Energy Minerals",
-    "price": 50.89,
-    "cap": 73023893953,
-    "traded": 803443266,
-    "eps": 2.38,
-    "epsNorm": 2.38,
-    "epsBasis": "12 months",
-    "bvps": 14.62091,
-    "period": "2026-09-30",
-    "stale": false,
-    "roe": 17.3,
-    "dy": 1.2,
-    "tilt": 1.054,
-    "roeS": 18.9,
-    "fair": 56.2,
-    "upside": 10.4,
-    "est": {
-     "earnings": 45.23,
-     "assets": 43.38,
-     "analysts": 67.91
-    },
-    "peFair": 19.0,
-    "pe": 21.4,
-    "pb": 3.5,
-    "confidence": "medium",
-    "target": 74.1,
-    "below200": true,
-    "perf6m": -27.2,
-    "rsi": 44,
-    "d1": 0.79,
-    "m1": -2.47,
-    "grades": {
-     "profitability": "Fair",
-     "growth": "Good",
-     "health": "Great",
-     "cash": "Fair"
     }
    },
    {
@@ -5805,7 +5762,7 @@
     "upside": 10.3,
     "est": {
      "earnings": 67.81,
-     "analysts": 156.24
+     "analysts": 156.21
     },
     "peFair": 27.1,
     "pe": 44.6,
@@ -5820,6 +5777,50 @@
     "grades": {
      "profitability": "Fair",
      "growth": "Great",
+     "health": "Great",
+     "cash": "Fair"
+    }
+   },
+   {
+    "t": "FCX",
+    "name": "Freeport-McMoRan, Inc.",
+    "desk": false,
+    "egx30": false,
+    "group": "Non-Energy Minerals",
+    "sector": "Non-Energy Minerals",
+    "price": 50.89,
+    "cap": 73023893953,
+    "traded": 803443266,
+    "eps": 2.38,
+    "epsNorm": 2.38,
+    "epsBasis": "12 months",
+    "bvps": 14.62091,
+    "period": "2026-09-30",
+    "stale": false,
+    "roe": 17.3,
+    "dy": 1.2,
+    "tilt": 1.054,
+    "roeS": 18.9,
+    "fair": 56.16,
+    "upside": 10.3,
+    "est": {
+     "earnings": 45.23,
+     "assets": 43.18,
+     "analysts": 67.9
+    },
+    "peFair": 19.0,
+    "pe": 21.4,
+    "pb": 3.5,
+    "confidence": "medium",
+    "target": 74.1,
+    "below200": true,
+    "perf6m": -27.2,
+    "rsi": 44,
+    "d1": 0.79,
+    "m1": -2.47,
+    "grades": {
+     "profitability": "Fair",
+     "growth": "Good",
      "health": "Great",
      "cash": "Fair"
     }
@@ -5844,12 +5845,12 @@
     "dy": 2.7,
     "tilt": 1.004,
     "roeS": 19.1,
-    "fair": 143.0,
-    "upside": 10.2,
+    "fair": 142.9,
+    "upside": 10.1,
     "est": {
      "earnings": 124.01,
-     "assets": 168.26,
-     "analysts": 144.34
+     "assets": 167.52,
+     "analysts": 144.31
     },
     "peFair": 13.0,
     "pe": 13.6,
@@ -5864,6 +5865,49 @@
     "grades": {
      "profitability": "Good",
      "growth": "Great",
+     "health": "Great",
+     "cash": "Great"
+    }
+   },
+   {
+    "t": "SCCO",
+    "name": "Southern Copper Corporation",
+    "desk": false,
+    "egx30": false,
+    "group": "Non-Energy Minerals",
+    "sector": "Non-Energy Minerals",
+    "price": 142.08,
+    "cap": 121235918594.00002,
+    "traded": 232706784,
+    "eps": 7.45,
+    "epsNorm": 7.45,
+    "epsBasis": "12 months",
+    "bvps": 15.84078,
+    "period": "2026-09-30",
+    "stale": false,
+    "roe": 53.0,
+    "dy": 3.0,
+    "tilt": 1.165,
+    "roeS": 40.4,
+    "fair": 156.2,
+    "upside": 10.0,
+    "est": {
+     "earnings": 156.54,
+     "analysts": 156.07
+    },
+    "peFair": 21.0,
+    "pe": 19.1,
+    "pb": 9.0,
+    "confidence": "medium",
+    "target": 167.5,
+    "below200": true,
+    "perf6m": -24.7,
+    "rsi": 42,
+    "d1": 1.96,
+    "m1": -3.25,
+    "grades": {
+     "profitability": "Excellent",
+     "growth": "Excellent",
      "health": "Great",
      "cash": "Great"
     }
@@ -5888,12 +5932,12 @@
     "dy": 3.5,
     "tilt": 1.051,
     "roeS": 17.0,
-    "fair": 220.7,
-    "upside": 10.0,
+    "fair": 220.4,
+    "upside": 9.9,
     "est": {
      "earnings": 187.1,
-     "assets": 249.47,
-     "analysts": 229.31
+     "assets": 248.37,
+     "analysts": 229.27
     },
     "peFair": 13.6,
     "pe": 14.6,
@@ -5909,49 +5953,6 @@
      "profitability": "Fair",
      "growth": "Excellent",
      "health": "Excellent",
-     "cash": "Great"
-    }
-   },
-   {
-    "t": "SCCO",
-    "name": "Southern Copper Corporation",
-    "desk": false,
-    "egx30": false,
-    "group": "Non-Energy Minerals",
-    "sector": "Non-Energy Minerals",
-    "price": 142.08,
-    "cap": 121235918594.00002,
-    "traded": 232706784,
-    "eps": 7.45,
-    "epsNorm": 7.45,
-    "epsBasis": "12 months",
-    "bvps": 15.84078,
-    "period": "2026-09-30",
-    "stale": false,
-    "roe": 53.0,
-    "dy": 3.0,
-    "tilt": 1.165,
-    "roeS": 40.4,
-    "fair": 156.3,
-    "upside": 10.0,
-    "est": {
-     "earnings": 156.54,
-     "analysts": 156.1
-    },
-    "peFair": 21.0,
-    "pe": 19.1,
-    "pb": 9.0,
-    "confidence": "medium",
-    "target": 167.5,
-    "below200": true,
-    "perf6m": -24.7,
-    "rsi": 42,
-    "d1": 1.96,
-    "m1": -3.25,
-    "grades": {
-     "profitability": "Excellent",
-     "growth": "Excellent",
-     "health": "Great",
      "cash": "Great"
     }
    },
@@ -6023,7 +6024,7 @@
     "upside": 9.7,
     "est": {
      "earnings": 103.38,
-     "analysts": 72.09
+     "analysts": 72.08
     },
     "peFair": 21.3,
     "pe": 15.8,
@@ -6040,6 +6041,49 @@
      "growth": "Weak",
      "health": "Good",
      "cash": "Excellent"
+    }
+   },
+   {
+    "t": "LOW",
+    "name": "Lowe's Companies, Inc.",
+    "desk": false,
+    "egx30": false,
+    "group": "Retail Trade",
+    "sector": "Retail Trade",
+    "price": 218.2,
+    "cap": 122420652816.99998,
+    "traded": 711547640,
+    "eps": 11.94,
+    "epsNorm": 11.94,
+    "epsBasis": "12 months",
+    "bvps": -11.42246,
+    "period": "2026-10-31",
+    "stale": false,
+    "roe": null,
+    "dy": 2.2,
+    "tilt": 0.926,
+    "roeS": null,
+    "fair": 239.0,
+    "upside": 9.5,
+    "est": {
+     "earnings": 249.77,
+     "analysts": 232.55
+    },
+    "peFair": 20.9,
+    "pe": 18.3,
+    "pb": null,
+    "confidence": "medium",
+    "target": 251.4,
+    "below200": false,
+    "perf6m": -0.6,
+    "rsi": 42,
+    "d1": 1.19,
+    "m1": 2.89,
+    "grades": {
+     "profitability": "Weak",
+     "growth": "Fair",
+     "health": "Weak",
+     "cash": "Good"
     }
    },
    {
@@ -6062,12 +6106,12 @@
     "dy": 1.3,
     "tilt": 0.873,
     "roeS": 16.8,
-    "fair": 113.5,
-    "upside": 9.6,
+    "fair": 113.4,
+    "upside": 9.5,
     "est": {
      "earnings": 118.55,
-     "assets": 98.46,
-     "analysts": 116.5
+     "assets": 98.02,
+     "analysts": 116.48
     },
     "peFair": 22.6,
     "pe": 19.8,
@@ -6106,12 +6150,12 @@
     "dy": 3.0,
     "tilt": 0.965,
     "roeS": 15.4,
-    "fair": 85.45,
-    "upside": 9.6,
+    "fair": 85.37,
+    "upside": 9.5,
     "est": {
      "earnings": 84.57,
-     "assets": 86.84,
-     "analysts": 85.42
+     "assets": 86.45,
+     "analysts": 85.41
     },
     "peFair": 19.6,
     "pe": 18.1,
@@ -6128,49 +6172,6 @@
      "growth": "Good",
      "health": "Weak",
      "cash": "Weak"
-    }
-   },
-   {
-    "t": "LOW",
-    "name": "Lowe's Companies, Inc.",
-    "desk": false,
-    "egx30": false,
-    "group": "Retail Trade",
-    "sector": "Retail Trade",
-    "price": 218.2,
-    "cap": 122420652816.99998,
-    "traded": 711547640,
-    "eps": 11.94,
-    "epsNorm": 11.94,
-    "epsBasis": "12 months",
-    "bvps": -11.42246,
-    "period": "2026-10-31",
-    "stale": false,
-    "roe": null,
-    "dy": 2.2,
-    "tilt": 0.926,
-    "roeS": null,
-    "fair": 239.0,
-    "upside": 9.5,
-    "est": {
-     "earnings": 249.77,
-     "analysts": 232.59
-    },
-    "peFair": 20.9,
-    "pe": 18.3,
-    "pb": null,
-    "confidence": "medium",
-    "target": 251.4,
-    "below200": false,
-    "perf6m": -0.6,
-    "rsi": 42,
-    "d1": 1.19,
-    "m1": 2.89,
-    "grades": {
-     "profitability": "Weak",
-     "growth": "Fair",
-     "health": "Fair",
-     "cash": "Good"
     }
    },
    {
@@ -6193,12 +6194,12 @@
     "dy": 0.8,
     "tilt": 1.074,
     "roeS": 18.4,
-    "fair": 290.8,
-    "upside": 9.0,
+    "fair": 290.5,
+    "upside": 8.9,
     "est": {
      "earnings": 304.59,
-     "assets": 289.28,
-     "analysts": 283.04
+     "assets": 288.01,
+     "analysts": 282.99
     },
     "peFair": 19.4,
     "pe": 17.0,
@@ -6237,12 +6238,12 @@
     "dy": 1.2,
     "tilt": 1.031,
     "roeS": 30.0,
-    "fair": 328.4,
+    "fair": 328.1,
     "upside": 8.6,
     "est": {
      "earnings": 337.34,
-     "assets": 294.23,
-     "analysts": 336.62
+     "assets": 292.93,
+     "analysts": 336.56
     },
     "peFair": 19.0,
     "pe": 17.0,
@@ -6281,11 +6282,11 @@
     "dy": 1.0,
     "tilt": 0.997,
     "roeS": 30.6,
-    "fair": 428.0,
+    "fair": 427.9,
     "upside": 8.0,
     "est": {
      "earnings": 368.32,
-     "analysts": 463.76
+     "analysts": 463.68
     },
     "peFair": 25.8,
     "pe": 27.8,
@@ -6324,12 +6325,12 @@
     "dy": 0.6,
     "tilt": 1.065,
     "roeS": 19.7,
-    "fair": 294.1,
-    "upside": 7.5,
+    "fair": 293.8,
+    "upside": 7.4,
     "est": {
      "earnings": 270.41,
-     "assets": 292.94,
-     "analysts": 308.73
+     "assets": 291.65,
+     "analysts": 308.68
     },
     "peFair": 21.7,
     "pe": 21.9,
@@ -6368,12 +6369,12 @@
     "dy": 1.5,
     "tilt": 1.108,
     "roeS": 26.0,
-    "fair": 293.1,
+    "fair": 292.9,
     "upside": 7.1,
     "est": {
      "earnings": 366.64,
-     "assets": 221.23,
-     "analysts": 277.81
+     "assets": 220.25,
+     "analysts": 277.76
     },
     "peFair": 28.7,
     "pe": 21.4,
@@ -6456,11 +6457,11 @@
     "dy": 0.6,
     "tilt": 1.117,
     "roeS": 45.0,
-    "fair": 162.9,
+    "fair": 162.8,
     "upside": 6.6,
     "est": {
      "earnings": 116.2,
-     "analysts": 190.84
+     "analysts": 190.81
     },
     "peFair": 28.9,
     "pe": 38.0,
@@ -6503,7 +6504,7 @@
     "upside": 6.0,
     "est": {
      "earnings": 281.1,
-     "analysts": 309.61
+     "analysts": 309.55
     },
     "peFair": 21.9,
     "pe": 22.0,
@@ -6546,7 +6547,7 @@
     "upside": 5.9,
     "est": {
      "earnings": 363.58,
-     "analysts": 332.96
+     "analysts": 332.9
     },
     "peFair": 21.5,
     "pe": 19.2,
@@ -6585,12 +6586,12 @@
     "dy": 2.6,
     "tilt": 0.826,
     "roeS": 15.7,
-    "fair": 47.39,
+    "fair": 47.35,
     "upside": 5.7,
     "est": {
      "earnings": 35.78,
-     "assets": 39.51,
-     "analysts": 57.52
+     "assets": 39.33,
+     "analysts": 57.51
     },
     "peFair": 17.2,
     "pe": 21.6,
@@ -6633,7 +6634,7 @@
     "upside": 5.0,
     "est": {
      "earnings": 137.36,
-     "analysts": 152.91
+     "analysts": 152.88
     },
     "peFair": 24.6,
     "pe": 25.1,
@@ -6672,12 +6673,12 @@
     "dy": 3.2,
     "tilt": 0.936,
     "roeS": 17.8,
-    "fair": 65.72,
-    "upside": 4.1,
+    "fair": 65.66,
+    "upside": 4.0,
     "est": {
      "earnings": 69.65,
-     "assets": 56.93,
-     "analysts": 66.87
+     "assets": 56.68,
+     "analysts": 66.86
     },
     "peFair": 21.9,
     "pe": 19.8,
@@ -6716,11 +6717,11 @@
     "dy": 2.8,
     "tilt": 1.03,
     "roeS": 45.0,
-    "fair": 344.7,
+    "fair": 344.6,
     "upside": 3.7,
     "est": {
      "earnings": 335.59,
-     "analysts": 350.1
+     "analysts": 350.03
     },
     "peFair": 23.3,
     "pe": 23.0,
@@ -6763,7 +6764,7 @@
     "upside": 3.4,
     "est": {
      "earnings": 306.34,
-     "analysts": 269.14
+     "analysts": 269.1
     },
     "peFair": 27.2,
     "pe": 24.3,
@@ -6802,12 +6803,12 @@
     "dy": 2.6,
     "tilt": 0.871,
     "roeS": 18.4,
-    "fair": 358.3,
-    "upside": 3.2,
+    "fair": 358.0,
+    "upside": 3.1,
     "est": {
      "earnings": 264.15,
-     "assets": 311.66,
-     "analysts": 433.51
+     "assets": 310.28,
+     "analysts": 433.43
     },
     "peFair": 15.0,
     "pe": 19.7,
@@ -6850,7 +6851,7 @@
     "upside": 3.1,
     "est": {
      "earnings": 162.28,
-     "analysts": 201.19
+     "analysts": 201.15
     },
     "peFair": 23.7,
     "pe": 26.4,
@@ -6867,50 +6868,6 @@
      "growth": "Good",
      "health": "Good",
      "cash": "Great"
-    }
-   },
-   {
-    "t": "XOM",
-    "name": "Exxonmobil Holdings Corporation",
-    "desk": true,
-    "egx30": false,
-    "group": "Energy Minerals",
-    "sector": "Energy Minerals",
-    "price": 154.31,
-    "cap": 629464800454,
-    "traded": 2290974767,
-    "eps": 9.73,
-    "epsNorm": 9.73,
-    "epsBasis": "12 months",
-    "bvps": 65.15678,
-    "period": "2026-09-30",
-    "stale": false,
-    "roe": 15.4,
-    "dy": 2.7,
-    "tilt": 0.999,
-    "roeS": 17.8,
-    "fair": 158.8,
-    "upside": 2.9,
-    "est": {
-     "earnings": 126.26,
-     "assets": 176.93,
-     "analysts": 171.05
-    },
-    "peFair": 13.0,
-    "pe": 15.9,
-    "pb": 2.4,
-    "confidence": "medium",
-    "target": 184.1,
-    "below200": true,
-    "perf6m": 11.6,
-    "rsi": 42,
-    "d1": 2.78,
-    "m1": -7.0,
-    "grades": {
-     "profitability": "Fair",
-     "growth": "Great",
-     "health": "Excellent",
-     "cash": "Good"
     }
    },
    {
@@ -6937,7 +6894,7 @@
     "upside": 2.9,
     "est": {
      "earnings": 604.47,
-     "analysts": 420.08
+     "analysts": 420.0
     },
     "peFair": 34.8,
     "pe": 27.4,
@@ -6953,6 +6910,50 @@
      "profitability": "Excellent",
      "growth": "Good",
      "health": "Fair",
+     "cash": "Good"
+    }
+   },
+   {
+    "t": "XOM",
+    "name": "Exxonmobil Holdings Corporation",
+    "desk": true,
+    "egx30": false,
+    "group": "Energy Minerals",
+    "sector": "Energy Minerals",
+    "price": 154.31,
+    "cap": 629464800454,
+    "traded": 2290974767,
+    "eps": 9.73,
+    "epsNorm": 9.73,
+    "epsBasis": "12 months",
+    "bvps": 65.15678,
+    "period": "2026-09-30",
+    "stale": false,
+    "roe": 15.4,
+    "dy": 2.7,
+    "tilt": 0.999,
+    "roeS": 17.8,
+    "fair": 158.6,
+    "upside": 2.8,
+    "est": {
+     "earnings": 126.26,
+     "assets": 176.15,
+     "analysts": 171.02
+    },
+    "peFair": 13.0,
+    "pe": 15.9,
+    "pb": 2.4,
+    "confidence": "medium",
+    "target": 184.1,
+    "below200": true,
+    "perf6m": 11.6,
+    "rsi": 42,
+    "d1": 2.78,
+    "m1": -7.0,
+    "grades": {
+     "profitability": "Fair",
+     "growth": "Great",
+     "health": "Excellent",
      "cash": "Good"
     }
    },
@@ -6976,12 +6977,12 @@
     "dy": 1.7,
     "tilt": 0.942,
     "roeS": 19.3,
-    "fair": 378.0,
-    "upside": 2.9,
+    "fair": 377.7,
+    "upside": 2.8,
     "est": {
      "earnings": 420.3,
-     "assets": 310.13,
-     "analysts": 379.79
+     "assets": 308.76,
+     "analysts": 379.72
     },
     "peFair": 24.4,
     "pe": 21.3,
@@ -7020,11 +7021,11 @@
     "dy": 3.6,
     "tilt": 0.957,
     "roeS": 15.4,
-    "fair": 33.46,
-    "upside": 2.9,
+    "fair": 33.43,
+    "upside": 2.8,
     "est": {
      "earnings": 32.16,
-     "assets": 30.8,
+     "assets": 30.67,
      "analysts": 35.3
     },
     "peFair": 20.0,
@@ -7064,11 +7065,11 @@
     "dy": 1.3,
     "tilt": 0.917,
     "roeS": 20.3,
-    "fair": 344.2,
+    "fair": 344.1,
     "upside": 2.6,
     "est": {
      "earnings": 238.32,
-     "analysts": 407.66
+     "analysts": 407.58
     },
     "peFair": 23.8,
     "pe": 33.4,
@@ -7107,11 +7108,11 @@
     "dy": 0,
     "tilt": 0.929,
     "roeS": 24.3,
-    "fair": 1490.6,
+    "fair": 1490.4,
     "upside": 2.3,
     "est": {
      "earnings": 782.29,
-     "analysts": 1915.66
+     "analysts": 1915.33
     },
     "peFair": 21.0,
     "pe": 39.1,
@@ -7151,11 +7152,11 @@
     "tilt": 1.017,
     "roeS": 27.7,
     "targetOut": true,
-    "fair": 122.9,
-    "upside": 2.0,
+    "fair": 122.6,
+    "upside": 1.8,
     "est": {
      "earnings": 123.88,
-     "assets": 121.32
+     "assets": 120.79
     },
     "peFair": 20.9,
     "pe": 20.3,
@@ -7194,11 +7195,11 @@
     "dy": 0.3,
     "tilt": 1.066,
     "roeS": 27.9,
-    "fair": 721.5,
+    "fair": 721.4,
     "upside": 1.3,
     "est": {
      "earnings": 651.01,
-     "analysts": 763.81
+     "analysts": 763.67
     },
     "peFair": 21.9,
     "pe": 24.0,
@@ -7237,11 +7238,11 @@
     "dy": 4.5,
     "tilt": 1.096,
     "roeS": 33.3,
-    "fair": 115.0,
+    "fair": 114.9,
     "upside": 1.1,
     "est": {
      "earnings": 90.51,
-     "analysts": 129.62
+     "analysts": 129.6
     },
     "peFair": 20.2,
     "pe": 25.3,
@@ -7280,11 +7281,11 @@
     "dy": 0,
     "tilt": 0.957,
     "roeS": null,
-    "fair": 87.16,
+    "fair": 87.15,
     "upside": 1.1,
     "est": {
      "earnings": 70.8,
-     "analysts": 96.98
+     "analysts": 96.97
     },
     "peFair": 21.6,
     "pe": 26.3,
@@ -7323,12 +7324,12 @@
     "dy": 3.4,
     "tilt": 0.858,
     "roeS": 14.6,
-    "fair": 126.7,
-    "upside": 1.0,
+    "fair": 126.6,
+    "upside": 0.9,
     "est": {
      "earnings": 119.53,
-     "assets": 137.63,
-     "analysts": 126.61
+     "assets": 137.02,
+     "analysts": 126.58
     },
     "peFair": 17.5,
     "pe": 18.3,
@@ -7367,11 +7368,11 @@
     "dy": 0.3,
     "tilt": 0.988,
     "roeS": null,
-    "fair": 1067.2,
+    "fair": 1067.1,
     "upside": 0.8,
     "est": {
      "earnings": 1048.3,
-     "analysts": 1078.55
+     "analysts": 1078.37
     },
     "peFair": 26.8,
     "pe": 27.1,
@@ -7454,12 +7455,12 @@
     "dy": 2.1,
     "tilt": 0.828,
     "roeS": 15.8,
-    "fair": 114.2,
-    "upside": 0.5,
+    "fair": 114.1,
+    "upside": 0.4,
     "est": {
      "earnings": 104.84,
-     "assets": 133.73,
-     "analysts": 112.08
+     "assets": 133.14,
+     "analysts": 112.06
     },
     "peFair": 15.2,
     "pe": 16.5,
@@ -7498,12 +7499,12 @@
     "dy": 0,
     "tilt": 0.889,
     "roeS": 14.9,
-    "fair": 866570.3,
-    "upside": 0.4,
+    "fair": 865538.6,
+    "upside": 0.3,
     "est": {
      "earnings": 879114.52,
-     "assets": 1095827.65,
-     "analysts": 767340.9
+     "assets": 1091002.82,
+     "analysts": 767207.37
     },
     "peFair": 16.4,
     "pe": 16.1,
@@ -7542,11 +7543,11 @@
     "dy": 0.7,
     "tilt": 0.969,
     "roeS": 35.9,
-    "fair": 307.6,
+    "fair": 307.5,
     "upside": 0.3,
     "est": {
      "earnings": 291.54,
-     "analysts": 317.17
+     "analysts": 317.11
     },
     "peFair": 20.2,
     "pe": 21.3,
@@ -7562,7 +7563,7 @@
      "profitability": "Good",
      "growth": "Good",
      "health": "Weak",
-     "cash": "Great"
+     "cash": "Good"
     }
    },
    {
@@ -7610,50 +7611,6 @@
     }
    },
    {
-    "t": "REGN",
-    "name": "Regeneron Pharmaceuticals, Inc.",
-    "desk": false,
-    "egx30": false,
-    "group": "Health Technology",
-    "sector": "Health Technology",
-    "price": 1029.9,
-    "cap": 106523295303.00002,
-    "traded": 931623509,
-    "eps": 46.98,
-    "epsNorm": 46.98,
-    "epsBasis": "12 months",
-    "bvps": 323.97002,
-    "period": "2026-09-30",
-    "stale": false,
-    "roe": 14.9,
-    "dy": 0.4,
-    "tilt": 0.891,
-    "roeS": 17.5,
-    "fair": 1023.7,
-    "upside": -0.6,
-    "est": {
-     "earnings": 1274.59,
-     "assets": 857.89,
-     "analysts": 939.46
-    },
-    "peFair": 27.1,
-    "pe": 21.9,
-    "pb": 3.2,
-    "confidence": "medium",
-    "target": 1033.2,
-    "below200": false,
-    "perf6m": 68.3,
-    "rsi": 62,
-    "d1": 0.6,
-    "m1": 7.59,
-    "grades": {
-     "profitability": "Good",
-     "growth": "Good",
-     "health": "Excellent",
-     "cash": "Good"
-    }
-   },
-   {
     "t": "AVGO",
     "name": "Broadcom Inc.",
     "desk": true,
@@ -7673,11 +7630,11 @@
     "dy": 0.7,
     "tilt": 1.167,
     "roeS": 36.7,
-    "fair": 388.2,
+    "fair": 388.1,
     "upside": -0.7,
     "est": {
      "earnings": 288.32,
-     "analysts": 448.07
+     "analysts": 448.0
     },
     "peFair": 30.2,
     "pe": 41.0,
@@ -7693,6 +7650,50 @@
      "profitability": "Excellent",
      "growth": "Excellent",
      "health": "Great",
+     "cash": "Good"
+    }
+   },
+   {
+    "t": "REGN",
+    "name": "Regeneron Pharmaceuticals, Inc.",
+    "desk": false,
+    "egx30": false,
+    "group": "Health Technology",
+    "sector": "Health Technology",
+    "price": 1029.9,
+    "cap": 106523295303.00002,
+    "traded": 931623509,
+    "eps": 46.98,
+    "epsNorm": 46.98,
+    "epsBasis": "12 months",
+    "bvps": 323.97002,
+    "period": "2026-09-30",
+    "stale": false,
+    "roe": 14.9,
+    "dy": 0.4,
+    "tilt": 0.891,
+    "roeS": 17.5,
+    "fair": 1022.8,
+    "upside": -0.7,
+    "est": {
+     "earnings": 1274.59,
+     "assets": 854.11,
+     "analysts": 939.29
+    },
+    "peFair": 27.1,
+    "pe": 21.9,
+    "pb": 3.2,
+    "confidence": "medium",
+    "target": 1033.2,
+    "below200": false,
+    "perf6m": 68.3,
+    "rsi": 62,
+    "d1": 0.6,
+    "m1": 7.59,
+    "grades": {
+     "profitability": "Good",
+     "growth": "Good",
+     "health": "Excellent",
      "cash": "Good"
     }
    },
@@ -7716,11 +7717,11 @@
     "dy": 0.8,
     "tilt": 0.946,
     "roeS": 23.6,
-    "fair": 931.3,
+    "fair": 931.2,
     "upside": -0.9,
     "est": {
      "earnings": 723.33,
-     "analysts": 1056.08
+     "analysts": 1055.9
     },
     "peFair": 24.5,
     "pe": 31.8,
@@ -7763,7 +7764,7 @@
     "upside": -0.9,
     "est": {
      "earnings": 104.92,
-     "analysts": 111.33
+     "analysts": 111.31
     },
     "peFair": 20.2,
     "pe": 21.1,
@@ -7802,11 +7803,11 @@
     "dy": 0.5,
     "tilt": 1.174,
     "roeS": 45.0,
-    "fair": 1301.5,
+    "fair": 1301.3,
     "upside": -1.0,
     "est": {
      "earnings": 1089.49,
-     "analysts": 1428.65
+     "analysts": 1428.4
     },
     "peFair": 35.7,
     "pe": 43.1,
@@ -7845,11 +7846,11 @@
     "dy": 0.9,
     "tilt": 1.125,
     "roeS": 45.0,
-    "fair": 466.2,
+    "fair": 466.1,
     "upside": -1.1,
     "est": {
      "earnings": 393.66,
-     "analysts": 509.7
+     "analysts": 509.61
     },
     "peFair": 23.9,
     "pe": 28.6,
@@ -7888,11 +7889,11 @@
     "dy": 2.8,
     "tilt": 0.772,
     "roeS": 10.7,
-    "fair": 170.6,
-    "upside": -1.3,
+    "fair": 170.5,
+    "upside": -1.4,
     "est": {
-     "assets": 79.13,
-     "analysts": 207.2
+     "assets": 78.78,
+     "analysts": 207.16
     },
     "peFair": 16.4,
     "pe": 69.2,
@@ -7935,7 +7936,7 @@
     "upside": -1.6,
     "est": {
      "earnings": 181.46,
-     "analysts": 183.2
+     "analysts": 183.17
     },
     "peFair": 26.9,
     "pe": 27.4,
@@ -7974,12 +7975,12 @@
     "dy": 3.1,
     "tilt": 0.825,
     "roeS": 14.9,
-    "fair": 122.0,
-    "upside": -1.6,
+    "fair": 121.9,
+    "upside": -1.7,
     "est": {
      "earnings": 103.86,
-     "assets": 123.45,
-     "analysts": 132.39
+     "assets": 122.91,
+     "analysts": 132.36
     },
     "peFair": 16.8,
     "pe": 20.0,
@@ -8022,7 +8023,7 @@
     "upside": -2.0,
     "est": {
      "earnings": 43.26,
-     "analysts": 49.48
+     "analysts": 49.47
     },
     "peFair": 22.4,
     "pe": 24.9,
@@ -8065,7 +8066,7 @@
     "upside": -2.0,
     "est": {
      "earnings": 110.23,
-     "analysts": 157.1
+     "analysts": 157.07
     },
     "peFair": 23.5,
     "pe": 30.3,
@@ -8108,7 +8109,7 @@
     "upside": -2.7,
     "est": {
      "earnings": 453.13,
-     "analysts": 545.78
+     "analysts": 545.69
     },
     "peFair": 28.9,
     "pe": 33.5,
@@ -8151,7 +8152,7 @@
     "upside": -2.7,
     "est": {
      "earnings": 269.09,
-     "analysts": 314.52
+     "analysts": 314.47
     },
     "peFair": 23.7,
     "pe": 26.9,
@@ -8190,11 +8191,11 @@
     "dy": 0.7,
     "tilt": 1.006,
     "roeS": 26.9,
-    "fair": 1067.5,
+    "fair": 1067.4,
     "upside": -3.3,
     "est": {
      "earnings": 843.56,
-     "analysts": 1201.88
+     "analysts": 1201.66
     },
     "peFair": 18.5,
     "pe": 24.2,
@@ -8233,11 +8234,11 @@
     "dy": 2.2,
     "tilt": 1.032,
     "roeS": 34.1,
-    "fair": 89.49,
+    "fair": 89.48,
     "upside": -4.2,
     "est": {
      "earnings": 82.09,
-     "analysts": 93.93
+     "analysts": 93.92
     },
     "peFair": 24.1,
     "pe": 27.5,
@@ -8276,12 +8277,12 @@
     "dy": 0.8,
     "tilt": 0.98,
     "roeS": 15.4,
-    "fair": 88.22,
+    "fair": 88.15,
     "upside": -4.4,
     "est": {
      "earnings": 65.55,
-     "assets": 66.62,
-     "analysts": 110.45
+     "assets": 66.33,
+     "analysts": 110.43
     },
     "peFair": 18.0,
     "pe": 25.4,
@@ -8320,11 +8321,11 @@
     "dy": 0.7,
     "tilt": 1.1,
     "roeS": 41.4,
-    "fair": 1362.9,
+    "fair": 1362.7,
     "upside": -4.5,
     "est": {
      "earnings": 1368.78,
-     "analysts": 1359.37
+     "analysts": 1359.13
     },
     "peFair": 29.9,
     "pe": 31.2,
@@ -8363,12 +8364,12 @@
     "dy": 3.3,
     "tilt": 0.901,
     "roeS": 16.3,
-    "fair": 87.56,
-    "upside": -4.6,
+    "fair": 87.47,
+    "upside": -4.7,
     "est": {
      "earnings": 80.33,
-     "assets": 85.72,
-     "analysts": 92.63
+     "assets": 85.34,
+     "analysts": 92.61
     },
     "peFair": 18.3,
     "pe": 20.9,
@@ -8411,7 +8412,7 @@
     "upside": -4.7,
     "est": {
      "earnings": 497.43,
-     "analysts": 449.11
+     "analysts": 449.04
     },
     "peFair": 16.3,
     "pe": 16.1,
@@ -8451,10 +8452,10 @@
     "tilt": 0.946,
     "roeS": null,
     "fair": 268.6,
-    "upside": -4.9,
+    "upside": -5.0,
     "est": {
      "earnings": 250.35,
-     "analysts": 279.58
+     "analysts": 279.53
     },
     "peFair": 19.7,
     "pe": 22.3,
@@ -8497,7 +8498,7 @@
     "upside": -5.0,
     "est": {
      "earnings": 162.42,
-     "analysts": 204.04
+     "analysts": 204.0
     },
     "peFair": 22.9,
     "pe": 27.9,
@@ -8540,7 +8541,7 @@
     "upside": -5.2,
     "est": {
      "earnings": 269.24,
-     "analysts": 257.86
+     "analysts": 257.82
     },
     "peFair": 22.6,
     "pe": 23.3,
@@ -8583,7 +8584,7 @@
     "upside": -5.4,
     "est": {
      "earnings": 351.27,
-     "analysts": 487.66
+     "analysts": 487.58
     },
     "peFair": 20.9,
     "pe": 27.4,
@@ -8622,12 +8623,12 @@
     "dy": 1.2,
     "tilt": 0.968,
     "roeS": 18.1,
-    "fair": 274.4,
+    "fair": 274.2,
     "upside": -5.5,
     "est": {
      "earnings": 278.93,
-     "assets": 172.25,
-     "analysts": 312.57
+     "assets": 171.5,
+     "analysts": 312.52
     },
     "peFair": 29.5,
     "pe": 30.7,
@@ -8670,7 +8671,7 @@
     "upside": -6.1,
     "est": {
      "earnings": 251.17,
-     "analysts": 349.49
+     "analysts": 349.43
     },
     "peFair": 28.4,
     "pe": 37.6,
@@ -8709,11 +8710,11 @@
     "dy": 0.8,
     "tilt": 0.978,
     "roeS": null,
-    "fair": 251.1,
+    "fair": 251.0,
     "upside": -6.4,
     "est": {
      "earnings": 206.37,
-     "analysts": 277.89
+     "analysts": 277.84
     },
     "peFair": 26.6,
     "pe": 34.5,
@@ -8752,11 +8753,11 @@
     "dy": 0.6,
     "tilt": 0.956,
     "roeS": 20.5,
-    "fair": 172.8,
+    "fair": 172.7,
     "upside": -6.4,
     "est": {
      "earnings": 150.3,
-     "analysts": 186.24
+     "analysts": 186.21
     },
     "peFair": 29.1,
     "pe": 35.8,
@@ -8799,7 +8800,7 @@
     "upside": -6.5,
     "est": {
      "earnings": 223.15,
-     "analysts": 314.74
+     "analysts": 314.68
     },
     "peFair": 28.8,
     "pe": 38.6,
@@ -8838,12 +8839,12 @@
     "dy": 4.1,
     "tilt": 0.844,
     "roeS": 14.2,
-    "fair": 61.12,
-    "upside": -6.5,
+    "fair": 61.06,
+    "upside": -6.6,
     "est": {
      "earnings": 51.93,
-     "assets": 61.3,
-     "analysts": 66.56
+     "assets": 61.03,
+     "analysts": 66.55
     },
     "peFair": 17.2,
     "pe": 21.6,
@@ -8886,7 +8887,7 @@
     "upside": -6.7,
     "est": {
      "earnings": 147.54,
-     "analysts": 270.19
+     "analysts": 270.14
     },
     "peFair": 28.8,
     "pe": 46.8,
@@ -8925,12 +8926,12 @@
     "dy": 0,
     "tilt": 1.03,
     "roeS": 22.0,
-    "fair": 255.4,
+    "fair": 255.2,
     "upside": -7.0,
     "est": {
      "earnings": 279.1,
-     "assets": 182.06,
-     "analysts": 270.52
+     "assets": 181.26,
+     "analysts": 270.47
     },
     "peFair": 26.7,
     "pe": 26.2,
@@ -8969,11 +8970,11 @@
     "dy": 2.5,
     "tilt": 0.947,
     "roeS": 26.3,
-    "fair": 161.9,
+    "fair": 161.8,
     "upside": -7.1,
     "est": {
      "earnings": 149.72,
-     "analysts": 169.13
+     "analysts": 169.1
     },
     "peFair": 22.2,
     "pe": 25.8,
@@ -9012,12 +9013,12 @@
     "dy": 2.2,
     "tilt": 1.061,
     "roeS": 23.3,
-    "fair": 107.6,
-    "upside": -7.3,
+    "fair": 107.5,
+    "upside": -7.4,
     "est": {
      "earnings": 128.49,
-     "assets": 85.17,
-     "analysts": 104.08
+     "assets": 84.8,
+     "analysts": 104.07
     },
     "peFair": 24.8,
     "pe": 22.4,
@@ -9056,12 +9057,12 @@
     "dy": 2.0,
     "tilt": 0.898,
     "roeS": 15.8,
-    "fair": 1024.2,
-    "upside": -7.4,
+    "fair": 1023.3,
+    "upside": -7.5,
     "est": {
      "earnings": 736.26,
-     "assets": 811.11,
-     "analysts": 1282.13
+     "assets": 807.54,
+     "analysts": 1281.9
     },
     "peFair": 16.5,
     "pe": 24.8,
@@ -9100,12 +9101,12 @@
     "dy": 2.9,
     "tilt": 1.042,
     "roeS": 21.8,
-    "fair": 66.62,
-    "upside": -7.6,
+    "fair": 66.58,
+    "upside": -7.7,
     "est": {
      "earnings": 55.35,
-     "assets": 45.68,
-     "analysts": 81.77
+     "assets": 45.48,
+     "analysts": 81.75
     },
     "peFair": 21.7,
     "pe": 28.3,
@@ -9144,11 +9145,11 @@
     "dy": 2.1,
     "tilt": 0.88,
     "roeS": 20.5,
-    "fair": 234.1,
+    "fair": 234.0,
     "upside": -7.9,
     "est": {
      "earnings": 179.11,
-     "analysts": 267.02
+     "analysts": 266.97
     },
     "peFair": 26.8,
     "pe": 38.0,
@@ -9162,7 +9163,7 @@
     "m1": -7.78,
     "grades": {
      "profitability": "Good",
-     "growth": "Fair",
+     "growth": "Weak",
      "health": "Great",
      "cash": "Good"
     }
@@ -9191,7 +9192,7 @@
     "upside": -8.2,
     "est": {
      "earnings": 138.24,
-     "analysts": 168.8
+     "analysts": 168.77
     },
     "peFair": 23.1,
     "pe": 28.6,
@@ -9230,11 +9231,11 @@
     "dy": 0,
     "tilt": 0.96,
     "roeS": null,
-    "fair": 1158.8,
-    "upside": -8.6,
+    "fair": 1158.7,
+    "upside": -8.7,
     "est": {
      "earnings": 883.22,
-     "analysts": 1324.15
+     "analysts": 1323.92
     },
     "peFair": 24.8,
     "pe": 35.7,
@@ -9277,7 +9278,7 @@
     "upside": -8.8,
     "est": {
      "earnings": 196.64,
-     "analysts": 298.31
+     "analysts": 298.26
     },
     "peFair": 33.8,
     "pe": 49.0,
@@ -9316,12 +9317,12 @@
     "dy": 3.3,
     "tilt": 0.935,
     "roeS": 13.2,
-    "fair": 117.4,
-    "upside": -8.9,
+    "fair": 117.3,
+    "upside": -9.0,
     "est": {
      "earnings": 90.61,
-     "assets": 97.98,
-     "analysts": 141.25
+     "assets": 97.55,
+     "analysts": 141.22
     },
     "peFair": 19.9,
     "pe": 28.3,
@@ -9360,12 +9361,12 @@
     "dy": 1.2,
     "tilt": 0.979,
     "roeS": 17.1,
-    "fair": 160.0,
-    "upside": -9.2,
+    "fair": 159.9,
+    "upside": -9.3,
     "est": {
      "earnings": 132.56,
-     "assets": 136.49,
-     "analysts": 185.92
+     "assets": 135.89,
+     "analysts": 185.89
     },
     "peFair": 18.0,
     "pe": 24.0,
@@ -9408,7 +9409,7 @@
     "upside": -9.8,
     "est": {
      "earnings": 165.21,
-     "analysts": 242.01
+     "analysts": 241.97
     },
     "peFair": 21.6,
     "pe": 30.9,
@@ -9448,10 +9449,10 @@
     "tilt": 1.026,
     "roeS": 45.0,
     "fair": 306.2,
-    "upside": -10.1,
+    "upside": -10.2,
     "est": {
      "earnings": 239.54,
-     "analysts": 346.19
+     "analysts": 346.12
     },
     "peFair": 21.8,
     "pe": 31.0,
@@ -9490,12 +9491,12 @@
     "dy": 1.2,
     "tilt": 0.797,
     "roeS": 13.9,
-    "fair": 116.0,
-    "upside": -10.2,
+    "fair": 115.9,
+    "upside": -10.3,
     "est": {
      "earnings": 93.96,
-     "assets": 118.23,
-     "analysts": 128.29
+     "assets": 117.71,
+     "analysts": 128.27
     },
     "peFair": 16.6,
     "pe": 22.9,
@@ -9511,49 +9512,6 @@
      "profitability": "Weak",
      "growth": "Fair",
      "health": "Good",
-     "cash": "Good"
-    }
-   },
-   {
-    "t": "SNPS",
-    "name": "Synopsys, Inc.",
-    "desk": false,
-    "egx30": false,
-    "group": "Technology Services",
-    "sector": "Technology Services",
-    "price": 480.88,
-    "cap": 91506065889.00002,
-    "traded": 971756934,
-    "eps": 4.13,
-    "epsNorm": 4.13,
-    "epsBasis": "12 months",
-    "bvps": 160.66437,
-    "period": "2026-10-31",
-    "stale": false,
-    "roe": 2.7,
-    "dy": 0,
-    "tilt": 0.767,
-    "roeS": 10.1,
-    "fair": 430.2,
-    "upside": -10.5,
-    "est": {
-     "assets": 153.13,
-     "analysts": 541.0
-    },
-    "peFair": 15.8,
-    "pe": 116.5,
-    "pb": 3.0,
-    "confidence": "low",
-    "target": 597.0,
-    "below200": false,
-    "perf6m": 4.1,
-    "rsi": 62,
-    "d1": 1.38,
-    "m1": 9.62,
-    "grades": {
-     "profitability": "Weak",
-     "growth": "Good",
-     "health": "Great",
      "cash": "Good"
     }
    },
@@ -9577,11 +9535,11 @@
     "dy": 0,
     "tilt": 1.187,
     "roeS": 39.4,
-    "fair": 71.28,
+    "fair": 71.27,
     "upside": -10.5,
     "est": {
      "earnings": 64.14,
-     "analysts": 75.57
+     "analysts": 75.55
     },
     "peFair": 26.8,
     "pe": 33.3,
@@ -9598,6 +9556,49 @@
      "growth": "Excellent",
      "health": "Good",
      "cash": "Weak"
+    }
+   },
+   {
+    "t": "SNPS",
+    "name": "Synopsys, Inc.",
+    "desk": false,
+    "egx30": false,
+    "group": "Technology Services",
+    "sector": "Technology Services",
+    "price": 480.88,
+    "cap": 91506065889.00002,
+    "traded": 971756934,
+    "eps": 4.13,
+    "epsNorm": 4.13,
+    "epsBasis": "12 months",
+    "bvps": 160.66437,
+    "period": "2026-10-31",
+    "stale": false,
+    "roe": 2.7,
+    "dy": 0,
+    "tilt": 0.767,
+    "roeS": 10.1,
+    "fair": 429.9,
+    "upside": -10.6,
+    "est": {
+     "assets": 152.46,
+     "analysts": 540.9
+    },
+    "peFair": 15.8,
+    "pe": 116.5,
+    "pb": 3.0,
+    "confidence": "low",
+    "target": 597.0,
+    "below200": false,
+    "perf6m": 4.1,
+    "rsi": 62,
+    "d1": 1.38,
+    "m1": 9.62,
+    "grades": {
+     "profitability": "Weak",
+     "growth": "Good",
+     "health": "Great",
+     "cash": "Good"
     }
    },
    {
@@ -9624,7 +9625,7 @@
     "upside": -10.7,
     "est": {
      "earnings": 236.23,
-     "analysts": 343.29
+     "analysts": 343.23
     },
     "peFair": 27.1,
     "pe": 38.9,
@@ -9663,12 +9664,12 @@
     "dy": 6.7,
     "tilt": 0.767,
     "roeS": 11.2,
-    "fair": 22.96,
+    "fair": 22.94,
     "upside": -11.0,
     "est": {
      "earnings": 16.53,
-     "assets": 18.68,
-     "analysts": 28.54
+     "assets": 18.6,
+     "analysts": 28.53
     },
     "peFair": 23.4,
     "pe": 36.4,
@@ -9711,7 +9712,7 @@
     "upside": -11.1,
     "est": {
      "earnings": 245.93,
-     "analysts": 294.7
+     "analysts": 294.64
     },
     "peFair": 21.8,
     "pe": 27.5,
@@ -9727,50 +9728,6 @@
      "profitability": "Great",
      "growth": "Fair",
      "health": "Good",
-     "cash": "Great"
-    }
-   },
-   {
-    "t": "ADI",
-    "name": "Analog Devices, Inc.",
-    "desk": false,
-    "egx30": false,
-    "group": "Electronic Technology",
-    "sector": "Electronic Technology",
-    "price": 367.15,
-    "cap": 177214634229.99997,
-    "traded": 2053864183,
-    "eps": 10.28,
-    "epsNorm": 10.28,
-    "epsBasis": "12 months",
-    "bvps": 70.25135,
-    "period": "2026-10-31",
-    "stale": false,
-    "roe": 14.8,
-    "dy": 1.2,
-    "tilt": 1.059,
-    "roeS": 17.4,
-    "fair": 323.6,
-    "upside": -11.8,
-    "est": {
-     "earnings": 281.79,
-     "assets": 184.19,
-     "analysts": 404.54
-    },
-    "peFair": 27.4,
-    "pe": 35.7,
-    "pb": 5.2,
-    "confidence": "low",
-    "target": 441.7,
-    "below200": true,
-    "perf6m": -13.9,
-    "rsi": 53,
-    "d1": 1.18,
-    "m1": -5.49,
-    "grades": {
-     "profitability": "Good",
-     "growth": "Excellent",
-     "health": "Great",
      "cash": "Great"
     }
    },
@@ -9794,11 +9751,11 @@
     "dy": 0,
     "tilt": 1.052,
     "roeS": 30.0,
-    "fair": 162.7,
+    "fair": 162.6,
     "upside": -11.8,
     "est": {
      "earnings": 118.97,
-     "analysts": 188.86
+     "analysts": 188.83
     },
     "peFair": 22.0,
     "pe": 34.0,
@@ -9837,11 +9794,11 @@
     "dy": 4.0,
     "tilt": 1.212,
     "roeS": 45.0,
-    "fair": 195.5,
+    "fair": 195.4,
     "upside": -11.8,
     "est": {
      "earnings": 138.19,
-     "analysts": 229.82
+     "analysts": 229.78
     },
     "peFair": 25.8,
     "pe": 41.3,
@@ -9858,6 +9815,50 @@
      "growth": "Excellent",
      "health": "Weak",
      "cash": "Excellent"
+    }
+   },
+   {
+    "t": "ADI",
+    "name": "Analog Devices, Inc.",
+    "desk": false,
+    "egx30": false,
+    "group": "Electronic Technology",
+    "sector": "Electronic Technology",
+    "price": 367.15,
+    "cap": 177214634229.99997,
+    "traded": 2053864183,
+    "eps": 10.28,
+    "epsNorm": 10.28,
+    "epsBasis": "12 months",
+    "bvps": 70.25135,
+    "period": "2026-10-31",
+    "stale": false,
+    "roe": 14.8,
+    "dy": 1.2,
+    "tilt": 1.059,
+    "roeS": 17.4,
+    "fair": 323.4,
+    "upside": -11.9,
+    "est": {
+     "earnings": 281.79,
+     "assets": 183.38,
+     "analysts": 404.47
+    },
+    "peFair": 27.4,
+    "pe": 35.7,
+    "pb": 5.2,
+    "confidence": "low",
+    "target": 441.7,
+    "below200": true,
+    "perf6m": -13.9,
+    "rsi": 53,
+    "d1": 1.18,
+    "m1": -5.49,
+    "grades": {
+     "profitability": "Good",
+     "growth": "Excellent",
+     "health": "Great",
+     "cash": "Great"
     }
    },
    {
@@ -9880,11 +9881,11 @@
     "dy": 0.3,
     "tilt": 1.113,
     "roeS": 45.0,
-    "fair": 297.2,
+    "fair": 297.1,
     "upside": -12.0,
     "est": {
      "earnings": 259.54,
-     "analysts": 319.77
+     "analysts": 319.72
     },
     "peFair": 28.8,
     "pe": 37.5,
@@ -9927,7 +9928,7 @@
     "upside": -12.0,
     "est": {
      "earnings": 26.72,
-     "analysts": 46.33
+     "analysts": 46.32
     },
     "peFair": 24.1,
     "pe": 39.9,
@@ -9942,6 +9943,49 @@
     "grades": {
      "profitability": "Great",
      "growth": "Great",
+     "health": "Excellent",
+     "cash": "Good"
+    }
+   },
+   {
+    "t": "ISRG",
+    "name": "Intuitive Surgical, Inc.",
+    "desk": false,
+    "egx30": false,
+    "group": "Health Technology",
+    "sector": "Health Technology",
+    "price": 417.49,
+    "cap": 144720277964.99997,
+    "traded": 938718068,
+    "eps": 8.36,
+    "epsNorm": 8.36,
+    "epsBasis": "12 months",
+    "bvps": 46.12291,
+    "period": "2026-09-30",
+    "stale": false,
+    "roe": 18.0,
+    "dy": 0,
+    "tilt": 0.928,
+    "roeS": 19.3,
+    "fair": 366.5,
+    "upside": -12.2,
+    "est": {
+     "earnings": 236.32,
+     "analysts": 444.68
+    },
+    "peFair": 28.3,
+    "pe": 49.9,
+    "pb": 9.1,
+    "confidence": "low",
+    "target": 490.8,
+    "below200": true,
+    "perf6m": 3.4,
+    "rsi": 50,
+    "d1": 1.77,
+    "m1": -2.95,
+    "grades": {
+     "profitability": "Good",
+     "growth": "Good",
      "health": "Excellent",
      "cash": "Good"
     }
@@ -9966,11 +10010,11 @@
     "dy": 2.5,
     "tilt": 0.882,
     "roeS": 10.7,
-    "fair": 254.2,
-    "upside": -12.1,
+    "fair": 254.1,
+    "upside": -12.2,
     "est": {
-     "assets": 69.55,
-     "analysts": 328.1
+     "assets": 69.24,
+     "analysts": 328.04
     },
     "peFair": 18.8,
     "pe": 121.1,
@@ -9987,49 +10031,6 @@
      "growth": "Fair",
      "health": "Fair",
      "cash": "Weak"
-    }
-   },
-   {
-    "t": "ISRG",
-    "name": "Intuitive Surgical, Inc.",
-    "desk": false,
-    "egx30": false,
-    "group": "Health Technology",
-    "sector": "Health Technology",
-    "price": 417.49,
-    "cap": 144720277964.99997,
-    "traded": 938718068,
-    "eps": 8.36,
-    "epsNorm": 8.36,
-    "epsBasis": "12 months",
-    "bvps": 46.12291,
-    "period": "2026-09-30",
-    "stale": false,
-    "roe": 18.0,
-    "dy": 0,
-    "tilt": 0.928,
-    "roeS": 19.3,
-    "fair": 366.6,
-    "upside": -12.2,
-    "est": {
-     "earnings": 236.32,
-     "analysts": 444.76
-    },
-    "peFair": 28.3,
-    "pe": 49.9,
-    "pb": 9.1,
-    "confidence": "low",
-    "target": 490.8,
-    "below200": true,
-    "perf6m": 3.4,
-    "rsi": 50,
-    "d1": 1.77,
-    "m1": -2.95,
-    "grades": {
-     "profitability": "Good",
-     "growth": "Good",
-     "health": "Excellent",
-     "cash": "Good"
     }
    },
    {
@@ -10052,11 +10053,11 @@
     "dy": 1.3,
     "tilt": 1.088,
     "roeS": 26.8,
-    "fair": 114.4,
+    "fair": 114.3,
     "upside": -12.7,
     "est": {
      "earnings": 106.62,
-     "analysts": 119.01
+     "analysts": 118.99
     },
     "peFair": 28.2,
     "pe": 34.6,
@@ -10095,12 +10096,12 @@
     "dy": 0.4,
     "tilt": 1.019,
     "roeS": 21.0,
-    "fair": 71.04,
-    "upside": -12.7,
+    "fair": 70.99,
+    "upside": -12.8,
     "est": {
      "earnings": 49.27,
-     "assets": 47.4,
-     "analysts": 93.57
+     "assets": 47.19,
+     "analysts": 93.55
     },
     "peFair": 18.7,
     "pe": 31.0,
@@ -10139,12 +10140,12 @@
     "dy": 1.7,
     "tilt": 0.875,
     "roeS": 18.6,
-    "fair": 276.9,
+    "fair": 276.7,
     "upside": -12.8,
     "est": {
      "earnings": 227.54,
-     "assets": 216.54,
-     "analysts": 330.66
+     "assets": 215.59,
+     "analysts": 330.6
     },
     "peFair": 19.1,
     "pe": 26.6,
@@ -10183,11 +10184,11 @@
     "dy": 0.5,
     "tilt": 1.119,
     "roeS": 45.0,
-    "fair": 569.5,
+    "fair": 569.4,
     "upside": -13.0,
     "est": {
      "earnings": 394.21,
-     "analysts": 674.6
+     "analysts": 674.49
     },
     "peFair": 20.6,
     "pe": 34.2,
@@ -10226,11 +10227,11 @@
     "dy": 2.2,
     "tilt": 1.018,
     "roeS": 45.0,
-    "fair": 82.54,
+    "fair": 82.53,
     "upside": -13.3,
     "est": {
      "earnings": 61.18,
-     "analysts": 95.36
+     "analysts": 95.34
     },
     "peFair": 23.8,
     "pe": 37.1,
@@ -10246,7 +10247,7 @@
      "profitability": "Great",
      "growth": "Weak",
      "health": "Fair",
-     "cash": "Great"
+     "cash": "Good"
     }
    },
    {
@@ -10269,12 +10270,12 @@
     "dy": 0.6,
     "tilt": 0.909,
     "roeS": 17.3,
-    "fair": 208.0,
-    "upside": -13.3,
+    "fair": 207.9,
+    "upside": -13.4,
     "est": {
      "earnings": 167.57,
-     "assets": 133.17,
-     "analysts": 262.27
+     "assets": 132.59,
+     "analysts": 262.23
     },
     "peFair": 23.5,
     "pe": 33.7,
@@ -10313,12 +10314,12 @@
     "dy": 1.4,
     "tilt": 0.948,
     "roeS": 16.1,
-    "fair": 174.5,
+    "fair": 174.4,
     "upside": -13.5,
     "est": {
      "earnings": 152.78,
-     "assets": 118.99,
-     "analysts": 209.75
+     "assets": 118.46,
+     "analysts": 209.71
     },
     "peFair": 24.5,
     "pe": 32.4,
@@ -10357,11 +10358,11 @@
     "dy": 0,
     "tilt": 1.159,
     "roeS": 30.2,
-    "fair": 517.8,
+    "fair": 517.7,
     "upside": -13.5,
     "est": {
      "earnings": 398.7,
-     "analysts": 589.19
+     "analysts": 589.09
     },
     "peFair": 23.8,
     "pe": 35.8,
@@ -10404,7 +10405,7 @@
     "upside": -13.7,
     "est": {
      "earnings": 145.7,
-     "analysts": 199.0
+     "analysts": 198.96
     },
     "peFair": 17.4,
     "pe": 24.7,
@@ -10443,11 +10444,11 @@
     "dy": 0,
     "tilt": 1.072,
     "roeS": 45.0,
-    "fair": 608.6,
+    "fair": 608.5,
     "upside": -14.4,
     "est": {
      "earnings": 486.78,
-     "analysts": 681.66
+     "analysts": 681.55
     },
     "peFair": 32.6,
     "pe": 47.7,
@@ -10486,11 +10487,11 @@
     "dy": 0,
     "tilt": 1.212,
     "roeS": 45.0,
-    "fair": 418.4,
+    "fair": 418.3,
     "upside": -14.9,
     "est": {
      "earnings": 372.03,
-     "analysts": 446.18
+     "analysts": 446.1
     },
     "peFair": 24.9,
     "pe": 33.0,
@@ -10529,12 +10530,12 @@
     "dy": 1.4,
     "tilt": 0.925,
     "roeS": 16.4,
-    "fair": 137.8,
-    "upside": -15.2,
+    "fair": 137.7,
+    "upside": -15.3,
     "est": {
      "earnings": 114.88,
-     "assets": 89.0,
-     "analysts": 171.02
+     "assets": 88.61,
+     "analysts": 170.99
     },
     "peFair": 23.9,
     "pe": 33.9,
@@ -10573,12 +10574,12 @@
     "dy": 0.7,
     "tilt": 0.907,
     "roeS": 13.4,
-    "fair": 197.0,
-    "upside": -15.5,
+    "fair": 196.9,
+    "upside": -15.6,
     "est": {
      "earnings": 169.42,
-     "assets": 130.72,
-     "analysts": 240.14
+     "assets": 130.15,
+     "analysts": 240.1
     },
     "peFair": 27.6,
     "pe": 38.0,
@@ -10594,49 +10595,6 @@
      "profitability": "Fair",
      "growth": "Fair",
      "health": "Great",
-     "cash": "Good"
-    }
-   },
-   {
-    "t": "VMRK",
-    "name": "Vivmark Residential",
-    "desk": false,
-    "egx30": false,
-    "group": "Real estate",
-    "sector": "Finance",
-    "price": 65.72,
-    "cap": 50919763885,
-    "traded": 373857502,
-    "eps": 0.28,
-    "epsNorm": 0.28,
-    "epsBasis": "12 months",
-    "bvps": 46.34248,
-    "period": "2026-09-30",
-    "stale": false,
-    "roe": -0.6,
-    "dy": 4.3,
-    "tilt": 0.751,
-    "roeS": 8.2,
-    "fair": 55.25,
-    "upside": -15.9,
-    "est": {
-     "assets": 22.95,
-     "analysts": 68.17
-    },
-    "peFair": 16.0,
-    "pe": 230.8,
-    "pb": 1.4,
-    "confidence": "low",
-    "target": 72.3,
-    "below200": false,
-    "perf6m": 0.4,
-    "rsi": 55,
-    "d1": -0.81,
-    "m1": 3.99,
-    "grades": {
-     "profitability": "Weak",
-     "growth": "Fair",
-     "health": "Good",
      "cash": "Good"
     }
    },
@@ -10664,7 +10622,7 @@
     "upside": -16.0,
     "est": {
      "earnings": 180.89,
-     "analysts": 327.04
+     "analysts": 326.98
     },
     "peFair": 18.9,
     "pe": 33.8,
@@ -10681,6 +10639,49 @@
      "growth": "Weak",
      "health": "Good",
      "cash": "Great"
+    }
+   },
+   {
+    "t": "VMRK",
+    "name": "Vivmark Residential",
+    "desk": false,
+    "egx30": false,
+    "group": "Real estate",
+    "sector": "Finance",
+    "price": 65.72,
+    "cap": 50919763885,
+    "traded": 373857502,
+    "eps": 0.28,
+    "epsNorm": 0.28,
+    "epsBasis": "12 months",
+    "bvps": 46.34248,
+    "period": "2026-09-30",
+    "stale": false,
+    "roe": -0.6,
+    "dy": 4.3,
+    "tilt": 0.751,
+    "roeS": 8.2,
+    "fair": 55.21,
+    "upside": -16.0,
+    "est": {
+     "assets": 22.85,
+     "analysts": 68.16
+    },
+    "peFair": 16.0,
+    "pe": 230.8,
+    "pb": 1.4,
+    "confidence": "low",
+    "target": 72.3,
+    "below200": false,
+    "perf6m": 0.4,
+    "rsi": 55,
+    "d1": -0.81,
+    "m1": 3.99,
+    "grades": {
+     "profitability": "Weak",
+     "growth": "Fair",
+     "health": "Good",
+     "cash": "Good"
     }
    },
    {
@@ -10707,7 +10708,7 @@
     "upside": -16.1,
     "est": {
      "earnings": 139.51,
-     "analysts": 242.03
+     "analysts": 241.98
     },
     "peFair": 19.3,
     "pe": 33.6,
@@ -10750,7 +10751,7 @@
     "upside": -16.2,
     "est": {
      "earnings": 146.83,
-     "analysts": 316.69
+     "analysts": 316.63
     },
     "peFair": 19.8,
     "pe": 40.8,
@@ -10789,11 +10790,11 @@
     "dy": 0,
     "tilt": 0.799,
     "roeS": 14.2,
-    "fair": 88.65,
+    "fair": 88.59,
     "upside": -16.3,
     "est": {
-     "assets": 35.61,
-     "analysts": 109.87
+     "assets": 35.45,
+     "analysts": 109.85
     },
     "peFair": 24.3,
     "pe": 61.5,
@@ -10836,7 +10837,7 @@
     "upside": -16.8,
     "est": {
      "earnings": 245.75,
-     "analysts": 422.85
+     "analysts": 422.78
     },
     "peFair": 19.9,
     "pe": 34.7,
@@ -10875,12 +10876,12 @@
     "dy": 3.6,
     "tilt": 0.953,
     "roeS": 18.2,
-    "fair": 259.1,
-    "upside": -17.0,
+    "fair": 258.9,
+    "upside": -17.1,
     "est": {
      "earnings": 215.37,
-     "assets": 209.09,
-     "analysts": 305.34
+     "assets": 208.17,
+     "analysts": 305.29
     },
     "peFair": 17.5,
     "pe": 25.4,
@@ -10919,11 +10920,11 @@
     "dy": 1.9,
     "tilt": 1.027,
     "roeS": 29.7,
-    "fair": 43.1,
+    "fair": 43.09,
     "upside": -17.4,
     "est": {
      "earnings": 34.49,
-     "analysts": 48.27
+     "analysts": 48.26
     },
     "peFair": 27.9,
     "pe": 42.2,
@@ -10962,12 +10963,12 @@
     "dy": 1.0,
     "tilt": 0.896,
     "roeS": 19.3,
-    "fair": 513.8,
-    "upside": -17.5,
+    "fair": 513.4,
+    "upside": -17.6,
     "est": {
      "earnings": 417.75,
-     "assets": 320.62,
-     "analysts": 648.66
+     "assets": 319.21,
+     "analysts": 648.55
     },
     "peFair": 23.2,
     "pe": 34.6,
@@ -11006,12 +11007,12 @@
     "dy": 2.4,
     "tilt": 0.78,
     "roeS": 14.1,
-    "fair": 86.06,
+    "fair": 86.0,
     "upside": -18.0,
     "est": {
      "earnings": 64.56,
-     "assets": 54.89,
-     "analysts": 111.43
+     "assets": 54.65,
+     "analysts": 111.41
     },
     "peFair": 23.8,
     "pe": 38.6,
@@ -11028,50 +11029,6 @@
      "growth": "Fair",
      "health": "Good",
      "cash": "Good"
-    }
-   },
-   {
-    "t": "O",
-    "name": "Realty Income Corporation",
-    "desk": false,
-    "egx30": false,
-    "group": "Real estate",
-    "sector": "Finance",
-    "price": 58.14,
-    "cap": 55290969087.99999,
-    "traded": 368798660,
-    "eps": 1.45,
-    "epsNorm": 1.45,
-    "epsBasis": "12 months",
-    "bvps": 41.52833,
-    "period": "2026-09-30",
-    "stale": false,
-    "roe": 3.5,
-    "dy": 5.6,
-    "tilt": 0.934,
-    "roeS": 10.6,
-    "fair": 47.61,
-    "upside": -18.1,
-    "est": {
-     "earnings": 28.86,
-     "assets": 44.01,
-     "analysts": 60.29
-    },
-    "peFair": 19.9,
-    "pe": 40.0,
-    "pb": 1.4,
-    "confidence": "low",
-    "target": 63.2,
-    "below200": true,
-    "perf6m": -4.3,
-    "rsi": 46,
-    "d1": -0.82,
-    "m1": 0.92,
-    "grades": {
-     "profitability": "Fair",
-     "growth": "Great",
-     "health": "Fair",
-     "cash": "Excellent"
     }
    },
    {
@@ -11094,11 +11051,11 @@
     "dy": 0.8,
     "tilt": 0.911,
     "roeS": 21.3,
-    "fair": 99.59,
+    "fair": 99.57,
     "upside": -18.2,
     "est": {
      "earnings": 54.0,
-     "analysts": 126.94
+     "analysts": 126.92
     },
     "peFair": 20.6,
     "pe": 46.4,
@@ -11115,6 +11072,50 @@
      "growth": "Weak",
      "health": "Good",
      "cash": "Weak"
+    }
+   },
+   {
+    "t": "O",
+    "name": "Realty Income Corporation",
+    "desk": false,
+    "egx30": false,
+    "group": "Real estate",
+    "sector": "Finance",
+    "price": 58.14,
+    "cap": 55290969087.99999,
+    "traded": 368798660,
+    "eps": 1.45,
+    "epsNorm": 1.45,
+    "epsBasis": "12 months",
+    "bvps": 41.52833,
+    "period": "2026-09-30",
+    "stale": false,
+    "roe": 3.5,
+    "dy": 5.6,
+    "tilt": 0.934,
+    "roeS": 10.6,
+    "fair": 47.56,
+    "upside": -18.2,
+    "est": {
+     "earnings": 28.86,
+     "assets": 43.82,
+     "analysts": 60.28
+    },
+    "peFair": 19.9,
+    "pe": 40.0,
+    "pb": 1.4,
+    "confidence": "low",
+    "target": 63.2,
+    "below200": true,
+    "perf6m": -4.3,
+    "rsi": 46,
+    "d1": -0.82,
+    "m1": 0.92,
+    "grades": {
+     "profitability": "Fair",
+     "growth": "Great",
+     "health": "Fair",
+     "cash": "Excellent"
     }
    },
    {
@@ -11137,11 +11138,11 @@
     "dy": 0.1,
     "tilt": 1.055,
     "roeS": 19.2,
-    "fair": 535.2,
+    "fair": 535.1,
     "upside": -18.7,
     "est": {
      "earnings": 246.61,
-     "analysts": 708.36
+     "analysts": 708.23
     },
     "peFair": 22.0,
     "pe": 58.7,
@@ -11180,11 +11181,11 @@
     "dy": 0,
     "tilt": 0.767,
     "roeS": 10.9,
-    "fair": 33.95,
+    "fair": 33.92,
     "upside": -18.8,
     "est": {
-     "assets": 15.12,
-     "analysts": 41.48
+     "assets": 15.05,
+     "analysts": 41.47
     },
     "peFair": 23.4,
     "pe": 61.7,
@@ -11199,7 +11200,7 @@
     "grades": {
      "profitability": "Weak",
      "growth": "Fair",
-     "health": "Good",
+     "health": "Fair",
      "cash": "Fair"
     }
    },
@@ -11223,12 +11224,12 @@
     "dy": 0.3,
     "tilt": 0.887,
     "roeS": 16.6,
-    "fair": 577.6,
-    "upside": -18.9,
+    "fair": 577.2,
+    "upside": -19.0,
     "est": {
      "earnings": 512.98,
-     "assets": 359.26,
-     "analysts": 703.76
+     "assets": 357.67,
+     "analysts": 703.64
     },
     "peFair": 27.0,
     "pe": 37.5,
@@ -11244,7 +11245,7 @@
      "profitability": "Fair",
      "growth": "Fair",
      "health": "Good",
-     "cash": "Good"
+     "cash": "Fair"
     }
    },
    {
@@ -11267,11 +11268,11 @@
     "dy": 0.5,
     "tilt": 1.038,
     "roeS": 30.1,
-    "fair": 839.4,
+    "fair": 839.3,
     "upside": -19.4,
     "est": {
      "earnings": 514.37,
-     "analysts": 1034.39
+     "analysts": 1034.21
     },
     "peFair": 23.4,
     "pe": 47.5,
@@ -11314,7 +11315,7 @@
     "upside": -19.4,
     "est": {
      "earnings": 331.37,
-     "analysts": 521.37
+     "analysts": 521.28
     },
     "peFair": 26.4,
     "pe": 44.4,
@@ -11353,11 +11354,11 @@
     "dy": 0,
     "tilt": 1.1,
     "roeS": 28.6,
-    "fair": 181.9,
+    "fair": 181.8,
     "upside": -19.6,
     "est": {
      "earnings": 107.38,
-     "analysts": 226.56
+     "analysts": 226.52
     },
     "peFair": 28.5,
     "pe": 60.0,
@@ -11370,7 +11371,7 @@
     "d1": 2.97,
     "m1": 19.54,
     "grades": {
-     "profitability": "Excellent",
+     "profitability": "Great",
      "growth": "Excellent",
      "health": "Excellent",
      "cash": "Good"
@@ -11396,12 +11397,12 @@
     "dy": 1.3,
     "tilt": 0.903,
     "roeS": 19.3,
-    "fair": 396.1,
-    "upside": -19.8,
+    "fair": 395.9,
+    "upside": -19.9,
     "est": {
      "earnings": 290.38,
-     "assets": 263.1,
-     "analysts": 512.8
+     "assets": 261.95,
+     "analysts": 512.71
     },
     "peFair": 19.2,
     "pe": 32.7,
@@ -11440,12 +11441,12 @@
     "dy": 1.0,
     "tilt": 0.993,
     "roeS": 18.9,
-    "fair": 89.89,
-    "upside": -19.9,
+    "fair": 89.82,
+    "upside": -20.0,
     "est": {
      "earnings": 67.41,
-     "assets": 64.06,
-     "analysts": 113.71
+     "assets": 63.77,
+     "analysts": 113.69
     },
     "peFair": 18.3,
     "pe": 30.4,
@@ -11488,7 +11489,7 @@
     "upside": -20.6,
     "est": {
      "earnings": 116.12,
-     "analysts": 215.69
+     "analysts": 215.65
     },
     "peFair": 22.0,
     "pe": 42.5,
@@ -11527,11 +11528,11 @@
     "dy": 2.4,
     "tilt": 1.048,
     "roeS": null,
-    "fair": 83.22,
+    "fair": 83.21,
     "upside": -20.7,
     "est": {
      "earnings": 48.49,
-     "analysts": 104.05
+     "analysts": 104.03
     },
     "peFair": 21.9,
     "pe": 47.3,
@@ -11545,7 +11546,7 @@
     "m1": -2.26,
     "grades": {
      "profitability": "Weak",
-     "growth": "Good",
+     "growth": "Fair",
      "health": "Good",
      "cash": "Fair"
     }
@@ -11570,11 +11571,11 @@
     "dy": 0.7,
     "tilt": 0.93,
     "roeS": null,
-    "fair": 319.7,
+    "fair": 319.6,
     "upside": -20.7,
     "est": {
      "earnings": 194.89,
-     "analysts": 394.55
+     "analysts": 394.48
     },
     "peFair": 19.4,
     "pe": 40.1,
@@ -11613,12 +11614,12 @@
     "dy": 0,
     "tilt": 1.016,
     "roeS": 14.4,
-    "fair": 229.7,
+    "fair": 229.6,
     "upside": -21.7,
     "est": {
      "earnings": 133.09,
-     "assets": 111.4,
-     "analysts": 334.96
+     "assets": 110.91,
+     "analysts": 334.9
     },
     "peFair": 26.3,
     "pe": 58.0,
@@ -11658,10 +11659,10 @@
     "tilt": 0.931,
     "roeS": null,
     "fair": 271.5,
-    "upside": -22.5,
+    "upside": -22.6,
     "est": {
      "earnings": 145.27,
-     "analysts": 347.31
+     "analysts": 347.25
     },
     "peFair": 19.4,
     "pe": 46.9,
@@ -11700,12 +11701,12 @@
     "dy": 2.0,
     "tilt": 0.781,
     "roeS": 12.1,
-    "fair": 160.5,
-    "upside": -22.8,
+    "fair": 160.4,
+    "upside": -22.9,
     "est": {
      "earnings": 98.73,
-     "assets": 127.63,
-     "analysts": 210.73
+     "assets": 127.07,
+     "analysts": 210.69
     },
     "peFair": 23.8,
     "pe": 50.1,
@@ -11744,12 +11745,12 @@
     "dy": 0.8,
     "tilt": 0.81,
     "roeS": 12.5,
-    "fair": 330.3,
+    "fair": 330.1,
     "upside": -23.5,
     "est": {
      "earnings": 144.84,
-     "assets": 235.85,
-     "analysts": 479.43
+     "assets": 234.81,
+     "analysts": 479.34
     },
     "peFair": 14.0,
     "pe": 41.6,
@@ -11788,12 +11789,12 @@
     "dy": 1.0,
     "tilt": 0.836,
     "roeS": 12.8,
-    "fair": 200.1,
+    "fair": 200.0,
     "upside": -28.7,
     "est": {
      "earnings": 101.78,
-     "assets": 147.86,
-     "analysts": 280.04
+     "assets": 147.21,
+     "analysts": 280.0
     },
     "peFair": 15.4,
     "pe": 42.4,
@@ -11833,11 +11834,11 @@
     "tilt": 0.805,
     "roeS": 16.0,
     "targetOut": true,
-    "fair": 30.33,
-    "upside": -49.3,
+    "fair": 30.28,
+    "upside": -49.4,
     "est": {
      "earnings": 29.76,
-     "assets": 31.18
+     "assets": 31.04
     },
     "peFair": 17.5,
     "pe": 35.2,
