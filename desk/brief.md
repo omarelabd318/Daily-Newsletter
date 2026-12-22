@@ -3,10 +3,11 @@
 Built by run_data.py. Work for the run, not for publication.
 
 ## Steps
-- **intraday**: FAILED in 420s (GitHub Actions). STOPPED after 420s
+- **intraday**: FAILED in 420s. STOPPED after 420s
+    EGX: 2026-12-21, 22 series
     STOPPED after 420s
 - **rates**: ok in 1s (GitHub Actions). Rates: VIX to 2026-12-21 (17.0); Treasury yields to 2026-12-21 (10-year 5.02%).
-- **valuation**: FAILED in 240s (GitHub Actions). STOPPED after 240s
+- **valuation**: FAILED in 240s. STOPPED after 240s
     STOPPED after 240s
 - **movers**: ok in 134s (GitHub Actions). Market values: 21 of 39 updated
 - **calendar**: ok in 235s (GitHub Actions). 2027-03-04 ETEL results  2026-12-31
@@ -16,7 +17,7 @@ Built by run_data.py. Work for the run, not for publication.
 - **results**: ok in 52s (GitHub Actions). 
 - **news**: ok in 140s (GitHub Actions). 
 - **leads**: ok in 204s (GitHub Actions). 
-- **sources**: english.mubasher.info: 4 failed, 0 needed a retry (fetch_movers.py); query2.finance.yahoo.com: 2 failed, 0 needed a retry (fetch_intraday.py); api.nasdaq.com: 29 failed, 0 needed a retry (fetch_intraday.py, fetch_valuation.py, fetch_movers.py); data.sec.gov: 7 failed, 0 needed a retry (results_due.py); news.google.com: 0 failed, 20 needed a retry.
+- **sources**: query2.finance.yahoo.com: 2 failed, 0 needed a retry (fetch_intraday.py); api.nasdaq.com: 33 failed, 0 needed a retry (fetch_intraday.py, fetch_valuation.py).
 
 ## Since the last desk (2026-12-20, closes as of 2026-12-18)
 - EGX sessions to cover: 2026-12-20, 2026-12-21. Flows still missing for: 2026-12-20, 2026-12-21 (add each to desk/flows.json, with its links).
@@ -225,7 +226,7 @@ Market values: 21 of 39 updated
     Views: nothing to change.
 
 ## Fair value
-- Changed since the last run: ENGC +33% -> +106% (medium -> medium). Dropped out: MOIN.
+- Changed since the last run: nothing by 10 points or more.
 - Figures to check before trusting (a P/E under 3 or upside above 80%): ENGC (P/E 5.2, +106%), AMOC (P/E 3.9, +102%), MASR (P/E 4.6, +83%).
 - Notes more than a month old: MASR, EXPA, MFPC, ORHD, EGAL, ABUK, COMI, PHDC, FWRY, ALCN, SWDY, EFIH, BTFH, CLHO, RMDA, JUFO, TMGH, ETEL, HRHO, CANA, MOIN.
 - In the ten cheapest or dearest with no note: ENGC, ORWE, EMFD, ARCC, ADIB, PRDC, MTIE, ZMID, AMIA, VALU, ARAB.

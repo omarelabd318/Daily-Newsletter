@@ -467,6 +467,12 @@
    "sector": "Real estate",
    "news": [
     {
+     "date": "2026-12-22",
+     "text": "The FRA cleared the disclosure of a plan to cancel 16.934m treasury shares, cutting issued capital to EGP 5.686bn from EGP 5.720bn, subject to an extraordinary general meeting.",
+     "source": "Youm7",
+     "url": "https://www.youm7.com/story/2026/12/22/بالم-هيلز-تعدم-17مليون-سهم-من-أسهمها-وتخفض-رأسمالها-33/7664323"
+    },
+    {
      "date": "2026-11-16",
      "text": "Fell 3.4% to EGP 11.85 after its results: third-quarter attributable profit was about EGP 1.1bn, and nine-month attributable profit fell 4.7% to EGP 3.37bn as the gross margin dropped.",
      "source": "CNBC Arabia",
@@ -812,6 +818,12 @@
   "GOOGL": {
    "sector": "Internet",
    "news": [
+    {
+     "date": "2026-12-21",
+     "text": "Rose 2.7% to $290.16, leading Monday's gains in the S&P 500 and Nasdaq with Microsoft, as money rotated into megacaps that lagged the chip rally.",
+     "source": "Eurasia Business News",
+     "url": "https://eurasiabusinessnews.com/2026/12/22/stock-market-today-december-21-2026-dow-sp-500-and-nasdaq-extend-rally-to-four-straight-gains/"
+    },
     {
      "date": "2026-11-25",
      "text": "Dropped 4.7% to a 52-week low before closing down 2.1% at $273.10, as its five-year credit swaps hit a record.",
@@ -1313,6 +1325,12 @@
    },
    "news": [
     {
+     "date": "2026-12-21",
+     "text": "Fell 2.6% to EGP 110.00 on Monday, giving back Sunday's 1.7% gain, after Electra's sale of 2.5% (53.48m shares at EGP 107.71 on December 16) was disclosed; Electra keeps 16.37%. No company news explained the fall.",
+     "source": "Forbes Middle East",
+     "url": "https://www.forbesmiddleeast.com/industry/business/electra-sells-25-stake-in-elsewedy-electric-for-$1061m"
+    },
+    {
      "date": "2026-12-20",
      "text": "Electra Investment Holding sold 53.48m shares, 2.5% of the company, for EGP 5.76bn at an average EGP 107.71, cutting its stake from 18.87% to 16.37%, a disclosure published on Sunday showed; the stock closed at EGP 111.00 on December 17.",
      "source": "Youm7",
@@ -1417,6 +1435,12 @@
     ]
    },
    "news": [
+    {
+     "date": "2026-12-20",
+     "text": "HC Securities sees Orascom's Middle East and Africa backlog at $6.84bn through 2031 and average new awards of $3.07bn a year, citing Egypt's energy and infrastructure projects.",
+     "source": "Arab Finance",
+     "url": "https://www.arabfinance.com/en/news/newdetails/hc-sees-egypt-energy-infrastructure-projects-supporting-orascom-construction-growth"
+    },
     {
      "date": "2026-12-10",
      "text": "Completed its combination with OCI, distributing 97.2m new shares on December 8; OCI's holders vote on its wind-up on December 15.",
@@ -2169,8 +2193,8 @@
     "basis": "outlet reports with the same wording (one source); the filing was not read"
    },
    "preview": {
-    "date": "2026-12-20",
-    "period": "The filing had not appeared by December 12; date to be confirmed",
+    "date": "2026-12-31",
+    "period": "The nine-month filing had not appeared by December 22 (no disclosure found in the desk's stock research); date to be confirmed",
     "watch": [
      "Whether the filing confirms the EGP 5.72bn profit (against EGP 4.96bn) on EGP 6.77bn of revenue that Al Mal reported on November 15, whose period and basis it did not state.",
      "How much of the profit is interest and currency income: profit at 84% of revenue points there, and a pound that firmed 0.76% to 54.08 on Tuesday trims gains on dollar holdings.",
@@ -2333,6 +2357,12 @@
     ]
    },
    "news": [
+    {
+     "date": "2026-12-21",
+     "text": "The House passed the chip export bill 331-0, sending it to President Trump; Nvidia rose only 0.2% to $141.44 on a 0.66% day for the S&P 500.",
+     "source": "NBC News",
+     "url": "https://www.nbcnews.com/business/economy/house-passes-ai-chip-export-limits-trump-nvidia-rcna615847"
+    },
     {
      "date": "2026-12-17",
      "text": "Jumped 11.9% to $137.77 after Commerce Secretary Howard Lutnick's Senate hearing on chip sales to China turned up \"no smoking gun\"; the semiconductor index rose 8.7%.",
@@ -2608,6 +2638,12 @@
     ]
    },
    "news": [
+    {
+     "date": "2026-12-21",
+     "text": "Amazon, Vistra and X-energy proposed 12 Xe-100 small reactors, 80MW each, at Beaver Valley in Pennsylvania, and Amazon signed a 20-year agreement for the plant's existing 1,900MW; the stock rose 2.0% to $269.62.",
+     "source": "World Nuclear News",
+     "url": "https://www.world-nuclear-news.org/articles/amazon-vistra-x-energy-announce-pennsylvania-smr-project"
+    },
     {
      "date": "2026-12-08",
      "text": "The European Commission named AWS and Azure the first cloud gatekeepers under the Digital Markets Act, with six months to comply; Amazon plans to appeal.",

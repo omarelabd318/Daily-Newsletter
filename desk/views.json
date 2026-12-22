@@ -34,6 +34,13 @@
      "source": "Al-Shorouk",
      "url": "https://www.shorouknews.com/mobile/news/view.aspx?cdate=19122026&id=99771fb0-2c2b-4adf-a541-b8f9315c9590",
      "effect": "supports"
+    },
+    {
+     "date": "2026-12-22",
+     "text": "The dollar fell to 54.00 at Monday's close after Sunday's bills drew EGP 368.1bn of bids for a EGP 150bn offer: foreign demand for bills is back after December 17's thin auctions.",
+     "source": "Youm7",
+     "url": "https://www.youm7.com/story/2026/12/21/تعرف-على-سعر-الدولار-مقابل-الجنيه-في-البنك-المركزى-المصرى/7663850",
+     "effect": "supports"
     }
    ]
   },
@@ -106,6 +113,13 @@
      "source": "Al Jazeera",
      "url": "https://www.aljazeera.com/news/2026/12/19/houthis-claim-strikes-on-saudi-power-stations-urge-port-evacuations",
      "effect": "against"
+    },
+    {
+     "date": "2026-12-22",
+     "text": "Brent rose for a fifth session to $90.61 as attacks on tankers offset higher Saudi exports, and Iran said it fired at a US base in Kuwait on December 22: still $9 below the test, but the risk is rising.",
+     "source": "Anadolu",
+     "url": "https://www.aa.com.tr/en/us-israel-iran-war/iran-says-it-targeted-patriot-missile-defense-system-at-kuwaiti-air-base/4166656",
+     "effect": "against"
     }
    ]
   },
@@ -172,6 +186,13 @@
      "url": "https://www.cnn.com/2026/12/17/investing/dow-nvidia-lutnick-stocks",
      "effect": "against",
      "confidence": "low"
+    },
+    {
+     "date": "2026-12-22",
+     "text": "The House passed the chip export bill and chipmakers lagged on Monday, but megacaps led a fourth day of gains: the Nasdaq is up 3.4% since the call and the Dow down 1.9%.",
+     "source": "NBC News",
+     "url": "https://www.nbcnews.com/business/economy/house-passes-ai-chip-export-limits-trump-nvidia-rcna615847",
+     "effect": "neutral"
     }
    ]
   },
@@ -288,6 +309,13 @@
      "source": "Reuters via Zawya",
      "url": "https://www.zawya.com/en/economy/egypt-central-bank-holds-rates-steady-as-inflation-accelerates-3030314",
      "effect": "supports"
+    },
+    {
+     "date": "2026-12-22",
+     "text": "Palm Hills plans to cancel 16.93m treasury shares, about 0.6% of capital, and rose 2.0% since December 17 to EGP 11.08: a small support, above the range with seven sessions left.",
+     "source": "Youm7",
+     "url": "https://www.youm7.com/story/2026/12/22/بالم-هيلز-تعدم-17مليون-سهم-من-أسهمها-وتخفض-رأسمالها-33/7664323",
+     "effect": "against"
     }
    ]
   },

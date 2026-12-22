@@ -809,6 +809,61 @@
      "url": "https://www.vetogate.com/5793815"
     }
    ]
+  },
+  {
+   "date": "2026-12-20",
+   "confirmed": true,
+   "rows": {
+    "Egyptian investors": 0.1009,
+    "Arab investors": 0.0018,
+    "Foreign investors": -0.1026
+   },
+   "sources": [
+    "Al Osboa",
+    "Business Today Egypt",
+    "Vetogate"
+   ],
+   "turnover": 4.2,
+   "note": "Excluding deals. Business Today Egypt gives +0.1008/+0.0018/-0.1026; Vetogate foreigners -0.1027, Arabs +0.0020. Small caps rebounded, the EGX70 EWI up 2.26%.",
+   "links": [
+    {
+     "source": "Al Osboa",
+     "url": "https://www.elaosboa.com/3061170/"
+    },
+    {
+     "source": "Business Today Egypt",
+     "url": "https://www.businesstodayegypt.com/Article/3/8205/EGX-ends-Sunday%E2%80%99s-session-in-green"
+    },
+    {
+     "source": "Vetogate",
+     "url": "https://www.vetogate.com/5795513"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-21",
+   "confirmed": true,
+   "rows": {
+    "Egyptian investors": 0.1333,
+    "Arab investors": -0.0511,
+    "Foreign investors": -0.0822
+   },
+   "sources": [
+    "Amwal Al Ghad",
+    "Business Today Egypt"
+   ],
+   "turnover": 5.76,
+   "note": "Business Today Egypt agrees (+133.3m, -51.144m, -82.16m). Youm7's institution and individual split gives smaller nets on a different basis.",
+   "links": [
+    {
+     "source": "Amwal Al Ghad (via Akhbarak)",
+     "url": "https://akhbarak.net/news/details/49620278/4/البورصة-المصرية-أسعار-الأسهم-الأكثر-ارتفاع-ا-وانخفاض-ا-اليوم-الاثنين-21-12-2026-أموال-الغد"
+    },
+    {
+     "source": "Business Today Egypt",
+     "url": "https://www.businesstodayegypt.com/Article/3/8211/EGX30-rises-0-22-as-market-cap-loses-EGP-10B"
+    }
+   ]
   }
  ]
 }
