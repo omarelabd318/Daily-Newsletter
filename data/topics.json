@@ -14,8 +14,8 @@
    "drivers": [
     "oil"
    ],
-   "now": "Iran hit at least eight oil tankers on December 16 and 17, the most since the war began, and eight countries including Egypt called in Berlin for an end to attacks on shipping. Yemen's Houthis have since claimed strikes on Saudi power stations in Jazan and declared Saudi Red Sea ports targets, and a Houthi drone hit a gas company in Jeddah on December 20.",
-   "now_date": "2026-12-20"
+   "now": "Iran's Revolutionary Guards said on December 22 they fired at a US Patriot air defense system at Kuwait's Ali Al Salem air base; Kuwait said it intercepted missiles and drones. A Houthi strike on Saudi Arabia's Jazan port killed a worker on December 20, and the US Senate failed to pass the annual defense bill as Democrats seek limits on the war.",
+   "now_date": "2026-12-22"
   },
   {
    "id": "pound-cbe",
@@ -30,8 +30,8 @@
    "drivers": [
     "egp-rates"
    ],
-   "now": "The central bank held its overnight rates at 20% and 21% on December 17, saying October's one-point rise keeps policy tight as the fuel price increase feeds through, and expects inflation to ease from the first quarter of 2027. The one-year treasury bill yield reached 26.54% at the December 17 auction, the highest since March 2024, while the Treasury raised only EGP 50.65 billion of a EGP 140 billion target. The central bank's dollar rate held at 54.22.",
-   "now_date": "2026-12-20"
+   "now": "The central bank's dollar rate fell to EGP 54.00 selling on December 21, near the pound's strongest in a year, after rates were held at 20% and 21% on December 17. The Treasury sold EGP 180.6 billion of 91-day and 273-day bills on December 20 against a EGP 150 billion target, with the 273-day yield at 26.331%.",
+   "now_date": "2026-12-22"
   },
   {
    "id": "ai-chips",
@@ -46,8 +46,8 @@
    "drivers": [
     "ai-spending"
    ],
-   "now": "US stocks rose for a third day on December 18, with the S&P 500 up about 3.3% and the Nasdaq 100 about 5.8% for the week, and Anthropic's market value passed $2 trillion. Nvidia told Congress its board consulted senior Trump administration officials before reinstating Jensen Huang as chief executive.",
-   "now_date": "2026-12-20"
+   "now": "US stocks rose for a fourth day on December 21, but Asian chip shares fell on December 22 after the House passed a bill tightening AI chip exports to China, 331-0, sending it to President Trump. New York's attorney general opened an investigation into Nvidia's communications with the White House.",
+   "now_date": "2026-12-22"
   },
   {
    "id": "us-midterms",
@@ -112,8 +112,8 @@
    "match": "\\b(Gaza|Hamas|Hezbollah|Lebanon|Lebanese)\\b",
    "related": [],
    "drivers": [],
-   "now": "The UN Security Council voted on December 18 to give UNIFIL a limited role during a withdrawal from Lebanon to be completed by December 31, 2027. Israeli Prime Minister Gadi Eisenkot, who has ruled out an early withdrawal from Gaza, meets President Trump at Mar-a-Lago on December 22, as Netanyahu leads protests to bring down his government.",
-   "now_date": "2026-12-20"
+   "now": "Israeli Prime Minister Gadi Eisenkot meets President Trump at Mar-a-Lago on December 22 after his first call with President El-Sisi, who urged him to carry out the Gaza peace plan. Israeli strikes killed seven Palestinians in Gaza on December 21, and Egypt is coordinating with Washington to bring at least 600 aid trucks a day into the Strip.",
+   "now_date": "2026-12-22"
   },
   {
    "id": "oil",
@@ -151,6 +151,134 @@
   }
  ],
  "stories": [
+  {
+   "ed": "2026-12-22",
+   "id": "story-sisi-and-eisenkot",
+   "lead": "Sisi and Eisenkot",
+   "sec": "Egypt News",
+   "text": "El-Sisi held his first call with Israeli Prime Minister Gadi Eisenkot on Monday, urging him to carry out the Gaza peace plan and avoid unilateral steps in Palestinian areas, according to the presidency. Eisenkot called the peace treaty \"a…",
+   "topics": [
+    "gaza-lebanon"
+   ]
+  },
+  {
+   "ed": "2026-12-22",
+   "id": "story-pound-firms",
+   "lead": "Pound firms",
+   "sec": "Markets",
+   "text": "The central bank's dollar rate fell to EGP 53.87 buying and 54.00 selling at Monday's close, from 54.08 and 54.22 on Thursday, near the strongest level for the pound in a year. The euro dropped to 57.81 pounds, its lowest since August. A…",
+   "topics": [
+    "pound-cbe"
+   ]
+  },
+  {
+   "ed": "2026-12-22",
+   "id": "story-pentagon-bill-fails",
+   "lead": "Pentagon bill fails",
+   "sec": "Top World Headlines",
+   "text": "The Senate voted 56-42 on Sunday on the annual defense authorization bill, about $1.1 trillion for 2027, short of the 60 votes needed, ending a 65-year run of passing it. Democrats want limits on the war with Iran attached and plan another…",
+   "topics": [
+    "iran-war"
+   ]
+  },
+  {
+   "ed": "2026-12-22",
+   "id": "story-nvidia-under-scrutiny",
+   "lead": "Nvidia under scrutiny",
+   "sec": "In Other News",
+   "text": "New York Attorney General Letitia James opened an investigation into Nvidia, seeking its communications with the White House since January 2023, The Wall Street Journal reported, the second state inquiry into the chipmaker.",
+   "topics": [
+    "ai-chips"
+   ]
+  },
+  {
+   "ed": "2026-12-22",
+   "id": "story-iran-fires-at-kuwait-base",
+   "lead": "Iran fires at Kuwait base",
+   "sec": "Regional and Gulf",
+   "text": "Iran's Revolutionary Guards said on Tuesday they targeted a US Patriot air defense system at Kuwait's Ali Al Salem air base, in response to what they called an \"unsuccessful US military attack\" near the port of Jask. Kuwait said it…",
+   "topics": [
+    "iran-war"
+   ]
+  },
+  {
+   "ed": "2026-12-22",
+   "id": "story-iran-bans-gta-vi",
+   "lead": "Iran bans GTA VI",
+   "sec": "In Other News",
+   "text": "Iran banned *Grand Theft Auto VI*, following Iraq, citing drug use, sexual content and violence; the game took an estimated $3.8 billion on its first day of sales.",
+   "topics": [],
+   "removed": [
+    "iran-war"
+   ],
+   "added": []
+  },
+  {
+   "ed": "2026-12-22",
+   "id": "story-houthis-hit-jazan-port",
+   "lead": "Houthis hit Jazan port",
+   "sec": "Regional and Gulf",
+   "text": "A strike claimed by Yemen's Houthis hit a pier at Saudi Arabia's Jazan port on Sunday, killing a Filipino worker and wounding two, Saudi Arabia's Energy Ministry said; the port is operating. Two vessels were also struck near Hormuz the…",
+   "topics": [
+    "iran-war"
+   ],
+   "added": [
+    "iran-war"
+   ],
+   "removed": []
+  },
+  {
+   "ed": "2026-12-22",
+   "id": "story-eisenkot-meets-trump",
+   "lead": "Eisenkot meets Trump",
+   "sec": "Regional and Gulf",
+   "text": "Israeli Prime Minister Gadi Eisenkot meets Trump at Mar-a-Lago at 5pm Florida time on Tuesday, midnight in Cairo, with Iran, Gaza, Lebanon and Saudi normalization on the agenda. Israeli strikes killed seven Palestinians in Gaza on Monday…",
+   "topics": [
+    "gaza-lebanon"
+   ]
+  },
+  {
+   "ed": "2026-12-22",
+   "id": "story-chip-export-bill",
+   "lead": "Chip export bill",
+   "sec": "Top World Headlines",
+   "text": "The US House voted 331-0 on Monday to tighten controls on advanced AI chip exports to China and require tracking of shipments, sending the bill, already passed by the Senate, to President Trump. Whether he will sign it is unclear: AFP…",
+   "topics": [
+    "ai-chips"
+   ],
+   "added": [
+    "ai-chips"
+   ],
+   "removed": []
+  },
+  {
+   "ed": "2026-12-22",
+   "id": "story-bills-draw-demand",
+   "lead": "Bills draw demand",
+   "sec": "Markets",
+   "text": "The Treasury sold EGP 180.6 billion of 91-day and 273-day bills on Sunday against a EGP 150 billion target, on bids of EGP 368.1 billion. The 91-day yield edged up to 25.161% and the 273-day to 26.331%, near its 52-week high. The strong…",
+   "topics": [
+    "pound-cbe"
+   ],
+   "added": [
+    "pound-cbe"
+   ],
+   "removed": []
+  },
+  {
+   "ed": "2026-12-22",
+   "id": "story-asia-s-chip-sell-off",
+   "lead": "Asia's chip sell-off",
+   "sec": "Markets",
+   "text": "South Korea's Kospi fell 2.21% to 5,173.41 on Tuesday and Taiwan's Taiex 2.16%, as the US chip export bill hit semiconductor shares; Japan's Nikkei lost 0.69% to 61,013.60. Europe's STOXX 600 gained 0.5% on Monday, with defense shares up…",
+   "topics": [
+    "ai-chips"
+   ],
+   "added": [
+    "ai-chips"
+   ],
+   "removed": []
+  },
   {
    "ed": "2026-12-20",
    "id": "story-why-rates-held",

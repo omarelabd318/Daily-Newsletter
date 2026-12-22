@@ -1,0 +1,626 @@
+{
+ "date": "2026-12-22",
+ "no": 38,
+ "crossword": {
+  "size": 11,
+  "grid": [
+   "##BETA#DOME",
+   "STOLEN#AWAY",
+   "NAILED#MERE",
+   "AXLE##GASES",
+   "PIE##MUG###",
+   "##RENAMED##",
+   "###DUG##REF",
+   "SPLIT##BONE",
+   "LOOT#TRENDS",
+   "ALSO#HONEST",
+   "PEER#ODDS##"
+  ],
+  "clues": {
+   "across": [
+    {
+     "n": 1,
+     "row": 0,
+     "col": 2,
+     "len": 4,
+     "answer": "BETA",
+     "clue": "Test version that arrives before the finished product"
+    },
+    {
+     "n": 5,
+     "row": 0,
+     "col": 7,
+     "len": 4,
+     "answer": "DOME",
+     "clue": "Rounded roof crowning many a mosque"
+    },
+    {
+     "n": 9,
+     "row": 1,
+     "col": 0,
+     "len": 6,
+     "answer": "STOLEN",
+     "clue": "Like a base a runner took, or a heart lost at first sight"
+    },
+    {
+     "n": 11,
+     "row": 1,
+     "col": 7,
+     "len": 4,
+     "answer": "AWAY",
+     "clue": "Not home, as a football side on the road"
+    },
+    {
+     "n": 12,
+     "row": 2,
+     "col": 0,
+     "len": 6,
+     "answer": "NAILED",
+     "clue": "Got exactly right, or fixed with a hammer"
+    },
+    {
+     "n": 13,
+     "row": 2,
+     "col": 7,
+     "len": 4,
+     "answer": "MERE",
+     "clue": "Nothing more than"
+    },
+    {
+     "n": 14,
+     "row": 3,
+     "col": 0,
+     "len": 4,
+     "answer": "AXLE",
+     "clue": "Rod that keeps a pair of wheels turning together"
+    },
+    {
+     "n": 15,
+     "row": 3,
+     "col": 6,
+     "len": 5,
+     "answer": "GASES",
+     "clue": "Helium and neon, for two"
+    },
+    {
+     "n": 16,
+     "row": 4,
+     "col": 0,
+     "len": 3,
+     "answer": "PIE",
+     "clue": "Chart sliced to show shares"
+    },
+    {
+     "n": 17,
+     "row": 4,
+     "col": 5,
+     "len": 3,
+     "answer": "MUG",
+     "clue": "Coffee holder, or slang for a face"
+    },
+    {
+     "n": 18,
+     "row": 5,
+     "col": 2,
+     "len": 7,
+     "answer": "RENAMED",
+     "clue": "Given a new title"
+    },
+    {
+     "n": 22,
+     "row": 6,
+     "col": 3,
+     "len": 3,
+     "answer": "DUG",
+     "clue": "What archaeologists at South Saqqara did to reach the burial shaft unveiled on Monday"
+    },
+    {
+     "n": 23,
+     "row": 6,
+     "col": 8,
+     "len": 3,
+     "answer": "REF",
+     "clue": "One who may reach for a red card, for short"
+    },
+    {
+     "n": 26,
+     "row": 7,
+     "col": 0,
+     "len": 5,
+     "answer": "SPLIT",
+     "clue": "Divide the bill"
+    },
+    {
+     "n": 29,
+     "row": 7,
+     "col": 7,
+     "len": 4,
+     "answer": "BONE",
+     "clue": "Something a dog buries"
+    },
+    {
+     "n": 30,
+     "row": 8,
+     "col": 0,
+     "len": 4,
+     "answer": "LOOT",
+     "clue": "Haul from a raid"
+    },
+    {
+     "n": 31,
+     "row": 8,
+     "col": 5,
+     "len": 6,
+     "answer": "TRENDS",
+     "clue": "What rises and falls on a chart over time"
+    },
+    {
+     "n": 33,
+     "row": 9,
+     "col": 0,
+     "len": 4,
+     "answer": "ALSO",
+     "clue": "As well"
+    },
+    {
+     "n": 34,
+     "row": 9,
+     "col": 5,
+     "len": 6,
+     "answer": "HONEST",
+     "clue": "Unlikely to fib"
+    },
+    {
+     "n": 35,
+     "row": 10,
+     "col": 0,
+     "len": 4,
+     "answer": "PEER",
+     "clue": "Look closely, or an equal"
+    },
+    {
+     "n": 36,
+     "row": 10,
+     "col": 5,
+     "len": 4,
+     "answer": "ODDS",
+     "clue": "What a bookmaker sets"
+    }
+   ],
+   "down": [
+    {
+     "n": 1,
+     "row": 0,
+     "col": 2,
+     "len": 6,
+     "answer": "BOILER",
+     "clue": "It heats the water in the basement"
+    },
+    {
+     "n": 2,
+     "row": 0,
+     "col": 3,
+     "len": 4,
+     "answer": "ELLE",
+     "clue": "Magazine whose name is French for she"
+    },
+    {
+     "n": 3,
+     "row": 0,
+     "col": 4,
+     "len": 3,
+     "answer": "TEE",
+     "clue": "Peg that gives a golfer a lift"
+    },
+    {
+     "n": 4,
+     "row": 0,
+     "col": 5,
+     "len": 3,
+     "answer": "AND",
+     "clue": "Word that joins bread to butter"
+    },
+    {
+     "n": 5,
+     "row": 0,
+     "col": 7,
+     "len": 6,
+     "answer": "DAMAGE",
+     "clue": "What insurers assess after a storm"
+    },
+    {
+     "n": 6,
+     "row": 0,
+     "col": 8,
+     "len": 4,
+     "answer": "OWES",
+     "clue": "Is in the red to someone"
+    },
+    {
+     "n": 7,
+     "row": 0,
+     "col": 9,
+     "len": 4,
+     "answer": "MARE",
+     "clue": "Horse that may have a foal"
+    },
+    {
+     "n": 8,
+     "row": 0,
+     "col": 10,
+     "len": 4,
+     "answer": "EYES",
+     "clue": "A needle has one; a face has two of these"
+    },
+    {
+     "n": 9,
+     "row": 1,
+     "col": 0,
+     "len": 4,
+     "answer": "SNAP",
+     "clue": "Quick photo, or a sharp crack"
+    },
+    {
+     "n": 10,
+     "row": 1,
+     "col": 1,
+     "len": 4,
+     "answer": "TAXI",
+     "clue": "What a plane does before takeoff"
+    },
+    {
+     "n": 15,
+     "row": 3,
+     "col": 6,
+     "len": 3,
+     "answer": "GUM",
+     "clue": "Something to chew that is not to be swallowed"
+    },
+    {
+     "n": 17,
+     "row": 4,
+     "col": 5,
+     "len": 3,
+     "answer": "MAG",
+     "clue": "Glossy on the newsstand, briefly"
+    },
+    {
+     "n": 19,
+     "row": 5,
+     "col": 3,
+     "len": 6,
+     "answer": "EDITOR",
+     "clue": "One who cuts copy for a living"
+    },
+    {
+     "n": 20,
+     "row": 5,
+     "col": 4,
+     "len": 3,
+     "answer": "NUT",
+     "clue": "Partner of a bolt"
+    },
+    {
+     "n": 21,
+     "row": 5,
+     "col": 8,
+     "len": 6,
+     "answer": "DRONES",
+     "clue": "Buzzing fliers with no pilot aboard"
+    },
+    {
+     "n": 24,
+     "row": 6,
+     "col": 9,
+     "len": 4,
+     "answer": "ENDS",
+     "clue": "They are said to justify the means"
+    },
+    {
+     "n": 25,
+     "row": 6,
+     "col": 10,
+     "len": 4,
+     "answer": "FEST",
+     "clue": "Party with a theme, informally"
+    },
+    {
+     "n": 26,
+     "row": 7,
+     "col": 0,
+     "len": 4,
+     "answer": "SLAP",
+     "clue": "Open-handed blow"
+    },
+    {
+     "n": 27,
+     "row": 7,
+     "col": 1,
+     "len": 4,
+     "answer": "POLE",
+     "clue": "Arctic extreme, or a flag's support"
+    },
+    {
+     "n": 28,
+     "row": 7,
+     "col": 2,
+     "len": 4,
+     "answer": "LOSE",
+     "clue": "Come off second best"
+    },
+    {
+     "n": 29,
+     "row": 7,
+     "col": 7,
+     "len": 4,
+     "answer": "BEND",
+     "clue": "Curve in the river"
+    },
+    {
+     "n": 31,
+     "row": 8,
+     "col": 5,
+     "len": 3,
+     "answer": "THO",
+     "clue": "Informal 'however', minus three letters"
+    },
+    {
+     "n": 32,
+     "row": 8,
+     "col": 6,
+     "len": 3,
+     "answer": "ROD",
+     "clue": "Angler's tool"
+    }
+   ]
+  },
+  "news": []
+ },
+ "killer": {
+  "level": 2,
+  "solution": "697513824231489765485672139128746593946351278573928641764135982859264317312897456",
+  "cages": [
+   {
+    "sum": 18,
+    "cells": [
+     10,
+     19,
+     20,
+     28
+    ]
+   },
+   {
+    "sum": 32,
+    "cells": [
+     13,
+     14,
+     15,
+     16,
+     23
+    ]
+   },
+   {
+    "sum": 16,
+    "cells": [
+     61,
+     70,
+     71
+    ]
+   },
+   {
+    "sum": 18,
+    "cells": [
+     54,
+     55,
+     64
+    ]
+   },
+   {
+    "sum": 10,
+    "cells": [
+     46,
+     47
+    ]
+   },
+   {
+    "sum": 20,
+    "cells": [
+     7,
+     8,
+     17,
+     26
+    ]
+   },
+   {
+    "sum": 19,
+    "cells": [
+     34,
+     35,
+     43
+    ]
+   },
+   {
+    "sum": 12,
+    "cells": [
+     57,
+     65,
+     66
+    ]
+   },
+   {
+    "sum": 3,
+    "cells": [
+     41,
+     42
+    ]
+   },
+   {
+    "sum": 13,
+    "cells": [
+     2,
+     3,
+     4
+    ]
+   },
+   {
+    "sum": 10,
+    "cells": [
+     39,
+     40,
+     49
+    ]
+   },
+   {
+    "sum": 3,
+    "cells": [
+     73,
+     74
+    ]
+   },
+   {
+    "sum": 15,
+    "cells": [
+     78,
+     79,
+     80
+    ]
+   },
+   {
+    "sum": 11,
+    "cells": [
+     22,
+     31
+    ]
+   },
+   {
+    "sum": 11,
+    "cells": [
+     32,
+     33
+    ]
+   },
+   {
+    "sum": 15,
+    "cells": [
+     0,
+     1
+    ]
+   },
+   {
+    "sum": 21,
+    "cells": [
+     21,
+     29,
+     30
+    ]
+   },
+   {
+    "sum": 5,
+    "cells": [
+     11,
+     12
+    ]
+   },
+   {
+    "sum": 10,
+    "cells": [
+     37,
+     38
+    ]
+   },
+   {
+    "sum": 14,
+    "cells": [
+     68,
+     69,
+     77
+    ]
+   },
+   {
+    "sum": 15,
+    "cells": [
+     27,
+     36,
+     45
+    ]
+   },
+   {
+    "sum": 6,
+    "cells": [
+     9,
+     18
+    ]
+   },
+   {
+    "sum": 14,
+    "cells": [
+     59,
+     60
+    ]
+   },
+   {
+    "sum": 11,
+    "cells": [
+     5,
+     6
+    ]
+   },
+   {
+    "sum": 11,
+    "cells": [
+     44,
+     53,
+     62
+    ]
+   },
+   {
+    "sum": 11,
+    "cells": [
+     63,
+     72
+    ]
+   },
+   {
+    "sum": 4,
+    "cells": [
+     24,
+     25
+    ]
+   },
+   {
+    "sum": 18,
+    "cells": [
+     50,
+     51,
+     52
+    ]
+   },
+   {
+    "sum": 23,
+    "cells": [
+     67,
+     75,
+     76
+    ]
+   },
+   {
+    "sum": 9,
+    "cells": [
+     48
+    ]
+   },
+   {
+    "sum": 4,
+    "cells": [
+     56
+    ]
+   },
+   {
+    "sum": 3,
+    "cells": [
+     58
+    ]
+   }
+  ]
+ }
+}
