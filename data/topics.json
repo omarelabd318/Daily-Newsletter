@@ -14,8 +14,8 @@
    "drivers": [
     "oil"
    ],
-   "now": "Iran's Revolutionary Guards said on December 22 they fired at a US Patriot air defense system at Kuwait's Ali Al Salem air base; Kuwait said it intercepted missiles and drones. A Houthi strike on Saudi Arabia's Jazan port killed a worker on December 20, and the US Senate failed to pass the annual defense bill as Democrats seek limits on the war.",
-   "now_date": "2026-12-22"
+   "now": "Iran fired at US targets in Kuwait and Bahrain on December 22 after a US strike in Iraq killed Iranian personnel, and Washington warned the hostilities could escalate rapidly. After meeting Israel's Gadi Eisenkot, President Trump said there is no immediate plan for further action against Iran, while the UN reported clear progress on a mechanism to move fertilizer cargoes through the Strait of Hormuz.",
+   "now_date": "2026-12-23"
   },
   {
    "id": "pound-cbe",
@@ -30,8 +30,8 @@
    "drivers": [
     "egp-rates"
    ],
-   "now": "The central bank's dollar rate fell to EGP 54.00 selling on December 21, near the pound's strongest in a year, after rates were held at 20% and 21% on December 17. The Treasury sold EGP 180.6 billion of 91-day and 273-day bills on December 20 against a EGP 150 billion target, with the 273-day yield at 26.331%.",
-   "now_date": "2026-12-22"
+   "now": "The central bank's dollar rate eased to EGP 53.75 buying and 53.89 selling on December 22, a second day of gains for the pound, and the euro fell to its lowest since August. The central bank held its overnight deposit rate at 20% and lending rate at 21% on December 17, and the one-year T-bill yield stood at 26.54% at the December 17 auction.",
+   "now_date": "2026-12-23"
   },
   {
    "id": "ai-chips",
@@ -46,8 +46,8 @@
    "drivers": [
     "ai-spending"
    ],
-   "now": "US stocks rose for a fourth day on December 21, but Asian chip shares fell on December 22 after the House passed a bill tightening AI chip exports to China, 331-0, sending it to President Trump. New York's attorney general opened an investigation into Nvidia's communications with the White House.",
-   "now_date": "2026-12-22"
+   "now": "Chipmakers ended Wall Street's four-day rally on December 22 after Congress sent President Trump a bill tightening AI chip exports to China; Nvidia fell 4.6% as S&P Global cut its credit rating to AA-. Trump said he is still looking at the bill, and Nvidia chief Jensen Huang promised staff tighter board and compliance oversight.",
+   "now_date": "2026-12-23"
   },
   {
    "id": "us-midterms",
@@ -103,8 +103,8 @@
     ]
    ],
    "drivers": [],
-   "now": "Egypt's 48-month IMF program expired on December 15 after a final $2.3 billion was released, and net international reserves stand at a record $57.6 billion. The government prefers cheaper financing to a new loan: the African Development Bank approved a $500 million budget support loan, and Finance Minister Ahmed Kouchouk plans $2-3 billion of international bonds between January and June 2027.",
-   "now_date": "2026-12-20"
+   "now": "Egypt's IMF program expired on December 15 after a final $2.3 billion was released. CAPMAS reported on December 22 that the poverty rate rose to 36.6% in fiscal 2023/24 from 33.5% two years earlier, a baseline for social spending now that the program is over. The government prefers cheaper financing, with $2-3 billion of international bonds planned for January-June 2027.",
+   "now_date": "2026-12-23"
   },
   {
    "id": "gaza-lebanon",
@@ -112,8 +112,8 @@
    "match": "\\b(Gaza|Hamas|Hezbollah|Lebanon|Lebanese)\\b",
    "related": [],
    "drivers": [],
-   "now": "Israeli Prime Minister Gadi Eisenkot meets President Trump at Mar-a-Lago on December 22 after his first call with President El-Sisi, who urged him to carry out the Gaza peace plan. Israeli strikes killed seven Palestinians in Gaza on December 21, and Egypt is coordinating with Washington to bring at least 600 aid trucks a day into the Strip.",
-   "now_date": "2026-12-22"
+   "now": "Israeli Prime Minister Gadi Eisenkot met President Trump at Mar-a-Lago on December 22, discussing Iran, Gaza, Lebanon and Syria; Trump said Saudi Arabia is very close to joining the Abraham Accords. Egypt continues to press for full implementation of the Gaza peace plan.",
+   "now_date": "2026-12-23"
   },
   {
    "id": "oil",
@@ -128,8 +128,8 @@
    "drivers": [
     "oil"
    ],
-   "now": "Brent settled at $90.02 on December 18, up about 6% on the week after Iran's attacks on tankers, and up about 48% this year. Houthi threats against Saudi Red Sea ports add a new risk to supplies.",
-   "now_date": "2026-12-20"
+   "now": "Brent rose 3.6% to settle at $93.90 on December 22, a sixth straight gain, after attacks on tankers, then eased to about $92 after President Trump said there is no immediate plan on Iran. Brent is up about 54% this year, adding to Egypt's fuel import bill.",
+   "now_date": "2026-12-23"
   },
   {
    "id": "saudi-deployment",
@@ -151,6 +151,107 @@
   }
  ],
  "stories": [
+  {
+   "ed": "2026-12-23",
+   "id": "story-trump-and-eisenkot",
+   "lead": "Trump and Eisenkot",
+   "sec": "Regional and Gulf",
+   "text": "President Donald Trump said after meeting Israeli Prime Minister Gadi Eisenkot at Mar-a-Lago on Tuesday that \"there's no immediate plan\" for further action against Iran, but warned that \"Iran better behave,\" the BBC and Al Jazeera…",
+   "topics": [
+    "iran-war",
+    "gaza-lebanon"
+   ]
+  },
+  {
+   "ed": "2026-12-23",
+   "id": "story-poverty-rate",
+   "lead": "Poverty rate",
+   "sec": "Egypt News",
+   "text": "The share of Egyptians living below the poverty line rose to 36.6% in fiscal 2023/24, from 33.5% in 2021/22, CAPMAS said on Tuesday in the first full results of its income and spending survey since 2020. Without subsidies and cash support…",
+   "topics": [
+    "imf"
+   ],
+   "added": [
+    "imf"
+   ],
+   "removed": []
+  },
+  {
+   "ed": "2026-12-23",
+   "id": "story-pound-firms-again",
+   "lead": "Pound firms again",
+   "sec": "Markets",
+   "text": "The central bank's dollar rate eased to EGP 53.75 buying and 53.89 selling at Tuesday's close, from 54.00 selling on Monday, a second day of gains for the pound. The euro fell to EGP 57.67 at the central bank, its lowest since August.",
+   "topics": [
+    "pound-cbe"
+   ]
+  },
+  {
+   "ed": "2026-12-23",
+   "id": "story-oil-gold-and-bitcoin",
+   "lead": "Oil, gold and Bitcoin",
+   "sec": "Markets",
+   "text": "Brent rose 3.6% to settle at $93.90 on Tuesday, a sixth straight gain, after attacks on tankers, then eased to about $92 on Wednesday after Trump's comments on Iran. Gold fell a third day to $3,595.50 an ounce, near its 52-week low, while…",
+   "topics": [
+    "oil"
+   ],
+   "added": [
+    "oil"
+   ],
+   "removed": []
+  },
+  {
+   "ed": "2026-12-23",
+   "id": "story-nvidia-s-apology",
+   "lead": "Nvidia's apology",
+   "sec": "In Other News",
+   "text": "Nvidia chief executive Jensen Huang told staff \"I let you down\" in a note on December 21, promising new board and compliance oversight after investigations into the company's dealings with the White House, and said on a podcast a day later…",
+   "topics": [
+    "ai-chips"
+   ]
+  },
+  {
+   "ed": "2026-12-23",
+   "id": "story-iran-and-the-us-trade-blows",
+   "lead": "Iran and the US trade blows",
+   "sec": "Regional and Gulf",
+   "text": "Iran fired at US targets in Kuwait and Bahrain on Tuesday after a US strike in Iraq on Monday killed three Iranians and a militia commander, the BBC reported; Iran's Revolutionary Guards put the Iranian dead at four. The US warned that…",
+   "topics": [
+    "iran-war"
+   ]
+  },
+  {
+   "ed": "2026-12-23",
+   "id": "story-hormuz-shipping-talks",
+   "lead": "Hormuz shipping talks",
+   "sec": "Regional and Gulf",
+   "text": "The UN reported \"clear progress\" in talks in Tehran on a mechanism to let fertilizer cargoes through the Strait of Hormuz, said Jorge Moreira da Silva, head of the UN Office for Project Services. Euronews reported it would start at five…",
+   "topics": [
+    "iran-war"
+   ]
+  },
+  {
+   "ed": "2026-12-23",
+   "id": "story-egyptian-premier-league",
+   "lead": "Egyptian Premier League",
+   "sec": "In Other News",
+   "text": "Round 12 opened on Tuesday with ENPPI beating Petrol Asyut 2-1, National Bank drawing 2-2 with El Qanah, Ghazl El Mahalla 1-1 with Arab Contractors and Abu Qir Fertilizers 0-0 with Wadi Degla.",
+   "topics": [],
+   "removed": [
+    "gas-fertilizer"
+   ],
+   "added": []
+  },
+  {
+   "ed": "2026-12-23",
+   "id": "story-chip-stocks-slide",
+   "lead": "Chip stocks slide",
+   "sec": "Markets",
+   "text": "Chipmakers ended Wall Street's four-day rally on Tuesday after Congress sent President Trump a bill tightening AI chip exports to China. The S&P 500 lost 0.42% to 7,318.07, the Nasdaq 1.08% to 24,745.98 and the Dow 0.04% to 49,781.23.…",
+   "topics": [
+    "ai-chips"
+   ]
+  },
   {
    "ed": "2026-12-22",
    "id": "story-sisi-and-eisenkot",
