@@ -14,8 +14,8 @@
    "drivers": [
     "oil"
    ],
-   "now": "Iran fired at US targets in Kuwait and Bahrain on December 22 after a US strike in Iraq killed Iranian personnel, and Washington warned the hostilities could escalate rapidly. After meeting Israel's Gadi Eisenkot, President Trump said there is no immediate plan for further action against Iran, while the UN reported clear progress on a mechanism to move fertilizer cargoes through the Strait of Hormuz.",
-   "now_date": "2026-12-23"
+   "now": "President Trump said he is weighing a return to major combat with Iran but that it is \"nothing urgent,\" after telling Israel's prime minister there was no immediate plan to strike. Iran's Revolutionary Guards said on December 24 they had destroyed an unmanned US boat in the Strait of Hormuz, and the Houthis claimed attacks on Saudi energy sites in Riyadh and Yanbu.",
+   "now_date": "2026-12-24"
   },
   {
    "id": "pound-cbe",
@@ -30,8 +30,8 @@
    "drivers": [
     "egp-rates"
    ],
-   "now": "The central bank's dollar rate eased to EGP 53.75 buying and 53.89 selling on December 22, a second day of gains for the pound, and the euro fell to its lowest since August. The central bank held its overnight deposit rate at 20% and lending rate at 21% on December 17, and the one-year T-bill yield stood at 26.54% at the December 17 auction.",
-   "now_date": "2026-12-23"
+   "now": "The central bank's dollar rate rose to EGP 53.85 buying and 53.99 selling on December 23, ending two days of gains for the pound. Mohamed Abou Moussa was named deputy governor for monetary stability as the board was renewed under Acting Governor Hassan Abdalla; policy rates stand at 20% deposit and 21% lending, and Banque Misr launched a floating three-year certificate at 20.50%.",
+   "now_date": "2026-12-24"
   },
   {
    "id": "ai-chips",
@@ -46,8 +46,8 @@
    "drivers": [
     "ai-spending"
    ],
-   "now": "Chipmakers ended Wall Street's four-day rally on December 22 after Congress sent President Trump a bill tightening AI chip exports to China; Nvidia fell 4.6% as S&P Global cut its credit rating to AA-. Trump said he is still looking at the bill, and Nvidia chief Jensen Huang promised staff tighter board and compliance oversight.",
-   "now_date": "2026-12-23"
+   "now": "Chipmakers rebounded on December 23, with Nvidia up 4.4% and Broadcom 2.8%, after falling on a congressional bill tightening chip-tool exports to China. The EU and the Netherlands objected to the MATCH Act, and China is weighing rare earth curbs in response; President Trump has not said whether he will sign it.",
+   "now_date": "2026-12-24"
   },
   {
    "id": "us-midterms",
@@ -103,8 +103,8 @@
     ]
    ],
    "drivers": [],
-   "now": "Egypt's IMF program expired on December 15 after a final $2.3 billion was released. CAPMAS reported on December 22 that the poverty rate rose to 36.6% in fiscal 2023/24 from 33.5% two years earlier, a baseline for social spending now that the program is over. The government prefers cheaper financing, with $2-3 billion of international bonds planned for January-June 2027.",
-   "now_date": "2026-12-23"
+   "now": "The government presents its 2027-2030 economic transformation program on December 24, the first medium-term plan for the years after the current IMF program. It targets about three million jobs, a government-sector minimum wage of EGP 15,000 by fiscal 2029/30, and binding caps on external debt and public investment.",
+   "now_date": "2026-12-24"
   },
   {
    "id": "gaza-lebanon",
@@ -112,8 +112,8 @@
    "match": "\\b(Gaza|Hamas|Hezbollah|Lebanon|Lebanese)\\b",
    "related": [],
    "drivers": [],
-   "now": "Israeli Prime Minister Gadi Eisenkot met President Trump at Mar-a-Lago on December 22, discussing Iran, Gaza, Lebanon and Syria; Trump said Saudi Arabia is very close to joining the Abraham Accords. Egypt continues to press for full implementation of the Gaza peace plan.",
-   "now_date": "2026-12-23"
+   "now": "Trump said he would back Israeli action against Hamas if it does not disarm, and a Board of Peace adviser said an international force should deploy in Gaza by February 2027. In Lebanon, Hezbollah supporters blocked Beirut's roads on December 23 in a standoff with the government over seized explosives, while the new Rene Moawad airport opened with a flight from Cairo.",
+   "now_date": "2026-12-24"
   },
   {
    "id": "oil",
@@ -128,8 +128,8 @@
    "drivers": [
     "oil"
    ],
-   "now": "Brent rose 3.6% to settle at $93.90 on December 22, a sixth straight gain, after attacks on tankers, then eased to about $92 after President Trump said there is no immediate plan on Iran. Brent is up about 54% this year, adding to Egypt's fuel import bill.",
-   "now_date": "2026-12-23"
+   "now": "Brent's February contract fell 3.5% to settle at $90.65 on December 23, ending a five-day run, after President Trump said there is no immediate plan to strike Iran. Brent is up about 49% this year, which weighs on Egypt's fuel import bill.",
+   "now_date": "2026-12-24"
   },
   {
    "id": "saudi-deployment",
@@ -151,6 +151,140 @@
   }
  ],
  "stories": [
+  {
+   "ed": "2026-12-24",
+   "id": "story-wall-street-rebounds",
+   "lead": "Wall Street rebounds",
+   "sec": "Markets",
+   "text": "The S&P 500 rose 0.82% to 7,378.44, the Nasdaq 1.14% to 25,028.96 and the Dow 0.65% to 50,106.46 on Wednesday, as chipmakers recovered: Nvidia gained 4.4% and Broadcom 2.8%. US futures pointed higher on Thursday, before an early 8pm close…",
+   "topics": [
+    "ai-chips"
+   ]
+  },
+  {
+   "ed": "2026-12-24",
+   "id": "story-trump-on-hamas-and-syria",
+   "lead": "Trump on Hamas and Syria",
+   "sec": "Regional and Gulf",
+   "text": "After meeting Israeli Prime Minister Gadi Eisenkot, Trump said he would back Israel \"going in and taking care of Hamas\" if the group does not disarm, but said he believes Israel will hand back territory it holds in Syria. A Board of Peace…",
+   "topics": [
+    "gaza-lebanon"
+   ]
+  },
+  {
+   "ed": "2026-12-24",
+   "id": "story-pound-eases",
+   "lead": "Pound eases",
+   "sec": "Markets",
+   "text": "The central bank's dollar rate rose to EGP 53.85 buying and 53.99 selling at Wednesday's close, from 53.89 selling on Tuesday, ending two days of gains for the pound, which remains within about 1% of its strongest level of the past year.",
+   "topics": [
+    "pound-cbe"
+   ]
+  },
+  {
+   "ed": "2026-12-24",
+   "id": "story-oil-slides",
+   "lead": "Oil slides",
+   "sec": "Markets",
+   "text": "Brent's February contract fell 3.5% to settle at $90.65 on Wednesday, ending a five-day run, after Trump said there is no immediate plan to strike Iran, and eased below $88 on the next contract on Thursday. Cheaper oil trims Egypt's fuel…",
+   "topics": [
+    "oil"
+   ],
+   "added": [
+    "oil"
+   ],
+   "removed": []
+  },
+  {
+   "ed": "2026-12-24",
+   "id": "story-new-lebanese-airport",
+   "lead": "New Lebanese airport",
+   "sec": "Regional and Gulf",
+   "text": "Lebanon's Rene Moawad airport in Qlayaat, in the north, received its first commercial flight, from Cairo, on Wednesday, the country's second international airport after Beirut. President Joseph Aoun called it a \"long-awaited national and…",
+   "topics": [
+    "gaza-lebanon"
+   ]
+  },
+  {
+   "ed": "2026-12-24",
+   "id": "story-iran-nothing-urgent",
+   "lead": "Iran: \"nothing urgent\"",
+   "sec": "Regional and Gulf",
+   "text": "President Trump told Axios he is considering a return to major combat with Iran: \"I am thinking about it. But nothing urgent. Nothing quick.\" Iran's Revolutionary Guards said on Thursday they had destroyed an unmanned US boat in the Strait…",
+   "topics": [
+    "iran-war"
+   ]
+  },
+  {
+   "ed": "2026-12-24",
+   "id": "story-floating-rate-certificate",
+   "lead": "Floating-rate certificate",
+   "sec": "Markets",
+   "text": "Banque Misr launched a three-year certificate paying 20.50% a year, set at half a point above the central bank's overnight deposit rate and paid monthly, or 20.25% paid daily, with a EGP 1,000 minimum.",
+   "topics": [
+    "pound-cbe"
+   ],
+   "added": [
+    "pound-cbe"
+   ],
+   "removed": []
+  },
+  {
+   "ed": "2026-12-24",
+   "id": "story-economic-program",
+   "lead": "Economic program",
+   "sec": "Egypt News",
+   "text": "The government presents its 2027-2030 economic transformation program today, setting targets for jobs, wages and debt. Cabinet spokesman Mohamed Adel said on Wednesday that the plan aims to create about three million jobs by 2030 and lift…",
+   "topics": [
+    "imf"
+   ],
+   "added": [
+    "imf"
+   ],
+   "removed": []
+  },
+  {
+   "ed": "2026-12-24",
+   "id": "story-chip-curbs-strain-allies",
+   "lead": "Chip curbs strain allies",
+   "sec": "Top World Headlines",
+   "text": "The European Union and the Netherlands objected to the MATCH Act, a bill passed by Congress that presses allies such as the Netherlands and Japan to curb sales of chipmaking tools to China, hitting the Dutch company ASML. European Council…",
+   "topics": [
+    "ai-chips"
+   ],
+   "added": [
+    "ai-chips"
+   ],
+   "removed": []
+  },
+  {
+   "ed": "2026-12-24",
+   "id": "story-central-bank-leadership",
+   "lead": "Central bank leadership",
+   "sec": "Markets",
+   "text": "Mohamed Abou Moussa was appointed deputy governor for monetary stability, succeeding Rami Aboul Naga, under presidential decrees that also renewed the central bank's board under Acting Governor Hassan Abdalla. Tarek El Kholy stays as the…",
+   "topics": [
+    "pound-cbe"
+   ],
+   "added": [
+    "pound-cbe"
+   ],
+   "removed": []
+  },
+  {
+   "ed": "2026-12-24",
+   "id": "story-beirut-standstill",
+   "lead": "Beirut standstill",
+   "sec": "Regional and Gulf",
+   "text": "Hezbollah supporters blocked roads across Beirut and access to the airport on Wednesday, in the sharpest confrontation with the state in nearly two decades, after the government sent a case over half a tonne of seized explosives to its top…",
+   "topics": [
+    "gaza-lebanon"
+   ],
+   "added": [
+    "gaza-lebanon"
+   ],
+   "removed": []
+  },
   {
    "ed": "2026-12-23",
    "id": "story-trump-and-eisenkot",

@@ -1,0 +1,581 @@
+{
+ "date": "2026-12-24",
+ "no": 40,
+ "crossword": {
+  "size": 11,
+  "grid": [
+   "#SNIFF#ROWS",
+   "#PADRE#IDEA",
+   "#RULED#NORM",
+   "BUSES#AGREE",
+   "ACE#HOT####",
+   "YEA#MAT#AWE",
+   "####AKA#PAR",
+   "BEGUN#CHINA",
+   "ICON#SHEET#",
+   "THAT#PEACE#",
+   "SOLO#ADDED#"
+  ],
+  "clues": {
+   "across": [
+    {
+     "n": 1,
+     "row": 0,
+     "col": 1,
+     "len": 5,
+     "answer": "SNIFF",
+     "clue": "A bloodhound's way of reading the news"
+    },
+    {
+     "n": 6,
+     "row": 0,
+     "col": 7,
+     "len": 4,
+     "answer": "ROWS",
+     "clue": "Theatre seating comes in these, and so do oarsmen's strokes"
+    },
+    {
+     "n": 10,
+     "row": 1,
+     "col": 1,
+     "len": 5,
+     "answer": "PADRE",
+     "clue": "Chaplain, to the troops"
+    },
+    {
+     "n": 11,
+     "row": 1,
+     "col": 7,
+     "len": 4,
+     "answer": "IDEA",
+     "clue": "It may strike you without leaving a bruise"
+    },
+    {
+     "n": 12,
+     "row": 2,
+     "col": 1,
+     "len": 5,
+     "answer": "RULED",
+     "clue": "Like notebook paper, or a kingdom under a monarch"
+    },
+    {
+     "n": 13,
+     "row": 2,
+     "col": 7,
+     "len": 4,
+     "answer": "NORM",
+     "clue": "What's usual, so nobody remarks on it"
+    },
+    {
+     "n": 14,
+     "row": 3,
+     "col": 0,
+     "len": 5,
+     "answer": "BUSES",
+     "clue": "You wait ages, then three of them arrive together"
+    },
+    {
+     "n": 15,
+     "row": 3,
+     "col": 6,
+     "len": 5,
+     "answer": "AGREE",
+     "clue": "See eye to eye"
+    },
+    {
+     "n": 16,
+     "row": 4,
+     "col": 0,
+     "len": 3,
+     "answer": "ACE",
+     "clue": "Serve that never comes back"
+    },
+    {
+     "n": 17,
+     "row": 4,
+     "col": 4,
+     "len": 3,
+     "answer": "HOT",
+     "clue": "Like a potato nobody wants to hold"
+    },
+    {
+     "n": 19,
+     "row": 5,
+     "col": 0,
+     "len": 3,
+     "answer": "YEA",
+     "clue": "Vote in favour, old style"
+    },
+    {
+     "n": 20,
+     "row": 5,
+     "col": 4,
+     "len": 3,
+     "answer": "MAT",
+     "clue": "Where a wrestler lands, or a visitor wipes"
+    },
+    {
+     "n": 21,
+     "row": 5,
+     "col": 8,
+     "len": 3,
+     "answer": "AWE",
+     "clue": "What the Pyramids inspire at first sight"
+    },
+    {
+     "n": 24,
+     "row": 6,
+     "col": 4,
+     "len": 3,
+     "answer": "AKA",
+     "clue": "Three letters before an alias"
+    },
+    {
+     "n": 25,
+     "row": 6,
+     "col": 8,
+     "len": 3,
+     "answer": "PAR",
+     "clue": "A golfer is glad to beat it"
+    },
+    {
+     "n": 26,
+     "row": 7,
+     "col": 0,
+     "len": 5,
+     "answer": "BEGUN",
+     "clue": "Half done, the proverb says, if it's well this"
+    },
+    {
+     "n": 30,
+     "row": 7,
+     "col": 6,
+     "len": 5,
+     "answer": "CHINA",
+     "clue": "Its trade truce with Washington now runs to July 2027"
+    },
+    {
+     "n": 32,
+     "row": 8,
+     "col": 0,
+     "len": 4,
+     "answer": "ICON",
+     "clue": "Tiny picture you tap to open an app"
+    },
+    {
+     "n": 33,
+     "row": 8,
+     "col": 5,
+     "len": 5,
+     "answer": "SHEET",
+     "clue": "Ghost costume, at its cheapest"
+    },
+    {
+     "n": 34,
+     "row": 9,
+     "col": 0,
+     "len": 4,
+     "answer": "THAT",
+     "clue": "\"This\" at a distance"
+    },
+    {
+     "n": 35,
+     "row": 9,
+     "col": 5,
+     "len": 5,
+     "answer": "PEACE",
+     "clue": "A 48-hour Christmas truce gave Russia and Ukraine a brief hope of it"
+    },
+    {
+     "n": 36,
+     "row": 10,
+     "col": 0,
+     "len": 4,
+     "answer": "SOLO",
+     "clue": "Flight with no one else in the cockpit"
+    },
+    {
+     "n": 37,
+     "row": 10,
+     "col": 5,
+     "len": 5,
+     "answer": "ADDED",
+     "clue": "Put two and two together, say"
+    }
+   ],
+   "down": [
+    {
+     "n": 1,
+     "row": 0,
+     "col": 1,
+     "len": 6,
+     "answer": "SPRUCE",
+     "clue": "Christmas-tree conifer that also means to smarten up"
+    },
+    {
+     "n": 2,
+     "row": 0,
+     "col": 2,
+     "len": 6,
+     "answer": "NAUSEA",
+     "clue": "Seasick passenger's complaint"
+    },
+    {
+     "n": 3,
+     "row": 0,
+     "col": 3,
+     "len": 4,
+     "answer": "IDLE",
+     "clue": "Like an engine running while going nowhere"
+    },
+    {
+     "n": 4,
+     "row": 0,
+     "col": 4,
+     "len": 8,
+     "answer": "FRESHMAN",
+     "clue": "First-year student on an American campus"
+    },
+    {
+     "n": 5,
+     "row": 0,
+     "col": 5,
+     "len": 3,
+     "answer": "FED",
+     "clue": "Given dinner, or America's central bank for short"
+    },
+    {
+     "n": 6,
+     "row": 0,
+     "col": 7,
+     "len": 4,
+     "answer": "RING",
+     "clue": "It can follow a phone call or a proposal"
+    },
+    {
+     "n": 7,
+     "row": 0,
+     "col": 8,
+     "len": 4,
+     "answer": "ODOR",
+     "clue": "What a skunk leaves behind, in American spelling"
+    },
+    {
+     "n": 8,
+     "row": 0,
+     "col": 9,
+     "len": 4,
+     "answer": "WERE",
+     "clue": "\"If I ___ you...\""
+    },
+    {
+     "n": 9,
+     "row": 0,
+     "col": 10,
+     "len": 4,
+     "answer": "SAME",
+     "clue": "No different"
+    },
+    {
+     "n": 14,
+     "row": 3,
+     "col": 0,
+     "len": 3,
+     "answer": "BAY",
+     "clue": "Sheltered water, or a horse's reddish-brown coat"
+    },
+    {
+     "n": 15,
+     "row": 3,
+     "col": 6,
+     "len": 8,
+     "answer": "ATTACHED",
+     "clue": "Like a file sent along with an email"
+    },
+    {
+     "n": 18,
+     "row": 4,
+     "col": 5,
+     "len": 3,
+     "answer": "OAK",
+     "clue": "It grows from an acorn"
+    },
+    {
+     "n": 21,
+     "row": 5,
+     "col": 8,
+     "len": 6,
+     "answer": "APIECE",
+     "clue": "For each one"
+    },
+    {
+     "n": 22,
+     "row": 5,
+     "col": 9,
+     "len": 6,
+     "answer": "WANTED",
+     "clue": "Word atop an outlaw's poster"
+    },
+    {
+     "n": 23,
+     "row": 5,
+     "col": 10,
+     "len": 3,
+     "answer": "ERA",
+     "clue": "Stretch of history with its own name"
+    },
+    {
+     "n": 26,
+     "row": 7,
+     "col": 0,
+     "len": 4,
+     "answer": "BITS",
+     "clue": "Eight of them make a byte"
+    },
+    {
+     "n": 27,
+     "row": 7,
+     "col": 1,
+     "len": 4,
+     "answer": "ECHO",
+     "clue": "Reply you get from an empty valley"
+    },
+    {
+     "n": 28,
+     "row": 7,
+     "col": 2,
+     "len": 4,
+     "answer": "GOAL",
+     "clue": "Striker's aim, or a planner's target"
+    },
+    {
+     "n": 29,
+     "row": 7,
+     "col": 3,
+     "len": 4,
+     "answer": "UNTO",
+     "clue": "\"Do ___ others...\""
+    },
+    {
+     "n": 31,
+     "row": 7,
+     "col": 7,
+     "len": 4,
+     "answer": "HEAD",
+     "clue": "Coin side opposite the tail"
+    },
+    {
+     "n": 33,
+     "row": 8,
+     "col": 5,
+     "len": 3,
+     "answer": "SPA",
+     "clue": "Place to soak away stress"
+    }
+   ]
+  },
+  "news": []
+ },
+ "killer": {
+  "level": 4,
+  "solution": "482736519165489732397215648629854173831627495574193826943578261718362954256941387",
+  "cages": [
+   {
+    "sum": 15,
+    "cells": [
+     66,
+     67,
+     68,
+     76
+    ]
+   },
+   {
+    "sum": 29,
+    "cells": [
+     8,
+     17,
+     26,
+     34,
+     35
+    ]
+   },
+   {
+    "sum": 22,
+    "cells": [
+     49,
+     50,
+     59,
+     60
+    ]
+   },
+   {
+    "sum": 19,
+    "cells": [
+     9,
+     10,
+     18,
+     19
+    ]
+   },
+   {
+    "sum": 15,
+    "cells": [
+     63,
+     64,
+     72,
+     73
+    ]
+   },
+   {
+    "sum": 19,
+    "cells": [
+     0,
+     1,
+     2,
+     11
+    ]
+   },
+   {
+    "sum": 17,
+    "cells": [
+     70,
+     71,
+     79
+    ]
+   },
+   {
+    "sum": 13,
+    "cells": [
+     69,
+     77,
+     78
+    ]
+   },
+   {
+    "sum": 22,
+    "cells": [
+     36,
+     45,
+     54
+    ]
+   },
+   {
+    "sum": 13,
+    "cells": [
+     6,
+     7,
+     16,
+     25
+    ]
+   },
+   {
+    "sum": 18,
+    "cells": [
+     13,
+     22,
+     31,
+     32
+    ]
+   },
+   {
+    "sum": 20,
+    "cells": [
+     47,
+     48,
+     56,
+     57,
+     58
+    ]
+   },
+   {
+    "sum": 20,
+    "cells": [
+     3,
+     4,
+     5,
+     12
+    ]
+   },
+   {
+    "sum": 15,
+    "cells": [
+     37,
+     38,
+     46,
+     55
+    ]
+   },
+   {
+    "sum": 27,
+    "cells": [
+     14,
+     15,
+     23,
+     24
+    ]
+   },
+   {
+    "sum": 24,
+    "cells": [
+     20,
+     27,
+     28,
+     29
+    ]
+   },
+   {
+    "sum": 16,
+    "cells": [
+     51,
+     52,
+     61
+    ]
+   },
+   {
+    "sum": 14,
+    "cells": [
+     33,
+     42,
+     43
+    ]
+   },
+   {
+    "sum": 12,
+    "cells": [
+     44,
+     53,
+     62
+    ]
+   },
+   {
+    "sum": 16,
+    "cells": [
+     21,
+     30,
+     39
+    ]
+   },
+   {
+    "sum": 23,
+    "cells": [
+     65,
+     74,
+     75
+    ]
+   },
+   {
+    "sum": 9,
+    "cells": [
+     40,
+     41
+    ]
+   },
+   {
+    "sum": 7,
+    "cells": [
+     80
+    ]
+   }
+  ]
+ }
+}
