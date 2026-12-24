@@ -41,6 +41,13 @@
      "source": "Youm7",
      "url": "https://www.youm7.com/story/2026/12/21/تعرف-على-سعر-الدولار-مقابل-الجنيه-في-البنك-المركزى-المصرى/7663850",
      "effect": "supports"
+    },
+    {
+     "date": "2026-12-24",
+     "text": "NBE raised more than $480m from African lenders and Banque Misr signed a $500m AFC loan, more term dollar funding; the pound held at 53.99 on Wednesday.",
+     "source": "EnterpriseAM",
+     "url": "https://enterpriseam.com/egypt/2026/12/24/nbe-raises-over-usd-480-mn-from-african-lenders-in-afc-arranged-syndication/",
+     "effect": "supports"
     }
    ]
   },
@@ -120,6 +127,13 @@
      "source": "Anadolu",
      "url": "https://www.aa.com.tr/en/us-israel-iran-war/iran-says-it-targeted-patriot-missile-defense-system-at-kuwaiti-air-base/4166656",
      "effect": "against"
+    },
+    {
+     "date": "2026-12-23",
+     "text": "Brent fell 3.5% to $90.65 after Trump said there is no immediate plan to strike Iran, though the Houthis claimed strikes on Saudi refineries on Thursday.",
+     "source": "Rigzone",
+     "url": "https://www.rigzone.com/news/wire/oil_falls_as_trump_eases_iran_strike_fears-23-dec-2026-185394-article/",
+     "effect": "supports"
     }
    ]
   },
@@ -192,6 +206,13 @@
      "text": "The House passed the chip export bill and chipmakers lagged on Monday, but megacaps led a fourth day of gains: the Nasdaq is up 3.4% since the call and the Dow down 1.9%.",
      "source": "NBC News",
      "url": "https://www.nbcnews.com/business/economy/house-passes-ai-chip-export-limits-trump-nvidia-rcna615847",
+     "effect": "neutral"
+    },
+    {
+     "date": "2026-12-23",
+     "text": "The chip bill cut the Nasdaq 1.08% against the Dow's 0.04% on Tuesday, but chipmakers led a rebound on Wednesday (Nasdaq +1.14%, Dow +0.65%); the Nasdaq is still 3.5% up since the call against the Dow's 1.3% fall.",
+     "source": "investingLive",
+     "url": "https://investinglive.com/news/investinglive-americas-fx-news-wrap-23-dec-it-s-a-wrap-pce-inflation-remains-elevated-but-ai-stocks-rebound-ahead-of-christmas/",
      "effect": "neutral"
     }
    ]
@@ -316,6 +337,13 @@
      "source": "Youm7",
      "url": "https://www.youm7.com/story/2026/12/22/بالم-هيلز-تعدم-17مليون-سهم-من-أسهمها-وتخفض-رأسمالها-33/7664323",
      "effect": "against"
+    },
+    {
+     "date": "2026-12-23",
+     "text": "Palm Hills called a January 14 meeting to cancel 16.934m treasury shares, about 0.6% of capital; the stock closed at EGP 11.14.",
+     "source": "Al-Boslah",
+     "url": "https://www.alboslanews.com/أسواق-مال/14-يناير-عمومية-بالم-هيلز-تناقش-تخفيض-رأس-المال-إلى-56-مليار-جنيه-عبر-إعدام-أسهم-الخزينة-432843",
+     "effect": "neutral"
     }
    ]
   },

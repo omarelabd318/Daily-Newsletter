@@ -52,6 +52,12 @@
    "next": [],
    "news": [
     {
+     "date": "2026-12-23",
+     "text": "CIB rose 1.5% to EGP 129.97, leading the EGX30 to a fifth straight gain, after 1.2% on Tuesday.",
+     "source": "Youm7",
+     "url": "https://www.youm7.com/story/2026/12/23/أخبار-البورصة-اليوم-الأربعاء-23-12-2026/7666334"
+    },
+    {
      "date": "2026-12-17",
      "text": "Rose 3.1% to EGP 126.47 on short selling's first day as banks ended a four-session fall, with the EGX30 up 2.09%.",
      "source": "Al Osboa",
@@ -299,6 +305,12 @@
    "sector": "Fertilizers",
    "news": [
     {
+     "date": "2026-12-23",
+     "text": "The board approved a 2027 budget with revenue of EGP 33.239bn, expenses of EGP 26.590bn and profit before tax of EGP 6.649bn, and named a new auditor.",
+     "source": "Mubasher",
+     "url": "https://www.mubasher.info/news/21594697/أبوقير-للأسمدة-تستهدف-6-65-مليار-جنيه-أرباحا-قبل-الضريبة-خلال-2027"
+    },
+    {
      "date": "2026-12-09",
      "text": "Restarted its Abu Qir 2 plant after maintenance and equipment upgrades, after the shares fell 3.6% to EGP 68.25 on December 8, their lowest in more than three months.",
      "source": "Masr Times",
@@ -466,6 +478,12 @@
   "PHDC": {
    "sector": "Real estate",
    "news": [
+    {
+     "date": "2026-12-23",
+     "text": "Palm Hills called an extraordinary meeting for January 14 to cancel 16.934m treasury shares, cutting issued capital to EGP 5.686bn.",
+     "source": "Al-Boslah",
+     "url": "https://www.alboslanews.com/أسواق-مال/14-يناير-عمومية-بالم-هيلز-تناقش-تخفيض-رأس-المال-إلى-56-مليار-جنيه-عبر-إعدام-أسهم-الخزينة-432843"
+    },
     {
      "date": "2026-12-22",
      "text": "The FRA cleared the disclosure of a plan to cancel 16.934m treasury shares, cutting issued capital to EGP 5.686bn from EGP 5.720bn, subject to an extraordinary general meeting.",
@@ -939,6 +957,12 @@
   "AVGO": {
    "sector": "Semiconductors",
    "news": [
+    {
+     "date": "2026-12-23",
+     "text": "Broadcom rose 2.8% to $399.65 in the chip rebound, after falling 2.7% on Tuesday on the export bill.",
+     "source": "The Economic Times",
+     "url": "https://m.economictimes.com/markets/us-stocks/wall-street-guide/us-stocks-end-higher-on-nvidia-but-trade-choppy-as-inflation-data-spurs-caution/articleshow/136996086.cms"
+    },
     {
      "date": "2026-12-11",
      "text": "Rose 8.8% to $350.71 as the semiconductor index rebounded 4.2% after Thursday's 4.7% fall; analysts at Susquehanna and JPMorgan suggest xAI may be its fifth custom-chip customer.",
@@ -1917,6 +1941,12 @@
    },
    "news": [
     {
+     "date": "2026-12-23",
+     "text": "Cleopatra Hospital rose 1.5% to EGP 12.89, a fourth straight gain, after leading the blue chips with 3.4% on Tuesday; no company news found.",
+     "source": "Youm7",
+     "url": "https://www.youm7.com/story/2026/12/23/أخبار-البورصة-اليوم-الأربعاء-23-12-2026/7666334"
+    },
+    {
      "date": "2026-12-14",
      "text": "Fell 4.8% to its lowest since April, a seventh straight loss, as the EGX70 EWI dropped 3.68%; no company news found.",
      "source": "CNews",
@@ -2000,6 +2030,12 @@
     ]
    },
    "news": [
+    {
+     "date": "2026-12-23",
+     "text": "Juhayna and Beyti raised the price of 235ml juice packs to EGP 12 from EGP 10, about 20%, a food trade official said; the companies have not commented.",
+     "source": "Al Mal",
+     "url": "https://almalnews.com/2155880/زيادة-جديدة-في-أسعار-العصائر-جهينة-وبيتي/"
+    },
     {
      "date": "2026-11-29",
      "text": "Postponed until further notice a price rise of up to 17% on some dairy lines that was due on Saturday, a food industries division member told Al Mal; reported also by Al Boslah.",
@@ -2357,6 +2393,18 @@
     ]
    },
    "news": [
+    {
+     "date": "2026-12-23",
+     "text": "Nvidia rose 4.4% to $140.81 as chipmakers rebounded, after Trump cast doubt on the chip export bill; it fell 4.6% to $134.93 on Tuesday.",
+     "source": "The Economic Times",
+     "url": "https://m.economictimes.com/markets/us-stocks/wall-street-guide/us-stocks-end-higher-on-nvidia-but-trade-choppy-as-inflation-data-spurs-caution/articleshow/136996086.cms"
+    },
+    {
+     "date": "2026-12-22",
+     "text": "S&P Global cut Nvidia's credit rating to AA- from AA, citing management oversight, as Congress sent Trump the chip export bill; the stock fell 4.6%.",
+     "source": "Eurasia Business News",
+     "url": "https://eurasiabusinessnews.com/2026/12/23/stock-market-today-december-22-2026-chip-export-curbs-and-nvidia-downgrade-end-wall-streets-winning-streak/"
+    },
     {
      "date": "2026-12-21",
      "text": "The House passed the chip export bill 331-0, sending it to President Trump; Nvidia rose only 0.2% to $141.44 on a 0.66% day for the S&P 500.",
@@ -2910,6 +2958,12 @@
     ]
    },
    "news": [
+    {
+     "date": "2026-12-23",
+     "text": "Tesla delivered its first Cybercab, a two-seat robotaxi priced at $29,990 plus $299 a month, to a private buyer in Austin; shares rose 0.5% to $394.02.",
+     "source": "Gotrade",
+     "url": "https://www.heygotrade.com/en/news/tesla-tsla-stock-news-december-24-2026/"
+    },
     {
      "date": "2026-12-07",
      "text": "Ended merger talks with SpaceX after the two failed to agree on terms including valuation; the stock fell 10.4% to $368.08.",
@@ -4533,6 +4587,12 @@
     ]
    },
    "news": [
+    {
+     "date": "2026-12-22",
+     "text": "Edita signed a toll manufacturing deal under which Future Foods will make salty snacks for its rusks business; no value was given.",
+     "source": "Daily News Egypt",
+     "url": "https://dailynewsegypt.com/2026/12/23/edita-future-foods-sign-toll-manufacturing-deal-for-rusks/"
+    },
     {
      "date": "2026-12-03",
      "text": "Bought Dislog Group's 20.35% stake in Edita Food Industries Morocco, lifting its holding to 99.02%; the price was not disclosed, and a third Moroccan line is due in the first quarter of 2027.",

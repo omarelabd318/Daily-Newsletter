@@ -864,6 +864,60 @@
      "url": "https://www.businesstodayegypt.com/Article/3/8211/EGX30-rises-0-22-as-market-cap-loses-EGP-10B"
     }
    ]
+  },
+  {
+   "date": "2026-12-22",
+   "confirmed": true,
+   "rows": {
+    "Egyptian investors": -0.0893,
+    "Arab investors": -0.0685,
+    "Foreign investors": 0.1578
+   },
+   "sources": [
+    "Youm7",
+    "Al Mal"
+   ],
+   "turnover": 5.546,
+   "note": "Foreigners the only net buyers (individuals +15.9m, institutions +142.0m). Arab Finance (via Zawya) gives turnover of EGP 5.546bn, Egyptians 83.09% of trading, foreigners 12.53%, Arabs 4.38%.",
+   "links": [
+    {
+     "source": "Youm7",
+     "url": "https://www.youm7.com/story/2026/12/22/أخبار-البورصة-اليوم-الثلاثاء-22-12-2026/7665032"
+    },
+    {
+     "source": "Al Mal",
+     "url": "https://almalnews.com/2155646/"
+    },
+    {
+     "source": "Arab Finance (via Zawya)",
+     "url": "https://www.zawya.com/en/capital-markets/the-egyptian-exchange-closes-tuesday-in-green-zone-3121003"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-23",
+   "confirmed": true,
+   "rows": {
+    "Egyptian investors": 0.1853,
+    "Arab investors": -0.0234,
+    "Foreign investors": -0.1619
+   },
+   "sources": [
+    "Youm7",
+    "Sada Elbalad"
+   ],
+   "turnover": 4.7,
+   "note": "Foreign institutions sold a net EGP 210.3m; Egyptian institutions bought EGP 108.2m. EnterpriseAM, excluding block deals, gives Egyptians +183.9m and Arabs -22.0m. Egyptians 84.35% of trading, foreigners 12.43%, Arabs 3.21%.",
+   "links": [
+    {
+     "source": "Youm7",
+     "url": "https://www.youm7.com/story/2026/12/23/أخبار-البورصة-اليوم-الأربعاء-23-12-2026/7666334"
+    },
+    {
+     "source": "Sada Elbalad",
+     "url": "https://see.news/egyptian-bourse-gains-egp-9bn-as-main-indices-advance"
+    }
+   ]
   }
  ]
 }

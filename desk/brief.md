@@ -3,10 +3,11 @@
 Built by run_data.py. Work for the run, not for publication.
 
 ## Steps
-- **intraday**: FAILED in 420s (GitHub Actions). STOPPED after 420s
+- **intraday**: FAILED in 420s. STOPPED after 420s
+    EGX: 2026-12-23, 22 series
     STOPPED after 420s
 - **rates**: ok in 1s (GitHub Actions). Rates: VIX to 2026-12-23 (15.68); Treasury yields to 2026-12-23 (10-year 5.03%).
-- **valuation**: FAILED in 240s (GitHub Actions). STOPPED after 240s
+- **valuation**: FAILED in 240s. STOPPED after 240s
     STOPPED after 240s
 - **movers**: ok in 137s (GitHub Actions). Market values: 21 of 39 updated
 - **calendar**: ok in 0s (GitHub Actions). 2027-03-04 ETEL results  2026-12-31
@@ -16,7 +17,7 @@ Built by run_data.py. Work for the run, not for publication.
 - **results**: ok in 52s (GitHub Actions). 
 - **news**: ok in 170s (GitHub Actions). 
 - **leads**: ok in 242s (GitHub Actions). 
-- **sources**: english.mubasher.info: 4 failed, 0 needed a retry (fetch_movers.py); query2.finance.yahoo.com: 2 failed, 0 needed a retry (fetch_intraday.py); api.nasdaq.com: 29 failed, 0 needed a retry (fetch_intraday.py, fetch_valuation.py, fetch_movers.py); data.sec.gov: 7 failed, 0 needed a retry (results_due.py); news.google.com: 0 failed, 8 needed a retry.
+- **sources**: query2.finance.yahoo.com: 2 failed, 0 needed a retry (fetch_intraday.py); api.nasdaq.com: 33 failed, 0 needed a retry (fetch_intraday.py, fetch_valuation.py).
 
 ## Since the last desk (2026-12-22, closes as of 2026-12-21)
 - EGX sessions to cover: 2026-12-22, 2026-12-23. Flows still missing for: 2026-12-22, 2026-12-23 (add each to desk/flows.json, with its links).
