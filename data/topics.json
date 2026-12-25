@@ -14,8 +14,8 @@
    "drivers": [
     "oil"
    ],
-   "now": "President Trump said he is weighing a return to major combat with Iran but that it is \"nothing urgent,\" after telling Israel's prime minister there was no immediate plan to strike. Iran's Revolutionary Guards said on December 24 they had destroyed an unmanned US boat in the Strait of Hormuz, and the Houthis claimed attacks on Saudi energy sites in Riyadh and Yanbu.",
-   "now_date": "2026-12-24"
+   "now": "Attacks on Gulf shipping are intensifying: the tanker Al Tarf was struck off Oman on December 24, leaving two Indian crew missing, and The National counted 126 Hormuz transits in a week against 215 a week earlier. President Trump has said a return to major combat with Iran is possible but not urgent, and Saudi air defenses downed a Houthi drone headed for Riyadh on December 25.",
+   "now_date": "2026-12-25"
   },
   {
    "id": "pound-cbe",
@@ -30,8 +30,8 @@
    "drivers": [
     "egp-rates"
    ],
-   "now": "The central bank's dollar rate rose to EGP 53.85 buying and 53.99 selling on December 23, ending two days of gains for the pound. Mohamed Abou Moussa was named deputy governor for monetary stability as the board was renewed under Acting Governor Hassan Abdalla; policy rates stand at 20% deposit and 21% lending, and Banque Misr launched a floating three-year certificate at 20.50%.",
-   "now_date": "2026-12-24"
+   "now": "The central bank's dollar rate closed December 24 at EGP 53.84 buying and 53.98 selling, within about 1% of the pound's strongest level of the past year. Acting Governor Hassan Abdalla targets 7% inflation in 2027 and 5% by 2030; policy rates stand at 20% deposit and 21% lending, and the one-year T-bill yield was 26.52% at the December 24 auction, with a $750 million dollar T-bill sale due December 28.",
+   "now_date": "2026-12-25"
   },
   {
    "id": "ai-chips",
@@ -46,8 +46,8 @@
    "drivers": [
     "ai-spending"
    ],
-   "now": "Chipmakers rebounded on December 23, with Nvidia up 4.4% and Broadcom 2.8%, after falling on a congressional bill tightening chip-tool exports to China. The EU and the Netherlands objected to the MATCH Act, and China is weighing rare earth curbs in response; President Trump has not said whether he will sign it.",
-   "now_date": "2026-12-24"
+   "now": "President Trump said on December 24 he will sign a bill tightening limits on China's access to advanced chips and chipmaking tools, which passed the House 331-0, and China threatened countermeasures, including possible rare earth curbs. A Barclays survey found nearly three-quarters of investors expect AI infrastructure spending to peak by 2028.",
+   "now_date": "2026-12-25"
   },
   {
    "id": "us-midterms",
@@ -103,8 +103,8 @@
     ]
    ],
    "drivers": [],
-   "now": "The government presents its 2027-2030 economic transformation program on December 24, the first medium-term plan for the years after the current IMF program. It targets about three million jobs, a government-sector minimum wage of EGP 15,000 by fiscal 2029/30, and binding caps on external debt and public investment.",
-   "now_date": "2026-12-24"
+   "now": "The government launched its 2027-2030 economic transformation program on December 24, the first medium-term plan after the IMF program. It targets 6.8% real growth and 7% inflation by fiscal 2029/30, a government minimum wage of EGP 15,000 a month from 8,000, and cutting interest payments from 68% to 43% of revenue.",
+   "now_date": "2026-12-25"
   },
   {
    "id": "gaza-lebanon",
@@ -112,8 +112,8 @@
    "match": "\\b(Gaza|Hamas|Hezbollah|Lebanon|Lebanese)\\b",
    "related": [],
    "drivers": [],
-   "now": "Trump said he would back Israeli action against Hamas if it does not disarm, and a Board of Peace adviser said an international force should deploy in Gaza by February 2027. In Lebanon, Hezbollah supporters blocked Beirut's roads on December 23 in a standoff with the government over seized explosives, while the new Rene Moawad airport opened with a flight from Cairo.",
-   "now_date": "2026-12-24"
+   "now": "Hezbollah suspended its Beirut protests for Christmas after more than three weeks of blockades in its standoff with the government over seized explosives. In Gaza, the Health Ministry counts at least 1,820 killed since the October 2025 ceasefire, while the UN recorded 2026's settler attacks in the West Bank as the most in 20 years.",
+   "now_date": "2026-12-25"
   },
   {
    "id": "oil",
@@ -128,8 +128,8 @@
    "drivers": [
     "oil"
    ],
-   "now": "Brent's February contract fell 3.5% to settle at $90.65 on December 23, ending a five-day run, after President Trump said there is no immediate plan to strike Iran. Brent is up about 49% this year, which weighs on Egypt's fuel import bill.",
-   "now_date": "2026-12-24"
+   "now": "Brent's February contract settled at $90.80 on December 24, and the March contract, now the benchmark, stands at $88.22, about 45% higher this year. Prices eased in the week after President Trump said there was no immediate plan to strike Iran, though attacks on Gulf shipping continue.",
+   "now_date": "2026-12-25"
   },
   {
    "id": "saudi-deployment",
@@ -151,6 +151,158 @@
   }
  ],
  "stories": [
+  {
+   "ed": "2026-12-25",
+   "id": "story-transformation-program",
+   "lead": "Transformation program",
+   "sec": "Egypt News",
+   "text": "The government's 2027-2030 economic program targets 6.8% real growth and 7% inflation by fiscal 2029/30. Growth was 5.1% and inflation 13.3% at the plan's base, and it aims to create about three million jobs, Youm7 and Daily News Egypt…",
+   "topics": [
+    "imf"
+   ],
+   "added": [
+    "imf"
+   ],
+   "removed": []
+  },
+  {
+   "ed": "2026-12-25",
+   "id": "story-tanker-attack",
+   "lead": "Tanker attack",
+   "sec": "Regional and Gulf",
+   "text": "The tanker Al Tarf was struck off Shinas, Oman, on Thursday, injuring three Indian crew members and leaving two missing, with eight rescued. India said \"these attacks must end.\" The National counted 126 ships through Hormuz in the past…",
+   "topics": [
+    "iran-war"
+   ]
+  },
+  {
+   "ed": "2026-12-25",
+   "id": "story-pound-steady",
+   "lead": "Pound steady",
+   "sec": "Markets",
+   "text": "The central bank's dollar rate closed Thursday at EGP 53.84 buying and 53.98 selling, little changed from Wednesday and within about 1% of the pound's strongest level of the past year.",
+   "topics": [
+    "pound-cbe"
+   ]
+  },
+  {
+   "ed": "2026-12-25",
+   "id": "story-oil-and-gold",
+   "lead": "Oil and gold",
+   "sec": "Markets",
+   "text": "Brent's February contract settled up 0.2% at $90.80 on Thursday; the March contract, now the benchmark, stands at $88.22, about 45% higher this year. Gold rose 0.8% to $3,646.70 an ounce but is still 16% lower in 2026.",
+   "topics": [
+    "oil"
+   ],
+   "added": [
+    "oil"
+   ],
+   "removed": []
+  },
+  {
+   "ed": "2026-12-25",
+   "id": "story-macron-and-pezeshkian",
+   "lead": "Macron and Pezeshkian",
+   "sec": "Regional and Gulf",
+   "text": "France's Emmanuel Macron told Iran's president to stop \"hostile acts\" against France in a call on Thursday, after Paris blamed Tehran for cyberattacks in October that hijacked smart refrigerators; Iran denies it.",
+   "topics": [
+    "iran-war"
+   ]
+  },
+  {
+   "ed": "2026-12-25",
+   "id": "story-inflation-path",
+   "lead": "Inflation path",
+   "sec": "Markets",
+   "text": "Acting central bank Governor Hassan Abdalla said the bank aims to bring inflation to 7% in 2027 and 5%, plus or minus two points, by 2030, with the exchange rate kept flexible. That is a faster timetable than the government's program,…",
+   "topics": [
+    "pound-cbe"
+   ],
+   "added": [
+    "pound-cbe"
+   ],
+   "removed": []
+  },
+  {
+   "ed": "2026-12-25",
+   "id": "story-hezbollah-pause",
+   "lead": "Hezbollah pause",
+   "sec": "Regional and Gulf",
+   "text": "Hezbollah suspended its street protests in Lebanon for Christmas after more than three weeks of blockades, and a new tree was lit in Beirut's Martyrs' Square after the old one was burned.",
+   "topics": [
+    "gaza-lebanon"
+   ]
+  },
+  {
+   "ed": "2026-12-25",
+   "id": "story-gaza-at-christmas",
+   "lead": "Gaza at Christmas",
+   "sec": "Regional and Gulf",
+   "text": "Gaza's Health Ministry says at least 1,820 people have been killed since the October 2025 ceasefire, and UNICEF says five infants have died of cold this rainy season. In the West Bank, the UN's OCHA recorded more than 2,650 settler attacks…",
+   "topics": [
+    "gaza-lebanon"
+   ]
+  },
+  {
+   "ed": "2026-12-25",
+   "id": "story-egx30-run-ends",
+   "lead": "EGX30 run ends",
+   "sec": "Markets",
+   "text": "The EGX30 slipped 0.09% to 50,760.76 on Thursday, ending a five-session winning streak, as Commercial International Bank fell 1.7% and Eastern Company eased. The EGX70 equal-weight index rose 0.71%, its fourth straight gain. Turnover of…",
+   "topics": [],
+   "removed": [
+    "gas-fertilizer"
+   ],
+   "added": []
+  },
+  {
+   "ed": "2026-12-25",
+   "id": "story-dollar-t-bills",
+   "lead": "Dollar T-bills",
+   "sec": "Markets",
+   "text": "The central bank will sell $750 million of one-year dollar-denominated treasury bills on Monday, December 28, to replace $817 million of maturing bills that paid an average 3.5%, Zawya reported. In local currency, Thursday's auction set…",
+   "topics": [
+    "pound-cbe"
+   ]
+  },
+  {
+   "ed": "2026-12-25",
+   "id": "story-debt-and-interest",
+   "lead": "Debt and interest",
+   "sec": "Egypt News",
+   "text": "The plan aims to cut interest payments from 68% of state revenue to 43% and lower budget-sector debt from 81.9% of GDP to 69.5% by fiscal 2029/30, which would more than double the money left for spending, from EGP 2.3 trillion to EGP 4.8…",
+   "topics": [
+    "imf"
+   ],
+   "added": [
+    "imf"
+   ],
+   "removed": []
+  },
+  {
+   "ed": "2026-12-25",
+   "id": "story-chip-bill",
+   "lead": "Chip bill",
+   "sec": "Top World Headlines",
+   "text": "President Donald Trump said he will sign a bill tightening limits on China's access to advanced chips and chipmaking tools, which passed the House 331-0: \"I think it's a bill that can cause lots of problems but I'm going to sign it.\"…",
+   "topics": [
+    "ai-chips"
+   ],
+   "added": [
+    "ai-chips"
+   ],
+   "removed": []
+  },
+  {
+   "ed": "2026-12-25",
+   "id": "story-ai-spending-survey",
+   "lead": "AI spending survey",
+   "sec": "Markets",
+   "text": "Nearly three-quarters of 288 investors polled by Barclays expect AI infrastructure spending to peak by 2028, even as analysts forecast $1.4 trillion of outlays from the six biggest spenders in 2027.",
+   "topics": [
+    "ai-chips"
+   ]
+  },
   {
    "ed": "2026-12-24",
    "id": "story-wall-street-rebounds",
