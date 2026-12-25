@@ -1,6 +1,6 @@
 {
  "note": "The desk's stocks' coming results and dividends, from TradingView (fetch_calendar.py); for the US stocks, declared dividends and stock splits from Polygon. Results dates for Egyptian companies are often TradingView's estimate until the company announces one.",
- "fetched": "2026-12-24",
+ "fetched": "2026-12-25",
  "items": [
   {
    "t": "JPM",
@@ -294,6 +294,15 @@
    "market": "egx",
    "kind": "results",
    "date": "2027-03-04",
+   "period": "2026-12-31",
+   "time": null,
+   "expected": true
+  },
+  {
+   "t": "EFIH",
+   "market": "egx",
+   "kind": "results",
+   "date": "2027-03-10",
    "period": "2026-12-31",
    "time": null,
    "expected": true
