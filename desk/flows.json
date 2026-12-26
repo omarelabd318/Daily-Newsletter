@@ -918,6 +918,31 @@
      "url": "https://see.news/egyptian-bourse-gains-egp-9bn-as-main-indices-advance"
     }
    ]
+  },
+  {
+   "date": "2026-12-24",
+   "confirmed": true,
+   "rows": {
+    "Egyptian investors": 0.0729,
+    "Arab investors": -0.0949,
+    "Foreign investors": 0.0221
+   },
+   "sources": [
+    "Al Mal",
+    "Youm7"
+   ],
+   "turnover": 4.18,
+   "note": "Arab institutions sold a net EGP 83.1m; Egyptian institutions bought EGP 41.4m, Egyptian individuals EGP 31.6m and foreign institutions EGP 30.8m. Egyptians 90.7% of trading, Arabs 4.7%, foreigners 4.6%. The year's thinnest turnover, before Christmas.",
+   "links": [
+    {
+     "source": "Al Mal",
+     "url": "https://almalnews.com/2156268/"
+    },
+    {
+     "source": "Youm7",
+     "url": "https://www.youm7.com/story/2026/12/24/7667480"
+    }
+   ]
   }
  ]
 }

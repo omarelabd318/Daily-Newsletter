@@ -52,6 +52,12 @@
    "next": [],
    "news": [
     {
+     "date": "2026-12-24",
+     "text": "CIB fell 1.7% to EGP 127.75, the main drag as the EGX30 slipped 0.09% and ended a five-session run; no company news found.",
+     "source": "Youm7",
+     "url": "https://www.youm7.com/story/2026/12/24/7667480"
+    },
+    {
      "date": "2026-12-23",
      "text": "CIB rose 1.5% to EGP 129.97, leading the EGX30 to a fifth straight gain, after 1.2% on Tuesday.",
      "source": "Youm7",
@@ -606,6 +612,12 @@
   "XOM": {
    "sector": "Energy",
    "news": [
+    {
+     "date": "2026-12-17",
+     "text": "Exxon and its partners took the final investment decision on the $13.85bn Papua LNG project, 5.6m tonnes a year, with first gas expected by the end of 2031.",
+     "source": "JPT",
+     "url": "https://jpt.spe.org/exxonmobil-reaches-fid-on-13-85-billion-papua-lng-project"
+    },
     {
      "date": "2026-12-11",
      "text": "Fell 5.3% to $152.53 as Brent dropped 6% and the S&P 500 energy sector 4.9%; no company news.",
@@ -2394,6 +2406,12 @@
    },
    "news": [
     {
+     "date": "2026-12-24",
+     "text": "Trump said he will sign the bill tightening China's access to advanced chips and chipmaking tools; Nvidia pared its gain to 0.7% at $141.83.",
+     "source": "Reuters",
+     "url": "https://www.reuters.com/world/trump-sign-chip-export-controls-into-law-soon-nbc-news-reports-2026-12-24/"
+    },
+    {
      "date": "2026-12-23",
      "text": "Nvidia rose 4.4% to $140.81 as chipmakers rebounded, after Trump cast doubt on the chip export bill; it fell 4.6% to $134.93 on Tuesday.",
      "source": "The Economic Times",
@@ -2831,6 +2849,12 @@
     ]
    },
    "news": [
+    {
+     "date": "2026-12-24",
+     "text": "An Amsterdam court ordered an immediate halt to sales of Meta's smart glasses in the Netherlands over covert recording, with fines of €100,000 a day, up to €10m, from January 18.",
+     "source": "CNN",
+     "url": "https://www.cnn.com/2026/12/24/europe/dutch-court-meta-smart-glasses-intl"
+    },
     {
      "date": "2026-12-11",
      "text": "Rose 5.9% to $687.68 after JPMorgan's Doug Anmuth named it a top internet pick for 2027, expecting hyperscalers' cash burn to peak next year.",
@@ -3339,6 +3363,12 @@
     ]
    },
    "news": [
+    {
+     "date": "2026-12-24",
+     "text": "Mopco rose 3.0% to EGP 36.29 alongside Abu Qir's 2.7% gain, with no company news found.",
+     "source": "Youm7",
+     "url": "https://www.youm7.com/story/2026/12/24/7667480"
+    },
     {
      "date": "2026-12-03",
      "text": "Fell 4.9% to EGP 38.55 after Mopco and Abu Qir told the EGX the state's merger letter describes an early-stage study with no binding decision.",
@@ -4287,6 +4317,12 @@
     ]
    },
    "news": [
+    {
+     "date": "2026-12-26",
+     "text": "Youm7 reported that the state auditor gave a qualified conclusion on the September-quarter accounts, citing EGP 503m of sales booked for shipments made after the period and two stakes not held at fair value; not yet confirmed by a second outlet.",
+     "source": "Youm7",
+     "url": "https://www.youm7.com/story/2026/12/26/سبقت-الزمن-مصر-للألومنيوم-سجلت-في-سبتمبر-مبيعات-أكتوبر-بـ503/7668545"
+    },
     {
      "date": "2026-12-08",
      "text": "Closed at EGP 289.29 with no company news, below the EGP 290 that ended the desk's call for a return to EGP 335–345; EGP 288.39 on December 9.",
