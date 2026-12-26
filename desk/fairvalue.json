@@ -1,6 +1,6 @@
 {
  "note": "The desk's fair values for EGX stocks, against the rest of the EGX. Figures are rebuilt by fetch_fairvalue.py; `judgement` (normalised earnings, brokers' fair values and the desk's note per stock) is written by the run and kept.",
- "asOf": "2026-12-25",
+ "asOf": "2026-12-26",
  "count": 55,
  "cur": "EGP",
  "k": 16.9,
@@ -2601,7 +2601,7 @@
   }
  },
  "us": {
-  "asOf": "2026-12-25",
+  "asOf": "2026-12-26",
   "count": 218,
   "cur": "USD",
   "k": 10.2,
@@ -3079,7 +3079,7 @@
     "sector": "Consumer Services",
     "price": 27.36,
     "cap": 97155536908,
-    "traded": 812947322,
+    "traded": 812947327,
     "eps": 3.17,
     "epsNorm": 3.17,
     "epsBasis": "12 months",
@@ -7489,7 +7489,7 @@
     "sector": "Finance",
     "price": 311.5,
     "cap": 827222396362,
-    "traded": 2526208972,
+    "traded": 2526209470,
     "eps": 23.87,
     "epsNorm": 23.87,
     "epsBasis": "12 months",
@@ -11561,7 +11561,7 @@
     "sector": "Retail Trade",
     "price": 124.71,
     "cap": 987512413244,
-    "traded": 3003708724,
+    "traded": 3003709061,
     "eps": 2.62,
     "epsNorm": 2.62,
     "epsBasis": "12 months",
