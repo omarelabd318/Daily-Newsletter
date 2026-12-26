@@ -152,6 +152,46 @@
  ],
  "stories": [
   {
+   "ed": "2026-12-26-recap",
+   "id": "story-trump-eisenkot-and-iran",
+   "lead": "Trump, Eisenkot and Iran",
+   "sec": "Region and World",
+   "text": "After meeting Israeli Prime Minister Gadi Eisenkot at Mar-a-Lago on December 22, President Trump said: \"There's no immediate plan. We're not looking for anything immediate,\" Al Jazeera and the BBC reported. Mossad chief Roman Gofman told…",
+   "topics": [
+    "iran-war"
+   ]
+  },
+  {
+   "ed": "2026-12-26-recap",
+   "id": "story-treasury-bill-auctions",
+   "lead": "Treasury bill auctions",
+   "sec": "How It Played Out",
+   "text": "Expected to draw strong demand; banks bid EGP 434.2 billion on December 24 and the Treasury sold EGP 259.55 billion, twice its target.",
+   "topics": [
+    "pound-cbe"
+   ]
+  },
+  {
+   "ed": "2026-12-26-recap",
+   "id": "story-libya-and-lebanon",
+   "lead": "Libya and Lebanon",
+   "sec": "Region and World",
+   "text": "Khalifa Haftar handed command of eastern Libya's army to his son Saddam on December 24, saying \"the time has come to hand over the mantle of leadership,\" Anadolu and Egypt Today reported. Hezbollah paused its Beirut blockades for Christmas…",
+   "topics": [
+    "gaza-lebanon"
+   ]
+  },
+  {
+   "ed": "2026-12-26-recap",
+   "id": "story-ai-spending-peak",
+   "lead": "AI spending peak",
+   "sec": "Culture and Tech",
+   "text": "Nearly three-quarters of 288 investors in a Barclays poll expect AI infrastructure spending to peak by 2028, even as six big spenders are expected to spend $1.4 trillion in 2027, EnterpriseAM reported.",
+   "topics": [
+    "ai-chips"
+   ]
+  },
+  {
    "ed": "2026-12-25",
    "id": "story-transformation-program",
    "lead": "Transformation program",

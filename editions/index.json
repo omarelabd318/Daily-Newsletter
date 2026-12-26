@@ -1,6 +1,12 @@
 {
   "editions": [
     {
+      "date": "2026-12-26",
+      "id": "2026-12-26-recap",
+      "label": "Weekly Recap",
+      "summary": "A 2030 economic plan and a 36.6% poverty rate, Mounir's death, Houthi strikes on Saudi energy and a second weekly gain on Wall Street."
+    },
+    {
       "date": "2026-12-25",
       "summary": "Egypt sets 6.8% growth, 7% inflation and EGP 15,000 wage goals to 2030; tanker hit off Oman; Haftar hands command to son"
     },
