@@ -1361,6 +1361,12 @@
    },
    "news": [
     {
+     "date": "2026-12-27",
+     "text": "Senior vice president Wael Hamdy said 2027 will focus on Saudi Arabia, the Gulf and Africa, led by the $2.2bn Rabigh 2 expansion with Sinohydro (2.3GW); engineering and construction revenue was about $800m in the first half.",
+     "source": "Hapi Journal",
+     "url": "https://hapijournal.com/2026/12/27/السويدي-تخطط-للتوسع-في-الخليج-وإفري/"
+    },
+    {
      "date": "2026-12-21",
      "text": "Fell 2.6% to EGP 110.00 on Monday, giving back Sunday's 1.7% gain, after Electra's sale of 2.5% (53.48m shares at EGP 107.71 on December 16) was disclosed; Electra keeps 16.37%. No company news explained the fall.",
      "source": "Forbes Middle East",
@@ -3323,6 +3329,35 @@
     "thesis": "A beat and raise that supports the steady-earner case, but the stock slipped 1% as comparable sales and the guidance midpoint left little to pay up for.",
     "source": "Morningstar",
     "url": "https://www.morningstar.com/stocks/walmart-earnings-digital-distribution-scale-lifts-margins-despite-freight-woes"
+   },
+   "brief": {
+    "written": "2026-12-27",
+    "business": "The world's largest retailer, with more than 10,700 stores and over $713bn of sales in fiscal 2026, earning thin store margins plus growing e-commerce, advertising and membership income. Third-quarter revenue, to October 31, rose 5.2% to $188.8bn.",
+    "drivers": [
+     {
+      "name": "US comparable sales",
+      "text": "Up 2.9% in the third quarter; the steady footfall the valuation rests on."
+     },
+     {
+      "name": "E-commerce",
+      "text": "US online sales grew 23% in the third quarter, the fastest-growing part of the business."
+     },
+     {
+      "name": "Gross margin",
+      "text": "Rose 30 basis points to 25.3% in the third quarter despite higher freight costs."
+     },
+     {
+      "name": "Guidance",
+      "text": "Raised to 4.9%–5.2% net sales growth in constant currency for fiscal 2027, with adjusted EPS of $2.84–2.89."
+     }
+    ],
+    "value": "42.9 times the last 12 months' earnings of $2.86 a share and 42.4 times this fiscal year's forecast, with a 0.8% yield; analysts' average target of $140 is about 12% above the $124.71 close of December 24. The catch: earnings grow about 5% a year, so the multiple carries the price; the Motley Fool's Daniel Sparks puts fair value near $93.",
+    "risks": [
+     "US comparable sales slowing below the third quarter's 2.9%.",
+     "Tariffs and freight costs on imported goods squeezing the 25.3% gross margin.",
+     "A de-rating: at over 40 times earnings, a small miss can cost the stock more than the profit."
+    ],
+    "change": "Its fourth-quarter results: comparable sales under 2.5% or fiscal 2028 guidance below 4% sales growth would turn the view to expensive; e-commerce growth above 20% supports it."
    }
   },
   "MFPC": {
@@ -3606,6 +3641,12 @@
     ]
    },
    "news": [
+    {
+     "date": "2026-12-27",
+     "text": "The right to the EGP 0.1136-a-share dividend ends with Sunday's session, paid December 30; an extraordinary meeting on January 20 votes on raising capital from reserves through about 1.38 bonus shares for each held, then on shares for an incentive plan.",
+     "source": "Al Mal",
+     "url": "https://almalnews.com/2156609/إي-فاينانس-تدعو-لجمعية-عمومية-لمناقشة-زيادة/"
+    },
     {
      "date": "2026-12-20",
      "text": "The FRA cleared its disclosure on raising issued capital to EGP 4.43bn through EGP 2.494bn of bonus shares, about 1.38 for each share held; it also proposes raising authorized capital to EGP 8bn from EGP 4bn.",
@@ -4016,7 +4057,36 @@
      "source": "TheStreet",
      "url": "https://www.thestreet.com/investing/stocks/visa-dividend-increase-earnings-report"
     }
-   ]
+   ],
+   "brief": {
+    "written": "2026-12-27",
+    "business": "Runs the world's largest card network, earning fees on the value and number of payments it processes, on cross-border spending and on value-added services; it lends no money. Fiscal 2026 net revenue, to September, rose 15% to a record $46bn.",
+    "drivers": [
+     {
+      "name": "Payments volume",
+      "text": "Up 9% in the fiscal fourth quarter, with processed transactions up 10%; US volume growth reached about 10% by November."
+     },
+     {
+      "name": "Cross-border",
+      "text": "Up 14% excluding intra-Europe in the fourth quarter, the highest-margin volume, driven by travel and Visa Direct."
+     },
+     {
+      "name": "Value-added services",
+      "text": "Topped $14bn in fiscal 2026, up 30%, with growth in the low-to-mid 20s percent guided for fiscal 2027."
+     },
+     {
+      "name": "Client incentives",
+      "text": "Rose 21% to $5.1bn in the fourth quarter, the price of new deals, deducted from revenue."
+     }
+    ],
+    "value": "32.3 times the last 12 months' earnings of $13.28 a share and 28.6 times the fiscal 2027 forecast; at the record $447.41 of December 24 it sits about 4% below analysts' average target of $464. The catch: the record leaves little room on the analysts' own numbers.",
+    "risks": [
+     "Cross-border travel slowing, the fastest-growing and most profitable volume.",
+     "Client incentives rising faster than revenue, as the 21% fourth-quarter rise did.",
+     "Security and regulation: a vendor breach in November exposed some customer names and emails, and card fees face political pressure."
+    ],
+    "change": "Its fiscal first-quarter results: payments volume growth under 8% or cross-border under 10% would turn the view; value-added services growing in the low-to-mid 20s, as guided, supports it."
+   }
   },
   "ORCL": {
    "sector": "Software and cloud",

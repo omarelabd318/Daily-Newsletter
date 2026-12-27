@@ -319,8 +319,26 @@
   }
  },
  "desk": {
-  "searches": [],
-  "pages": [],
+  "searches": [
+   "إي فاينانس جمعية عامة غير عادية زيادة رأس المال أسهم مجانية",
+   "السويدي إليكتريك التوسع الخليج إفريقيا 2027",
+   "جهينة إنماء تمويل 1.73 مليار البنك التجاري الدولي",
+   "Visa fiscal fourth quarter 2026 results net revenue Reuters",
+   "Walmart stock December 2026",
+   "نتائج عطاء أذون الخزانة 27 ديسمبر",
+   "Visa fourth quarter fiscal 2026 earnings net revenue rose",
+   "Juhayna Enmaa CIB loan dairy farm",
+   "e-finance bonus shares capital increase January 20",
+   "إي فاينانس 1.38 سهم مجاني",
+   "Fed minutes January rate hike odds CME FedWatch"
+  ],
+  "pages": [
+   "https://almalnews.com/2156609/",
+   "https://qz.com/visa-quarterly-profit-payment-volumes-transactions-102826",
+   "https://www.fool.com/investing/2026/12/26/walmart-stock-costs-about-3-times-as-much-as-nvidia-s-for-every-dollar-of-profit-here-s-what-i-think-it-s-worth/",
+   "https://hapijournal.com/2026/12/27/",
+   "https://www.fxcintel.com/research/analysis/ct-visa-q4-2026-earnings"
+  ],
   "read": [
    "https://sarmad.com/360200/",
    "https://febanks.com/1359232/",
@@ -400,8 +418,37 @@
    "https://finance.yahoo.com/markets/stocks/articles/intel-intc-why-fresh-development-180559703.html",
    "https://journalarta.com/en/2026/12/26/eli-lillys-obesity-drug-sales-back-bull-case-as-margins-narrow/",
    "https://www.ad-hoc-news.de/boerse/news/corporate-news/eli-lilly-stock-truist-lifts-target-to-1-708-keeps-buy-rating/70701894",
-   "https://simplywall.st/stocks/us/pharmaceuticals-biotech/nyse-lly/eli-lilly/news/what-eli-lilly-lly-doubters-got-wrong"
+   "https://simplywall.st/stocks/us/pharmaceuticals-biotech/nyse-lly/eli-lilly/news/what-eli-lilly-lly-doubters-got-wrong",
+   "https://www.fool.com/investing/2026/12/26/walmart-stock-costs-about-3-times-as-much-as-nvidia-s-for-every-dollar-of-profit-here-s-what-i-think-it-s-worth/",
+   "https://www.businessinsider.com/markets/stocks/wmt-stock",
+   "https://www.trefis.com/stock/wmt/articles/637959/should-one-number-scare-you-about-walmart-stock/2026-12-23",
+   "https://www.almasraf.news/130-%D9%85%D9%84%D9%8A%D8%A7%D8%B1-%D8%AC%D9%86%D9%8A%D9%87-%D9%81%D9%8A-%D8%B9%D8%B7%D8%A7%D8%A1%D9%8A%D9%86-%D8%A7%D9%84%D8%A3%D8%AD%D8%AF-%D9%85%D8%A7%D8%B0%D8%A7-%D8%AA%D9%83%D8%B4%D9%81-%D8%AE/",
+   "https://www.almasraf.news/%D8%A7%D9%84%D9%85%D8%B1%D9%83%D8%B2%D9%8A-%D9%8A%D8%B7%D8%B1%D8%AD-%D8%B3%D9%86%D8%AF%D8%A7%D8%AA-%D8%AE%D8%B2%D8%A7%D9%86%D8%A9-%D8%A8%D9%8027-%D9%85%D9%84%D9%8A%D8%A7%D8%B1-%D8%AC%D9%86%D9%8A%D9%87/",
+   "https://www.almasraf.news/%D8%B9%D8%B7%D8%A7%D8%A1-%D8%AF%D9%88%D9%84%D8%A7%D8%B1%D9%8A-%D8%AC%D8%AF%D9%8A%D8%AF-%D9%8A%D8%B9%D8%A7%D8%AF%D9%84-40-5-%D9%85%D9%84%D9%8A%D8%A7%D8%B1-%D8%AC%D9%86%D9%8A%D9%87-%D8%A7%D9%84%D8%A5/",
+   "https://www.egypttelegraph.com/news/308872",
+   "https://www.fxcintel.com/research/analysis/ct-visa-q4-2026-earnings",
+   "https://finance.yahoo.com/markets/stocks/articles/visa-q4-earnings-beat-estimates-123000007.html",
+   "https://qz.com/visa-quarterly-profit-payment-volumes-transactions-102826",
+   "https://www.arageek.com/en/juhayna-secures-egp-1-73b-from-cib-to-grow-its-dairy-herd-and-farms",
+   "https://www.billionaires.africa/2026/12/15/egyptian-tycoon-safwan-thabets-juhayna-expands-dairy-farm-with-32-million-bank-loan/",
+   "https://scanx.trade/stock-market-news/companies/shukra-medtech-seeks-approval-1-1-bonus-issue-capital-hike/59664192",
+   "https://scanx.trade/stock-market-news/companies/gandhar-coal-mines-acquires-50-000-shares-gandhar-oil-refinery/55262639",
+   "https://antigua.news/2026/12/26/us-jobless-claims-fed-minutes-treasury-auctions-december-2026",
+   "https://news.bitcoin.com/finance/four-hawkish-fed-chiefs-lose-votes-in-2027-fomc-shakeup/",
+   "https://www.markets.com/news/gold-price-today-december-25-2026"
   ],
-  "stocks": {}
+  "stocks": {
+   "MFPC": "Rose 3.0% to EGP 36.29 on Dec 24 (YouLyou); no company news since Saturday's desk; nine-month profit lead (Arab Finance) already recorded",
+   "EFIH": "Dividend EGP 0.1136 right ends Dec 27, paid Dec 30 (Alborsa); EGM Jan 20 on 1.38 bonus shares (Al Mal; YouLyou Dec 20; Fintech Gate)",
+   "SWDY": "Gulf and Africa 2027 plan, Rabigh 2 $2.2bn, E&C revenue ~$800m H1 (Hapi Journal, executive interview)",
+   "JUFO": "Dairy expansion feature (Alborsa); Enmaa EGP 1.73bn CIB loan is Dec 15 news (Arageek; Billionaires.Africa); nothing new",
+   "WMT": "Desk note written: Q3 figures (Morningstar), valuation (Nasdaq), Motley Fool fair value",
+   "V": "Desk note written: FY2026 Q4 (Quartz; FXC Intelligence; TheStreet), valuation (Nasdaq)"
+  },
+  "check": {
+   "at": "2026-12-27 10:48",
+   "errors": [],
+   "warnings": []
+  }
  }
 }
