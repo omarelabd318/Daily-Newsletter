@@ -1,0 +1,620 @@
+{
+ "date": "2026-12-27",
+ "no": 43,
+ "crossword": {
+  "size": 11,
+  "grid": [
+   "CAST##MASK#",
+   "ALMA##EMMA#",
+   "LIAR#PLIERS",
+   "FARMER#DAMP",
+   "#STAGE##RAY",
+   "###COSTA###",
+   "HID##SINGH#",
+   "UNIT#ENSUED",
+   "GEARED#WIDE",
+   "#PRAY##EDGE",
+   "#TYPE##REED"
+  ],
+  "clues": {
+   "across": [
+    {
+     "n": 1,
+     "row": 0,
+     "col": 0,
+     "len": 4,
+     "answer": "CAST",
+     "clue": "Plaster that collects signatures"
+    },
+    {
+     "n": 5,
+     "row": 0,
+     "col": 6,
+     "len": 4,
+     "answer": "MASK",
+     "clue": "It hides a face but shows the eyes"
+    },
+    {
+     "n": 9,
+     "row": 1,
+     "col": 0,
+     "len": 4,
+     "answer": "ALMA",
+     "clue": "___ mater"
+    },
+    {
+     "n": 10,
+     "row": 1,
+     "col": 6,
+     "len": 4,
+     "answer": "EMMA",
+     "clue": "Austen heroine, handsome, clever and rich"
+    },
+    {
+     "n": 11,
+     "row": 2,
+     "col": 0,
+     "len": 4,
+     "answer": "LIAR",
+     "clue": "One whose pants are proverbially on fire"
+    },
+    {
+     "n": 12,
+     "row": 2,
+     "col": 5,
+     "len": 6,
+     "answer": "PLIERS",
+     "clue": "Gripping pair in a toolbox"
+    },
+    {
+     "n": 14,
+     "row": 3,
+     "col": 0,
+     "len": 6,
+     "answer": "FARMER",
+     "clue": "One who is outstanding in the field"
+    },
+    {
+     "n": 16,
+     "row": 3,
+     "col": 7,
+     "len": 4,
+     "answer": "DAMP",
+     "clue": "Not quite dry"
+    },
+    {
+     "n": 17,
+     "row": 4,
+     "col": 1,
+     "len": 5,
+     "answer": "STAGE",
+     "clue": "It may be set before the actors arrive"
+    },
+    {
+     "n": 18,
+     "row": 4,
+     "col": 8,
+     "len": 3,
+     "answer": "RAY",
+     "clue": "Beam, or a flat fish"
+    },
+    {
+     "n": 19,
+     "row": 5,
+     "col": 3,
+     "len": 5,
+     "answer": "COSTA",
+     "clue": "___ Rica"
+    },
+    {
+     "n": 22,
+     "row": 6,
+     "col": 0,
+     "len": 3,
+     "answer": "HID",
+     "clue": "Played one half of a seeking game"
+    },
+    {
+     "n": 25,
+     "row": 6,
+     "col": 5,
+     "len": 5,
+     "answer": "SINGH",
+     "clue": "Surname shared by millions of Sikhs"
+    },
+    {
+     "n": 28,
+     "row": 7,
+     "col": 0,
+     "len": 4,
+     "answer": "UNIT",
+     "clue": "Watt or volt, for one"
+    },
+    {
+     "n": 30,
+     "row": 7,
+     "col": 5,
+     "len": 6,
+     "answer": "ENSUED",
+     "clue": "Followed as a result"
+    },
+    {
+     "n": 32,
+     "row": 8,
+     "col": 0,
+     "len": 6,
+     "answer": "GEARED",
+     "clue": "Fitted with cogs"
+    },
+    {
+     "n": 34,
+     "row": 8,
+     "col": 7,
+     "len": 4,
+     "answer": "WIDE",
+     "clue": "Like a shot that misses the post"
+    },
+    {
+     "n": 35,
+     "row": 9,
+     "col": 1,
+     "len": 4,
+     "answer": "PRAY",
+     "clue": "Sound-alike of a hunter's target"
+    },
+    {
+     "n": 36,
+     "row": 9,
+     "col": 7,
+     "len": 4,
+     "answer": "EDGE",
+     "clue": "The slight advantage, or the brink"
+    },
+    {
+     "n": 37,
+     "row": 10,
+     "col": 1,
+     "len": 4,
+     "answer": "TYPE",
+     "clue": "Loaded crude tanker, for one, among the ship classes facing a bigger Suez surcharge"
+    },
+    {
+     "n": 38,
+     "row": 10,
+     "col": 7,
+     "len": 4,
+     "answer": "REED",
+     "clue": "Marsh stalk that can make a woodwind sing"
+    }
+   ],
+   "down": [
+    {
+     "n": 1,
+     "row": 0,
+     "col": 0,
+     "len": 4,
+     "answer": "CALF",
+     "clue": "It is behind your shin, or beside a cow"
+    },
+    {
+     "n": 2,
+     "row": 0,
+     "col": 1,
+     "len": 5,
+     "answer": "ALIAS",
+     "clue": "Name used by someone lying low"
+    },
+    {
+     "n": 3,
+     "row": 0,
+     "col": 2,
+     "len": 5,
+     "answer": "SMART",
+     "clue": "Clever, or sting sharply"
+    },
+    {
+     "n": 4,
+     "row": 0,
+     "col": 3,
+     "len": 6,
+     "answer": "TARMAC",
+     "clue": "Where a plane waits before takeoff"
+    },
+    {
+     "n": 5,
+     "row": 0,
+     "col": 6,
+     "len": 3,
+     "answer": "MEL",
+     "clue": "Brooks behind 'Blazing Saddles'"
+    },
+    {
+     "n": 6,
+     "row": 0,
+     "col": 7,
+     "len": 4,
+     "answer": "AMID",
+     "clue": "Cranes cleared the Dakahlia train wreckage ___ a halt in traffic on the line"
+    },
+    {
+     "n": 7,
+     "row": 0,
+     "col": 8,
+     "len": 5,
+     "answer": "SMEAR",
+     "clue": "Spread thickly, or blacken a reputation"
+    },
+    {
+     "n": 8,
+     "row": 0,
+     "col": 9,
+     "len": 5,
+     "answer": "KARMA",
+     "clue": "What goes around comes around, in a word"
+    },
+    {
+     "n": 12,
+     "row": 2,
+     "col": 5,
+     "len": 7,
+     "answer": "PRESSED",
+     "clue": "Like olives that have given up their oil"
+    },
+    {
+     "n": 13,
+     "row": 2,
+     "col": 10,
+     "len": 3,
+     "answer": "SPY",
+     "clue": "One whose work is under cover"
+    },
+    {
+     "n": 15,
+     "row": 3,
+     "col": 4,
+     "len": 3,
+     "answer": "EGO",
+     "clue": "It bruises without leaving a mark"
+    },
+    {
+     "n": 20,
+     "row": 5,
+     "col": 6,
+     "len": 3,
+     "answer": "TIN",
+     "clue": "Metal that gave its name to a can"
+    },
+    {
+     "n": 21,
+     "row": 5,
+     "col": 7,
+     "len": 6,
+     "answer": "ANSWER",
+     "clue": "What this clue is waiting for"
+    },
+    {
+     "n": 22,
+     "row": 6,
+     "col": 0,
+     "len": 3,
+     "answer": "HUG",
+     "clue": "Squeeze that is welcome"
+    },
+    {
+     "n": 23,
+     "row": 6,
+     "col": 1,
+     "len": 5,
+     "answer": "INEPT",
+     "clue": "All thumbs"
+    },
+    {
+     "n": 24,
+     "row": 6,
+     "col": 2,
+     "len": 5,
+     "answer": "DIARY",
+     "clue": "Book whose author hopes nobody else reads it"
+    },
+    {
+     "n": 26,
+     "row": 6,
+     "col": 8,
+     "len": 5,
+     "answer": "GUIDE",
+     "clue": "Lead the way around a temple"
+    },
+    {
+     "n": 27,
+     "row": 6,
+     "col": 9,
+     "len": 5,
+     "answer": "HEDGE",
+     "clue": "Green wall, or a way to limit a bet"
+    },
+    {
+     "n": 29,
+     "row": 7,
+     "col": 3,
+     "len": 4,
+     "answer": "TRAP",
+     "clue": "Cheese may be its bait"
+    },
+    {
+     "n": 31,
+     "row": 7,
+     "col": 10,
+     "len": 4,
+     "answer": "DEED",
+     "clue": "Act, or proof you own a house"
+    },
+    {
+     "n": 33,
+     "row": 8,
+     "col": 4,
+     "len": 3,
+     "answer": "EYE",
+     "clue": "Needle's opening"
+    }
+   ]
+  },
+  "news": []
+ },
+ "killer": {
+  "level": 0,
+  "solution": "914768235387425691256391748841932576692857413735146982168274359429583167573619824",
+  "cages": [
+   {
+    "sum": 15,
+    "cells": [
+     52,
+     53,
+     61
+    ]
+   },
+   {
+    "sum": 19,
+    "cells": [
+     50,
+     51,
+     59
+    ]
+   },
+   {
+    "sum": 7,
+    "cells": [
+     57,
+     66
+    ]
+   },
+   {
+    "sum": 7,
+    "cells": [
+     11
+    ]
+   },
+   {
+    "sum": 20,
+    "cells": [
+     68,
+     77,
+     78
+    ]
+   },
+   {
+    "sum": 12,
+    "cells": [
+     31,
+     32,
+     41
+    ]
+   },
+   {
+    "sum": 15,
+    "cells": [
+     38,
+     39,
+     47
+    ]
+   },
+   {
+    "sum": 7,
+    "cells": [
+     75,
+     76
+    ]
+   },
+   {
+    "sum": 15,
+    "cells": [
+     58,
+     67
+    ]
+   },
+   {
+    "sum": 11,
+    "cells": [
+     64,
+     65
+    ]
+   },
+   {
+    "sum": 4,
+    "cells": [
+     60,
+     69
+    ]
+   },
+   {
+    "sum": 23,
+    "cells": [
+     10,
+     19,
+     20,
+     28
+    ]
+   },
+   {
+    "sum": 10,
+    "cells": [
+     18,
+     27
+    ]
+   },
+   {
+    "sum": 14,
+    "cells": [
+     55,
+     56
+    ]
+   },
+   {
+    "sum": 9,
+    "cells": [
+     63,
+     72
+    ]
+   },
+   {
+    "sum": 10,
+    "cells": [
+     29,
+     30
+    ]
+   },
+   {
+    "sum": 8,
+    "cells": [
+     70,
+     79
+    ]
+   },
+   {
+    "sum": 12,
+    "cells": [
+     21,
+     22
+    ]
+   },
+   {
+    "sum": 9,
+    "cells": [
+     7,
+     8,
+     17
+    ]
+   },
+   {
+    "sum": 12,
+    "cells": [
+     0,
+     9
+    ]
+   },
+   {
+    "sum": 10,
+    "cells": [
+     73,
+     74
+    ]
+   },
+   {
+    "sum": 18,
+    "cells": [
+     36,
+     37,
+     46
+    ]
+   },
+   {
+    "sum": 9,
+    "cells": [
+     35,
+     44
+    ]
+   },
+   {
+    "sum": 12,
+    "cells": [
+     33,
+     34
+    ]
+   },
+   {
+    "sum": 10,
+    "cells": [
+     40,
+     48,
+     49
+    ]
+   },
+   {
+    "sum": 8,
+    "cells": [
+     4,
+     13
+    ]
+   },
+   {
+    "sum": 11,
+    "cells": [
+     3,
+     12
+    ]
+   },
+   {
+    "sum": 5,
+    "cells": [
+     42,
+     43
+    ]
+   },
+   {
+    "sum": 19,
+    "cells": [
+     14,
+     15,
+     23,
+     24
+    ]
+   },
+   {
+    "sum": 20,
+    "cells": [
+     62,
+     71,
+     80
+    ]
+   },
+   {
+    "sum": 5,
+    "cells": [
+     1,
+     2
+    ]
+   },
+   {
+    "sum": 10,
+    "cells": [
+     5,
+     6
+    ]
+   },
+   {
+    "sum": 21,
+    "cells": [
+     16,
+     25,
+     26
+    ]
+   },
+   {
+    "sum": 8,
+    "cells": [
+     45,
+     54
+    ]
+   }
+  ]
+ }
+}

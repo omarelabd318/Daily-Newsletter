@@ -14,8 +14,8 @@
    "drivers": [
     "oil"
    ],
-   "now": "Attacks on Gulf shipping are intensifying: the tanker Al Tarf was struck off Oman on December 24, leaving two Indian crew missing, and The National counted 126 Hormuz transits in a week against 215 a week earlier. President Trump has said a return to major combat with Iran is possible but not urgent, and Saudi air defenses downed a Houthi drone headed for Riyadh on December 25.",
-   "now_date": "2026-12-25"
+   "now": "The Saudi-Houthi conflict has reached Riyadh: debris from an intercepted Houthi missile killed two women, one Egyptian, and injured 24 on December 26, and Houthi media reported Saudi strikes on Sanaa. In Iraq, Kataib Hezbollah, which claimed a drone attack on Kuwait, threatened the area around the US Embassy in Baghdad, putting Iraqi forces on maximum alert.",
+   "now_date": "2026-12-27"
   },
   {
    "id": "pound-cbe",
@@ -30,8 +30,8 @@
    "drivers": [
     "egp-rates"
    ],
-   "now": "The central bank's dollar rate closed December 24 at EGP 53.84 buying and 53.98 selling, within about 1% of the pound's strongest level of the past year. Acting Governor Hassan Abdalla targets 7% inflation in 2027 and 5% by 2030; policy rates stand at 20% deposit and 21% lending, and the one-year T-bill yield was 26.52% at the December 24 auction, with a $750 million dollar T-bill sale due December 28.",
-   "now_date": "2026-12-25"
+   "now": "The central bank's dollar rate stands at EGP 53.84 buying and 53.98 selling, within about 1% of the pound's strongest level of the past year. Policy rates are 20% deposit and 21% lending, the one-year T-bill yield was 26.52% at the December 24 auction, and the bank sells $750 million of one-year dollar bills on December 28, replacing $817 million that paid an average 3.5%.",
+   "now_date": "2026-12-27"
   },
   {
    "id": "ai-chips",
@@ -103,8 +103,8 @@
     ]
    ],
    "drivers": [],
-   "now": "The government launched its 2027-2030 economic transformation program on December 24, the first medium-term plan after the IMF program. It targets 6.8% real growth and 7% inflation by fiscal 2029/30, a government minimum wage of EGP 15,000 a month from 8,000, and cutting interest payments from 68% to 43% of revenue.",
-   "now_date": "2026-12-25"
+   "now": "Egypt paid the IMF $2.32 billion between January and November 2026, $1.97 billion of it principal and $346.4 million in charges and interest, Al Mal reported. The government's 2027-2030 economic program, the first medium-term plan after the IMF program, targets 6.8% real growth and 7% inflation by fiscal 2029/30.",
+   "now_date": "2026-12-27"
   },
   {
    "id": "gaza-lebanon",
@@ -112,8 +112,8 @@
    "match": "\\b(Gaza|Hamas|Hezbollah|Lebanon|Lebanese)\\b",
    "related": [],
    "drivers": [],
-   "now": "Hezbollah suspended its Beirut protests for Christmas after more than three weeks of blockades in its standoff with the government over seized explosives. In Gaza, the Health Ministry counts at least 1,820 killed since the October 2025 ceasefire, while the UN recorded 2026's settler attacks in the West Bank as the most in 20 years.",
-   "now_date": "2026-12-25"
+   "now": "Israel said it killed Hezbollah's chief of staff, Bilal Abu Issa, in a strike near Beirut, and Hezbollah's longest sit-in yet briefly halted flights at Beirut airport on December 27. In Gaza, Israeli strikes killed at least 11 people on December 26, and the Health Ministry counts more than 1,820 killed since the October 2025 ceasefire.",
+   "now_date": "2026-12-27"
   },
   {
    "id": "oil",
@@ -151,6 +151,84 @@
   }
  ],
  "stories": [
+  {
+   "ed": "2026-12-27",
+   "id": "story-suez-canal-surcharges",
+   "lead": "Suez Canal surcharges",
+   "sec": "Egypt News",
+   "text": "The Suez Canal Authority will raise the temporary surcharges it adds to transit tolls for a dozen classes of ship from March 15, 2027, by 10 percentage points for oil, gas and chemical tankers and 5 points for the rest. Loaded crude and…",
+   "topics": [],
+   "removed": [
+    "oil"
+   ],
+   "added": []
+  },
+  {
+   "ed": "2026-12-27",
+   "id": "story-riyadh-missile-debris",
+   "lead": "Riyadh missile debris",
+   "sec": "Regional and Gulf",
+   "text": "Debris from a Houthi missile intercepted over Riyadh killed two women on Saturday, one Egyptian and one Syrian, and injured 24 people, the first deaths in the Saudi capital from the conflict since October. The Egyptian victim, a mother of…",
+   "topics": [
+    "iran-war"
+   ],
+   "added": [
+    "iran-war"
+   ],
+   "removed": []
+  },
+  {
+   "ed": "2026-12-27",
+   "id": "story-imf-repayments",
+   "lead": "IMF repayments",
+   "sec": "Markets",
+   "text": "Egypt paid the IMF $2.32 billion between January and November, $1.97 billion of it principal and $346.4 million in charges and interest, Al Mal reported; IMF records put the payments at about 1.74 billion special drawing rights. Repayments…",
+   "topics": [
+    "imf"
+   ]
+  },
+  {
+   "ed": "2026-12-27",
+   "id": "story-hezbollah-commander-killed",
+   "lead": "Hezbollah commander killed",
+   "sec": "Regional and Gulf",
+   "text": "Israel said it killed Hezbollah's chief of staff, Bilal Abu Issa, in a strike on a hideout in the Mount Lebanon area south of Beirut, describing it as a move \"to remove an immediate threat.\" The strike comes as the group is locked in a…",
+   "topics": [
+    "gaza-lebanon"
+   ]
+  },
+  {
+   "ed": "2026-12-27",
+   "id": "story-gaza-strikes",
+   "lead": "Gaza strikes",
+   "sec": "Regional and Gulf",
+   "text": "Israeli strikes killed at least 11 people in Gaza on Friday, including a child and a Hamas official, Shakib al-Awiwi, according to the BBC. Gaza's Health Ministry says more than 1,820 people have been killed since the October 2025…",
+   "topics": [
+    "gaza-lebanon"
+   ]
+  },
+  {
+   "ed": "2026-12-27",
+   "id": "story-egx-reopens",
+   "lead": "EGX reopens",
+   "sec": "Markets",
+   "text": "The EGX returns today after a three-day break. The EGX30 closed Thursday down 0.09% at 50,760.80, ending a five-session winning streak on turnover of just over EGP 4 billion, as Commercial International Bank fell 1.7%. Orascom Construction…",
+   "topics": [],
+   "removed": [
+    "gas-fertilizer"
+   ],
+   "added": []
+  },
+  {
+   "ed": "2026-12-27",
+   "id": "story-dollar-t-bills",
+   "lead": "Dollar T-bills",
+   "sec": "Markets",
+   "text": "The central bank sells $750 million of one-year dollar-denominated treasury bills on Monday, December 28, to replace $817 million of maturing bills that paid an average 3.5%. At the last such sale, on November 30, it accepted $926 million…",
+   "topics": [
+    "pound-cbe"
+   ]
+  },
   {
    "ed": "2026-12-26-recap",
    "id": "story-trump-eisenkot-and-iran",
