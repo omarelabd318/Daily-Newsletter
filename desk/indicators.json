@@ -2,26 +2,26 @@
  "note": "Trend and momentum from the data log, by indicators.py (its docstring has every formula). They describe the price so far and forecast nothing.",
  "series": {
   "egx30": {
-   "asOf": "2026-12-25",
-   "sessions": 1452,
-   "close": 50760.76,
-   "sma20": 50620.96,
-   "sma50": 50708.17,
-   "sma200": 51796.27,
+   "asOf": "2026-12-27",
+   "sessions": 1453,
+   "close": 50760.8,
+   "sma20": 50643.42,
+   "sma50": 50701.41,
+   "sma200": 51811.61,
    "vs50": 0.1,
    "vs200": -2.0,
    "rsi": 51.0,
-   "macd": -153.58,
-   "signal": -214.625,
-   "hist": 61.045,
+   "macd": -121.446,
+   "signal": -195.989,
+   "hist": 74.543,
    "trend": "mixed",
    "goldenCross": null,
    "macdCross": {
     "dir": "up",
-    "ago": 1
+    "ago": 2
    },
    "range": 63.0,
-   "read": "No clear trend: 0.1% above its 50-day average and 2.0% below the 200-day; RSI 51, neither stretched nor washed out; momentum turned up 1 sessions ago (MACD crossed its signal line)."
+   "read": "No clear trend: 0.1% above its 50-day average and 2.0% below the 200-day; RSI 51, neither stretched nor washed out; momentum turned up 2 sessions ago (MACD crossed its signal line)."
   },
   "egx70": {
    "asOf": "2026-12-25",
@@ -191,23 +191,23 @@
    "read": "In an uptrend: above its 50-day average, which is above the 200-day; RSI 64, neither stretched nor washed out; momentum turned down 1 sessions ago (MACD crossed its signal line)."
   },
   "btc": {
-   "asOf": "2026-12-26",
-   "sessions": 2183,
-   "close": 49074.0,
-   "sma20": 46708.36,
-   "sma50": 57654.38,
-   "sma200": 68560.07,
-   "vs50": -14.9,
-   "vs200": -28.4,
-   "rsi": 46.0,
-   "macd": -2651.721,
-   "signal": -3829.371,
-   "hist": 1177.651,
+   "asOf": "2026-12-27",
+   "sessions": 2184,
+   "close": 49517.0,
+   "sma20": 46933.21,
+   "sma50": 57037.5,
+   "sma200": 68491.46,
+   "vs50": -13.2,
+   "vs200": -27.7,
+   "rsi": 47.2,
+   "macd": -2314.579,
+   "signal": -3526.413,
+   "hist": 1211.834,
    "trend": "down",
    "goldenCross": null,
    "macdCross": null,
-   "range": 12.0,
-   "read": "In a downtrend: below its 50-day average, which is below the 200-day; RSI 46, neither stretched nor washed out."
+   "range": 13.0,
+   "read": "In a downtrend: below its 50-day average, which is below the 200-day; RSI 47, neither stretched nor washed out."
   },
   "egx.ABUK": {
    "asOf": "2026-12-25",
