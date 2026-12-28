@@ -1,0 +1,595 @@
+{
+ "date": "2026-12-28",
+ "no": 44,
+ "crossword": {
+  "size": 11,
+  "grid": [
+   "#MAID##KEN#",
+   "CIRCA#ENVOY",
+   "ACRES#MOOSE",
+   "PRO##PACKET",
+   "#OWE#LIKED#",
+   "###SHALE###",
+   "#MASON#DOM#",
+   "RULERS##PAC",
+   "IRONS#ARENA",
+   "DANCE#BARON",
+   "#LEE##STAR#"
+  ],
+  "clues": {
+   "across": [
+    {
+     "n": 1,
+     "row": 0,
+     "col": 1,
+     "len": 4,
+     "answer": "MAID",
+     "clue": "She might make the beds, or be of honour"
+    },
+    {
+     "n": 5,
+     "row": 0,
+     "col": 7,
+     "len": 3,
+     "answer": "KEN",
+     "clue": "What lies beyond it, you simply don't know"
+    },
+    {
+     "n": 8,
+     "row": 1,
+     "col": 0,
+     "len": 5,
+     "answer": "CIRCA",
+     "clue": "Roughly, when a date is uncertain"
+    },
+    {
+     "n": 9,
+     "row": 1,
+     "col": 6,
+     "len": 5,
+     "answer": "ENVOY",
+     "clue": "Someone sent to talk on a government's behalf"
+    },
+    {
+     "n": 11,
+     "row": 2,
+     "col": 0,
+     "len": 5,
+     "answer": "ACRES",
+     "clue": "Units a farmer might count before the harvest"
+    },
+    {
+     "n": 12,
+     "row": 2,
+     "col": 6,
+     "len": 5,
+     "answer": "MOOSE",
+     "clue": "Antlered giant that can be found wading in northern lakes"
+    },
+    {
+     "n": 13,
+     "row": 3,
+     "col": 0,
+     "len": 3,
+     "answer": "PRO",
+     "clue": "One who gets paid for what amateurs do for love"
+    },
+    {
+     "n": 14,
+     "row": 3,
+     "col": 5,
+     "len": 6,
+     "answer": "PACKET",
+     "clue": "Wage ___, set to hold at least EGP 8,500 a month in the private sector from January 1"
+    },
+    {
+     "n": 15,
+     "row": 4,
+     "col": 1,
+     "len": 3,
+     "answer": "OWE",
+     "clue": "Be in the red to someone"
+    },
+    {
+     "n": 17,
+     "row": 4,
+     "col": 5,
+     "len": 5,
+     "answer": "LIKED",
+     "clue": "Gave a thumbs-up to"
+    },
+    {
+     "n": 18,
+     "row": 5,
+     "col": 3,
+     "len": 5,
+     "answer": "SHALE",
+     "clue": "Layered rock that fracking cracks open"
+    },
+    {
+     "n": 20,
+     "row": 6,
+     "col": 1,
+     "len": 5,
+     "answer": "MASON",
+     "clue": "Worker who knows exactly where to put a stone"
+    },
+    {
+     "n": 22,
+     "row": 6,
+     "col": 7,
+     "len": 3,
+     "answer": "DOM",
+     "clue": "Title before a Benedictine monk's name"
+    },
+    {
+     "n": 25,
+     "row": 7,
+     "col": 0,
+     "len": 6,
+     "answer": "RULERS",
+     "clue": "They can be monarchs or things in a pencil case"
+    },
+    {
+     "n": 26,
+     "row": 7,
+     "col": 8,
+     "len": 3,
+     "answer": "PAC",
+     "clue": "Dot-gobbling ___-Man"
+    },
+    {
+     "n": 28,
+     "row": 8,
+     "col": 0,
+     "len": 5,
+     "answer": "IRONS",
+     "clue": "Presses the creases out, or golf clubs"
+    },
+    {
+     "n": 29,
+     "row": 8,
+     "col": 6,
+     "len": 5,
+     "answer": "ARENA",
+     "clue": "Its name comes from the Latin for sand"
+    },
+    {
+     "n": 31,
+     "row": 9,
+     "col": 0,
+     "len": 5,
+     "answer": "DANCE",
+     "clue": "It takes two to do the tango, a kind of this"
+    },
+    {
+     "n": 32,
+     "row": 9,
+     "col": 6,
+     "len": 5,
+     "answer": "BARON",
+     "clue": "Press magnate, or the lowest rank of British peer"
+    },
+    {
+     "n": 33,
+     "row": 10,
+     "col": 1,
+     "len": 3,
+     "answer": "LEE",
+     "clue": "The side sheltered from the wind"
+    },
+    {
+     "n": 34,
+     "row": 10,
+     "col": 6,
+     "len": 4,
+     "answer": "STAR",
+     "clue": "Our sun is one"
+    }
+   ],
+   "down": [
+    {
+     "n": 1,
+     "row": 0,
+     "col": 1,
+     "len": 5,
+     "answer": "MICRO",
+     "clue": "Prefix for one millionth"
+    },
+    {
+     "n": 2,
+     "row": 0,
+     "col": 2,
+     "len": 5,
+     "answer": "ARROW",
+     "clue": "It leaves the bow"
+    },
+    {
+     "n": 3,
+     "row": 0,
+     "col": 3,
+     "len": 3,
+     "answer": "ICE",
+     "clue": "It floats on the very thing it is made of"
+    },
+    {
+     "n": 4,
+     "row": 0,
+     "col": 4,
+     "len": 3,
+     "answer": "DAS",
+     "clue": "German article that opens the title of Marx's big book on capital"
+    },
+    {
+     "n": 5,
+     "row": 0,
+     "col": 7,
+     "len": 7,
+     "answer": "KNOCKED",
+     "clue": "Did what polite visitors do before entering"
+    },
+    {
+     "n": 6,
+     "row": 0,
+     "col": 8,
+     "len": 5,
+     "answer": "EVOKE",
+     "clue": "Call up, as a smell does a memory"
+    },
+    {
+     "n": 7,
+     "row": 0,
+     "col": 9,
+     "len": 5,
+     "answer": "NOSED",
+     "clue": "Edged forward cautiously, like a car into traffic"
+    },
+    {
+     "n": 8,
+     "row": 1,
+     "col": 0,
+     "len": 3,
+     "answer": "CAP",
+     "clue": "Upper limit, or something worn on the head"
+    },
+    {
+     "n": 9,
+     "row": 1,
+     "col": 6,
+     "len": 5,
+     "answer": "EMAIL",
+     "clue": "Message with an @ in its address"
+    },
+    {
+     "n": 10,
+     "row": 1,
+     "col": 10,
+     "len": 3,
+     "answer": "YET",
+     "clue": "\"Are we there ___?\""
+    },
+    {
+     "n": 14,
+     "row": 3,
+     "col": 5,
+     "len": 5,
+     "answer": "PLANS",
+     "clue": "Architect's drawings, or weekend intentions"
+    },
+    {
+     "n": 16,
+     "row": 4,
+     "col": 3,
+     "len": 7,
+     "answer": "ESSENCE",
+     "clue": "The heart of the matter"
+    },
+    {
+     "n": 19,
+     "row": 5,
+     "col": 4,
+     "len": 5,
+     "answer": "HORSE",
+     "clue": "Don't look a gift one in the mouth"
+    },
+    {
+     "n": 20,
+     "row": 6,
+     "col": 1,
+     "len": 5,
+     "answer": "MURAL",
+     "clue": "Painting that can't be hung, because it's already on the wall"
+    },
+    {
+     "n": 21,
+     "row": 6,
+     "col": 2,
+     "len": 5,
+     "answer": "ALONE",
+     "clue": "How Pyramids sit at the top of the league, 10 points clear of Al Ahly"
+    },
+    {
+     "n": 23,
+     "row": 6,
+     "col": 8,
+     "len": 5,
+     "answer": "OPERA",
+     "clue": "Aida is a famous one"
+    },
+    {
+     "n": 24,
+     "row": 6,
+     "col": 9,
+     "len": 5,
+     "answer": "MANOR",
+     "clue": "Lord's country house"
+    },
+    {
+     "n": 25,
+     "row": 7,
+     "col": 0,
+     "len": 3,
+     "answer": "RID",
+     "clue": "Get ___ of (throw out)"
+    },
+    {
+     "n": 27,
+     "row": 7,
+     "col": 10,
+     "len": 3,
+     "answer": "CAN",
+     "clue": "Tin container, or is able to"
+    },
+    {
+     "n": 29,
+     "row": 8,
+     "col": 6,
+     "len": 3,
+     "answer": "ABS",
+     "clue": "Six-pack, informally"
+    },
+    {
+     "n": 30,
+     "row": 8,
+     "col": 7,
+     "len": 3,
+     "answer": "RAT",
+     "clue": "First animal of the Chinese zodiac"
+    }
+   ]
+  },
+  "news": []
+ },
+ "killer": {
+  "level": 1,
+  "solution": "849675123165243897327819456613524789458796312792381564276138945931452678584967231",
+  "cages": [
+   {
+    "sum": 13,
+    "cells": [
+     43,
+     44,
+     52,
+     53
+    ]
+   },
+   {
+    "sum": 20,
+    "cells": [
+     32,
+     33,
+     41,
+     42
+    ]
+   },
+   {
+    "sum": 10,
+    "cells": [
+     70,
+     79
+    ]
+   },
+   {
+    "sum": 18,
+    "cells": [
+     61,
+     62,
+     71,
+     80
+    ]
+   },
+   {
+    "sum": 22,
+    "cells": [
+     25,
+     34,
+     35
+    ]
+   },
+   {
+    "sum": 10,
+    "cells": [
+     1,
+     10
+    ]
+   },
+   {
+    "sum": 21,
+    "cells": [
+     30,
+     39,
+     40
+    ]
+   },
+   {
+    "sum": 21,
+    "cells": [
+     73,
+     74,
+     75
+    ]
+   },
+   {
+    "sum": 17,
+    "cells": [
+     15,
+     16
+    ]
+   },
+   {
+    "sum": 14,
+    "cells": [
+     55,
+     56,
+     57
+    ]
+   },
+   {
+    "sum": 14,
+    "cells": [
+     37,
+     46
+    ]
+   },
+   {
+    "sum": 7,
+    "cells": [
+     13,
+     22,
+     31
+    ]
+   },
+   {
+    "sum": 17,
+    "cells": [
+     63,
+     64,
+     72
+    ]
+   },
+   {
+    "sum": 5,
+    "cells": [
+     65,
+     66
+    ]
+   },
+   {
+    "sum": 16,
+    "cells": [
+     14,
+     23,
+     24
+    ]
+   },
+   {
+    "sum": 13,
+    "cells": [
+     36,
+     45,
+     54
+    ]
+   },
+   {
+    "sum": 11,
+    "cells": [
+     48,
+     49
+    ]
+   },
+   {
+    "sum": 15,
+    "cells": [
+     68,
+     76,
+     77
+    ]
+   },
+   {
+    "sum": 6,
+    "cells": [
+     6,
+     7,
+     8
+    ]
+   },
+   {
+    "sum": 8,
+    "cells": [
+     69,
+     78
+    ]
+   },
+   {
+    "sum": 18,
+    "cells": [
+     3,
+     4,
+     5
+    ]
+   },
+   {
+    "sum": 20,
+    "cells": [
+     18,
+     19,
+     20,
+     21
+    ]
+   },
+   {
+    "sum": 16,
+    "cells": [
+     58,
+     59,
+     67
+    ]
+   },
+   {
+    "sum": 13,
+    "cells": [
+     29,
+     38,
+     47
+    ]
+   },
+   {
+    "sum": 15,
+    "cells": [
+     50,
+     51,
+     60
+    ]
+   },
+   {
+    "sum": 7,
+    "cells": [
+     27,
+     28
+    ]
+   },
+   {
+    "sum": 16,
+    "cells": [
+     2,
+     11,
+     12
+    ]
+   },
+   {
+    "sum": 13,
+    "cells": [
+     17,
+     26
+    ]
+   },
+   {
+    "sum": 9,
+    "cells": [
+     0,
+     9
+    ]
+   }
+  ]
+ }
+}

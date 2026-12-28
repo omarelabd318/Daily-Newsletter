@@ -332,7 +332,12 @@
     "Jubail": "dʒuːbˈeɪl",
     "Gofman": "ɡˈɒfmən",
     "Saie": "sˈɑːʔi",
-    "Mamsous": "mæmsˈuːs"
+    "Mamsous": "mæmsˈuːs",
+    "Kataib": "kɑtˈɑːʔɪb",
+    "Saai": "sˈɑːʕi",
+    "Damoush": "dɑmˈuːʃ",
+    "Jumanji": "dʒuːmˈɑːndʒi",
+    "Saicic": "ʃˈaɪtʃɪtʃ"
   },
   "prefix_re": [
     "financ",
@@ -1801,6 +1806,14 @@
     "Raja",
     "Imam",
     "Richarlison",
-    "Barclays"
+    "Barclays",
+    "Kassala",
+    "Bekaa",
+    "Taiz",
+    "Wataniya",
+    "Hamdi",
+    "Dendera",
+    "Assala",
+    "Jannat"
   ]
 }

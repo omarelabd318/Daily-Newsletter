@@ -14,8 +14,8 @@
    "drivers": [
     "oil"
    ],
-   "now": "The Saudi-Houthi conflict has reached Riyadh: debris from an intercepted Houthi missile killed two women, one Egyptian, and injured 24 on December 26, and Houthi media reported Saudi strikes on Sanaa. In Iraq, Kataib Hezbollah, which claimed a drone attack on Kuwait, threatened the area around the US Embassy in Baghdad, putting Iraqi forces on maximum alert.",
-   "now_date": "2026-12-27"
+   "now": "Hopes of US-Iran talks held Brent's March contract near $88.80 on December 28 despite continuing tanker attacks. Iran plans to give defense nearly 13% of next year's budget, and Saudi Arabia intercepted more Houthi drones aimed at Riyadh after missile debris killed two women there on December 26.",
+   "now_date": "2026-12-28"
   },
   {
    "id": "pound-cbe",
@@ -30,8 +30,8 @@
    "drivers": [
     "egp-rates"
    ],
-   "now": "The central bank's dollar rate stands at EGP 53.84 buying and 53.98 selling, within about 1% of the pound's strongest level of the past year. Policy rates are 20% deposit and 21% lending, the one-year T-bill yield was 26.52% at the December 24 auction, and the bank sells $750 million of one-year dollar bills on December 28, replacing $817 million that paid an average 3.5%.",
-   "now_date": "2026-12-27"
+   "now": "The central bank's dollar rate stands at EGP 53.82 buying and 53.96 selling, near the pound's strongest level in a year, and policy rates are 20% deposit and 21% lending. The December 27 T-bill auction sold EGP 163.3 billion against a 130 billion target, with the 91-day yield at 24.96%, and the bank sells $750 million of one-year dollar bills on December 28.",
+   "now_date": "2026-12-28"
   },
   {
    "id": "ai-chips",
@@ -112,8 +112,8 @@
    "match": "\\b(Gaza|Hamas|Hezbollah|Lebanon|Lebanese)\\b",
    "related": [],
    "drivers": [],
-   "now": "Israel said it killed Hezbollah's chief of staff, Bilal Abu Issa, in a strike near Beirut, and Hezbollah's longest sit-in yet briefly halted flights at Beirut airport on December 27. In Gaza, Israeli strikes killed at least 11 people on December 26, and the Health Ministry counts more than 1,820 killed since the October 2025 ceasefire.",
-   "now_date": "2026-12-27"
+   "now": "Israel struck the Bekaa valley more than a dozen times on December 27 after killing Hezbollah's chief of staff, Bilal Abu Issa, and Hezbollah warned of dangerous consequences. In Gaza, Israeli fire killed four people on December 27, and more than 1,800 have been killed since the October 2025 ceasefire.",
+   "now_date": "2026-12-28"
   },
   {
    "id": "oil",
@@ -148,9 +148,78 @@
    "now_date": "2026-12-09",
    "related": [],
    "drivers": []
+  },
+  {
+   "id": "sudan-war",
+   "name": "Sudan's war",
+   "match": "Sudan|Rapid Support Forces|\\bRSF\\b",
+   "now": "Sudan declared Ethiopia an aggressor state after the army said Rapid Support Forces fighters attacked from Ethiopian territory, which Ethiopia denies; nearly 5,000 people fled Gallabat on December 25 and Kassala state declared a general mobilization. Egypt said any external attack on Sudan would be a direct attack on Egypt, ahead of a UN Security Council session on December 28.",
+   "now_date": "2026-12-28",
+   "related": [],
+   "drivers": []
   }
  ],
  "stories": [
+  {
+   "ed": "2026-12-28",
+   "id": "story-t-bill-demand",
+   "lead": "T-bill demand",
+   "sec": "Markets",
+   "text": "The central bank sold EGP 163.3 billion of 91-day and 273-day treasury bills on Sunday, well above its EGP 130 billion target, from bids of EGP 295.5 billion. Average yields eased to 24.96% on the 91-day bill from 25.16% and to 26.25% on…",
+   "topics": [
+    "pound-cbe"
+   ]
+  },
+  {
+   "ed": "2026-12-28",
+   "id": "story-sudan-warning",
+   "lead": "Sudan warning",
+   "sec": "Egypt News",
+   "text": "Egypt said any external attack on Sudan would be treated as a direct attack on Egypt.",
+   "topics": [
+    "sudan-war"
+   ]
+  },
+  {
+   "ed": "2026-12-28",
+   "id": "story-sudan-and-ethiopia",
+   "lead": "Sudan and Ethiopia",
+   "sec": "Regional and Gulf",
+   "text": "Sudan's government declared Ethiopia an \"aggressor state\" and asked the UN Security Council and the African Union to act, after the army said Rapid Support Forces fighters attacked from Ethiopian territory. Ethiopia denies it. Nearly 5,000…",
+   "topics": [
+    "sudan-war"
+   ]
+  },
+  {
+   "ed": "2026-12-28",
+   "id": "story-lebanon-strikes",
+   "lead": "Lebanon strikes",
+   "sec": "Regional and Gulf",
+   "text": "Israel carried out more than a dozen strikes in the Bekaa valley on Sunday after killing Hezbollah's chief of staff near Beirut, and Hezbollah official Ali Damoush warned of \"dangerous consequences.\" Three blasts that destroyed buildings…",
+   "topics": [
+    "gaza-lebanon"
+   ]
+  },
+  {
+   "ed": "2026-12-28",
+   "id": "story-iran-s-defense-budget",
+   "lead": "Iran's defense budget",
+   "sec": "Regional and Gulf",
+   "text": "President Masoud Pezeshkian said nearly 13% of next year's public budget will go to defense, with weapons to be produced \"around the clock,\" according to The National.",
+   "topics": [
+    "iran-war"
+   ]
+  },
+  {
+   "ed": "2026-12-28",
+   "id": "story-gaza",
+   "lead": "Gaza",
+   "sec": "Regional and Gulf",
+   "text": "Israeli fire killed four people in Gaza on Sunday, including an 11-year-old girl, the civil defense agency said. More than 1,800 people have been killed since the October 2025 ceasefire, according to the territory's Health Ministry.",
+   "topics": [
+    "gaza-lebanon"
+   ]
+  },
   {
    "ed": "2026-12-27",
    "id": "story-suez-canal-surcharges",
@@ -160,8 +229,17 @@
    "topics": [],
    "removed": [
     "oil"
-   ],
-   "added": []
+   ]
+  },
+  {
+   "ed": "2026-12-27",
+   "id": "story-sudan-and-ethiopia",
+   "lead": "Sudan and Ethiopia",
+   "sec": "Regional and Gulf",
+   "text": "The UN Security Council meets on Monday after Sudan's foreign minister said attacks by Rapid Support Forces units crossing from Ethiopia amount to \"an act of war against Sudan,\" a charge Ethiopia \"categorically rejects.\" For Egypt, already…",
+   "topics": [
+    "sudan-war"
+   ]
   },
   {
    "ed": "2026-12-27",
@@ -174,8 +252,7 @@
    ],
    "added": [
     "iran-war"
-   ],
-   "removed": []
+   ]
   },
   {
    "ed": "2026-12-27",
@@ -202,7 +279,7 @@
    "id": "story-gaza-strikes",
    "lead": "Gaza strikes",
    "sec": "Regional and Gulf",
-   "text": "Israeli strikes killed at least 11 people in Gaza on Friday, including a child and a Hamas official, Shakib al-Awiwi, according to the BBC. Gaza's Health Ministry says more than 1,820 people have been killed since the October 2025…",
+   "text": "Israeli strikes killed at least 11 people in Gaza on Friday, including a child and a Hamas official, Shakib al-Awiwi. Gaza's Health Ministry says more than 1,820 people have been killed since the October 2025 ceasefire.",
    "topics": [
     "gaza-lebanon"
    ]
@@ -216,8 +293,7 @@
    "topics": [],
    "removed": [
     "gas-fertilizer"
-   ],
-   "added": []
+   ]
   },
   {
    "ed": "2026-12-27",
