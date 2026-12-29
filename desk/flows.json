@@ -943,6 +943,56 @@
      "url": "https://www.youm7.com/story/2026/12/24/7667480"
     }
    ]
+  },
+  {
+   "date": "2026-12-27",
+   "confirmed": true,
+   "rows": {
+    "Egyptian investors": -0.0712,
+    "Arab investors": 0.0164,
+    "Foreign investors": 0.0548
+   },
+   "sources": [
+    "Youm7",
+    "Amwal Al Ghad"
+   ],
+   "turnover": 4.51,
+   "note": "Egyptian institutions sold a net EGP 187.6m and Egyptian individuals bought EGP 116.4m; foreign institutions bought EGP 51.0m. Egyptians 94.21% of trading, Arabs 3.73%, foreigners 2.05%. The first session after the long weekend.",
+   "links": [
+    {
+     "source": "Youm7",
+     "url": "https://www.youm7.com/story/2026/12/27/أسعار-الأسهم-بالبورصة-المصرية-اليوم-الأحد-27-12-2026/7670557"
+    },
+    {
+     "source": "Amwal Al Ghad (via Akhbarak)",
+     "url": "https://www.akhbarak.net/news/details/49632059/4/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-28",
+   "confirmed": true,
+   "rows": {
+    "Egyptian investors": 0.0931,
+    "Arab investors": -0.0845,
+    "Foreign investors": -0.0086
+   },
+   "sources": [
+    "Youm7",
+    "Arab Finance"
+   ],
+   "turnover": 4.155,
+   "note": "Institutions sold a net EGP 217.9m (Arab 104.5m, Egyptian 101.2m, foreign 12.2m), taken by Egyptian individuals (EGP 194.3m). Egyptians 90.53% of trading, foreigners 5.58%, Arabs 3.89%. Year-end book-squaring on thin turnover.",
+   "links": [
+    {
+     "source": "Youm7",
+     "url": "https://www.youm7.com/story/2026/12/28/أخبار-البورصة-اليوم-الإثنين-28-12-2026/7671882"
+    },
+    {
+     "source": "Arab Finance (via Zawya)",
+     "url": "https://www.zawya.com/en/capital-markets/the-egyptian-exchange-closes-monday-in-red-zone-shariah-index-up-3298798"
+    }
+   ]
   }
  ]
 }

@@ -1,0 +1,1067 @@
+{
+ "date": "2026-12-29",
+ "asOf": "2026-12-28",
+ "fetched": "Tue, Dec 29, 10:52 Cairo",
+ "egypt": {
+  "finding": "Egypt's dollar borrowing got dearer: the central bank sold $791.6m of one-year dollar bills at 4.8% on Monday, December 28, to replace bills that paid about 3.5%, while its dollar rate held at 53.96. The EGX30 slipped 0.09% on both Sunday and Monday on turnover near EGP 4.2bn, as individuals bought what institutions sold.",
+  "next": "The year's last T-bill auction and EGX session on Thursday, December 31, then the EGP 8,500 private-sector minimum wage from January 1.",
+  "close": {
+   "title": "Monday's close",
+   "groups": [
+    {
+     "name": "Egypt",
+     "rows": [
+      {
+       "label": "EGX30",
+       "value": "50,669.40",
+       "change": -0.09,
+       "lead": true
+      },
+      {
+       "label": "EGX70 EWI",
+       "value": "16,679.80",
+       "change": -0.22
+      },
+      {
+       "label": "USD/EGP (central bank, sell)",
+       "value": "53.96",
+       "change": 0.0
+      },
+      {
+       "label": "Gold 24K, per gram",
+       "value": "6,415",
+       "change": -0.31
+      }
+     ]
+    },
+    {
+     "name": "Global",
+     "rows": [
+      {
+       "label": "Brent, $ per barrel (March contract)",
+       "value": "88.35",
+       "change": 0.15
+      },
+      {
+       "label": "Gold, $ per ounce",
+       "value": "3,615.00",
+       "change": -0.87
+      },
+      {
+       "label": "Dollar index",
+       "value": "106.45",
+       "change": 0.31
+      },
+      {
+       "label": "Bitcoin, $",
+       "value": "48,615",
+       "change": 1.68
+      }
+     ]
+    }
+   ],
+   "note": "The EGX30 and EGX70 EWI are Monday's closes, December 28, against Sunday's (50,716.57 and 16,717.40); on Sunday, December 27, the EGX30 fell 0.09% and the EGX70 EWI rose 0.26% against Thursday, December 24. The dollar is the central bank's selling rate at Monday's close (53.82 buy, 53.96 sell). Gold 24K is Tuesday morning's retail price, against Monday's. Brent is the March contract on Tuesday morning; gold in dollars and the dollar index are Tuesday morning levels against Thursday's closes; Bitcoin is Tuesday morning's price, against Monday morning's."
+  },
+  "board": {
+   "horizon": "EGX sectors · next 1–4 weeks",
+   "helped": [
+    {
+     "name": "Banks: CIB, Banque du Caire",
+     "why": "Sunday's 91-day and 273-day bills drew EGP 295.5bn of bids and EGP 163.3bn was sold against a EGP 130bn target, at 24.96% and 26.25%, and banks took $791.6m of dollar bills at 4.8%: high yields locked in before 2027's expected cuts. CIB closed Monday at EGP 126.50.",
+     "confidence": "medium"
+    },
+    {
+     "name": "Ports: Alexandria Containers",
+     "why": "The board targets EGP 7.82bn of 2027 net profit on 1.12m TEU, after EGP 5.72bn in the first nine months of 2026; the stock closed Monday at EGP 29.07.",
+     "confidence": "medium"
+    }
+   ],
+   "hurt": [
+    {
+     "name": "Real estate: Talaat Moustafa, Palm Hills",
+     "why": "Rates held at 20% with bills near 26%, and the dearer dollar bills show funding costs not yet easing; Palm Hills fell 1.2% to EGP 11.02 on Monday and Talaat Moustafa closed at EGP 85.62.",
+     "confidence": "medium"
+    },
+    {
+     "name": "Fertilizers: Abu Qir",
+     "why": "Abu Qir budgets EGP 6.65bn of 2027 profit before tax, against EGP 12.97bn after tax in the first nine months of 2026, a cautious plan after this year's gas cuts; it closed Monday at EGP 69.81.",
+     "confidence": "low"
+    }
+   ]
+  },
+  "stocksNote": "<b>Edita rose 2.7% to EGP 22.75 on Monday, December 28</b>, a fifth straight gain, after shareholders approved canceling 11.0m treasury shares and an eight-year $25m IFC loan on December 27. Sidi Kerir's right to its EGP 0.50 dividend ended Monday, so it trades without it from today; Cleopatra rose 2.8% to EGP 13.38 and Juhayna gave back 1.7% after Sunday's 2.9% gain.",
+  "week": [
+   {
+    "day": "Tue, Dec 29",
+    "event": "Parliament debates the customs law article by article",
+    "impact": "low",
+    "why": "Approved in principle on December 28; customs relief helps importers and ports."
+   },
+   {
+    "day": "Thu, Dec 31",
+    "event": "Six-month and one-year T-bill auction (expected); the year's last session",
+    "impact": "medium",
+    "why": "The one-year cleared at 26.517% on December 24; year-end window dressing can move thin trade."
+   },
+   {
+    "day": "Thu, Dec 31",
+    "event": "Sidi Kerir pays its EGP 0.50 dividend",
+    "impact": "low",
+    "why": "The right ended with Monday's session."
+   },
+   {
+    "day": "Fri, Jan 1",
+    "event": "EGP 8,500 private-sector minimum wage and higher social insurance take effect",
+    "impact": "medium",
+    "why": "Raises labor costs for food, textile and retail companies while supporting spending."
+   },
+   {
+    "day": "Tue, Jan 5",
+    "event": "December PMI, 7:15am",
+    "impact": "medium",
+    "why": "The first read on private activity after December's rate hold."
+   },
+   {
+    "day": "Thu, Jan 7",
+    "event": "Coptic Christmas: EGX closed (expected)",
+    "impact": "low",
+    "why": "A one-day closure, not yet announced."
+   },
+   {
+    "day": "Sun, Jan 10",
+    "event": "December inflation (expected)",
+    "impact": "high",
+    "why": "Urban inflation was 14.3% in November; the first reading against the central bank's 7%-in-2027 goal."
+   },
+   {
+    "day": "Thu, Jan 14",
+    "event": "Palm Hills' extraordinary meeting to cancel 16.934m treasury shares",
+    "impact": "medium",
+    "why": "Cuts issued capital to EGP 5.686bn, about 0.6% fewer shares."
+   }
+  ],
+  "calls": [
+   {
+    "headline": "Dollar bills cost 4.8% as $5.7bn of IMF repayments loom",
+    "body": "The central bank sold $791.6m of one-year dollar-denominated bills on Monday, December 28, above its $750m target, from bids of $921.6m, at an average 4.8%, against about 3.5% on the $817m they replace and 4.6% at the December 1 sale (Economy Plus; Al-Shorouk). Egypt owes the IMF about $5.7bn from 2027 to 2030, about $2bn of it in 2027, now that its loan arrangement ended on December 15 (Daily News Egypt). The pound held at 53.96, within about 1% of its strongest in a year.",
+    "view": "Local banks still rolled the dollar debt over in full, so this is a cost, not a funding strain: each year of US 10-year yields near 5% and Fed hike talk adds to what Egypt pays for dollars, at the moment the IMF repayments start. The desk still sees the pound steady through January on bill demand and canal and remittance inflows, but with less room for it to strengthen.",
+    "wrong": "The dollar closes above EGP 55.50 by January 31, or a dollar bill auction falls short of its target.",
+    "confidence": "medium",
+    "affects": [
+     {
+      "kind": "sector",
+      "dir": "mixed",
+      "name": "Banks"
+     },
+     {
+      "kind": "stock",
+      "dir": "mixed",
+      "t": "COMI"
+     },
+     {
+      "kind": "market",
+      "dir": "mixed",
+      "name": "Pound"
+     },
+     {
+      "kind": "market",
+      "dir": "up",
+      "name": "T-bill yields"
+     }
+    ]
+   },
+   {
+    "headline": "EGX30 eases twice on thin trade as institutions sell",
+    "body": "The EGX30 fell 0.09% to 50,716.57 on Sunday, December 27, and 0.09% to 50,669.39 on Monday, on turnover of EGP 4.5bn and 4.155bn, near the year's lowest (Youm7; Arab Finance). On Monday institutions sold a net EGP 217.9m, Arab institutions EGP 104.5m of it, while Egyptian individuals bought EGP 194.3m; on Sunday foreign institutions bought EGP 51.0m. CIB fell 0.9% to EGP 126.50 on Monday and EFG Holding lost 2.0% on Sunday and 0.9% on Monday, to EGP 24.77.",
+    "view": "Two flat sessions with individuals taking the other side of institutional selling are year-end book-squaring, not a turn: the EGX30 is still up about 21% in 2026. The desk expects it to hold above 50,000 into January, but a move higher needs turnover back above EGP 6bn and lasting foreign buying.",
+    "wrong": "The EGX30 closes below 49,500 by January 15.",
+    "confidence": "medium",
+    "affects": [
+     {
+      "kind": "sector",
+      "dir": "down",
+      "name": "Banks"
+     },
+     {
+      "kind": "stock",
+      "dir": "down",
+      "t": "COMI",
+      "chg": -0.9
+     },
+     {
+      "kind": "sector",
+      "dir": "down",
+      "name": "Brokerage"
+     },
+     {
+      "kind": "stock",
+      "dir": "down",
+      "t": "HRHO",
+      "chg": -0.9
+     },
+     {
+      "kind": "market",
+      "dir": "mixed",
+      "name": "EGX30"
+     }
+    ],
+    "line": "The EGX30 slipped 0.09% on both Sunday and Monday on about EGP 4.2bn a day, as institutions sold a net EGP 217.9m on Monday."
+   },
+   {
+    "headline": "Alexandria Containers budgets EGP 7.82bn of profit for 2027",
+    "body": "The board approved a 2027 budget on December 27 targeting net profit of EGP 7.82bn, excluding compensation for the crane accident at Dekheila's berths 12 and 13, on revenue of about EGP 9.65bn and 1.12m TEU, 1.068m of it foreign trade and about 52,000 transit, with about EGP 2.49bn of investment projects (Youm7; Al Borsa News). Nine-month 2026 net profit was EGP 5.72bn. The stock closed Monday at EGP 29.07.",
+    "view": "The target is about 81% of revenue as profit, close to this year's pace, so it promises steady earnings rather than a jump; the upside is transit, which depends on Red Sea traffic returning. Supportive for the stock's dividend case over the coming weeks, not a re-rating.",
+    "wrong": "The stock closes below EGP 26 by January 31.",
+    "confidence": "medium",
+    "affects": [
+     {
+      "kind": "sector",
+      "dir": "up",
+      "name": "Shipping and ports"
+     },
+     {
+      "kind": "stock",
+      "dir": "up",
+      "t": "ALCN",
+      "chg": -0.1
+     }
+    ],
+    "line": "Alexandria Containers targets EGP 7.82bn of 2027 net profit on EGP 9.65bn of revenue and 1.12m TEU."
+   },
+   {
+    "headline": "Hormuz attacks and Iran's rebuff keep oil risk alive",
+    "body": "A drone killed one of 17 Indian crew on the MV Ocean Freedom off the UAE on Monday, December 28, and Iran said a US offer of direct talks lacked seriousness, ruling out negotiations until sanctions are lifted and the naval blockade ends (Indian Express; China Daily Asia). Brent's March contract rose to about $88.35 on Tuesday morning, as Reuters reported oil edging up on the Hormuz attacks.",
+    "view": "With talks off, the Gulf shipping premium stays in oil, which raises Egypt's fuel and LNG import bill and keeps Red Sea traffic, and so Suez revenue, slow to recover; it helps petrochemical margins at Sidi Kerir and Alexandria Mineral Oils. The desk still sees Brent below $100 through December 31.",
+    "wrong": "Brent settles above $100 by December 31.",
+    "confidence": "medium",
+    "affects": [
+     {
+      "kind": "sector",
+      "dir": "up",
+      "name": "Petrochemicals"
+     },
+     {
+      "kind": "stock",
+      "dir": "up",
+      "t": "SKPC"
+     },
+     {
+      "kind": "stock",
+      "dir": "up",
+      "t": "AMOC"
+     },
+     {
+      "kind": "market",
+      "dir": "up",
+      "name": "Brent"
+     },
+     {
+      "kind": "market",
+      "dir": "down",
+      "name": "Pound"
+     }
+    ],
+    "line": "A drone killed a sailor off the UAE and Iran rejected US talks, holding Brent near $88."
+   }
+  ],
+  "flows": {
+   "title": "Who bought and who sold",
+   "sub": "Net EGX equity flows, Mon, Dec 28, EGP bn · Youm7; Arab Finance agrees",
+   "confirmed": true,
+   "rows": [
+    {
+     "who": "Egyptian investors",
+     "net": 0.0931
+    },
+    {
+     "who": "Arab investors",
+     "net": -0.0845
+    },
+    {
+     "who": "Foreign investors",
+     "net": -0.0086
+    }
+   ],
+   "read": "Institutions sold a net EGP 217.9m on Monday (Arab EGP 104.5m, Egyptian 101.2m, foreign 12.2m), taken by Egyptian individuals (EGP 194.3m) on turnover of EGP 4.155bn, with Egyptians 90.53% of trading: year-end book-squaring. On Sunday, December 27, foreigners bought a net EGP 54.8m, mostly institutions, and Arabs EGP 16.4m, while Egyptians sold EGP 71.2m on EGP 4.5bn."
+  },
+  "views": [
+   {
+    "call": "The dollar stays below EGP 55.50 through January 31",
+    "status": "on track",
+    "note": "From 54.22. Monday: 53.96, as the central bank sold $791.6m of dollar bills at 4.8%. Wrong if it closes above EGP 55.50."
+   },
+   {
+    "call": "Palm Hills eases to EGP 10.20–10.80 by end of December",
+    "status": "open",
+    "note": "From EGP 11.47. Monday: EGP 11.02, down 1.2%; a 2.0% fall is still needed with three sessions left. Wrong if it closes above EGP 12.50."
+   },
+   {
+    "call": "Brent stays below $100 through December 31",
+    "status": "on track",
+    "note": "From $91.63. Tuesday morning: the March contract near $88.35 after new tanker attacks near Hormuz. Wrong if Brent settles above $100."
+   },
+   {
+    "call": "The desk's five cheapest Egyptian stocks beat its five dearest over three months",
+    "status": "on track",
+    "note": "Opened November 11, judged February 11."
+   }
+  ]
+ },
+ "global": {
+  "finding": "Wall Street slipped on Monday, December 28, as US jets struck Havana and a Financial Times report that OpenAI missed its fourth-quarter targets hit its suppliers: the S&P 500 lost 0.16% to 7,418.97 and the Nasdaq 0.38%, while chip stocks recovered from early losses and Broadcom rose 1.4%.",
+  "next": "The Fed's December minutes on Wednesday, then the year's last session on Thursday and the chip export law from January 1.",
+  "close": {
+   "title": "Monday's close",
+   "groups": [
+    {
+     "name": "USA",
+     "rows": [
+      {
+       "label": "S&P 500",
+       "value": "7,418.97",
+       "change": -0.16,
+       "lead": true
+      },
+      {
+       "label": "Nasdaq",
+       "value": "25,090.63",
+       "change": -0.38
+      },
+      {
+       "label": "Dow Jones",
+       "value": "50,481.92",
+       "change": -0.11
+      }
+     ]
+    },
+    {
+     "name": "Global",
+     "rows": [
+      {
+       "label": "Brent, $ per barrel (March contract)",
+       "value": "88.35",
+       "change": 0.15
+      },
+      {
+       "label": "Gold, $ per ounce",
+       "value": "3,615.00",
+       "change": -0.87
+      },
+      {
+       "label": "Dollar index",
+       "value": "106.45",
+       "change": 0.31
+      },
+      {
+       "label": "Bitcoin, $",
+       "value": "48,615",
+       "change": 1.68
+      }
+     ]
+    }
+   ],
+   "note": "Monday's closes, December 28, the first session after Christmas, against Thursday's (S&P 500 7,430.93; Nasdaq 25,187.15; Dow 50,539.15), which were the last desk's closes. Brent is the March contract and gold, the dollar index and Bitcoin are Tuesday morning levels."
+  },
+  "board": {
+   "horizon": "US sectors · next 1–4 weeks",
+   "helped": [
+    {
+     "name": "Banks: JPMorgan Chase",
+     "why": "A 10-year yield near 5.03% and about 85% odds of a January hike keep lending margins wide; JPMorgan closed Monday at $311.42 and trades without its $1.65 dividend on January 6.",
+     "confidence": "medium"
+    },
+    {
+     "name": "Energy: Exxon Mobil",
+     "why": "Tanker attacks near Hormuz and Iran's rejection of talks keep Brent near $88; Exxon rose 0.8% to $161.40 on Monday and is up 34% this year, energy being 2026's best sector (Reuters).",
+     "confidence": "medium"
+    }
+   ],
+   "hurt": [
+    {
+     "name": "AI infrastructure: Oracle, Microsoft",
+     "why": "The FT reported OpenAI missed its fourth-quarter targets and burned $13.5bn; Oracle, whose backlog leans on OpenAI, fell 1.9% to $117.71 and Microsoft 0.6% on Monday.",
+     "confidence": "medium"
+    },
+    {
+     "name": "Electric vehicles: Tesla",
+     "why": "Tesla fell 2.0% to $385.83 on Monday with other EV makers ahead of fourth-quarter delivery reports, with no company news; it is down 14% this year.",
+     "confidence": "low"
+    }
+   ]
+  },
+  "stocksNote": "<b>Oracle fell 1.9% to $117.71 on Monday, December 28</b>, after the FT reported OpenAI missed its fourth-quarter targets; Tesla lost 2.0% to $385.83 and Meta 1.1%, while Intel rose 2.4% to $58.44 and Broadcom 1.4% to $404.12, its highest since August.",
+  "week": [
+   {
+    "day": "Wed, Dec 30",
+    "event": "Fed minutes of the December meeting, 9pm Cairo",
+    "impact": "medium",
+    "why": "How many officials leaned to a January hike, about 85% priced."
+   },
+   {
+    "day": "Thu, Dec 31",
+    "event": "Jobless claims; China's December factory surveys; the year's last session",
+    "impact": "low",
+    "why": "Year-end flows can swing thin trade."
+   },
+   {
+    "day": "Fri, Jan 1",
+    "event": "New Year's Day: US markets closed; chip export law takes effect",
+    "impact": "medium",
+    "why": "Tighter limits on advanced chip sales to China; Nvidia's guidance already excludes China data-center sales."
+   },
+   {
+    "day": "Mon, Jan 4",
+    "event": "ISM manufacturing index (expected)",
+    "impact": "medium",
+    "why": "The first December survey; prices paid feed the hike debate."
+   },
+   {
+    "day": "Wed, Jan 6",
+    "event": "JPMorgan Chase trades without its $1.65 dividend",
+    "impact": "low",
+    "why": "A routine quarterly payout."
+   },
+   {
+    "day": "Fri, Jan 8",
+    "event": "December jobs report, 3:30pm Cairo; Oracle trades without its $0.50 dividend",
+    "impact": "high",
+    "why": "The last payrolls before the January 27 decision."
+   }
+  ],
+  "calls": [
+   {
+    "headline": "OpenAI's missed targets hit Oracle and AI suppliers",
+    "body": "Oracle fell 1.9% to $117.71 on Monday, December 28, and Cerebras 5.1% to $124.55 after the Financial Times reported that OpenAI fell short of its internal fourth-quarter targets and burned $13.5bn of cash in the quarter (TIKR; 24/7 Wall St.). OpenAI was 34% of Cerebras's third-quarter revenue (Yahoo Finance); S&P has estimated it at about half of Oracle's $638bn backlog. Microsoft lost 0.6% to $463.73.",
+    "view": "The AI build-out's weak spot is one customer's ability to pay: Oracle's backlog is only as good as OpenAI's funding, so any sign of slower OpenAI growth hits Oracle harder than the chipmakers, whose buyers are spread wider. The desk expects Oracle to lag the S&P 500 into its next results. Both outlets relay the one FT report; the view rests on the price reaction and the disclosed concentration, not on its figures.",
+    "wrong": "Oracle closes above $135 by January 31.",
+    "confidence": "medium",
+    "affects": [
+     {
+      "kind": "sector",
+      "dir": "down",
+      "name": "AI infrastructure"
+     },
+     {
+      "kind": "stock",
+      "dir": "down",
+      "t": "ORCL",
+      "chg": -1.9
+     },
+     {
+      "kind": "stock",
+      "dir": "down",
+      "name": "Cerebras",
+      "t": "CBRS",
+      "chg": -5.1
+     },
+     {
+      "kind": "stock",
+      "dir": "mixed",
+      "t": "MSFT"
+     },
+     {
+      "kind": "market",
+      "dir": "down",
+      "name": "Nasdaq"
+     }
+    ]
+   },
+   {
+    "headline": "Chips shrug off curbs becoming law; Broadcom hits August high",
+    "body": "Chip stocks fell early on Monday after President Trump said he would let the bill restricting China's access to advanced chips become law on January 1 without his signature, then closed modestly higher (Reuters; CBS News). Nvidia was unchanged at $141.85 after touching $137.71, Broadcom rose 1.4% to $404.12, its highest since August, and Intel 2.4% to $58.44. Nvidia is down about 24% this year.",
+    "view": "The recovery says much of the China hit is priced: Nvidia's guidance already leaves out China data-center sales. The desk no longer counts the law itself as a reason for further chip losses; the next test is the January results season and AI customers' spending.",
+    "wrong": "Nvidia closes below $130 by January 15.",
+    "confidence": "low",
+    "affects": [
+     {
+      "kind": "sector",
+      "dir": "mixed",
+      "name": "Semiconductors"
+     },
+     {
+      "kind": "stock",
+      "dir": "mixed",
+      "t": "NVDA",
+      "chg": 0.0
+     },
+     {
+      "kind": "stock",
+      "dir": "up",
+      "t": "AVGO",
+      "chg": 1.4
+     },
+     {
+      "kind": "stock",
+      "dir": "up",
+      "t": "INTC",
+      "chg": 2.4
+     }
+    ],
+    "line": "Chips recovered from early losses as the curbs law neared: Nvidia flat, Broadcom up 1.4%, Intel 2.4%."
+   },
+   {
+    "headline": "Cuba strikes barely dent stocks; Fed minutes next",
+    "body": "US F-35s struck a military facility and shipyard at the Port of Havana on Monday, December 28, and Cuba cut diplomatic ties, but the Dow closed down only 57 points, or 0.11%, after a steeper early fall (CBS News; Reuters). The 10-year yield stood near 5.03% and markets price about an 85% chance of a Fed rate rise in January, ahead of Wednesday's minutes of the December meeting.",
+    "view": "Investors treat Cuba as contained; the market's real risk is rates. Minutes that show broad support for a January hike would lift the dollar, now 106.45, and hurt rate-sensitive stocks; the desk expects them to confirm the hike leaning rather than soften it.",
+    "wrong": "Fed funds futures price less than a 50% chance of a January rise after the minutes.",
+    "confidence": "medium",
+    "affects": [
+     {
+      "kind": "sector",
+      "dir": "up",
+      "name": "Banks"
+     },
+     {
+      "kind": "stock",
+      "dir": "up",
+      "t": "JPM"
+     },
+     {
+      "kind": "market",
+      "dir": "mixed",
+      "name": "S&P 500"
+     },
+     {
+      "kind": "market",
+      "dir": "down",
+      "name": "Rate-cut odds"
+     }
+    ],
+    "line": "The Dow fell only 0.11% after the Havana strikes; about 85% odds of a January Fed hike."
+   }
+  ],
+  "views": [
+   {
+    "call": "The Nasdaq trails the Dow through December 31",
+    "status": "open",
+    "note": "From 24,186.78 against 50,760.79. Monday: the Nasdaq 25,090.63 (+3.7% since), the Dow 50,481.92 (-0.5%): the call is behind with three sessions left. Wrong if the Nasdaq does better than the Dow by December 31."
+   }
+  ]
+ },
+ "pages": {
+  "egx": {
+   "finding": "The EGX30 slipped 0.09% to 50,669.39 on Monday, December 28, after the same fall to 50,716.57 on Sunday, on turnover of EGP 4.2bn and 4.5bn, near the year's lowest, as individuals bought what institutions sold.",
+   "session": {
+    "turnover": 4.16,
+    "vs90": null,
+    "breadth": null
+   },
+   "outlook": {
+    "bull": {
+     "sectors": [
+      {
+       "name": "Banks",
+       "confidence": "medium",
+       "why": "Sunday's bills drew EGP 295.5bn of bids for a EGP 130bn target and EGP 163.3bn was sold at 24.96% to 26.25%, and banks took $791.6m of dollar bills at 4.8%: high yields locked in before 2027's expected cuts. CIB closed Monday at EGP 126.50."
+      },
+      {
+       "name": "Ports",
+       "confidence": "medium",
+       "why": "Alexandria Containers targets EGP 7.82bn of 2027 net profit on 1.12m TEU, after EGP 5.72bn in the first nine months of 2026."
+      }
+     ],
+     "stocks": []
+    },
+    "bear": {
+     "sectors": [
+      {
+       "name": "Real estate developers",
+       "confidence": "medium",
+       "why": "Rates held at 20% with bills near 26%, and the central bank's 7% goal is for 2027, so cuts are not near; Palm Hills fell 1.2% to EGP 11.02 on Monday and Talaat Moustafa closed at EGP 85.62."
+      },
+      {
+       "name": "Fertilizers",
+       "confidence": "low",
+       "why": "Abu Qir budgets EGP 6.65bn of 2027 profit before tax, against EGP 12.97bn after tax in the first nine months of 2026, a cautious plan after this year's gas cuts; it closed Monday at EGP 69.81."
+      }
+     ],
+     "stocks": [
+      {
+       "t": "PHDC",
+       "range": [
+        10.2,
+        10.8
+       ],
+       "dp": 1,
+       "by": "end of December",
+       "confidence": "low",
+       "why": "At EGP 11.02 on Monday, below its 200-day average. Nine-month attributable profit fell 4.7% to EGP 3.37bn as the gross margin dropped to 35.1% from 40.8%, and rates held at 20% with bills near 26% put a cut off until 2027; the treasury-share cancellation, voted on January 14, is about 0.6% of capital.",
+       "wrong": "it closes above EGP 12.50."
+      }
+     ]
+    }
+   },
+   "news": [
+    {
+     "headline": "Institutions sell a net EGP 218m as the EGX30 eases again",
+     "text": "The EGX30 slipped 0.09% to 50,669.39 on Monday, December 28, on EGP 4.155bn of turnover; institutions sold a net EGP 217.9m and Egyptian individuals bought EGP 194.3m.",
+     "source": "Youm7",
+     "url": "https://www.youm7.com/story/2026/12/28/أخبار-البورصة-اليوم-الإثنين-28-12-2026/7671882",
+     "impact": "mixed",
+     "affects": [
+      {
+       "kind": "market",
+       "dir": "mixed",
+       "name": "EGX30"
+      }
+     ]
+    },
+    {
+     "headline": "Edita cuts capital and ratifies a $25m IFC loan",
+     "text": "Shareholders approved on December 27 canceling 11.0m treasury shares, cutting issued capital to EGP 416.7m, and an eight-year $25m IFC loan for expansion in Egypt and Iraq.",
+     "source": "Pioneers",
+     "url": "https://pioneersmisr.com/126599/",
+     "impact": "bullish",
+     "affects": [
+      {
+       "kind": "stock",
+       "dir": "up",
+       "t": "EFID",
+       "chg": 2.7
+      }
+     ]
+    },
+    {
+     "headline": "Alexandria Containers targets EGP 7.82bn profit in 2027",
+     "text": "The board's 2027 budget targets net profit of EGP 7.82bn, excluding crane-accident compensation, on revenue of EGP 9.65bn and 1.12m TEU.",
+     "source": "Al Borsa News",
+     "url": "https://alborsaanews.com/2026/12/28/2016492",
+     "impact": "bullish",
+     "affects": [
+      {
+       "kind": "stock",
+       "dir": "up",
+       "t": "ALCN"
+      }
+     ]
+    },
+    {
+     "headline": "Sidi Kerir trades without its EGP 0.50 dividend from today",
+     "text": "The right ended with Monday's session; the net EGP 0.50 a share for 2025 is paid on December 31.",
+     "source": "Pioneers",
+     "url": "https://pioneersmisr.com/126601/",
+     "impact": "mixed",
+     "affects": [
+      {
+       "kind": "stock",
+       "dir": "mixed",
+       "t": "SKPC"
+      }
+     ]
+    },
+    {
+     "headline": "Five 2026 listings raised EGP 55.9bn, 82% from state sales",
+     "text": "Gourmet, Korra Energi, MNT-Halan, Banque du Caire and Misr Life Insurance listed this year; the state's Banque du Caire and Misr Life offerings raised most of the money.",
+     "source": "EnterpriseAM",
+     "url": "https://enterpriseam.com/egypt/2026/12/29/egxs-busiest-ipo-year-in-a-while-five-listings-egp-55-9-bn-82-of-it-the-states/",
+     "impact": "mixed",
+     "affects": [
+      {
+       "kind": "market",
+       "dir": "mixed",
+       "name": "EGX30"
+      },
+      {
+       "kind": "stock",
+       "dir": "mixed",
+       "t": "BQDC"
+      }
+     ]
+    }
+   ]
+  },
+  "egp": {
+   "finding": "The central bank's dollar rate held at 53.96 on Monday, December 28, as it sold $791.6m of one-year dollar bills at 4.8%, about 1.3 points more than the bills they replace, after Sunday's pound bills drew EGP 295.5bn of bids for EGP 130bn.",
+   "rates": [
+    {
+     "label": "Dollar, central bank (Monday close)",
+     "value": "53.82 buy / 53.96 sell"
+    },
+    {
+     "label": "Euro (central bank, Monday)",
+     "value": "57.63"
+    },
+    {
+     "label": "91-day / 273-day T-bill (December 27 auction)",
+     "value": "24.96% / 26.25%; EGP 163.3bn sold against EGP 130bn"
+    },
+    {
+     "label": "182-day / 364-day T-bill (December 24 auction)",
+     "value": "25.806% / 26.517%; EGP 259.55bn sold against EGP 130bn"
+    },
+    {
+     "label": "One-year dollar T-bill (December 28)",
+     "value": "$791.6m sold at 4.8% against a $750m target, from $921.6m of bids"
+    },
+    {
+     "label": "Urban inflation, November",
+     "value": "14.3%, from 12.7% in October; core 14.3%, from 13.1%"
+    },
+    {
+     "label": "Overnight deposit / lending",
+     "value": "20% / 21%, held December 17"
+    }
+   ],
+   "drivers": [
+    {
+     "name": "Bill demand",
+     "confidence": "high",
+     "why": "Sunday's 91-day and 273-day bills drew EGP 295.5bn of bids for EGP 130bn and yields eased to 24.96% and 26.25% (Amwal Al Ghad)."
+    },
+    {
+     "name": "Dearer dollar funding",
+     "confidence": "medium",
+     "why": "One-year dollar bills cleared at 4.8% on December 28, against 3.5% on those maturing and 4.6% on December 1 (Economy Plus)."
+    },
+    {
+     "name": "IMF repayments",
+     "confidence": "medium",
+     "why": "About $5.7bn is due to the IMF from 2027 to 2030, about $2bn in 2027, with no new loan sought (Daily News Egypt)."
+    },
+    {
+     "name": "A 7% inflation goal for 2027",
+     "confidence": "high",
+     "why": "The central bank's goal keeps real yields high until cuts begin, with a flexible exchange rate."
+    },
+    {
+     "name": "US yields and the Fed",
+     "confidence": "medium",
+     "why": "The 10-year near 5.03% and about 85% odds of a January hike narrow the carry over Egyptian bills."
+    },
+    {
+     "name": "Gulf shipping",
+     "confidence": "medium",
+     "why": "A drone killed a sailor on a tanker off the UAE on December 28 and Iran rejected US talks, keeping Red Sea and Suez traffic at risk."
+    }
+   ],
+   "view": {
+    "headline": "Bill demand holds the dollar below EGP 55.50 as dollar debt gets dearer",
+    "confidence": "medium",
+    "body": "The pound held at 53.96, within about 1% of its strongest in a year, as banks bid EGP 295.5bn for EGP 130bn of bills on Sunday and rolled over the dollar bills in full on Monday. The cost is rising: 4.8% on dollar bills against 3.5%, and about $2bn due to the IMF in 2027. With US yields near 5% and a January Fed hike priced, the desk sees the pound steady, not stronger, into January.",
+    "wrong": "The dollar closes above EGP 55.50 by January 31.",
+    "affects": [
+     {
+      "kind": "sector",
+      "dir": "up",
+      "name": "Banks"
+     },
+     {
+      "kind": "sector",
+      "dir": "up",
+      "name": "Importers"
+     },
+     {
+      "kind": "market",
+      "dir": "mixed",
+      "name": "Pound"
+     },
+     {
+      "kind": "market",
+      "dir": "mixed",
+      "name": "T-bill yields"
+     }
+    ]
+   },
+   "news": [
+    {
+     "headline": "Dollar bills sell $791.6m at 4.8%, up from 3.5%",
+     "text": "The central bank sold $791.6m of one-year dollar bills on December 28 against a $750m target, from $921.6m of bids; the yield was 20 basis points above December 1's.",
+     "source": "Economy Plus",
+     "url": "https://economyplusme.com/ar/news/35145",
+     "impact": "mixed",
+     "affects": [
+      {
+       "kind": "market",
+       "dir": "mixed",
+       "name": "Pound"
+      },
+      {
+       "kind": "market",
+       "dir": "up",
+       "name": "T-bill yields"
+      }
+     ]
+    },
+    {
+     "headline": "Egypt owes the IMF about $5.7bn from 2027 to 2030",
+     "text": "The IMF's schedule shows SDR 4.29bn due, SDR 1.52bn or about $2bn of it in 2027, after the loan arrangement ended on December 15.",
+     "source": "Daily News Egypt",
+     "url": "https://dailynewsegypt.com/2026/12/28/egypt-post-imf-growth-plan-begins-with-5-7bn-due-to-fund-by-2030/",
+     "impact": "bearish",
+     "affects": [
+      {
+       "kind": "market",
+       "dir": "down",
+       "name": "Pound"
+      }
+     ]
+    },
+    {
+     "headline": "Pound bills draw EGP 295.5bn for EGP 130bn; yields ease",
+     "text": "The central bank sold EGP 163.3bn of 91-day and 273-day bills on December 27; average yields eased to 24.96% and 26.25% from 25.16% and 26.33%.",
+     "source": "Amwal Al Ghad",
+     "url": "https://amwalalghad.com/2026/12/27/البنك-المركزي-يبيع-أذون-خزانة-بـ163-3-مليا/",
+     "impact": "bullish",
+     "affects": [
+      {
+       "kind": "market",
+       "dir": "up",
+       "name": "Pound"
+      },
+      {
+       "kind": "market",
+       "dir": "down",
+       "name": "T-bill yields"
+      }
+     ]
+    },
+    {
+     "headline": "NBE lifts its three-year certificate to 22%",
+     "text": "National Bank of Egypt raised its step-down Platinum certificate to 22% in the first year, 17.25% in the second and 13% in the third, from 21%, 16.25% and 12%.",
+     "source": "Bankygate",
+     "url": "https://www.bankygate.com/204594",
+     "impact": "mixed",
+     "affects": [
+      {
+       "kind": "sector",
+       "dir": "mixed",
+       "name": "Banks"
+      }
+     ]
+    },
+    {
+     "headline": "Parliament backs customs law changes in principle",
+     "text": "Parliament approved amendments to the 2020 customs law in principle on December 28, with the article-by-article debate set for December 29.",
+     "source": "Maspero",
+     "url": "https://www.maspero.eg/egypt/2026/12/28/1017907/النواب-يوافق-مبدئيا-على-تعديل-بعض-أحكام-قانون-الجمارك",
+     "impact": "bullish",
+     "affects": [
+      {
+       "kind": "sector",
+       "dir": "up",
+       "name": "Importers"
+      }
+     ]
+    }
+   ]
+  },
+  "us": {
+   "finding": "The S&P 500 lost 0.16% to 7,418.97 on Monday, December 28, the first session after Christmas, as the Havana strikes and an FT report on OpenAI's missed targets weighed; the Nasdaq fell 0.38% and the Dow 0.11%.",
+   "rates": [
+    {
+     "label": "Fed odds",
+     "value": "About 85% chance of a quarter-point rise on January 27"
+    },
+    {
+     "label": "Fed minutes",
+     "value": "Wednesday, December 30, 9pm Cairo"
+    },
+    {
+     "label": "Dollar index",
+     "value": "106.45 on Tuesday morning, within 0.1% of its 52-week high"
+    }
+   ],
+   "afterBell": [],
+   "outlook": {
+    "bull": {
+     "sectors": [
+      {
+       "name": "Banks",
+       "confidence": "medium",
+       "why": "A 10-year near 5.03% and about 85% odds of a January hike keep lending margins wide; JPMorgan closed Monday at $311.42."
+      },
+      {
+       "name": "Energy",
+       "confidence": "medium",
+       "why": "Tanker attacks near Hormuz and Iran's rejection of talks keep Brent near $88; Exxon rose 0.8% to $161.40 and is up 34% this year."
+      }
+     ],
+     "stocks": []
+    },
+    "bear": {
+     "sectors": [
+      {
+       "name": "AI infrastructure",
+       "confidence": "medium",
+       "why": "The FT reported OpenAI missed its fourth-quarter targets and burned $13.5bn of cash; Oracle fell 1.9% to $117.71 and Cerebras 5.1%."
+      },
+      {
+       "name": "Housing",
+       "confidence": "medium",
+       "why": "New home sales fell 11.1% in November to a 562,000 annual rate, with the 10-year near 5.03% and a January hike about 85% priced."
+      }
+     ],
+     "stocks": []
+    }
+   },
+   "news": [
+    {
+     "headline": "Stocks dip on Cuba strikes; chips recover, Broadcom up 1.4%",
+     "text": "The S&P 500 fell 0.16% and the Nasdaq 0.38% on Monday after US strikes on Cuba; chipmakers recovered from early losses, Nvidia ending little changed.",
+     "source": "CBS News",
+     "url": "https://www.cbsnews.com/news/stock-market-today-cuba-strikes-chip-stocks/",
+     "impact": "mixed",
+     "affects": [
+      {
+       "kind": "market",
+       "dir": "down",
+       "name": "S&P 500"
+      },
+      {
+       "kind": "stock",
+       "dir": "up",
+       "t": "AVGO",
+       "chg": 1.4
+      },
+      {
+       "kind": "stock",
+       "dir": "mixed",
+       "t": "NVDA"
+      }
+     ]
+    },
+    {
+     "headline": "OpenAI report sends Oracle down 1.9%, Cerebras 5.1%",
+     "text": "The FT reported OpenAI missed its internal fourth-quarter targets and burned $13.5bn of cash; OpenAI was 34% of Cerebras's third-quarter revenue.",
+     "source": "Yahoo Finance",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/why-cerebras-systems-cbrs-getting-025759400.html",
+     "impact": "bearish",
+     "affects": [
+      {
+       "kind": "sector",
+       "dir": "down",
+       "name": "AI infrastructure"
+      },
+      {
+       "kind": "stock",
+       "dir": "down",
+       "t": "ORCL",
+       "chg": -1.9
+      },
+      {
+       "kind": "stock",
+       "dir": "down",
+       "name": "Cerebras",
+       "t": "CBRS",
+       "chg": -5.1
+      }
+     ]
+    },
+    {
+     "headline": "Chip curbs become law January 1 without Trump's signature",
+     "text": "Trump said he would let the bill limiting China's access to advanced chips become law; chip stocks fell early on Monday, then closed modestly higher.",
+     "source": "Reuters (via WIXX)",
+     "url": "https://wixx.com/2026/12/28/us-stock-futures-fall-as-cuba-strikes-looming-chip-curbs-sap-risk-appetite/",
+     "impact": "mixed",
+     "affects": [
+      {
+       "kind": "sector",
+       "dir": "mixed",
+       "name": "Semiconductors"
+      },
+      {
+       "kind": "stock",
+       "dir": "mixed",
+       "t": "NVDA"
+      }
+     ]
+    },
+    {
+     "headline": "Exxon sells its 70% of a block off Crete to Helleniq",
+     "text": "Helleniq agreed on December 24 to take Exxon's 70% of the block southwest of Crete, giving it full ownership; no price was given.",
+     "source": "eKathimerini",
+     "url": "https://www.ekathimerini.com/economy/energy/1325711/why-exxonmobil-left-crete/",
+     "impact": "mixed",
+     "affects": [
+      {
+       "kind": "stock",
+       "dir": "mixed",
+       "t": "XOM"
+      }
+     ]
+    }
+   ]
+  },
+  "global": {
+   "finding": "Gold is on course for its worst year since 2013 at about $3,615 an ounce, down about 17% in 2026, with the dollar index at 106.45, within 0.1% of its 52-week high; Brent's March contract is near $88.35 after new tanker attacks near Hormuz.",
+   "notes": {
+    "brent": "Egypt imports fuel and LNG: the March contract, now the benchmark, near $88.35 on Tuesday morning after new tanker attacks near Hormuz; about 45% higher this year.",
+    "gold_usd": "Sets the base for Egyptian gold: about $3,615 on Tuesday morning after dipping to about $3,590 on Monday, down about 17% this year; the 24K gram is EGP 6,415.",
+    "dxy": "106.45 on Tuesday morning, within 0.1% of its 52-week high and up about 8% this year.",
+    "btc": "A gauge of risk appetite: about $48,600 on Tuesday morning, down about 45% this year and heading for a second annual loss."
+   },
+   "news": [
+    {
+     "headline": "Gold heads for its worst year since 2013",
+     "text": "Spot gold dipped below $3,600 on Monday after the strikes on Cuba as the dollar gained, and is down about 17% in 2026.",
+     "source": "FinanceFeeds",
+     "url": "https://financefeeds.com/gold-price-falls-below-3600-after-the-us-strike-on-cuba-as-the-dollar-gains/",
+     "impact": "bearish",
+     "affects": [
+      {
+       "kind": "market",
+       "dir": "down",
+       "name": "Gold"
+      }
+     ]
+    },
+    {
+     "headline": "Oil edges up as Hormuz attacks stoke supply worries",
+     "text": "Brent rose on Tuesday as attacks on shipping near Hormuz kept supply risks in focus; US strategic reserves fell to their lowest since 1982.",
+     "source": "Reuters (via Yahoo Finance)",
+     "url": "https://finance.yahoo.com/energy/articles/oil-edges-hormuz-attacks-stoke-014404443.html",
+     "impact": "bullish",
+     "affects": [
+      {
+       "kind": "market",
+       "dir": "up",
+       "name": "Brent"
+      }
+     ]
+    },
+    {
+     "headline": "Iran rebuffs a US offer of direct talks",
+     "text": "Iran said the US message lacked seriousness and ruled out negotiations until sanctions are lifted and the naval blockade ends.",
+     "source": "China Daily Asia",
+     "url": "https://www.chinadailyasia.com/article/644917",
+     "impact": "bullish",
+     "affects": [
+      {
+       "kind": "market",
+       "dir": "up",
+       "name": "Brent"
+      }
+     ]
+    },
+    {
+     "headline": "Asian chip stocks rebound; Nikkei up 1.4%",
+     "text": "Japan's Nikkei rose 1.4% to 60,755.81 on Tuesday, South Korea's Kospi 1.9% and Taiwan's Taiex 2.4%, led by chipmakers.",
+     "source": "AP (via Seattle PI)",
+     "url": "https://www.seattlepi.com/news/world/asian-shares-advance-despite-losses-in-u-s-a22600757",
+     "impact": "bullish",
+     "affects": [
+      {
+       "kind": "market",
+       "dir": "up",
+       "name": "Asian stocks"
+      }
+     ]
+    },
+    {
+     "headline": "Bitcoin heads for back-to-back yearly losses",
+     "text": "Bitcoin traded near $48,600 on Tuesday, about 45% lower this year after more than $7bn of spot fund outflows.",
+     "source": "Gulf News",
+     "url": "https://gulfnews.com/business/markets/bitcoin-heads-for-first-back-to-back-yearly-losses-as-50000-proves-elusive-1.500798983",
+     "impact": "bearish",
+     "affects": [
+      {
+       "kind": "market",
+       "dir": "down",
+       "name": "Bitcoin"
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

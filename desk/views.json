@@ -62,6 +62,13 @@
      "source": "EnterpriseAM",
      "url": "https://enterpriseam.com/egypt/2026/12/27/suez-canal-raises-temporary-surcharges-on-12-vessel-classes-from-15-march-2027/",
      "effect": "supports"
+    },
+    {
+     "date": "2026-12-29",
+     "text": "The central bank sold $791.6m of one-year dollar bills at 4.8% on December 28, above its $750m target, a full rollover at a higher cost; the pound held at 53.96.",
+     "source": "Economy Plus",
+     "url": "https://economyplusme.com/ar/news/35145",
+     "effect": "supports"
     }
    ]
   },
@@ -155,6 +162,13 @@
      "source": "Al Jazeera",
      "url": "https://www.aljazeera.com/news/2026/12/24/saudi-forces-down-missile-drones-as-houthis-claim-hits-on-energy-sites",
      "effect": "neutral"
+    },
+    {
+     "date": "2026-12-29",
+     "text": "Iran rejected a US offer of direct talks and a drone killed a sailor off the UAE; Brent's March contract edged up to about $88.35, still well below $100.",
+     "source": "Reuters (via Yahoo Finance)",
+     "url": "https://finance.yahoo.com/energy/articles/oil-edges-hormuz-attacks-stoke-014404443.html",
+     "effect": "against"
     }
    ]
   },
@@ -241,6 +255,13 @@
      "text": "The Dow rose 0.86% and the Nasdaq 0.63% on Thursday as the chip index fell 0.9%, but the Nasdaq is still 4.1% up since the call against the Dow's 0.4% fall, with four sessions left.",
      "source": "MLQ",
      "url": "https://mlq.ai/news/sp-500-hits-highest-close-since-nov-13-as-dow-gains-09-on-christmas-eve/",
+     "effect": "supports"
+    },
+    {
+     "date": "2026-12-29",
+     "text": "An FT report that OpenAI missed its fourth-quarter targets hit AI stocks: the Nasdaq fell 0.38% on December 28 against 0.11% for the Dow, too little to close a gap of about four points with three sessions left.",
+     "source": "CBS News",
+     "url": "https://www.cbsnews.com/news/stock-market-today-cuba-strikes-chip-stocks/",
      "effect": "supports"
     }
    ]

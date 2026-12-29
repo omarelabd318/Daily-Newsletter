@@ -1,1 +1,3446 @@
-{"egx":{"gainers":[{"t":"MHOT","name":"Misr Hotels","ar":null,"price":16.03,"pct":6.23,"turnover":23033907.75},{"t":"GIHD","name":"Gharbia Islamic Housing Development","ar":null,"price":52.85,"pct":4.49,"turnover":27099735.95},{"t":"RUBX","name":"Rubex International for Plastic & Acrylic Manufacturing","ar":null,"price":7.26,"pct":4.46,"turnover":61945870.14},{"t":"RAYA","name":"Raya Holding for Financial Investments","ar":null,"price":6.14,"pct":4.24,"turnover":82656913.32},{"t":"PHGC","name":"Premium Healthcare Group","ar":null,"price":0.08,"pct":3.9,"turnover":23210604.8},{"t":"IRON","name":"Egyptian Iron & Steel","ar":null,"price":24.13,"pct":3.3,"turnover":8611273.1},{"t":"OFH","name":"O B Financial Holding","ar":null,"price":0.731,"pct":2.96,"turnover":69855686.03},{"t":"TWSA","name":"Tawasoa Factoring","ar":null,"price":8.69,"pct":2.96,"turnover":17084400.96},{"t":"CIRA","name":"Cairo For Investment And Real Estate Developments -CIRA Education","ar":null,"price":38.25,"pct":2.91,"turnover":9496786.5},{"t":"CLHO","name":"Cleopatra Hospital Company","ar":null,"price":13.38,"pct":2.76,"turnover":49957481.34}],"losers":[{"t":"MOSC","name":"Misr Oils & Soap","ar":null,"price":255.87,"pct":-4.39,"turnover":2066917.86},{"t":"SNFC","name":"Sharkia National Food","ar":null,"price":13.09,"pct":-3.54,"turnover":27019710.41},{"t":"HALN","name":"MNT-Halan","ar":null,"price":18.51,"pct":-3.54,"turnover":23938742.37},{"t":"KABO","name":"El Nasr Clothing & Textiles","ar":null,"price":8.79,"pct":-3.51,"turnover":22481901.72},{"t":"UEFM","name":"Upper Egypt Flour Mills","ar":null,"price":393,"pct":-3.5,"turnover":2002335},{"t":"ICID","name":"International Company for Investment & Development","ar":null,"price":21.3,"pct":-3.49,"turnover":32511808.8},{"t":"CRST","name":"Creast mark For Contracting","ar":null,"price":0.776,"pct":-3.24,"turnover":103822609.07},{"t":"LCSW","name":"Lecico Egypt","ar":null,"price":30.15,"pct":-3.05,"turnover":25645288.5},{"t":"FAIT","name":"Faisal Islamic Bank of Egypt","ar":null,"price":46.7,"pct":-2.89,"turnover":2863317.1},{"t":"SMFR","name":"Samad Misr-EGYFERT","ar":null,"price":202.23,"pct":-2.77,"turnover":1007509.86}],"count":187,"active":[{"t":"CCAP","name":"QALA For Financial Investments","ar":null,"price":5.82,"pct":-1.02,"turnover":403688120.4},{"t":"COSG","name":"Cairo Oils & Soap","ar":null,"price":1.8,"pct":2.27,"turnover":149078561.4},{"t":"COMI","name":"Commercial International Bank - Egypt (CIB)","ar":null,"price":126.5,"pct":-0.87,"turnover":132724306},{"t":"ARAB","name":"Arab Developers Holding","ar":null,"price":0.284,"pct":0.35,"turnover":126047819.4},{"t":"ACAMD","name":"Arab Co. for Asset Management & Development","ar":null,"price":1.66,"pct":2.47,"turnover":123843390.32},{"t":"ORAS","name":"Orascom Construction Plc","ar":null,"price":740.8,"pct":0.38,"turnover":118275387.2},{"t":"CRST","name":"Creast mark For Contracting","ar":null,"price":0.776,"pct":-3.24,"turnover":103822609.07},{"t":"OIH","name":"Orascom Investment Holding","ar":null,"price":1.56,"pct":2.63,"turnover":102168115.92},{"t":"MPCI","name":"Memphis Pharmaceutical & Chemical Industries","ar":null,"price":294.8,"pct":-0.74,"turnover":96524300.4},{"t":"ETEL","name":"Telecom Egypt","ar":null,"price":143.51,"pct":0.34,"turnover":88346765.14}],"session":"2026-12-28","basis":"All EGX stocks that traded at least EGP 1m (187 on the day)","breadth":{"up":96,"down":138,"flat":16},"breadthSource":"TradingView","missed":[{"t":"SAIB","name":"Societe Arabe Internationale de Banque","ar":null,"price":3.03,"pct":19.76,"session":"2026-12-27"},{"t":"ICID","name":"International Company for Investment & Development","ar":null,"price":22.07,"pct":17.33,"session":"2026-12-27"},{"t":"SNFC","name":"Sharkia National Food","ar":null,"price":13.57,"pct":10.06,"session":"2026-12-27"},{"t":"COSG","name":"Cairo Oils & Soap","ar":null,"price":1.76,"pct":8.64,"session":"2026-12-27"},{"t":"DOMT","name":"Arabian Food Industries","ar":null,"price":23.5,"pct":6.96,"session":"2026-12-27"}],"why_log":{"CRST":{"why":"No company news found.","source":"Youm7","url":"https://www.youm7.com/story/2026/12/22/أخبار-البورصة-اليوم-الثلاثاء-22-12-2026/7665032","session":"2026-12-22"},"MPCI":{"why":"No company news found.","source":"Egypt Today","url":"https://www.egypttoday.com/Article/3/151132/EGX-closes-Monday-s-session-in-red","session":"2026-12-14"},"GTWL":{"why":"No company news found.","source":"Youlyou","url":"https://www.youlyou.com/116384","session":"2026-12-13"},"CPME":{"why":"No company news found.","session":"2026-11-29"},"MFPC":{"why":"Gave back Wednesday's gain after it said the merger study with Abu Qir is at an early stage.","source":"Al Borsa","url":"https://alborsaanews.com/2026/12/03/2010980","session":"2026-12-03"},"MOIN":{"why":"No company news found; trading was halted for 10 minutes after the move passed 5%.","source":"Youm7","url":"https://www.youm7.com/story/2026/12/24/7667480","session":"2026-12-24"},"ELWA":{"why":"No company news found.","session":"2026-12-10"},"BIOC":{"why":"No company news found.","source":"Masrawy","url":"https://www.masrawy.com/news/news_economy/details/2026/12/9/3091549/","session":"2026-12-09"},"INFI":{"why":"No company news found.","source":"Youlyou","url":"https://www.youlyou.com/116384","session":"2026-12-13"},"ATLC":{"why":"No company news found.","source":"Amwal Alghad","url":"https://en.amwalalghad.com/egx-closes-mostly-red-on-8-december/","session":"2026-12-08"},"CCRS":{"why":"No company news found.","source":"Youlyou","url":"https://www.youlyou.com/116384","session":"2026-12-13"},"ADRI":{"why":"No company news found.","source":"Masrawy","url":"https://www.masrawy.com/news/news_economy/details/2026/12/9/3091549/","session":"2026-12-09"},"HBCO":{"why":"No company news found.","source":"Masrawy","url":"https://www.masrawy.com/news/news_economy/details/2026/12/9/3091549/","session":"2026-12-09"},"UNIT":{"why":"No company news found.","session":"2026-11-29"},"VERT":{"why":"No company news found.","source":"Egypt Today","url":"https://www.egypttoday.com/Article/3/151132/EGX-closes-Monday-s-session-in-red","session":"2026-12-14"},"ICFC":{"why":"No company news found.","session":"2026-12-07"},"AMII":{"why":"No company news found.","source":"Business Today Egypt","url":"https://www.businesstodayegypt.com/Article/3/8211/EGX30-rises-0-22-as-market-cap-loses-EGP-10B","session":"2026-12-21"},"COPR":{"why":"No company news found.","source":"Amwal Alghad","url":"https://en.amwalalghad.com/egx-closes-mostly-red-on-8-december/","session":"2026-12-08"},"UBEE":{"why":"No company news found.","session":"2026-12-03"},"AREH":{"why":"No company news found.","source":"Youm7","url":"https://www.youm7.com/story/2026/12/23/أخبار-البورصة-اليوم-الأربعاء-23-12-2026/7666334","session":"2026-12-23"},"AJWA":{"why":"No company news found.","session":"2026-11-29"},"OBRI":{"why":"No company news found.","session":"2026-11-29"},"ISMA":{"why":"No company news found.","session":"2026-11-29"},"WATP":{"why":"No company news found.","session":"2026-12-01"},"SDTI":{"why":"No company news found.","session":"2026-12-01"},"SCTS":{"why":"No company news found.","session":"2026-12-01"},"KABO":{"why":"No company news found.","source":"Youm7","url":"https://www.youm7.com/story/2026/12/22/أخبار-البورصة-اليوم-الثلاثاء-22-12-2026/7665032","session":"2026-12-22"},"ALUM":{"why":"Reported nine-month profit of EGP 11.42m on November 29, against a EGP 6.60m loss a year earlier (unaudited).","source":"ad-hoc-news.de","url":"https://www.ad-hoc-news.de/boerse/news/nebenwerte/arab-aluminum-stock-nine-month-profit-reaches-egp-11-42-million/70567708","session":"2026-12-01"},"MEPA":{"why":"No company news found.","source":"Youm7","url":"https://www.youm7.com/story/2026/12/23/أخبار-البورصة-اليوم-الأربعاء-23-12-2026/7666334","session":"2026-12-23"},"IEEC":{"why":"No company news found.","session":"2026-12-02"},"CSAG":{"why":"No company news found.","session":"2026-12-02"},"MBEG":{"why":"No company news found.","source":"Egypt Today","url":"https://www.egypttoday.com/Article/3/151132/EGX-closes-Monday-s-session-in-red","session":"2026-12-14"},"ACAMD":{"why":"No company news found.","session":"2026-12-03"},"TANM":{"why":"No company news found.","source":"Youm7","url":"https://www.youm7.com/story/2026/12/22/أخبار-البورصة-اليوم-الثلاثاء-22-12-2026/7665032","session":"2026-12-22"},"LKGP":{"why":"No company news found.","session":"2026-12-17"},"EBSC":{"why":"No company news found.","source":"Amwal Alghad","url":"https://en.amwalalghad.com/egx-closes-mostly-red-on-8-december/","session":"2026-12-08"},"NCCW":{"why":"No company news found.","source":"Amwal Alghad","url":"https://en.amwalalghad.com/egx-closes-mostly-red-on-8-december/","session":"2026-12-08"},"GIHD":{"why":"No company news found.","session":"2026-12-10"},"EPCO":{"why":"No company news found.","session":"2026-12-10"},"MTIE":{"why":"No company news found.","session":"2026-12-10"},"GOUR":{"why":"No company news found.","session":"2026-12-10"},"RUBX":{"why":"No company news found.","source":"Mubasher","url":"https://www.mubasher.info/news/21594578/","session":"2026-12-23"},"EASB":{"why":"No company news found.","source":"Mubasher","url":"https://www.mubasher.info/news/21587245/","session":"2026-12-21"},"TWSA":{"why":"No company news found.","source":"Business Today Egypt","url":"https://www.businesstodayegypt.com/Article/3/8211/EGX30-rises-0-22-as-market-cap-loses-EGP-10B","session":"2026-12-21"},"RREI":{"why":"No company news found.","source":"Al Osboa","url":"https://www.elaosboa.com/3058008/","session":"2026-12-17"},"LCSW":{"why":"No company news found.","source":"Al Osboa","url":"https://www.elaosboa.com/3058008/","session":"2026-12-17"},"MPRC":{"why":"Distribution date for a bonus issue of 0.1865 new shares for each share, per an EGX notice.","source":"ad-hoc-news","url":"https://www.ad-hoc-news.de/boerse/news/nebenwerte/egyptian-media-production-city-stock-reaches-bonus-share-date/70669628","session":"2026-12-13"},"CCAP":{"why":"Led the blue chips with 8.47% to EGP 5.76; no company news found.","source":"Youlyou","url":"https://www.youlyou.com/116384","session":"2026-12-13"},"SCFM":{"why":"No company news found.","source":"Youlyou","url":"https://www.youlyou.com/116384","session":"2026-12-13"},"CPCI":{"why":"No company news found.","source":"Youlyou","url":"https://www.youlyou.com/116384","session":"2026-12-13"},"MLIC":{"why":"No company news found.","source":"Egypt Today","url":"https://www.egypttoday.com/Article/3/151132/EGX-closes-Monday-s-session-in-red","session":"2026-12-14"},"OFH":{"why":"No company news found.","source":"Youm7","url":"https://www.youm7.com/story/2026/12/23/أخبار-البورصة-اليوم-الأربعاء-23-12-2026/7666334","session":"2026-12-23"},"FNAR":{"why":"No company news found.","source":"Business Today Egypt","url":"https://www.businesstodayegypt.com/Article/3/8211/EGX30-rises-0-22-as-market-cap-loses-EGP-10B","session":"2026-12-21"},"RKAZ":{"why":"No company news found.","source":"Business Today Egypt","url":"https://www.businesstodayegypt.com/Article/3/8211/EGX30-rises-0-22-as-market-cap-loses-EGP-10B","session":"2026-12-21"},"ARAB":{"why":"Disclosed it has spent EGP 711.6m of its EGP 1bn rights proceeds; no source ties the move to it.","source":"Mubasher","url":"https://www.mubasher.info/news/21593505/","session":"2026-12-21"},"EGREF":{"why":"No company news found.","source":"Business Today Egypt","url":"https://www.businesstodayegypt.com/Article/3/8211/EGX30-rises-0-22-as-market-cap-loses-EGP-10B","session":"2026-12-21"},"UEFM":{"why":"No company news found.","source":"Business Today Egypt","url":"https://www.businesstodayegypt.com/Article/3/8211/EGX30-rises-0-22-as-market-cap-loses-EGP-10B","session":"2026-12-21"},"ARCC":{"why":"First session without its EGP 4.25 dividend, paid December 23; the fall was smaller than the payout.","source":"Mubasher","url":"https://www.mubasher.info/news/21593794/","session":"2026-12-21"},"BONY":{"why":"No company news found.","source":"Youm7","url":"https://www.youm7.com/story/2026/12/23/أخبار-البورصة-اليوم-الأربعاء-23-12-2026/7666334","session":"2026-12-23"},"ATQA":{"why":"Received the industrial authority's letter for a 500,000-ton billet license, with a EGP 725.3m fee.","source":"EnterpriseAM","url":"https://enterpriseam.com/egypt/2026/12/24/titan-egypt-to-burn-suez-canal-ship-waste/","session":"2026-12-23"},"COSG":{"why":"An insider bought 15.4m shares on the day, after 7.1m on December 21, the EGX's insider report showed.","source":"Youm7","url":"https://www.youm7.com/story/2026/12/22/أخبار-البورصة-اليوم-الثلاثاء-22-12-2026/7665032","session":"2026-12-22"},"SUGR":{"why":"No company news found.","source":"Youm7","url":"https://www.youm7.com/story/2026/12/22/أخبار-البورصة-اليوم-الثلاثاء-22-12-2026/7665032","session":"2026-12-22"},"EGTS":{"why":"No company news found.","source":"Youm7","url":"https://www.youm7.com/story/2026/12/22/أخبار-البورصة-اليوم-الثلاثاء-22-12-2026/7665032","session":"2026-12-22"},"SAIB":{"why":"No company news found; trading was halted for 10 minutes after the move passed 5%.","source":"Youm7","url":"https://www.youm7.com/story/2026/12/24/7667480","session":"2026-12-24"},"INEG":{"why":"No company news found; trading was halted for 10 minutes after the move passed 5%.","source":"Youm7","url":"https://www.youm7.com/story/2026/12/24/7667480","session":"2026-12-24"},"AMER":{"why":"Its tourism arm ANC applied to list on the EGX's main market.","source":"Sada El-Arab","url":"https://www.sada-elarab.com/833772","session":"2026-12-24"}},"week":{"gainers":[{"t":"COSG","name":"Cairo Oils & Soap","price":1.81,"pct":34.07},{"t":"KABO","name":"El Nasr Clothing & Textiles","price":8.8,"pct":16.71},{"t":"AREH","name":"Egyptian Real Estate Group","price":1.15,"pct":13.86},{"t":"OFH","name":"O B Financial Holding","price":0.731,"pct":13.33},{"t":"ICID","name":"International Company for Investment & Development","price":21.32,"pct":11.33},{"t":"AMER","name":"Amer Group Holding","price":3.86,"pct":11.24},{"t":"BONY","name":"Bonyan for Development and Trade","price":4.07,"pct":10.6},{"t":"SUGR","name":"Delta Sugar","price":58.5,"pct":10.38},{"t":"TWSA","name":"Tawasoa Factoring","price":8.78,"pct":9.75},{"t":"MLIC","name":"Misr Life Insurance","price":11.4,"pct":9.72}],"losers":[{"t":"CRST","name":"Creast mark For Contracting","price":0.778,"pct":-15.98},{"t":"RTVC","name":"Remco for Touristic Villages Construction","price":2.56,"pct":-13.51},{"t":"UEFM","name":"Upper Egypt Flour Mills","price":394.38,"pct":-9.7},{"t":"GTWL","name":"Golden Textiles & Clothes Wool","price":38.59,"pct":-7.15},{"t":"RUBX","name":"Rubex International for Plastic & Acrylic Manufacturing","price":7.3,"pct":-6.89},{"t":"LCSW","name":"Lecico Egypt","price":30.22,"pct":-6.35},{"t":"MOSC","name":"Misr Oils & Soap","price":261,"pct":-6.19},{"t":"EPPK","name":"El Ahram Co. for Printing & Packing","price":9.78,"pct":-4.96},{"t":"NIPH","name":"El-Nile Co. for Pharmaceuticals & Chemical Industries","price":213.9,"pct":-4.89},{"t":"SCEM","name":"Sinai Cement","price":80.05,"pct":-3.87}],"count":201,"basis":"Past week, TradingView","note":"EGX stocks trading at least EGP 1m a day on average (201)"},"month":{"gainers":[{"t":"TWSA","name":"Tawasoa Factoring","price":8.78,"pct":43.7},{"t":"COSG","name":"Cairo Oils & Soap","price":1.81,"pct":35.07},{"t":"MMAT","name":"Marsa Marsa Alam for Tourism Development","price":6.05,"pct":28.72},{"t":"ICID","name":"International Company for Investment & Development","price":21.32,"pct":25.12},{"t":"TANM","name":"Tanmiya for Real Estate Investment","price":6.18,"pct":20.23},{"t":"SUGR","name":"Delta Sugar","price":58.5,"pct":17.87},{"t":"KABO","name":"El Nasr Clothing & Textiles","price":8.8,"pct":17.33},{"t":"GIHD","name":"Gharbia Islamic Housing Development","price":53.51,"pct":16.33},{"t":"MPCO","name":"Mansourah Poultry","price":2.17,"pct":16.04},{"t":"SNFC","name":"Sharkia National Food","price":13,"pct":15.25}],"losers":[{"t":"CRST","name":"Creast mark For Contracting","price":0.778,"pct":-44.03},{"t":"LCSW","name":"Lecico Egypt","price":30.22,"pct":-30.27},{"t":"LUTS","name":"Lotus For Agricultural Investments And Development","price":0.505,"pct":-24.29},{"t":"NIPH","name":"El-Nile Co. for Pharmaceuticals & Chemical Industries","price":213.9,"pct":-22.5},{"t":"HBCO","name":"Heibco for Commercial Investments & Real Estate Development","price":8.39,"pct":-20.92},{"t":"UEFM","name":"Upper Egypt Flour Mills","price":394.38,"pct":-17.16},{"t":"SCEM","name":"Sinai Cement","price":80.05,"pct":-17.07},{"t":"MOIN","name":"Mohandes Insurance","price":26.2,"pct":-16.59},{"t":"BIOC","name":"GlaxoSmithKline","price":312.78,"pct":-16.21},{"t":"ARCC","name":"Arabian Cement","price":55.59,"pct":-15.75}],"count":200,"basis":"Past month, TradingView","note":"EGX stocks trading at least EGP 1m a day on average (200)"},"heat":{"session":"2026-12-28","rows":[{"t":"ABUK","name":"Abou Kir Fertilizers & Chemical Industries Co.","sector":"Basic materials","cap":89605798455,"price":69.81,"vol":234736.0,"d1":-0.48,"w1":1.17,"m1":-4.9},{"t":"ADIB","name":"Abu Dhabi Islamic Bank-Egypt","sector":"Banks","cap":68639997482,"price":45.56,"vol":604561.0,"d1":-0.26,"w1":-0.46,"m1":-1.83},{"t":"ALCN","name":"Alexandria Containers & Goods","sector":"Industrials","cap":87299548020,"price":29.07,"vol":158236.0,"d1":-0.1,"w1":-0.58,"m1":-6.68},{"t":"AMOC","name":"Alexandria Mineral Oils Co.","sector":"Energy","cap":14206500000,"price":11.23,"vol":3637195.0,"d1":-0.35,"w1":3.31,"m1":-6.03},{"t":"BTFH","name":"Beltone Holding","sector":"Financial services","cap":21972119704,"price":2.04,"vol":22161026.0,"d1":-0.49,"w1":-1.45,"m1":-7.27},{"t":"CCAP","name":"QALA For Financial Investments","sector":"Financial services","cap":21993811987,"price":5.82,"vol":69362220.0,"d1":-1.02,"w1":0.69,"m1":6.12},{"t":"CLHO","name":"Cleopatra Hospital Company","sector":"Healthcare","cap":18920122511,"price":13.38,"vol":3733743.0,"d1":2.76,"w1":8.96,"m1":-8.98},{"t":"COMI","name":"Commercial International Bank - Egypt (CIB) S.A.E.","sector":"Banks","cap":435006434143,"price":126.5,"vol":1049204.0,"d1":-0.87,"w1":0.01,"m1":1.1},{"t":"EAST","name":"Eastern Company","sector":"Consumer","cap":99000000000,"price":32.41,"vol":2463831.0,"d1":0.09,"w1":-3.25,"m1":-4.4},{"t":"EFID","name":"Edita Food Industries SAE","sector":"Consumer","cap":46373066539,"price":22.75,"vol":987178.0,"d1":2.71,"w1":6.86,"m1":8.33},{"t":"EFIH","name":"e-finance for Digital and Financial Investments S.A.E.","sector":"Technology","cap":86850489831,"price":24.94,"vol":1392461.0,"d1":1.84,"w1":3.87,"m1":1.38},{"t":"EGAL","name":"Egypt Aluminum","sector":"Basic materials","cap":114010881042,"price":279.52,"vol":46776.0,"d1":0.16,"w1":0.19,"m1":-6.67},{"t":"EMFD","name":"Emaar Misr for Development SAE","sector":"Real estate","cap":65090808727,"price":11.88,"vol":1500620.0,"d1":-0.34,"w1":-1.41,"m1":-4.96},{"t":"ETEL","name":"Telecom Egypt","sector":"Telecom","cap":247269339685,"price":143.51,"vol":615614.0,"d1":0.34,"w1":-1.6,"m1":4.75},{"t":"FWRY","name":"Fawry For Banking Technology And Electronic Payment","sector":"Technology","cap":61249285457,"price":17.8,"vol":1569850.0,"d1":0.34,"w1":-0.67,"m1":3.19},{"t":"GBCO","name":"GB Corp","sector":"Consumer","cap":20353125000,"price":19.15,"vol":2743634.0,"d1":1.0,"w1":3.46,"m1":-12.52},{"t":"HELI","name":"Heliopolis Housing","sector":"Real estate","cap":25393321212,"price":6.44,"vol":8680661.0,"d1":2.71,"w1":7.15,"m1":-1.98},{"t":"HRHO","name":"EFG Holding S.A.E.","sector":"Financial services","cap":36629629339,"price":24.77,"vol":1351530.0,"d1":-0.92,"w1":-0.52,"m1":-7.64},{"t":"ISPH","name":"Ibnsina Pharma","sector":"Healthcare","cap":10628799744,"price":9.55,"vol":742295.0,"d1":-0.62,"w1":1.6,"m1":-5.82},{"t":"JUFO","name":"Juhayna Food Industries","sector":"Consumer","cap":29727808353,"price":20.45,"vol":732173.0,"d1":-1.68,"w1":3.44,"m1":-7.76},{"t":"MCQE","name":"Misr Cement Co. (Qena)","sector":"Basic materials","cap":15827519531,"price":168.79,"vol":65252.0,"d1":1.39,"w1":2.3,"m1":-4.97},{"t":"MFPC","name":"Misr Fertilizers Production Company MOPCO","sector":"Basic materials","cap":104084808187,"price":35.78,"vol":404955.0,"d1":-0.42,"w1":1.36,"m1":-2.75},{"t":"ORAS","name":"Orascom Construction Plc","sector":"Industrials","cap":86757556620,"price":740.8,"vol":159659.0,"d1":0.38,"w1":3.18,"m1":-5.03},{"t":"ORHD","name":"Orascom Development Egypt (S.A.E)","sector":"Real estate","cap":37340834523,"price":10.15,"vol":4012248.0,"d1":-0.49,"w1":1.2,"m1":-6.71},{"t":"PHDC","name":"Palm Hills Development Co.","sector":"Real estate","cap":31973842821,"price":11.02,"vol":3266302.0,"d1":-1.17,"w1":-0.54,"m1":-0.81},{"t":"RAYA","name":"Raya Holding for Financial Investments SAE","sector":"Technology","cap":25430909483,"price":6.14,"vol":13462038.0,"d1":4.24,"w1":6.78,"m1":-0.97},{"t":"RMDA","name":"Tenth of Ramadan Pharmaceutical Industries & Diagnostic-Rameda","sector":"Healthcare","cap":10062445657,"price":4.96,"vol":1776320.0,"d1":0.2,"w1":0.61,"m1":-2.36},{"t":"SKPC","name":"Sidi Kerir Petrochemicals","sector":"Basic materials","cap":16443000000,"price":14.59,"vol":1509048.0,"d1":-0.75,"w1":0.62,"m1":-2.73},{"t":"SWDY","name":"El Sewedy Electric Company","sector":"Industrials","cap":237447086004,"price":110.37,"vol":349204.0,"d1":-0.57,"w1":0.34,"m1":-5.18},{"t":"TMGH","name":"Talaat Moustafa Group Holding","sector":"Real estate","cap":175258612710,"price":85.62,"vol":1006769.0,"d1":-0.21,"w1":0.74,"m1":5.7},{"t":"VLMRA","name":"Valmore Holding","sector":"Financial services","cap":28547290159,"price":24.3,"vol":251385.0,"d1":-0.61,"w1":0.41,"m1":-6.54}],"basis":"EGX30 members, sized by market value, coloured by change; TradingView"}},"note":"Biggest gainers and losers of the last finished session across the whole market. Written by fetch_movers.py.","us":{"gainers":[{"t":"DLTR","name":"Dollar Tree","price":153.58,"pct":4.256,"cap":27387802548,"turnover":389647818},{"t":"BSP","name":"Bending Spoons S.p.A","price":43.015,"pct":4.153,"cap":27123326771,"turnover":106174871},{"t":"LRCX","name":"Lam Research","price":185.93,"pct":3.843,"cap":223664075034,"turnover":1757647607},{"t":"GFS","name":"GlobalFoundries","price":39.03,"pct":3.638,"cap":20665963992,"turnover":129694270},{"t":"DG","name":"Dollar General","price":144.42,"pct":3.519,"cap":30467419444,"turnover":334198278},{"t":"TER","name":"Teradyne","price":228.06,"pct":3.499,"cap":34402090907,"turnover":590507320},{"t":"TXRH","name":"Texas Roadhouse","price":184.15,"pct":3.461,"cap":11680660650,"turnover":175065328},{"t":"HSY","name":"Hershey","price":180.25,"pct":3.153,"cap":35119361514,"turnover":306119116},{"t":"LULU","name":"lululemon athletica inc","price":99.08,"pct":3.015,"cap":10871573653,"turnover":313324548},{"t":"NXT","name":"Nextpower","price":77.11,"pct":2.848,"cap":11289400207,"turnover":121912221}],"losers":[{"t":"MAAS","name":"Maase","price":20.33,"pct":-16.337,"cap":10745954871,"turnover":5339187},{"t":"QNT","name":"Quantinuum","price":59.36,"pct":-7.279,"cap":17017542916.999998,"turnover":165706645},{"t":"MRNA","name":"Moderna","price":234.82,"pct":-6.394,"cap":101503217203,"turnover":2072565231},{"t":"CBRS","name":"Cerebras Systems","price":124.55,"pct":-5.148,"cap":30107787743,"turnover":814327205},{"t":"ASTS","name":"AST SpaceMobile","price":26.5,"pct":-4.779,"cap":11156760157,"turnover":406061752},{"t":"IONQ","name":"IonQ","price":29.57,"pct":-4.674,"cap":14358596656,"turnover":694036967},{"t":"EXE","name":"Expand Energy","price":82.36,"pct":-4.388,"cap":19894664819,"turnover":230442786},{"t":"RKLB","name":"Rocket Lab","price":54.205,"pct":-3.96,"cap":38067893754,"turnover":691844433},{"t":"STLA","name":"Stellantis","price":3.1,"pct":-3.727,"cap":11782883342.884941,"turnover":324550594},{"t":"HOOD","name":"Robinhood Markets","price":73.83,"pct":-3.666,"cap":69013647767,"turnover":845589904}],"count":847,"active":[{"t":"NVDA","name":"NVIDIA","price":141.85,"pct":0.014,"cap":3403920043945,"turnover":20123540604},{"t":"MU","name":"Micron Technology","price":746.26,"pct":-1.832,"cap":859512742278,"turnover":18160368442},{"t":"ANT","name":"Anthropic, PBC","price":154.16,"pct":-1.84,"cap":2099231211478.9998,"turnover":14832236624},{"t":"SPCX","name":"Space Exploration Technologies","price":154.47,"pct":-0.438,"cap":2107101920161,"turnover":9697822777},{"t":"TSLA","name":"Tesla","price":385.83,"pct":-1.954,"cap":1555489307023,"turnover":8474027889},{"t":"AAPL","name":"Apple","price":343.76,"pct":-0.553,"cap":5023339422849,"turnover":7905733697},{"t":"AMD","name":"Advanced Micro Devices","price":484.13,"pct":0.63,"cap":789046000550,"turnover":7162099640},{"t":"SNDK","name":"Sandisk","price":87.7,"pct":0.274,"cap":99557013057,"turnover":6441035818},{"t":"AVGO","name":"Broadcom","price":404.12,"pct":1.441,"cap":1905840606328,"turnover":6437446917},{"t":"META","name":"Meta Platforms","price":729.11,"pct":-1.056,"cap":1883668507704,"turnover":6351265544}],"session":"2026-12-28","basis":"US companies worth $10bn or more (847)","missed":[],"why_log":{"TEM":{"why":"No company news found.","source":"CNN","url":"https://www.cnn.com/2026/12/17/investing/dow-nvidia-lutnick-stocks","session":"2026-12-17"},"CBRS":{"why":"Chip selloff after Congress passed the chip export bill.","source":"MLQ","url":"https://mlq.ai/news/chip-stocks-sink-56-as-export-bill-nears-trump-amd-and-lam-drop-7/","session":"2026-12-22"},"MTZ":{"why":"No company news found.","session":"2026-12-01"},"SNDK":{"why":"A Bernstein note warned that NAND memory prices are peaking.","source":"Gotrade","url":"https://www.heygotrade.com/en/news/sandisk-sndk-stock-news-december-8-2026/","session":"2026-12-07"},"ALAB":{"why":"Gave back part of a 29% five-session rally as AI chip stocks lagged on the chip export bill.","source":"Kalkine","url":"https://kalkine.com/news/technology/astera-labs-nasdaqalab-stock-trading-down-9-today-despite-record-revenue-as-chip-export-bill-hits-ai-names","session":"2026-12-21"},"CRDO":{"why":"Chip-stock rebound: the semiconductor index rose 8.7% and Credo led the move into a bull market.","source":"TradingView","url":"https://www.tradingview.com/news/stocktwits:7dbde97db094b:0-chip-stocks-enter-bull-market-crdo-lscc-cohr-mrvl-lead-year-end-rebound/","session":"2026-12-17"},"IONQ":{"why":"Fell in the export-control selloff after a 28% week, as it filed to register about 3.45m shares for resale.","source":"AD HOC NEWS","url":"https://www.ad-hoc-news.de/boerse/news/unternehmensnachrichten/ionq-s-overseas-ambitions-meet-a-double-dose-of-sector-pressure/70698830","session":"2026-12-22"},"SITM":{"why":"Rose with the chip rebound; no company news found.","source":"Kalkine","url":"https://kalkine.com/news/technology/sitime-nasdaqsitm-soars-with-the-chip-pack","session":"2026-12-17"},"QXO":{"why":"No company news found.","source":"Beinsure","url":"https://beinsure.com/news/sp-500-and-nasdaq-composite-recorded-strongest-three-day-gains-since-april-2025/","session":"2026-12-14"},"COHR":{"why":"Chip selloff after Congress passed the chip export bill; the chip index fell 4.6%.","source":"MLQ","url":"https://mlq.ai/news/chip-stocks-sink-56-as-export-bill-nears-trump-amd-and-lam-drop-7/","session":"2026-12-22"},"CHTR":{"why":"Its CEO saw no material impact from Starlink and $2bn more Cox-deal savings at a UBS conference.","source":"The Wall Street Republic","url":"https://thewallstreetrepublic.substack.com/p/charter-communications-jumps-1148","session":"2026-12-08"},"QNT":{"why":"JPMorgan set July 1, 2027 to prepare systems for post-quantum encryption, Reuters reported.","source":"Tokenpost","url":"https://www.tokenpost.com/news/investing/78622","session":"2026-12-18"},"PS":{"why":"No company news found.","session":"2026-12-01"},"ASTS":{"why":"No company announcement; satellite names slipped as SpaceX rose.","source":"MarketBeat","url":"https://www.marketbeat.com/instant-alerts/price-ast-spacemobile-nasdaq-asts-stock-price-down-52-whats-next-2026-12-23/","session":"2026-12-23"},"CRWV":{"why":"Altimeter's Brad Gerstner disclosed buying back into CoreWeave and Nvidia after the selloff.","source":"Tekedia","url":"https://www.tekedia.com/altimeters-brad-gerstner-returns-to-nvidia-and-coreweave-after-steep-ai-stock-sell-off/","session":"2026-12-23"},"NBIS":{"why":"Cantor Fitzgerald cut it to Neutral, target $125 from $182, on data-center delays.","source":"TIKR","url":"https://www.tikr.com/blog/nebius-sinks-6-on-cantor-downgrade-over-capacity-delays-analyst-calls-2027-a-stock-picking-year","session":"2026-12-21"},"BE":{"why":"No company news found.","session":"2026-12-07"},"MU":{"why":"Fell after a record $63.6bn quarter and a $36bn larger buyback; the guidance beat was thinner.","source":"24/7 Wall St.","url":"https://247wallst.com/investing/2026/12/18/david-teppers-biggest-holding-was-micron-as-of-september-today-its-sliding-7-despite-a-record-quarter-and-a-36-billion-buyback/","session":"2026-12-18"},"SMMT":{"why":"No company news found.","source":"Unusual Whales","url":"https://unusualwhales.com/news/stock-market-close-software-cable-stocks-fed-2026-12-08","session":"2026-12-08"},"AVGO":{"why":"Chips rebounded 4.2% two days after results that guided revenue to about $38.7bn.","source":"Reuters (via Yahoo Finance)","url":"https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-inch-lower-104628627.html","session":"2026-12-11"},"DELL":{"why":"Fell a second day after Nscale's financing pause raised worries over AI-server credit.","source":"MarketBeat","url":"https://www.marketbeat.com/instant-alerts/price-dell-technologies-nyse-dell-shares-down-89-heres-why-2026-12-11/","session":"2026-12-11"},"SAIL":{"why":"Fiscal Q3 revenue rose 17% to $329m, with AI-driven attacks lifting demand.","source":"The Wall Street Republic","url":"https://thewallstreetrepublic.substack.com/p/charter-communications-jumps-1148","session":"2026-12-08"},"RBRK":{"why":"No company news found.","source":"MarketBeat","url":"https://www.marketbeat.com/instant-alerts/price-rubrik-nyse-rbrk-stock-price-up-94-heres-why-2026-12-18/","session":"2026-12-18"},"NTSK":{"why":"No company news found.","source":"MarketBeat","url":"https://www.marketbeat.com/instant-alerts/price-netskope-nasdaq-ntsk-shares-gap-down-on-insider-selling-2026-12-09/","session":"2026-12-09"},"CLS":{"why":"No company news found.","session":"2026-12-04"},"WSO.B":{"why":"No company news found.","source":"Livemint","url":"https://www.livemint.com/market/stock-market-news/micron-shares-crash-6-after-q1-results-but-us-stock-market-rally-extends-to-3rd-day-how-nvidia-amd-performed-11797668605959.html","session":"2026-12-18"},"BSP":{"why":"No company news found; its post-IPO lock-up ends December 28.","source":"MarketBeat","url":"https://www.marketbeat.com/instant-alerts/lockup-bending-spoons-spas-lock-up-period-will-end-on-december-28th-nasdaq-bsp-2026-12-21/","session":"2026-12-21"},"ANT":{"why":"Rebounded from an 11% two-day fall after joining the Nasdaq-100; Jefferies reiterated Buy.","source":"Stocks Down Under","url":"https://stocksdownunder.com/anthropic-stock-surges-ai-stock-rally/","session":"2026-12-23"},"BIP":{"why":"No company news found.","session":"2026-12-01"},"CAH":{"why":"No company news found.","session":"2026-12-01"},"CPRT":{"why":"No company news found.","session":"2026-12-01"},"UHS":{"why":"No company news found.","session":"2026-12-01"},"CACI":{"why":"First-quarter revenue rose 8.2% and it raised fiscal 2027 guidance.","source":"Kalkine","url":"https://kalkine.com/news/industrials/caci-international-nysecaci-climbs-7-with-340-billion-backlog-and-raised-fiscal-2027-guidance-in-view","session":"2026-12-02"},"SN":{"why":"Joined the S&P 500 before the open.","source":"Quiver Quantitative","url":"https://www.quiverquant.com/news/SharkNinja+rises+as+S&P+500+addition+appears+to+lift+shares","session":"2026-12-02"},"GH":{"why":"No company news found.","session":"2026-12-02"},"MDB":{"why":"Revenue growth slowed to 24% despite a beat and a raised outlook.","source":"TradingView","url":"https://www.tradingview.com/news/stocktwits:b148e0306094b:0-mongodb-s-unexpected-softness-in-new-customers-signals-wider-software-pressure-citi-says/","session":"2026-12-02"},"SWKS":{"why":"No company news found.","session":"2026-12-02"},"F":{"why":"No company news found.","session":"2026-12-02"},"NTAP":{"why":"No company news found.","session":"2026-12-02"},"BIIB":{"why":"Litifilimab met its main goal in a Phase 3 cutaneous lupus trial and won an FDA breakthrough designation.","source":"Yahoo Finance","url":"https://finance.yahoo.com/healthcare/articles/biogen-stock-gets-fda-breakthrough-002022468.html","session":"2026-12-03"},"FFIV":{"why":"Agreed after the close to buy Zenity for about $700m and raised its 2027 revenue growth outlook; no reason found for the session's gain itself.","source":"Benzinga (via TradingView)","url":"https://www.tradingview.com/news/benzinga:cdd16fdba094b:0-f5-is-trending-after-hours-here-s-what-s-going-on-with-ffiv-stock/","session":"2026-12-03"},"DXCM":{"why":"Medicare contractors proposed narrower-than-expected glucose-monitor coverage; Baird downgraded it to Neutral.","source":"TIKR","url":"https://www.tikr.com/blog/dexcom-sinks-15-as-medicare-proposes-narrower-than-expected-glucose-monitor-coverage","session":"2026-12-03"},"MSTR":{"why":"Rose with bitcoin, back above $49,000; Strategy holds 855,000 bitcoin.","source":"Bitcoin.com News","url":"https://news.bitcoin.com/featured/strategy-hits-855k-btc-after-14-7b-buying-spree-yet-shares-carry-less-bitcoin/","session":"2026-12-25"},"HRL":{"why":"Fourth-quarter EPS missed and 2027 guidance of $1.32–$1.42 came in far below the $1.57 expected.","source":"Zacks (via Yahoo Finance)","url":"https://finance.yahoo.com/markets/stocks/articles/hormel-foods-q4-earnings-miss-150300884.html","session":"2026-12-03"},"COIN":{"why":"No company news found; it rose with Bitcoin from a 52-week low.","session":"2026-12-07"},"CRCL":{"why":"Crypto stocks fell as bitcoin hit a two-year low on the quantum-encryption warning.","source":"MLQ.ai","url":"https://mlq.ai/news/us-stock-futures-fall-1-as-encryption-fears-sink-crypto-stocks-and-lift-cyber-names/","session":"2026-12-03"},"S":{"why":"Raised its full-year sales and earnings forecasts.","source":"Motley Fool (via Yahoo Finance)","url":"https://finance.yahoo.com/markets/stocks/articles/heres-why-sentinelone-stock-surged-000506782.html","session":"2026-12-04"},"DOCU":{"why":"Third-quarter beat and raised full-year revenue guidance.","source":"Yahoo Finance","url":"https://finance.yahoo.com/markets/stocks/article/docusign-stock-soars-15-to-highest-level-in-18-months-why-one-analyst-thinks-its-a-buy-215523800.html","session":"2026-12-04"},"FTNT":{"why":"Wedbush raised its target to $170 and Mizuho to $140 as cybersecurity rebounded.","source":"The Wall Street Republic","url":"https://thewallstreetrepublic.substack.com/p/charter-communications-jumps-1148","session":"2026-12-08"},"AKAM":{"why":"No company news found.","session":"2026-12-04"},"ULTA":{"why":"Raised its full-year revenue and earnings targets with third-quarter results.","source":"Motley Fool","url":"https://www.fool.com/investing/2026/12/04/here-is-why-ulta-beauty-stock-popped-on-friday/","session":"2026-12-04"},"MOD":{"why":"Samsung Electronics agreed to buy it for $14.5bn to expand in data-center cooling.","source":"Yahoo Finance","url":"https://finance.yahoo.com/markets/stocks/articles/modexus-solutions-mod-soars-23-003820907.html","session":"2026-12-09"},"RBLX":{"why":"Oppenheimer raised its price target to $84 from $55 on higher engagement.","source":"FXLeaders","url":"https://www.fxleaders.com/news/2026/12/21/roblox-stock-rblx-approaches-100-as-engagement-accelerates-oppenheimer-raises-target/","session":"2026-12-21"},"DASH":{"why":"Its Wing drone deliveries expand to seven more US cities.","source":"Financial-News (citing Axios)","url":"https://www.financial-news.co.uk/doordash-wing-drone-delivery-partnership-expands-to-seven-cities/","session":"2026-12-07"},"TSLA":{"why":"Ended merger talks with SpaceX over valuation.","source":"Reuters (via Yahoo Finance)","url":"https://finance.yahoo.com/news/factbox-tesla-spacex-end-merger-143811620.html","session":"2026-12-07"},"CHWY":{"why":"Fiscal Q3 sales rose 8.3% to $3.38bn and EPS of $0.39 beat the $0.19 expected; Petco fell 21%.","source":"MarketBeat","url":"https://www.marketbeat.com/instant-alerts/options-chewy-sees-unusually-high-options-volume-nyse-chwy-2026-12-09/","session":"2026-12-09"},"FROG":{"why":"No company news found; insiders' share sales were reported.","source":"GuruFocus","url":"https://www.gurufocus.com/news/9249063/jfrog-frog-ceo-ben-shlomi-sells-55683-shares-as-stock-trades-well-above-gf-value","session":"2026-12-09"},"RIVN":{"why":"No company news; investors pointed to its autonomy plans and the year-end rally.","source":"The Motley Fool","url":"https://www.fool.com/coverage/stock-market-today/2026/12/21/stock-market-today-dec-21-rivian-jumps-amid-autonomy-and-santa-claus-rally-optimism/","session":"2026-12-21"},"FRHC":{"why":"No company news found.","session":"2026-12-10"},"APP":{"why":"No company news; rose with an ad-tech rebound (Trade Desk +6%, Unity +5%).","source":"TIKR","url":"https://www.tikr.com/blog/applovin-soars-9-trade-desk-up-6-as-zacks-sees-ai-stocks-showing-encouraging-signs-of-life","session":"2026-12-18"},"AZO":{"why":"Fell despite fiscal Q1 EPS of $37.51 beating forecasts.","source":"Kalkine","url":"https://kalkine.com/news/general-news/how-light-trading-volume-shaped-tuesdays-wall-street-rebound","session":"2026-12-08"},"JKHY":{"why":"Executives flagged margin pressure at an investor conference.","source":"Kalkine","url":"https://kalkine.com/news/general-news/how-light-trading-volume-shaped-tuesdays-wall-street-rebound","session":"2026-12-08"},"PRAX":{"why":"No company news found.","source":"Unusual Whales","url":"https://unusualwhales.com/news/stock-market-close-software-cable-stocks-fed-2026-12-08","session":"2026-12-08"},"TOL":{"why":"Missed estimates and dragged other homebuilders lower.","source":"Kalkine","url":"https://kalkine.com/news/general-news/how-light-trading-volume-shaped-tuesdays-wall-street-rebound","session":"2026-12-08"},"UAL":{"why":"Airlines rallied as Brent fell 6% to a four-month low; no company news.","source":"TIKR","url":"https://www.tikr.com/blog/latam-airlines-soars-10-united-up-10-as-sinking-oil-prices-lift-airline-stocks","session":"2026-12-11"},"SHOP":{"why":"Named one of JPMorgan's top picks for 2027.","source":"Yahoo Finance","url":"https://finance.yahoo.com/markets/stocks/articles/shopify-shop-just-scored-major-021909517.html","session":"2026-12-11"},"LSCC":{"why":"Rose with the 4.2% chip rebound; no company news.","source":"Reuters (via Yahoo Finance)","url":"https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-inch-lower-104628627.html","session":"2026-12-11"},"GME":{"why":"No company news found.","source":"TIKR","url":"https://www.tikr.com/blog/thats-the-amc-playbook-gamestop-is-down-16-in-a-month-on-a-600-million-share-plan-time-to-buy","session":"2026-12-21"},"PFG":{"why":"Disclosed a cybersecurity incident that locked customers out of retirement accounts.","source":"MarketBeat","url":"https://www.marketbeat.com/instant-alerts/options-stock-traders-purchase-large-volume-of-principal-financial-group-put-options-nasdaq-pfg-2026-12-12/","session":"2026-12-11"},"PR":{"why":"Crude fell 6% and energy shares sold off; no company news.","source":"Quiver Quantitative","url":"https://www.quiverquant.com/news/Permian+Resources+slides+as+crude+tumbles+and+energy+stocks+weaken","session":"2026-12-11"},"APA":{"why":"Crude fell 6% and the energy sector 4.9%; no company news.","source":"Quiver Quantitative","url":"https://www.quiverquant.com/news/APA+slides+as+oil+prices+tumble+and+energy+stocks+sell+off","session":"2026-12-11"},"SKYD":{"why":"No company news found.","source":"Beinsure","url":"https://beinsure.com/news/sp-500-and-nasdaq-composite-recorded-strongest-three-day-gains-since-april-2025/","session":"2026-12-14"},"CIEN":{"why":"No company news found.","session":"2026-12-10"},"URI":{"why":"No company news found.","session":"2026-12-10"},"SYM":{"why":"No company news found.","session":"2026-12-10"},"NKE":{"why":"Quarterly sales fell 11% and Greater China 29%; the shares hit their lowest since 2013.","source":"Reuters via the Spokesman-Review","url":"https://www.spokesman.com/stories/2026/dec/18/nike-to-freeze-hiring-cut-back-on-travel-bloomberg/","session":"2026-12-18"},"DDOG":{"why":"No company news found.","source":"Beinsure","url":"https://beinsure.com/news/sp-500-and-nasdaq-composite-recorded-strongest-three-day-gains-since-april-2025/","session":"2026-12-14"},"PCG":{"why":"No company news found.","source":"Beinsure","url":"https://beinsure.com/news/sp-500-and-nasdaq-composite-recorded-strongest-three-day-gains-since-april-2025/","session":"2026-12-14"},"INCY":{"why":"No company news found.","source":"Beinsure","url":"https://beinsure.com/news/sp-500-and-nasdaq-composite-recorded-strongest-three-day-gains-since-april-2025/","session":"2026-12-14"},"UTHR":{"why":"No company news found.","source":"Beinsure","url":"https://beinsure.com/news/sp-500-and-nasdaq-composite-recorded-strongest-three-day-gains-since-april-2025/","session":"2026-12-14"},"TTWO":{"why":"No company news found.","source":"Beinsure","url":"https://beinsure.com/news/sp-500-and-nasdaq-composite-recorded-strongest-three-day-gains-since-april-2025/","session":"2026-12-14"},"BMY":{"why":"No company news found.","source":"Beinsure","url":"https://beinsure.com/news/sp-500-and-nasdaq-composite-recorded-strongest-three-day-gains-since-april-2025/","session":"2026-12-14"},"STLA":{"why":"No company news found.","source":"Beinsure","url":"https://beinsure.com/news/sp-500-and-nasdaq-composite-recorded-strongest-three-day-gains-since-april-2025/","session":"2026-12-14"},"ENTG":{"why":"No company news found.","source":"Beinsure","url":"https://beinsure.com/news/sp-500-and-nasdaq-composite-recorded-strongest-three-day-gains-since-april-2025/","session":"2026-12-14"},"LEN":{"why":"Missed fourth-quarter estimates with a soft first-quarter outlook; at least five firms cut their targets.","source":"Stocktwits","url":"https://stocktwits.com/news-articles/markets/equity/len-stock-on-track-for-biggest-weekly-loss-in-4-years-after-q4-earnings-miss-spurs-wall-street-cut-price-targets/cNdd8A6Ra5e","session":"2026-12-17"},"CSGP":{"why":"No company news found.","source":"Yahoo Finance","url":"https://finance.yahoo.com/real-estate/articles/costar-group-csgp-gets-major-043057378.html","session":"2026-12-21"},"U":{"why":"No company news found.","source":"Yahoo Finance","url":"https://finance.yahoo.com/markets/stocks/articles/unity-software-u-keeps-climbing-043611455.html","session":"2026-12-21"},"HAS":{"why":"No company news found.","source":"AktienCheck","url":"https://aktiencheck.de/en/artikel/warum-faellt-hasbro-aktie-heute-21-dezember-2026","session":"2026-12-21"},"SMCI":{"why":"AI hardware rebounded after Tuesday's chip-bill selloff.","source":"AD HOC NEWS","url":"https://www.ad-hoc-news.de/boerse/news/unternehmensnachrichten/super-micro-gains-as-chip-stocks-bounce-back-board-seeks-bigger-share-reserve/70698511","session":"2026-12-23"},"FTAI":{"why":"A Jefferies analyst named SpaceX as a potential customer for its power business.","source":"Invezz (via TradingView)","url":"https://www.tradingview.com/news/invezz:b3a54a688094b:0-ftai-aviation-stock-rises-5-as-spacex-link-boosts-power-business-prospects/","session":"2026-12-23"},"STRD":{"why":"Bitcoin jumped about 6%, past $48,000; Strategy holds bitcoin.","source":"investingLive","url":"https://investinglive.com/news/investinglive-americas-fx-news-wrap-22-dec-it-s-a-wrap-ai-stocks-slide-as-bitcoin-and-oil-surge/","session":"2026-12-22"},"STRK":{"why":"Bitcoin jumped about 6%, past $48,000; Strategy holds bitcoin.","source":"investingLive","url":"https://investinglive.com/news/investinglive-americas-fx-news-wrap-22-dec-it-s-a-wrap-ai-stocks-slide-as-bitcoin-and-oil-surge/","session":"2026-12-22"},"CDNS":{"why":"Worst day since 2008 as the chip export bill sent to Trump reached chipmaking tools and design software.","source":"The Globe and Mail","url":"https://www.theglobeandmail.com/investing/markets/stocks/COHR/pressreleases/9414020/cadence-stock-just-had-its-worst-day-since-december-2008/","session":"2026-12-22"},"SNPS":{"why":"Fell with Cadence as the chip export bill reached chip-design software.","source":"MLQ","url":"https://mlq.ai/news/chip-stocks-sink-56-as-export-bill-nears-trump-amd-and-lam-drop-7/","session":"2026-12-22"},"MAAS":{"why":"No company news found.","session":"2026-12-25"},"GNRC":{"why":"An Energy Department proposal would let data-center backup generators skip a new review of foreign-made grid equipment.","source":"Crypto Briefing","url":"https://cryptobriefing.com/generac-shares-doe-backup-generator-exemption/","session":"2026-12-25"},"TPR":{"why":"No company news found.","session":"2026-12-25"}},"week":{"gainers":[{"t":"STRD","name":"Strategy Inc 10 % Perp Stride Pfd Registered Shs Series A","price":65.76,"pct":18.29},{"t":"STRK","name":"Strategy Inc 8 % Pfd Registered shs Series A","price":64.55,"pct":15.29},{"t":"LULU","name":"lululemon athletica inc","price":99.08,"pct":10.63},{"t":"HPQ","name":"HP","price":32.7,"pct":9.33},{"t":"MSTR","name":"Strategy","price":63.6,"pct":8.66},{"t":"TLN","name":"Talen Energy","price":444.7,"pct":8.3},{"t":"BIP","name":"Brookfield Infrastructure Partners","price":51.1,"pct":8.13},{"t":"FRO","name":"Frontline Plc","price":52.09,"pct":8.05},{"t":"RBLX","name":"Roblox","price":78.48,"pct":7.64},{"t":"MCHPP","name":"Microchip Technology Incorporated Pfd Shs Depositary Shares Repr 1/20th Conv Pfd Shs Series A","price":58.88,"pct":7.58}],"losers":[{"t":"IONQ","name":"IonQ","price":29.57,"pct":-20.43},{"t":"ASTS","name":"AST SpaceMobile","price":26.5,"pct":-18.59},{"t":"CDNS","name":"Cadence Design Systems","price":278.42,"pct":-14.35},{"t":"COHR","name":"Coherent","price":252,"pct":-14.04},{"t":"RKLB","name":"Rocket Lab","price":54.205,"pct":-13.67},{"t":"SNPS","name":"Synopsys","price":420.43,"pct":-12.86},{"t":"SMTC","name":"Semtech","price":109.57,"pct":-11.92},{"t":"NBIS","name":"Nebius Group","price":93.86,"pct":-11.73},{"t":"QNT","name":"Quantinuum","price":59.36,"pct":-11.62},{"t":"CBRS","name":"Cerebras Systems","price":124.55,"pct":-11.14}],"count":846,"basis":"Past week, TradingView","note":"US companies worth $10bn or more (846)"},"month":{"gainers":[{"t":"SMMT","name":"Summit Therapeutics","price":22.01,"pct":104.74},{"t":"MAAS","name":"Maase","price":20.33,"pct":101.69},{"t":"MOD","name":"Modexus Solutions","price":253.75,"pct":83.78},{"t":"ANT","name":"Anthropic, PBC","price":154.16,"pct":81.39},{"t":"LSCC","name":"Lattice Semiconductor","price":180.11,"pct":75.44},{"t":"QNT","name":"Quantinuum","price":59.36,"pct":74.49},{"t":"NTSK","name":"Netskope","price":40.38,"pct":50.95},{"t":"FTNT","name":"Fortinet","price":202.79,"pct":48.61},{"t":"PANW","name":"Palo Alto Networks","price":500.11,"pct":45.62},{"t":"S","name":"SentinelOne","price":34.83,"pct":43.48}],"losers":[{"t":"LEN.B","name":"Lennar","price":61.19,"pct":-27.28},{"t":"LEN","name":"Lennar","price":63.96,"pct":-26.12},{"t":"MSTR","name":"Strategy","price":63.6,"pct":-24.69},{"t":"CRM","name":"Salesforce","price":156.03,"pct":-21.01},{"t":"DKS","name":"Dick's Sporting Goods","price":125.57,"pct":-20.93},{"t":"STLA","name":"Stellantis","price":3.1,"pct":-20.1},{"t":"NVR","name":"NVR","price":4845.34,"pct":-19.58},{"t":"GME","name":"GameStop","price":21.5,"pct":-19.57},{"t":"LYB","name":"LyondellBasell Industries NV","price":47.48,"pct":-17.78},{"t":"HRL","name":"Hormel Foods","price":18.93,"pct":-17.7}],"count":847,"basis":"Past month, TradingView","note":"US companies worth $10bn or more (847)"},"heat":{"session":"2026-12-28","index":"100 largest","cur":"$","rows":[{"t":"AAPL","name":"Apple","sector":"Technology","cap":5023339422849,"price":343.76,"vol":22997829,"d1":-0.55,"w1":2.25,"m1":-4.03},{"t":"GOOGL","name":"Alphabet","sector":"Technology","cap":3559733851990,"price":290.16,"vol":17077726,"d1":-0.94,"w1":-1.48,"m1":3.95},{"t":"MSFT","name":"Microsoft","sector":"Technology","cap":3465285099239,"price":463.73,"vol":11063930,"d1":-0.62,"w1":0.69,"m1":-7.21},{"t":"NVDA","name":"NVIDIA","sector":"Technology","cap":3403920043945,"price":141.85,"vol":141866690,"d1":0.01,"w1":-2.19,"m1":-6.61},{"t":"AMZN","name":"Amazon.com,","sector":"Retail","cap":2965070395034,"price":274.04,"vol":21317336,"d1":-0.06,"w1":2.31,"m1":9.42},{"t":"AVGO","name":"Broadcom","sector":"Technology","cap":1905840606328,"price":404.12,"vol":15929543,"d1":1.44,"w1":2.62,"m1":32.41},{"t":"META","name":"Meta Platforms","sector":"Technology","cap":1883668507704,"price":729.11,"vol":8710984,"d1":-1.06,"w1":0.56,"m1":16.03},{"t":"TSLA","name":"Tesla,","sector":"Consumer","cap":1555489307023,"price":385.83,"vol":21963113,"d1":-1.95,"w1":-3.93,"m1":-1.41},{"t":"LLY","name":"Eli Lilly and","sector":"Healthcare","cap":1266468625000,"price":1346.24,"vol":1386972,"d1":-0.26,"w1":2.22,"m1":-3.01},{"t":"WMT","name":"Walmart","sector":"Retail","cap":987512413244,"price":124.33,"vol":18398977,"d1":-0.3,"w1":2.22,"m1":-5.72},{"t":"MU","name":"Micron Technology,","sector":"Technology","cap":859512742278,"price":746.26,"vol":24335176,"d1":-1.83,"w1":-7.12,"m1":18.43},{"t":"V","name":"Visa","sector":"Financials","cap":828999929476,"price":447.08,"vol":3213130,"d1":-0.07,"w1":4.36,"m1":5.51},{"t":"JPM","name":"JPMorgan Chase","sector":"Financials","cap":827222396362,"price":311.42,"vol":4118158,"d1":-0.03,"w1":2.1,"m1":-3.27},{"t":"AMD","name":"Advanced Micro Devices,","sector":"Technology","cap":789046000550,"price":484.13,"vol":14793753,"d1":0.63,"w1":-4.39,"m1":15.19},{"t":"XOM","name":"Exxonmobil","sector":"Energy","cap":653328276462,"price":161.4,"vol":10279264,"d1":0.77,"w1":4.14,"m1":1.02},{"t":"JNJ","name":"Johnson & Johnson","sector":"Healthcare","cap":620508327142,"price":259.13,"vol":3901454,"d1":0.53,"w1":2.51,"m1":-5.03},{"t":"MA","name":"Mastercard","sector":"Financials","cap":597182502788,"price":682.01,"vol":1398841,"d1":-0.51,"w1":3.77,"m1":3.33},{"t":"CSCO","name":"Cisco Systems,","sector":"Technology","cap":525252362463,"price":132.2,"vol":24666569,"d1":-0.77,"w1":1.36,"m1":36.48},{"t":"ABBV","name":"AbbVie,","sector":"Healthcare","cap":517239847014,"price":293.21,"vol":3512589,"d1":0.2,"w1":3.24,"m1":0.3},{"t":"PLTR","name":"Palantir Technologies","sector":"Technology","cap":501560971427,"price":206.82,"vol":13040229,"d1":-0.64,"w1":0.27,"m1":21.74},{"t":"COST","name":"Costco Wholesale","sector":"Retail","cap":466765172707,"price":1053.08,"vol":1186438,"d1":0.12,"w1":1.8,"m1":-3.03},{"t":"CVX","name":"Chevron","sector":"Energy","cap":412207870243,"price":213.21,"vol":6167784,"d1":1.66,"w1":5.78,"m1":0.03},{"t":"PANW","name":"Palo Alto Networks,","sector":"Technology","cap":411279960022,"price":500.11,"vol":3528562,"d1":-0.17,"w1":0.12,"m1":45.62},{"t":"PG","name":"Procter & Gamble","sector":"Consumer","cap":409065570251,"price":175.35,"vol":6012772,"d1":-0.65,"w1":0.75,"m1":2.08},{"t":"KO","name":"Coca-Cola","sector":"Consumer","cap":404679952164,"price":94.86,"vol":9376806,"d1":0.84,"w1":2.0,"m1":-1.99},{"t":"ORCL","name":"Oracle","sector":"Technology","cap":376859223333,"price":117.71,"vol":15627430,"d1":-1.94,"w1":-5.46,"m1":10.22},{"t":"GE","name":"GE Aerospace","sector":"Technology","cap":372130691522,"price":359.23,"vol":2960573,"d1":-0.25,"w1":5.2,"m1":11.44},{"t":"MRK","name":"Merck","sector":"Healthcare","cap":342324040181,"price":138.22,"vol":5242470,"d1":-0.46,"w1":2.08,"m1":-1.58},{"t":"HD","name":"Home Depot,","sector":"Retail","cap":331686076454,"price":331.55,"vol":2131909,"d1":-0.26,"w1":0.27,"m1":-7.9},{"t":"BAC","name":"Bank of America","sector":"Financials","cap":327414921573,"price":47.23,"vol":17951510,"d1":-0.46,"w1":1.35,"m1":-4.08},{"t":"UNH","name":"UnitedHealth","sector":"Healthcare","cap":313921538809,"price":355.21,"vol":3933632,"d1":1.39,"w1":2.37,"m1":1.34},{"t":"INTC","name":"Intel","sector":"Technology","cap":303327048378,"price":58.44,"vol":70843521,"d1":2.4,"w1":0.45,"m1":3.34},{"t":"ANET","name":"Arista Networks","sector":"Technology","cap":296318377221,"price":234.69,"vol":5476968,"d1":0.06,"w1":1.87,"m1":37.95},{"t":"PM","name":"Philip Morris International","sector":"Consumer","cap":287369332671,"price":185.7,"vol":2453609,"d1":0.72,"w1":3.04,"m1":1.13},{"t":"RTX","name":"RTX","sector":"Technology","cap":285244750420,"price":210.25,"vol":2579192,"d1":-0.53,"w1":4.13,"m1":5.82},{"t":"TMO","name":"Thermo Fisher Scientific","sector":"Healthcare","cap":269835599256,"price":727.25,"vol":804999,"d1":-0.14,"w1":2.5,"m1":5.71},{"t":"CAT","name":"Caterpillar","sector":"Industrials","cap":269422313085,"price":586.31,"vol":1974605,"d1":-0.42,"w1":1.97,"m1":4.55},{"t":"NFLX","name":"Netflix,","sector":"Technology","cap":269333918575,"price":64.6,"vol":26725797,"d1":-1.51,"w1":4.4,"m1":7.7},{"t":"IBM","name":"International Business Machines","sector":"Technology","cap":268915216819,"price":281.79,"vol":2288818,"d1":-0.96,"w1":0.37,"m1":14.73},{"t":"TXN","name":"Texas Instruments","sector":"Technology","cap":268365208894,"price":295.19,"vol":3118427,"d1":0.51,"w1":-0.78,"m1":7.48},{"t":"CRWD","name":"CrowdStrike","sector":"Technology","cap":267584105316,"price":259.28,"vol":4863638,"d1":-0.14,"w1":0.91,"m1":23.06},{"t":"MS","name":"Morgan Stanley","sector":"Financials","cap":263622976952,"price":167.95,"vol":3233654,"d1":-0.42,"w1":-0.68,"m1":-2.29},{"t":"AMGN","name":"Amgen","sector":"Healthcare","cap":257711875915,"price":474.83,"vol":1578347,"d1":-0.34,"w1":0.49,"m1":1.46},{"t":"WFC","name":"Wells Fargo","sector":"Financials","cap":239667720296,"price":79.61,"vol":7273064,"d1":-0.29,"w1":1.69,"m1":-2.91},{"t":"GS","name":"Goldman Sachs","sector":"Financials","cap":236282741358,"price":817.37,"vol":976384,"d1":-0.22,"w1":-0.69,"m1":-0.15},{"t":"AMAT","name":"Applied Materials,","sector":"Industrials","cap":234186184038,"price":303.99,"vol":6253568,"d1":2.17,"w1":-6.37,"m1":-6.23},{"t":"LIN","name":"Linde","sector":"Materials","cap":233329326485,"price":510.27,"vol":852787,"d1":0.4,"w1":2.88,"m1":-2.81},{"t":"DIS","name":"Walt Disney","sector":"Consumer","cap":232753209486,"price":135.3,"vol":7822546,"d1":-0.71,"w1":4.62,"m1":7.85},{"t":"DELL","name":"Dell Technologies,","sector":"Technology","cap":230526067420,"price":357.63,"vol":4315564,"d1":-3.27,"w1":-0.15,"m1":16.48},{"t":"LRCX","name":"Lam Research","sector":"Industrials","cap":223664075034,"price":185.93,"vol":9453276,"d1":3.84,"w1":-4.17,"m1":-3.75},{"t":"GEV","name":"GE Vernova","sector":"Industrials","cap":215378310651,"price":816.09,"vol":1451297,"d1":0.29,"w1":-1.07,"m1":11.04},{"t":"VZ","name":"Verizon","sector":"Telecoms","cap":212576442628,"price":51.33,"vol":13148048,"d1":0.08,"w1":2.87,"m1":8.8},{"t":"AXP","name":"American Express","sector":"Financials","cap":205631479375,"price":306.86,"vol":2095546,"d1":0.07,"w1":0.78,"m1":-2.97},{"t":"GILD","name":"Gilead Sciences,","sector":"Healthcare","cap":202584509573,"price":165.6,"vol":5196435,"d1":1.39,"w1":7.36,"m1":-5.19},{"t":"MCD","name":"McDonald's","sector":"Consumer","cap":202581389904,"price":287.81,"vol":2190983,"d1":0.27,"w1":2.57,"m1":2.13},{"t":"WELL","name":"Welltower","sector":"Financials","cap":195734445831,"price":265.3,"vol":2175736,"d1":-0.57,"w1":4.95,"m1":7.52},{"t":"APH","name":"Amphenol","sector":"Technology","cap":193762931769,"price":79,"vol":6994421,"d1":0.68,"w1":-0.75,"m1":5.07},{"t":"PEP","name":"PepsiCo,","sector":"Consumer","cap":193413832762,"price":141.34,"vol":4193061,"d1":-0.42,"w1":1.77,"m1":-1.65},{"t":"ABT","name":"Abbott Laboratories","sector":"Healthcare","cap":187101654378,"price":107.52,"vol":3955501,"d1":-0.47,"w1":2.88,"m1":-0.7},{"t":"C","name":"Citigroup","sector":"Financials","cap":185747047394,"price":112.05,"vol":6795467,"d1":-0.15,"w1":1.14,"m1":-3.1},{"t":"BLK","name":"BlackRock,","sector":"Financials","cap":185043517521,"price":1141.53,"vol":405805,"d1":-0.04,"w1":2.68,"m1":-2.17},{"t":"TMUS","name":"T-Mobile US,","sector":"Telecoms","cap":183137636230,"price":171.25,"vol":2248022,"d1":-0.95,"w1":4.27,"m1":2.83},{"t":"KLAC","name":"KLA","sector":"Technology","cap":180590596917,"price":141.76,"vol":6248306,"d1":2.28,"w1":-6.11,"m1":1.66},{"t":"QCOM","name":"QUALCOMM","sector":"Technology","cap":176400200653,"price":164.41,"vol":4266349,"d1":-0.27,"w1":-1.39,"m1":-5.18},{"t":"NEE","name":"NextEra Energy,","sector":"Utilities","cap":176068824593,"price":84.14,"vol":4422392,"d1":0.23,"w1":2.61,"m1":-0.22},{"t":"ADI","name":"Analog Devices,","sector":"Technology","cap":173435284566,"price":362.43,"vol":1840568,"d1":0.87,"w1":-0.82,"m1":5.66},{"t":"DE","name":"Deere","sector":"Industrials","cap":172888168103,"price":639.28,"vol":553534,"d1":-0.31,"w1":2.77,"m1":-1.7},{"t":"UNP","name":"Union Pacific","sector":"Industrials","cap":172392052571,"price":292.92,"vol":1474511,"d1":0.97,"w1":4.6,"m1":-2.04},{"t":"DHR","name":"Danaher","sector":"Healthcare","cap":168488600606,"price":239.1,"vol":2156929,"d1":-0.16,"w1":1.71,"m1":4.87},{"t":"APP","name":"AppLovin","sector":"Technology","cap":167533134799,"price":499.06,"vol":2317475,"d1":-1.3,"w1":0.25,"m1":25.59},{"t":"SCHW","name":"Charles Schwab","sector":"Financials","cap":164902776324,"price":95.2,"vol":3965149,"d1":-0.36,"w1":2.28,"m1":0.33},{"t":"T","name":"AT&T","sector":"Telecoms","cap":164639419184,"price":24.48,"vol":20599707,"d1":0.16,"w1":3.77,"m1":6.84},{"t":"COP","name":"ConocoPhillips","sector":"Energy","cap":161081321573,"price":137.63,"vol":3573346,"d1":1.02,"w1":5.26,"m1":0.92},{"t":"TJX","name":"TJX","sector":"Retail","cap":152720491212,"price":140.74,"vol":4204986,"d1":0.83,"w1":0.9,"m1":-3.12},{"t":"PFE","name":"Pfizer","sector":"Healthcare","cap":152243082184,"price":26.72,"vol":21150640,"d1":0.04,"w1":3.93,"m1":-5.95},{"t":"ISRG","name":"Intuitive Surgical,","sector":"Healthcare","cap":151927003602,"price":436.4,"vol":1110433,"d1":-0.43,"w1":4.4,"m1":1.27},{"t":"FTNT","name":"Fortinet,","sector":"Technology","cap":148514234043,"price":202.79,"vol":2744416,"d1":0.32,"w1":4.78,"m1":48.61},{"t":"LMT","name":"Lockheed Martin","sector":"Technology","cap":144329383120,"price":623.61,"vol":583700,"d1":-0.19,"w1":3.01,"m1":3.02},{"t":"BX","name":"Blackstone","sector":"Financials","cap":142779975443,"price":115.25,"vol":3136632,"d1":-0.36,"w1":1.03,"m1":-4.89},{"t":"MRVL","name":"Marvell Technology,","sector":"Technology","cap":141047704497,"price":161.91,"vol":10544737,"d1":0.81,"w1":-7.29,"m1":16.1},{"t":"IBKR","name":"Interactive Brokers","sector":"Financials","cap":139203055178,"price":81.82,"vol":2129173,"d1":-1.27,"w1":-0.7,"m1":5.32},{"t":"CB","name":"Chubb Limited","sector":"Financials","cap":138687120792,"price":363.79,"vol":817620,"d1":0.22,"w1":2.64,"m1":-4.23},{"t":"STX","name":"Seagate Technology","sector":"Technology","cap":137973121540,"price":606.51,"vol":2787067,"d1":0.91,"w1":-0.98,"m1":23.71},{"t":"SPGI","name":"S&P Global,","sector":"Services","cap":136296480361,"price":470.6,"vol":759689,"d1":0.1,"w1":1.68,"m1":1.86},{"t":"WDC","name":"Western Digital","sector":"Technology","cap":134670279709,"price":358.47,"vol":4311424,"d1":-0.36,"w1":-1.95,"m1":25.77},{"t":"VRTX","name":"Vertex Pharmaceuticals","sector":"Healthcare","cap":133211222461,"price":522.51,"vol":655408,"d1":-0.55,"w1":-0.14,"m1":0.99},{"t":"ACN","name":"Accenture Plc","sector":"Technology","cap":133150830627,"price":227.42,"vol":2196077,"d1":0.74,"w1":1.35,"m1":-5.24},{"t":"PGR","name":"Progressive","sector":"Financials","cap":133044559063,"price":231.1,"vol":1356612,"d1":0.28,"w1":2.08,"m1":-2.59},{"t":"ETN","name":"Eaton","sector":"Industrials","cap":130256279526,"price":336.07,"vol":1450444,"d1":0.24,"w1":-0.56,"m1":3.22},{"t":"PLD","name":"Prologis,","sector":"Financials","cap":128993049795,"price":133.21,"vol":1641959,"d1":0.13,"w1":3.67,"m1":4.4},{"t":"MO","name":"Altria","sector":"Consumer","cap":128783280951,"price":77.56,"vol":6071728,"d1":0.18,"w1":2.01,"m1":3.48},{"t":"BA","name":"Boeing","sector":"Technology","cap":128551232046,"price":161.74,"vol":5292215,"d1":-0.3,"w1":2.92,"m1":-3.44},{"t":"MCK","name":"McKesson","sector":"Services","cap":126177969263,"price":1098.5,"vol":290906,"d1":0.52,"w1":3.73,"m1":2.27},{"t":"UBER","name":"Uber Technologies,","sector":"Industrials","cap":125923850318,"price":60.86,"vol":15447161,"d1":-1.31,"w1":0.96,"m1":-9.64},{"t":"ADP","name":"Automatic Data Processing,","sector":"Technology","cap":125371645906,"price":319.25,"vol":947659,"d1":0.52,"w1":2.84,"m1":0.8},{"t":"CRM","name":"Salesforce,","sector":"Technology","cap":124709318542,"price":156.03,"vol":6911631,"d1":-0.41,"w1":-2.3,"m1":-21.01},{"t":"LOW","name":"Lowe's","sector":"Retail","cap":123093908600,"price":219.73,"vol":1533549,"d1":0.15,"w1":1.3,"m1":-6.43},{"t":"SBUX","name":"Starbucks","sector":"Consumer","cap":121603067571,"price":107.89,"vol":3901697,"d1":1.15,"w1":3.69,"m1":0.02},{"t":"PH","name":"Parker-Hannifin","sector":"Industrials","cap":120510707688,"price":958.17,"vol":284807,"d1":0.26,"w1":1.16,"m1":4.92},{"t":"MDT","name":"Medtronic Plc","sector":"Healthcare","cap":115600031680,"price":93.56,"vol":4355382,"d1":-0.74,"w1":0.44,"m1":-3.44}]}}}
+{
+ "egx": {
+  "gainers": [
+   {
+    "t": "MHOT",
+    "name": "Misr Hotels",
+    "ar": null,
+    "price": 16.03,
+    "pct": 6.23,
+    "turnover": 23033907.75,
+    "why": "No company news found."
+   },
+   {
+    "t": "GIHD",
+    "name": "Gharbia Islamic Housing Development",
+    "ar": null,
+    "price": 52.85,
+    "pct": 4.49,
+    "turnover": 27099735.95
+   },
+   {
+    "t": "RUBX",
+    "name": "Rubex International for Plastic & Acrylic Manufacturing",
+    "ar": null,
+    "price": 7.26,
+    "pct": 4.46,
+    "turnover": 61945870.14
+   },
+   {
+    "t": "RAYA",
+    "name": "Raya Holding for Financial Investments",
+    "ar": null,
+    "price": 6.14,
+    "pct": 4.24,
+    "turnover": 82656913.32
+   },
+   {
+    "t": "PHGC",
+    "name": "Premium Healthcare Group",
+    "ar": null,
+    "price": 0.08,
+    "pct": 3.9,
+    "turnover": 23210604.8
+   },
+   {
+    "t": "IRON",
+    "name": "Egyptian Iron & Steel",
+    "ar": null,
+    "price": 24.13,
+    "pct": 3.3,
+    "turnover": 8611273.1
+   },
+   {
+    "t": "OFH",
+    "name": "O B Financial Holding",
+    "ar": null,
+    "price": 0.731,
+    "pct": 2.96,
+    "turnover": 69855686.03
+   },
+   {
+    "t": "TWSA",
+    "name": "Tawasoa Factoring",
+    "ar": null,
+    "price": 8.69,
+    "pct": 2.96,
+    "turnover": 17084400.96
+   },
+   {
+    "t": "CIRA",
+    "name": "Cairo For Investment And Real Estate Developments -CIRA Education",
+    "ar": null,
+    "price": 38.25,
+    "pct": 2.91,
+    "turnover": 9496786.5
+   },
+   {
+    "t": "CLHO",
+    "name": "Cleopatra Hospital Company",
+    "ar": null,
+    "price": 13.38,
+    "pct": 2.76,
+    "turnover": 49957481.34
+   }
+  ],
+  "losers": [
+   {
+    "t": "MOSC",
+    "name": "Misr Oils & Soap",
+    "ar": null,
+    "price": 255.87,
+    "pct": -4.39,
+    "turnover": 2066917.86
+   },
+   {
+    "t": "SNFC",
+    "name": "Sharkia National Food",
+    "ar": null,
+    "price": 13.09,
+    "pct": -3.54,
+    "turnover": 27019710.41
+   },
+   {
+    "t": "HALN",
+    "name": "MNT-Halan",
+    "ar": null,
+    "price": 18.51,
+    "pct": -3.54,
+    "turnover": 23938742.37
+   },
+   {
+    "t": "KABO",
+    "name": "El Nasr Clothing & Textiles",
+    "ar": null,
+    "price": 8.79,
+    "pct": -3.51,
+    "turnover": 22481901.72
+   },
+   {
+    "t": "UEFM",
+    "name": "Upper Egypt Flour Mills",
+    "ar": null,
+    "price": 393,
+    "pct": -3.5,
+    "turnover": 2002335
+   },
+   {
+    "t": "ICID",
+    "name": "International Company for Investment & Development",
+    "ar": null,
+    "price": 21.3,
+    "pct": -3.49,
+    "turnover": 32511808.8
+   },
+   {
+    "t": "CRST",
+    "name": "Creast mark For Contracting",
+    "ar": null,
+    "price": 0.776,
+    "pct": -3.24,
+    "turnover": 103822609.07
+   },
+   {
+    "t": "LCSW",
+    "name": "Lecico Egypt",
+    "ar": null,
+    "price": 30.15,
+    "pct": -3.05,
+    "turnover": 25645288.5
+   },
+   {
+    "t": "FAIT",
+    "name": "Faisal Islamic Bank of Egypt",
+    "ar": null,
+    "price": 46.7,
+    "pct": -2.89,
+    "turnover": 2863317.1
+   },
+   {
+    "t": "SMFR",
+    "name": "Samad Misr-EGYFERT",
+    "ar": null,
+    "price": 202.23,
+    "pct": -2.77,
+    "turnover": 1007509.86
+   }
+  ],
+  "count": 187,
+  "active": [
+   {
+    "t": "CCAP",
+    "name": "QALA For Financial Investments",
+    "ar": null,
+    "price": 5.82,
+    "pct": -1.02,
+    "turnover": 403688120.4
+   },
+   {
+    "t": "COSG",
+    "name": "Cairo Oils & Soap",
+    "ar": null,
+    "price": 1.8,
+    "pct": 2.27,
+    "turnover": 149078561.4
+   },
+   {
+    "t": "COMI",
+    "name": "Commercial International Bank - Egypt (CIB)",
+    "ar": null,
+    "price": 126.5,
+    "pct": -0.87,
+    "turnover": 132724306
+   },
+   {
+    "t": "ARAB",
+    "name": "Arab Developers Holding",
+    "ar": null,
+    "price": 0.284,
+    "pct": 0.35,
+    "turnover": 126047819.4
+   },
+   {
+    "t": "ACAMD",
+    "name": "Arab Co. for Asset Management & Development",
+    "ar": null,
+    "price": 1.66,
+    "pct": 2.47,
+    "turnover": 123843390.32
+   },
+   {
+    "t": "ORAS",
+    "name": "Orascom Construction Plc",
+    "ar": null,
+    "price": 740.8,
+    "pct": 0.38,
+    "turnover": 118275387.2
+   },
+   {
+    "t": "CRST",
+    "name": "Creast mark For Contracting",
+    "ar": null,
+    "price": 0.776,
+    "pct": -3.24,
+    "turnover": 103822609.07
+   },
+   {
+    "t": "OIH",
+    "name": "Orascom Investment Holding",
+    "ar": null,
+    "price": 1.56,
+    "pct": 2.63,
+    "turnover": 102168115.92
+   },
+   {
+    "t": "MPCI",
+    "name": "Memphis Pharmaceutical & Chemical Industries",
+    "ar": null,
+    "price": 294.8,
+    "pct": -0.74,
+    "turnover": 96524300.4
+   },
+   {
+    "t": "ETEL",
+    "name": "Telecom Egypt",
+    "ar": null,
+    "price": 143.51,
+    "pct": 0.34,
+    "turnover": 88346765.14
+   }
+  ],
+  "session": "2026-12-28",
+  "basis": "All EGX stocks that traded at least EGP 1m (187 on the day)",
+  "breadth": {
+   "up": 96,
+   "down": 138,
+   "flat": 16
+  },
+  "breadthSource": "TradingView",
+  "missed": [
+   {
+    "t": "SAIB",
+    "name": "Societe Arabe Internationale de Banque",
+    "ar": null,
+    "price": 3.03,
+    "pct": 19.76,
+    "session": "2026-12-27",
+    "why": "No company news found."
+   },
+   {
+    "t": "ICID",
+    "name": "International Company for Investment & Development",
+    "ar": null,
+    "price": 22.07,
+    "pct": 17.33,
+    "session": "2026-12-27",
+    "why": "No company news found."
+   },
+   {
+    "t": "SNFC",
+    "name": "Sharkia National Food",
+    "ar": null,
+    "price": 13.57,
+    "pct": 10.06,
+    "session": "2026-12-27",
+    "why": "A major shareholder, Ehsan El-Gamaily, bought 1.21m shares for EGP 15.9m that day, lifting his stake above 15%.",
+    "source": "Youm7",
+    "url": "https://www.youm7.com/story/2026/12/28/صفقة-إحسان-الجميلي-تسعر-الشرقية-الوطنية-للأمن-الغذائي-عند-2/7671888"
+   },
+   {
+    "t": "COSG",
+    "name": "Cairo Oils & Soap",
+    "ar": null,
+    "price": 1.76,
+    "pct": 8.64,
+    "session": "2026-12-27",
+    "why": "No company news found on the day; a shareholder raised his direct stake to 4.96% on December 23.",
+    "source": "AD HOC NEWS",
+    "url": "https://www.ad-hoc-news.de/boerse/news/nebenwerte/cairo-oils-und-soap-stock-qorra-raises-stake-on-december-23/70703541"
+   },
+   {
+    "t": "DOMT",
+    "name": "Arabian Food Industries",
+    "ar": null,
+    "price": 23.5,
+    "pct": 6.96,
+    "session": "2026-12-27",
+    "why": "No company news found."
+   }
+  ],
+  "why_log": {
+   "CRST": {
+    "why": "No company news found.",
+    "source": "Youm7",
+    "url": "https://www.youm7.com/story/2026/12/22/أخبار-البورصة-اليوم-الثلاثاء-22-12-2026/7665032",
+    "session": "2026-12-22"
+   },
+   "MPCI": {
+    "why": "No company news found.",
+    "source": "Egypt Today",
+    "url": "https://www.egypttoday.com/Article/3/151132/EGX-closes-Monday-s-session-in-red",
+    "session": "2026-12-14"
+   },
+   "GTWL": {
+    "why": "No company news found.",
+    "source": "Youlyou",
+    "url": "https://www.youlyou.com/116384",
+    "session": "2026-12-13"
+   },
+   "CPME": {
+    "why": "No company news found.",
+    "session": "2026-11-29"
+   },
+   "MFPC": {
+    "why": "Gave back Wednesday's gain after it said the merger study with Abu Qir is at an early stage.",
+    "source": "Al Borsa",
+    "url": "https://alborsaanews.com/2026/12/03/2010980",
+    "session": "2026-12-03"
+   },
+   "MOIN": {
+    "why": "No company news found; trading was halted for 10 minutes after the move passed 5%.",
+    "source": "Youm7",
+    "url": "https://www.youm7.com/story/2026/12/24/7667480",
+    "session": "2026-12-24"
+   },
+   "ELWA": {
+    "why": "No company news found.",
+    "session": "2026-12-10"
+   },
+   "BIOC": {
+    "why": "No company news found.",
+    "source": "Masrawy",
+    "url": "https://www.masrawy.com/news/news_economy/details/2026/12/9/3091549/",
+    "session": "2026-12-09"
+   },
+   "INFI": {
+    "why": "No company news found.",
+    "source": "Youlyou",
+    "url": "https://www.youlyou.com/116384",
+    "session": "2026-12-13"
+   },
+   "ATLC": {
+    "why": "No company news found.",
+    "source": "Amwal Alghad",
+    "url": "https://en.amwalalghad.com/egx-closes-mostly-red-on-8-december/",
+    "session": "2026-12-08"
+   },
+   "CCRS": {
+    "why": "No company news found.",
+    "source": "Youlyou",
+    "url": "https://www.youlyou.com/116384",
+    "session": "2026-12-13"
+   },
+   "ADRI": {
+    "why": "No company news found.",
+    "source": "Masrawy",
+    "url": "https://www.masrawy.com/news/news_economy/details/2026/12/9/3091549/",
+    "session": "2026-12-09"
+   },
+   "HBCO": {
+    "why": "No company news found.",
+    "source": "Masrawy",
+    "url": "https://www.masrawy.com/news/news_economy/details/2026/12/9/3091549/",
+    "session": "2026-12-09"
+   },
+   "UNIT": {
+    "why": "No company news found.",
+    "session": "2026-11-29"
+   },
+   "VERT": {
+    "why": "No company news found.",
+    "source": "Egypt Today",
+    "url": "https://www.egypttoday.com/Article/3/151132/EGX-closes-Monday-s-session-in-red",
+    "session": "2026-12-14"
+   },
+   "ICFC": {
+    "why": "No company news found.",
+    "session": "2026-12-07"
+   },
+   "AMII": {
+    "why": "No company news found.",
+    "source": "Business Today Egypt",
+    "url": "https://www.businesstodayegypt.com/Article/3/8211/EGX30-rises-0-22-as-market-cap-loses-EGP-10B",
+    "session": "2026-12-21"
+   },
+   "COPR": {
+    "why": "No company news found.",
+    "source": "Amwal Alghad",
+    "url": "https://en.amwalalghad.com/egx-closes-mostly-red-on-8-december/",
+    "session": "2026-12-08"
+   },
+   "UBEE": {
+    "why": "No company news found.",
+    "session": "2026-12-03"
+   },
+   "AREH": {
+    "why": "No company news found.",
+    "source": "Youm7",
+    "url": "https://www.youm7.com/story/2026/12/23/أخبار-البورصة-اليوم-الأربعاء-23-12-2026/7666334",
+    "session": "2026-12-23"
+   },
+   "AJWA": {
+    "why": "No company news found.",
+    "session": "2026-11-29"
+   },
+   "OBRI": {
+    "why": "No company news found.",
+    "session": "2026-11-29"
+   },
+   "ISMA": {
+    "why": "No company news found.",
+    "session": "2026-11-29"
+   },
+   "WATP": {
+    "why": "No company news found.",
+    "session": "2026-12-01"
+   },
+   "SDTI": {
+    "why": "No company news found.",
+    "session": "2026-12-01"
+   },
+   "SCTS": {
+    "why": "No company news found.",
+    "session": "2026-12-01"
+   },
+   "KABO": {
+    "why": "No company news found.",
+    "source": "Youm7",
+    "url": "https://www.youm7.com/story/2026/12/22/أخبار-البورصة-اليوم-الثلاثاء-22-12-2026/7665032",
+    "session": "2026-12-22"
+   },
+   "ALUM": {
+    "why": "Reported nine-month profit of EGP 11.42m on November 29, against a EGP 6.60m loss a year earlier (unaudited).",
+    "source": "ad-hoc-news.de",
+    "url": "https://www.ad-hoc-news.de/boerse/news/nebenwerte/arab-aluminum-stock-nine-month-profit-reaches-egp-11-42-million/70567708",
+    "session": "2026-12-01"
+   },
+   "MEPA": {
+    "why": "No company news found.",
+    "source": "Youm7",
+    "url": "https://www.youm7.com/story/2026/12/23/أخبار-البورصة-اليوم-الأربعاء-23-12-2026/7666334",
+    "session": "2026-12-23"
+   },
+   "IEEC": {
+    "why": "No company news found.",
+    "session": "2026-12-02"
+   },
+   "CSAG": {
+    "why": "No company news found.",
+    "session": "2026-12-02"
+   },
+   "MBEG": {
+    "why": "No company news found.",
+    "source": "Egypt Today",
+    "url": "https://www.egypttoday.com/Article/3/151132/EGX-closes-Monday-s-session-in-red",
+    "session": "2026-12-14"
+   },
+   "ACAMD": {
+    "why": "No company news found.",
+    "session": "2026-12-03"
+   },
+   "TANM": {
+    "why": "No company news found.",
+    "source": "Youm7",
+    "url": "https://www.youm7.com/story/2026/12/22/أخبار-البورصة-اليوم-الثلاثاء-22-12-2026/7665032",
+    "session": "2026-12-22"
+   },
+   "LKGP": {
+    "why": "No company news found.",
+    "session": "2026-12-17"
+   },
+   "EBSC": {
+    "why": "No company news found.",
+    "source": "Amwal Alghad",
+    "url": "https://en.amwalalghad.com/egx-closes-mostly-red-on-8-december/",
+    "session": "2026-12-08"
+   },
+   "NCCW": {
+    "why": "No company news found.",
+    "source": "Amwal Alghad",
+    "url": "https://en.amwalalghad.com/egx-closes-mostly-red-on-8-december/",
+    "session": "2026-12-08"
+   },
+   "GIHD": {
+    "why": "No company news found.",
+    "session": "2026-12-10"
+   },
+   "EPCO": {
+    "why": "No company news found.",
+    "session": "2026-12-10"
+   },
+   "MTIE": {
+    "why": "No company news found.",
+    "session": "2026-12-10"
+   },
+   "GOUR": {
+    "why": "No company news found.",
+    "session": "2026-12-10"
+   },
+   "RUBX": {
+    "why": "No company news found.",
+    "source": "Mubasher",
+    "url": "https://www.mubasher.info/news/21594578/",
+    "session": "2026-12-23"
+   },
+   "EASB": {
+    "why": "No company news found.",
+    "source": "Mubasher",
+    "url": "https://www.mubasher.info/news/21587245/",
+    "session": "2026-12-21"
+   },
+   "TWSA": {
+    "why": "No company news found.",
+    "source": "Business Today Egypt",
+    "url": "https://www.businesstodayegypt.com/Article/3/8211/EGX30-rises-0-22-as-market-cap-loses-EGP-10B",
+    "session": "2026-12-21"
+   },
+   "RREI": {
+    "why": "No company news found.",
+    "source": "Al Osboa",
+    "url": "https://www.elaosboa.com/3058008/",
+    "session": "2026-12-17"
+   },
+   "LCSW": {
+    "why": "No company news found.",
+    "source": "Al Osboa",
+    "url": "https://www.elaosboa.com/3058008/",
+    "session": "2026-12-17"
+   },
+   "MPRC": {
+    "why": "Distribution date for a bonus issue of 0.1865 new shares for each share, per an EGX notice.",
+    "source": "ad-hoc-news",
+    "url": "https://www.ad-hoc-news.de/boerse/news/nebenwerte/egyptian-media-production-city-stock-reaches-bonus-share-date/70669628",
+    "session": "2026-12-13"
+   },
+   "CCAP": {
+    "why": "Led the blue chips with 8.47% to EGP 5.76; no company news found.",
+    "source": "Youlyou",
+    "url": "https://www.youlyou.com/116384",
+    "session": "2026-12-13"
+   },
+   "SCFM": {
+    "why": "No company news found.",
+    "source": "Youlyou",
+    "url": "https://www.youlyou.com/116384",
+    "session": "2026-12-13"
+   },
+   "CPCI": {
+    "why": "No company news found.",
+    "source": "Youlyou",
+    "url": "https://www.youlyou.com/116384",
+    "session": "2026-12-13"
+   },
+   "MLIC": {
+    "why": "No company news found.",
+    "source": "Egypt Today",
+    "url": "https://www.egypttoday.com/Article/3/151132/EGX-closes-Monday-s-session-in-red",
+    "session": "2026-12-14"
+   },
+   "OFH": {
+    "why": "No company news found.",
+    "source": "Youm7",
+    "url": "https://www.youm7.com/story/2026/12/23/أخبار-البورصة-اليوم-الأربعاء-23-12-2026/7666334",
+    "session": "2026-12-23"
+   },
+   "FNAR": {
+    "why": "No company news found.",
+    "source": "Business Today Egypt",
+    "url": "https://www.businesstodayegypt.com/Article/3/8211/EGX30-rises-0-22-as-market-cap-loses-EGP-10B",
+    "session": "2026-12-21"
+   },
+   "RKAZ": {
+    "why": "No company news found.",
+    "source": "Business Today Egypt",
+    "url": "https://www.businesstodayegypt.com/Article/3/8211/EGX30-rises-0-22-as-market-cap-loses-EGP-10B",
+    "session": "2026-12-21"
+   },
+   "ARAB": {
+    "why": "Disclosed it has spent EGP 711.6m of its EGP 1bn rights proceeds; no source ties the move to it.",
+    "source": "Mubasher",
+    "url": "https://www.mubasher.info/news/21593505/",
+    "session": "2026-12-21"
+   },
+   "EGREF": {
+    "why": "No company news found.",
+    "source": "Business Today Egypt",
+    "url": "https://www.businesstodayegypt.com/Article/3/8211/EGX30-rises-0-22-as-market-cap-loses-EGP-10B",
+    "session": "2026-12-21"
+   },
+   "UEFM": {
+    "why": "No company news found.",
+    "source": "Business Today Egypt",
+    "url": "https://www.businesstodayegypt.com/Article/3/8211/EGX30-rises-0-22-as-market-cap-loses-EGP-10B",
+    "session": "2026-12-21"
+   },
+   "ARCC": {
+    "why": "First session without its EGP 4.25 dividend, paid December 23; the fall was smaller than the payout.",
+    "source": "Mubasher",
+    "url": "https://www.mubasher.info/news/21593794/",
+    "session": "2026-12-21"
+   },
+   "BONY": {
+    "why": "No company news found.",
+    "source": "Youm7",
+    "url": "https://www.youm7.com/story/2026/12/23/أخبار-البورصة-اليوم-الأربعاء-23-12-2026/7666334",
+    "session": "2026-12-23"
+   },
+   "ATQA": {
+    "why": "Received the industrial authority's letter for a 500,000-ton billet license, with a EGP 725.3m fee.",
+    "source": "EnterpriseAM",
+    "url": "https://enterpriseam.com/egypt/2026/12/24/titan-egypt-to-burn-suez-canal-ship-waste/",
+    "session": "2026-12-23"
+   },
+   "COSG": {
+    "why": "An insider bought 15.4m shares on the day, after 7.1m on December 21, the EGX's insider report showed.",
+    "source": "Youm7",
+    "url": "https://www.youm7.com/story/2026/12/22/أخبار-البورصة-اليوم-الثلاثاء-22-12-2026/7665032",
+    "session": "2026-12-22"
+   },
+   "SUGR": {
+    "why": "No company news found.",
+    "source": "Youm7",
+    "url": "https://www.youm7.com/story/2026/12/22/أخبار-البورصة-اليوم-الثلاثاء-22-12-2026/7665032",
+    "session": "2026-12-22"
+   },
+   "EGTS": {
+    "why": "No company news found.",
+    "source": "Youm7",
+    "url": "https://www.youm7.com/story/2026/12/22/أخبار-البورصة-اليوم-الثلاثاء-22-12-2026/7665032",
+    "session": "2026-12-22"
+   },
+   "SAIB": {
+    "why": "No company news found; trading was halted for 10 minutes after the move passed 5%.",
+    "source": "Youm7",
+    "url": "https://www.youm7.com/story/2026/12/24/7667480",
+    "session": "2026-12-24"
+   },
+   "INEG": {
+    "why": "No company news found; trading was halted for 10 minutes after the move passed 5%.",
+    "source": "Youm7",
+    "url": "https://www.youm7.com/story/2026/12/24/7667480",
+    "session": "2026-12-24"
+   },
+   "AMER": {
+    "why": "Its tourism arm ANC applied to list on the EGX's main market.",
+    "source": "Sada El-Arab",
+    "url": "https://www.sada-elarab.com/833772",
+    "session": "2026-12-24"
+   }
+  },
+  "week": {
+   "gainers": [
+    {
+     "t": "COSG",
+     "name": "Cairo Oils & Soap",
+     "price": 1.81,
+     "pct": 34.07
+    },
+    {
+     "t": "KABO",
+     "name": "El Nasr Clothing & Textiles",
+     "price": 8.8,
+     "pct": 16.71
+    },
+    {
+     "t": "AREH",
+     "name": "Egyptian Real Estate Group",
+     "price": 1.15,
+     "pct": 13.86
+    },
+    {
+     "t": "OFH",
+     "name": "O B Financial Holding",
+     "price": 0.731,
+     "pct": 13.33
+    },
+    {
+     "t": "ICID",
+     "name": "International Company for Investment & Development",
+     "price": 21.32,
+     "pct": 11.33
+    },
+    {
+     "t": "AMER",
+     "name": "Amer Group Holding",
+     "price": 3.86,
+     "pct": 11.24
+    },
+    {
+     "t": "BONY",
+     "name": "Bonyan for Development and Trade",
+     "price": 4.07,
+     "pct": 10.6
+    },
+    {
+     "t": "SUGR",
+     "name": "Delta Sugar",
+     "price": 58.5,
+     "pct": 10.38
+    },
+    {
+     "t": "TWSA",
+     "name": "Tawasoa Factoring",
+     "price": 8.78,
+     "pct": 9.75
+    },
+    {
+     "t": "MLIC",
+     "name": "Misr Life Insurance",
+     "price": 11.4,
+     "pct": 9.72
+    }
+   ],
+   "losers": [
+    {
+     "t": "CRST",
+     "name": "Creast mark For Contracting",
+     "price": 0.778,
+     "pct": -15.98
+    },
+    {
+     "t": "RTVC",
+     "name": "Remco for Touristic Villages Construction",
+     "price": 2.56,
+     "pct": -13.51
+    },
+    {
+     "t": "UEFM",
+     "name": "Upper Egypt Flour Mills",
+     "price": 394.38,
+     "pct": -9.7
+    },
+    {
+     "t": "GTWL",
+     "name": "Golden Textiles & Clothes Wool",
+     "price": 38.59,
+     "pct": -7.15
+    },
+    {
+     "t": "RUBX",
+     "name": "Rubex International for Plastic & Acrylic Manufacturing",
+     "price": 7.3,
+     "pct": -6.89
+    },
+    {
+     "t": "LCSW",
+     "name": "Lecico Egypt",
+     "price": 30.22,
+     "pct": -6.35
+    },
+    {
+     "t": "MOSC",
+     "name": "Misr Oils & Soap",
+     "price": 261,
+     "pct": -6.19
+    },
+    {
+     "t": "EPPK",
+     "name": "El Ahram Co. for Printing & Packing",
+     "price": 9.78,
+     "pct": -4.96
+    },
+    {
+     "t": "NIPH",
+     "name": "El-Nile Co. for Pharmaceuticals & Chemical Industries",
+     "price": 213.9,
+     "pct": -4.89
+    },
+    {
+     "t": "SCEM",
+     "name": "Sinai Cement",
+     "price": 80.05,
+     "pct": -3.87
+    }
+   ],
+   "count": 201,
+   "basis": "Past week, TradingView",
+   "note": "EGX stocks trading at least EGP 1m a day on average (201)"
+  },
+  "month": {
+   "gainers": [
+    {
+     "t": "TWSA",
+     "name": "Tawasoa Factoring",
+     "price": 8.78,
+     "pct": 43.7
+    },
+    {
+     "t": "COSG",
+     "name": "Cairo Oils & Soap",
+     "price": 1.81,
+     "pct": 35.07
+    },
+    {
+     "t": "MMAT",
+     "name": "Marsa Marsa Alam for Tourism Development",
+     "price": 6.05,
+     "pct": 28.72
+    },
+    {
+     "t": "ICID",
+     "name": "International Company for Investment & Development",
+     "price": 21.32,
+     "pct": 25.12
+    },
+    {
+     "t": "TANM",
+     "name": "Tanmiya for Real Estate Investment",
+     "price": 6.18,
+     "pct": 20.23
+    },
+    {
+     "t": "SUGR",
+     "name": "Delta Sugar",
+     "price": 58.5,
+     "pct": 17.87
+    },
+    {
+     "t": "KABO",
+     "name": "El Nasr Clothing & Textiles",
+     "price": 8.8,
+     "pct": 17.33
+    },
+    {
+     "t": "GIHD",
+     "name": "Gharbia Islamic Housing Development",
+     "price": 53.51,
+     "pct": 16.33
+    },
+    {
+     "t": "MPCO",
+     "name": "Mansourah Poultry",
+     "price": 2.17,
+     "pct": 16.04
+    },
+    {
+     "t": "SNFC",
+     "name": "Sharkia National Food",
+     "price": 13,
+     "pct": 15.25
+    }
+   ],
+   "losers": [
+    {
+     "t": "CRST",
+     "name": "Creast mark For Contracting",
+     "price": 0.778,
+     "pct": -44.03
+    },
+    {
+     "t": "LCSW",
+     "name": "Lecico Egypt",
+     "price": 30.22,
+     "pct": -30.27
+    },
+    {
+     "t": "LUTS",
+     "name": "Lotus For Agricultural Investments And Development",
+     "price": 0.505,
+     "pct": -24.29
+    },
+    {
+     "t": "NIPH",
+     "name": "El-Nile Co. for Pharmaceuticals & Chemical Industries",
+     "price": 213.9,
+     "pct": -22.5
+    },
+    {
+     "t": "HBCO",
+     "name": "Heibco for Commercial Investments & Real Estate Development",
+     "price": 8.39,
+     "pct": -20.92
+    },
+    {
+     "t": "UEFM",
+     "name": "Upper Egypt Flour Mills",
+     "price": 394.38,
+     "pct": -17.16
+    },
+    {
+     "t": "SCEM",
+     "name": "Sinai Cement",
+     "price": 80.05,
+     "pct": -17.07
+    },
+    {
+     "t": "MOIN",
+     "name": "Mohandes Insurance",
+     "price": 26.2,
+     "pct": -16.59
+    },
+    {
+     "t": "BIOC",
+     "name": "GlaxoSmithKline",
+     "price": 312.78,
+     "pct": -16.21
+    },
+    {
+     "t": "ARCC",
+     "name": "Arabian Cement",
+     "price": 55.59,
+     "pct": -15.75
+    }
+   ],
+   "count": 200,
+   "basis": "Past month, TradingView",
+   "note": "EGX stocks trading at least EGP 1m a day on average (200)"
+  },
+  "heat": {
+   "session": "2026-12-28",
+   "rows": [
+    {
+     "t": "ABUK",
+     "name": "Abou Kir Fertilizers & Chemical Industries Co.",
+     "sector": "Basic materials",
+     "cap": 89605798455,
+     "price": 69.81,
+     "vol": 234736.0,
+     "d1": -0.48,
+     "w1": 1.17,
+     "m1": -4.9
+    },
+    {
+     "t": "ADIB",
+     "name": "Abu Dhabi Islamic Bank-Egypt",
+     "sector": "Banks",
+     "cap": 68639997482,
+     "price": 45.56,
+     "vol": 604561.0,
+     "d1": -0.26,
+     "w1": -0.46,
+     "m1": -1.83
+    },
+    {
+     "t": "ALCN",
+     "name": "Alexandria Containers & Goods",
+     "sector": "Industrials",
+     "cap": 87299548020,
+     "price": 29.07,
+     "vol": 158236.0,
+     "d1": -0.1,
+     "w1": -0.58,
+     "m1": -6.68
+    },
+    {
+     "t": "AMOC",
+     "name": "Alexandria Mineral Oils Co.",
+     "sector": "Energy",
+     "cap": 14206500000,
+     "price": 11.23,
+     "vol": 3637195.0,
+     "d1": -0.35,
+     "w1": 3.31,
+     "m1": -6.03
+    },
+    {
+     "t": "BTFH",
+     "name": "Beltone Holding",
+     "sector": "Financial services",
+     "cap": 21972119704,
+     "price": 2.04,
+     "vol": 22161026.0,
+     "d1": -0.49,
+     "w1": -1.45,
+     "m1": -7.27
+    },
+    {
+     "t": "CCAP",
+     "name": "QALA For Financial Investments",
+     "sector": "Financial services",
+     "cap": 21993811987,
+     "price": 5.82,
+     "vol": 69362220.0,
+     "d1": -1.02,
+     "w1": 0.69,
+     "m1": 6.12
+    },
+    {
+     "t": "CLHO",
+     "name": "Cleopatra Hospital Company",
+     "sector": "Healthcare",
+     "cap": 18920122511,
+     "price": 13.38,
+     "vol": 3733743.0,
+     "d1": 2.76,
+     "w1": 8.96,
+     "m1": -8.98
+    },
+    {
+     "t": "COMI",
+     "name": "Commercial International Bank - Egypt (CIB) S.A.E.",
+     "sector": "Banks",
+     "cap": 435006434143,
+     "price": 126.5,
+     "vol": 1049204.0,
+     "d1": -0.87,
+     "w1": 0.01,
+     "m1": 1.1
+    },
+    {
+     "t": "EAST",
+     "name": "Eastern Company",
+     "sector": "Consumer",
+     "cap": 99000000000,
+     "price": 32.41,
+     "vol": 2463831.0,
+     "d1": 0.09,
+     "w1": -3.25,
+     "m1": -4.4
+    },
+    {
+     "t": "EFID",
+     "name": "Edita Food Industries SAE",
+     "sector": "Consumer",
+     "cap": 46373066539,
+     "price": 22.75,
+     "vol": 987178.0,
+     "d1": 2.71,
+     "w1": 6.86,
+     "m1": 8.33
+    },
+    {
+     "t": "EFIH",
+     "name": "e-finance for Digital and Financial Investments S.A.E.",
+     "sector": "Technology",
+     "cap": 86850489831,
+     "price": 24.94,
+     "vol": 1392461.0,
+     "d1": 1.84,
+     "w1": 3.87,
+     "m1": 1.38
+    },
+    {
+     "t": "EGAL",
+     "name": "Egypt Aluminum",
+     "sector": "Basic materials",
+     "cap": 114010881042,
+     "price": 279.52,
+     "vol": 46776.0,
+     "d1": 0.16,
+     "w1": 0.19,
+     "m1": -6.67
+    },
+    {
+     "t": "EMFD",
+     "name": "Emaar Misr for Development SAE",
+     "sector": "Real estate",
+     "cap": 65090808727,
+     "price": 11.88,
+     "vol": 1500620.0,
+     "d1": -0.34,
+     "w1": -1.41,
+     "m1": -4.96
+    },
+    {
+     "t": "ETEL",
+     "name": "Telecom Egypt",
+     "sector": "Telecom",
+     "cap": 247269339685,
+     "price": 143.51,
+     "vol": 615614.0,
+     "d1": 0.34,
+     "w1": -1.6,
+     "m1": 4.75
+    },
+    {
+     "t": "FWRY",
+     "name": "Fawry For Banking Technology And Electronic Payment",
+     "sector": "Technology",
+     "cap": 61249285457,
+     "price": 17.8,
+     "vol": 1569850.0,
+     "d1": 0.34,
+     "w1": -0.67,
+     "m1": 3.19
+    },
+    {
+     "t": "GBCO",
+     "name": "GB Corp",
+     "sector": "Consumer",
+     "cap": 20353125000,
+     "price": 19.15,
+     "vol": 2743634.0,
+     "d1": 1.0,
+     "w1": 3.46,
+     "m1": -12.52
+    },
+    {
+     "t": "HELI",
+     "name": "Heliopolis Housing",
+     "sector": "Real estate",
+     "cap": 25393321212,
+     "price": 6.44,
+     "vol": 8680661.0,
+     "d1": 2.71,
+     "w1": 7.15,
+     "m1": -1.98
+    },
+    {
+     "t": "HRHO",
+     "name": "EFG Holding S.A.E.",
+     "sector": "Financial services",
+     "cap": 36629629339,
+     "price": 24.77,
+     "vol": 1351530.0,
+     "d1": -0.92,
+     "w1": -0.52,
+     "m1": -7.64
+    },
+    {
+     "t": "ISPH",
+     "name": "Ibnsina Pharma",
+     "sector": "Healthcare",
+     "cap": 10628799744,
+     "price": 9.55,
+     "vol": 742295.0,
+     "d1": -0.62,
+     "w1": 1.6,
+     "m1": -5.82
+    },
+    {
+     "t": "JUFO",
+     "name": "Juhayna Food Industries",
+     "sector": "Consumer",
+     "cap": 29727808353,
+     "price": 20.45,
+     "vol": 732173.0,
+     "d1": -1.68,
+     "w1": 3.44,
+     "m1": -7.76
+    },
+    {
+     "t": "MCQE",
+     "name": "Misr Cement Co. (Qena)",
+     "sector": "Basic materials",
+     "cap": 15827519531,
+     "price": 168.79,
+     "vol": 65252.0,
+     "d1": 1.39,
+     "w1": 2.3,
+     "m1": -4.97
+    },
+    {
+     "t": "MFPC",
+     "name": "Misr Fertilizers Production Company MOPCO",
+     "sector": "Basic materials",
+     "cap": 104084808187,
+     "price": 35.78,
+     "vol": 404955.0,
+     "d1": -0.42,
+     "w1": 1.36,
+     "m1": -2.75
+    },
+    {
+     "t": "ORAS",
+     "name": "Orascom Construction Plc",
+     "sector": "Industrials",
+     "cap": 86757556620,
+     "price": 740.8,
+     "vol": 159659.0,
+     "d1": 0.38,
+     "w1": 3.18,
+     "m1": -5.03
+    },
+    {
+     "t": "ORHD",
+     "name": "Orascom Development Egypt (S.A.E)",
+     "sector": "Real estate",
+     "cap": 37340834523,
+     "price": 10.15,
+     "vol": 4012248.0,
+     "d1": -0.49,
+     "w1": 1.2,
+     "m1": -6.71
+    },
+    {
+     "t": "PHDC",
+     "name": "Palm Hills Development Co.",
+     "sector": "Real estate",
+     "cap": 31973842821,
+     "price": 11.02,
+     "vol": 3266302.0,
+     "d1": -1.17,
+     "w1": -0.54,
+     "m1": -0.81
+    },
+    {
+     "t": "RAYA",
+     "name": "Raya Holding for Financial Investments SAE",
+     "sector": "Technology",
+     "cap": 25430909483,
+     "price": 6.14,
+     "vol": 13462038.0,
+     "d1": 4.24,
+     "w1": 6.78,
+     "m1": -0.97
+    },
+    {
+     "t": "RMDA",
+     "name": "Tenth of Ramadan Pharmaceutical Industries & Diagnostic-Rameda",
+     "sector": "Healthcare",
+     "cap": 10062445657,
+     "price": 4.96,
+     "vol": 1776320.0,
+     "d1": 0.2,
+     "w1": 0.61,
+     "m1": -2.36
+    },
+    {
+     "t": "SKPC",
+     "name": "Sidi Kerir Petrochemicals",
+     "sector": "Basic materials",
+     "cap": 16443000000,
+     "price": 14.59,
+     "vol": 1509048.0,
+     "d1": -0.75,
+     "w1": 0.62,
+     "m1": -2.73
+    },
+    {
+     "t": "SWDY",
+     "name": "El Sewedy Electric Company",
+     "sector": "Industrials",
+     "cap": 237447086004,
+     "price": 110.37,
+     "vol": 349204.0,
+     "d1": -0.57,
+     "w1": 0.34,
+     "m1": -5.18
+    },
+    {
+     "t": "TMGH",
+     "name": "Talaat Moustafa Group Holding",
+     "sector": "Real estate",
+     "cap": 175258612710,
+     "price": 85.62,
+     "vol": 1006769.0,
+     "d1": -0.21,
+     "w1": 0.74,
+     "m1": 5.7
+    },
+    {
+     "t": "VLMRA",
+     "name": "Valmore Holding",
+     "sector": "Financial services",
+     "cap": 28547290159,
+     "price": 24.3,
+     "vol": 251385.0,
+     "d1": -0.61,
+     "w1": 0.41,
+     "m1": -6.54
+    }
+   ],
+   "basis": "EGX30 members, sized by market value, coloured by change; TradingView"
+  }
+ },
+ "note": "Biggest gainers and losers of the last finished session across the whole market. Written by fetch_movers.py.",
+ "us": {
+  "gainers": [
+   {
+    "t": "DLTR",
+    "name": "Dollar Tree",
+    "price": 153.58,
+    "pct": 4.256,
+    "cap": 27387802548,
+    "turnover": 389647818
+   },
+   {
+    "t": "BSP",
+    "name": "Bending Spoons S.p.A",
+    "price": 43.015,
+    "pct": 4.153,
+    "cap": 27123326771,
+    "turnover": 106174871
+   },
+   {
+    "t": "LRCX",
+    "name": "Lam Research",
+    "price": 185.93,
+    "pct": 3.843,
+    "cap": 223664075034,
+    "turnover": 1757647607
+   },
+   {
+    "t": "GFS",
+    "name": "GlobalFoundries",
+    "price": 39.03,
+    "pct": 3.638,
+    "cap": 20665963992,
+    "turnover": 129694270
+   },
+   {
+    "t": "DG",
+    "name": "Dollar General",
+    "price": 144.42,
+    "pct": 3.519,
+    "cap": 30467419444,
+    "turnover": 334198278
+   },
+   {
+    "t": "TER",
+    "name": "Teradyne",
+    "price": 228.06,
+    "pct": 3.499,
+    "cap": 34402090907,
+    "turnover": 590507320
+   },
+   {
+    "t": "TXRH",
+    "name": "Texas Roadhouse",
+    "price": 184.15,
+    "pct": 3.461,
+    "cap": 11680660650,
+    "turnover": 175065328
+   },
+   {
+    "t": "HSY",
+    "name": "Hershey",
+    "price": 180.25,
+    "pct": 3.153,
+    "cap": 35119361514,
+    "turnover": 306119116
+   },
+   {
+    "t": "LULU",
+    "name": "lululemon athletica inc",
+    "price": 99.08,
+    "pct": 3.015,
+    "cap": 10871573653,
+    "turnover": 313324548
+   },
+   {
+    "t": "NXT",
+    "name": "Nextpower",
+    "price": 77.11,
+    "pct": 2.848,
+    "cap": 11289400207,
+    "turnover": 121912221
+   }
+  ],
+  "losers": [
+   {
+    "t": "MAAS",
+    "name": "Maase",
+    "price": 20.33,
+    "pct": -16.337,
+    "cap": 10745954871,
+    "turnover": 5339187,
+    "why": "No company news found."
+   },
+   {
+    "t": "QNT",
+    "name": "Quantinuum",
+    "price": 59.36,
+    "pct": -7.279,
+    "cap": 17017542916.999998,
+    "turnover": 165706645,
+    "why": "No company news found."
+   },
+   {
+    "t": "MRNA",
+    "name": "Moderna",
+    "price": 234.82,
+    "pct": -6.394,
+    "cap": 101503217203,
+    "turnover": 2072565231,
+    "why": "Fell despite positive results from its mRNA-3927 trial; William Blair kept its Market Perform rating.",
+    "source": "FXLeaders",
+    "url": "https://www.fxleaders.com/news/2026/12/28/blair-maintains-moderna-rating-on-propionic-trial-mrna-stock-dives-toward-support/"
+   },
+   {
+    "t": "CBRS",
+    "name": "Cerebras Systems",
+    "price": 124.55,
+    "pct": -5.148,
+    "cap": 30107787743,
+    "turnover": 814327205,
+    "why": "Reports that OpenAI, 34% of its third-quarter revenue, missed its fourth-quarter revenue goals.",
+    "source": "Yahoo Finance",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/why-cerebras-systems-cbrs-getting-025759400.html"
+   },
+   {
+    "t": "ASTS",
+    "name": "AST SpaceMobile",
+    "price": 26.5,
+    "pct": -4.779,
+    "cap": 11156760157,
+    "turnover": 406061752
+   },
+   {
+    "t": "IONQ",
+    "name": "IonQ",
+    "price": 29.57,
+    "pct": -4.674,
+    "cap": 14358596656,
+    "turnover": 694036967
+   },
+   {
+    "t": "EXE",
+    "name": "Expand Energy",
+    "price": 82.36,
+    "pct": -4.388,
+    "cap": 19894664819,
+    "turnover": 230442786
+   },
+   {
+    "t": "RKLB",
+    "name": "Rocket Lab",
+    "price": 54.205,
+    "pct": -3.96,
+    "cap": 38067893754,
+    "turnover": 691844433
+   },
+   {
+    "t": "STLA",
+    "name": "Stellantis",
+    "price": 3.1,
+    "pct": -3.727,
+    "cap": 11782883342.884941,
+    "turnover": 324550594
+   },
+   {
+    "t": "HOOD",
+    "name": "Robinhood Markets",
+    "price": 73.83,
+    "pct": -3.666,
+    "cap": 69013647767,
+    "turnover": 845589904
+   }
+  ],
+  "count": 847,
+  "active": [
+   {
+    "t": "NVDA",
+    "name": "NVIDIA",
+    "price": 141.85,
+    "pct": 0.014,
+    "cap": 3403920043945,
+    "turnover": 20123540604
+   },
+   {
+    "t": "MU",
+    "name": "Micron Technology",
+    "price": 746.26,
+    "pct": -1.832,
+    "cap": 859512742278,
+    "turnover": 18160368442
+   },
+   {
+    "t": "ANT",
+    "name": "Anthropic, PBC",
+    "price": 154.16,
+    "pct": -1.84,
+    "cap": 2099231211478.9998,
+    "turnover": 14832236624
+   },
+   {
+    "t": "SPCX",
+    "name": "Space Exploration Technologies",
+    "price": 154.47,
+    "pct": -0.438,
+    "cap": 2107101920161,
+    "turnover": 9697822777
+   },
+   {
+    "t": "TSLA",
+    "name": "Tesla",
+    "price": 385.83,
+    "pct": -1.954,
+    "cap": 1555489307023,
+    "turnover": 8474027889
+   },
+   {
+    "t": "AAPL",
+    "name": "Apple",
+    "price": 343.76,
+    "pct": -0.553,
+    "cap": 5023339422849,
+    "turnover": 7905733697
+   },
+   {
+    "t": "AMD",
+    "name": "Advanced Micro Devices",
+    "price": 484.13,
+    "pct": 0.63,
+    "cap": 789046000550,
+    "turnover": 7162099640
+   },
+   {
+    "t": "SNDK",
+    "name": "Sandisk",
+    "price": 87.7,
+    "pct": 0.274,
+    "cap": 99557013057,
+    "turnover": 6441035818
+   },
+   {
+    "t": "AVGO",
+    "name": "Broadcom",
+    "price": 404.12,
+    "pct": 1.441,
+    "cap": 1905840606328,
+    "turnover": 6437446917
+   },
+   {
+    "t": "META",
+    "name": "Meta Platforms",
+    "price": 729.11,
+    "pct": -1.056,
+    "cap": 1883668507704,
+    "turnover": 6351265544
+   }
+  ],
+  "session": "2026-12-28",
+  "basis": "US companies worth $10bn or more (847)",
+  "missed": [],
+  "why_log": {
+   "TEM": {
+    "why": "No company news found.",
+    "source": "CNN",
+    "url": "https://www.cnn.com/2026/12/17/investing/dow-nvidia-lutnick-stocks",
+    "session": "2026-12-17"
+   },
+   "CBRS": {
+    "why": "Chip selloff after Congress passed the chip export bill.",
+    "source": "MLQ",
+    "url": "https://mlq.ai/news/chip-stocks-sink-56-as-export-bill-nears-trump-amd-and-lam-drop-7/",
+    "session": "2026-12-22"
+   },
+   "MTZ": {
+    "why": "No company news found.",
+    "session": "2026-12-01"
+   },
+   "SNDK": {
+    "why": "A Bernstein note warned that NAND memory prices are peaking.",
+    "source": "Gotrade",
+    "url": "https://www.heygotrade.com/en/news/sandisk-sndk-stock-news-december-8-2026/",
+    "session": "2026-12-07"
+   },
+   "ALAB": {
+    "why": "Gave back part of a 29% five-session rally as AI chip stocks lagged on the chip export bill.",
+    "source": "Kalkine",
+    "url": "https://kalkine.com/news/technology/astera-labs-nasdaqalab-stock-trading-down-9-today-despite-record-revenue-as-chip-export-bill-hits-ai-names",
+    "session": "2026-12-21"
+   },
+   "CRDO": {
+    "why": "Chip-stock rebound: the semiconductor index rose 8.7% and Credo led the move into a bull market.",
+    "source": "TradingView",
+    "url": "https://www.tradingview.com/news/stocktwits:7dbde97db094b:0-chip-stocks-enter-bull-market-crdo-lscc-cohr-mrvl-lead-year-end-rebound/",
+    "session": "2026-12-17"
+   },
+   "IONQ": {
+    "why": "Fell in the export-control selloff after a 28% week, as it filed to register about 3.45m shares for resale.",
+    "source": "AD HOC NEWS",
+    "url": "https://www.ad-hoc-news.de/boerse/news/unternehmensnachrichten/ionq-s-overseas-ambitions-meet-a-double-dose-of-sector-pressure/70698830",
+    "session": "2026-12-22"
+   },
+   "SITM": {
+    "why": "Rose with the chip rebound; no company news found.",
+    "source": "Kalkine",
+    "url": "https://kalkine.com/news/technology/sitime-nasdaqsitm-soars-with-the-chip-pack",
+    "session": "2026-12-17"
+   },
+   "QXO": {
+    "why": "No company news found.",
+    "source": "Beinsure",
+    "url": "https://beinsure.com/news/sp-500-and-nasdaq-composite-recorded-strongest-three-day-gains-since-april-2025/",
+    "session": "2026-12-14"
+   },
+   "COHR": {
+    "why": "Chip selloff after Congress passed the chip export bill; the chip index fell 4.6%.",
+    "source": "MLQ",
+    "url": "https://mlq.ai/news/chip-stocks-sink-56-as-export-bill-nears-trump-amd-and-lam-drop-7/",
+    "session": "2026-12-22"
+   },
+   "CHTR": {
+    "why": "Its CEO saw no material impact from Starlink and $2bn more Cox-deal savings at a UBS conference.",
+    "source": "The Wall Street Republic",
+    "url": "https://thewallstreetrepublic.substack.com/p/charter-communications-jumps-1148",
+    "session": "2026-12-08"
+   },
+   "QNT": {
+    "why": "JPMorgan set July 1, 2027 to prepare systems for post-quantum encryption, Reuters reported.",
+    "source": "Tokenpost",
+    "url": "https://www.tokenpost.com/news/investing/78622",
+    "session": "2026-12-18"
+   },
+   "PS": {
+    "why": "No company news found.",
+    "session": "2026-12-01"
+   },
+   "ASTS": {
+    "why": "No company announcement; satellite names slipped as SpaceX rose.",
+    "source": "MarketBeat",
+    "url": "https://www.marketbeat.com/instant-alerts/price-ast-spacemobile-nasdaq-asts-stock-price-down-52-whats-next-2026-12-23/",
+    "session": "2026-12-23"
+   },
+   "CRWV": {
+    "why": "Altimeter's Brad Gerstner disclosed buying back into CoreWeave and Nvidia after the selloff.",
+    "source": "Tekedia",
+    "url": "https://www.tekedia.com/altimeters-brad-gerstner-returns-to-nvidia-and-coreweave-after-steep-ai-stock-sell-off/",
+    "session": "2026-12-23"
+   },
+   "NBIS": {
+    "why": "Cantor Fitzgerald cut it to Neutral, target $125 from $182, on data-center delays.",
+    "source": "TIKR",
+    "url": "https://www.tikr.com/blog/nebius-sinks-6-on-cantor-downgrade-over-capacity-delays-analyst-calls-2027-a-stock-picking-year",
+    "session": "2026-12-21"
+   },
+   "BE": {
+    "why": "No company news found.",
+    "session": "2026-12-07"
+   },
+   "MU": {
+    "why": "Fell after a record $63.6bn quarter and a $36bn larger buyback; the guidance beat was thinner.",
+    "source": "24/7 Wall St.",
+    "url": "https://247wallst.com/investing/2026/12/18/david-teppers-biggest-holding-was-micron-as-of-september-today-its-sliding-7-despite-a-record-quarter-and-a-36-billion-buyback/",
+    "session": "2026-12-18"
+   },
+   "SMMT": {
+    "why": "No company news found.",
+    "source": "Unusual Whales",
+    "url": "https://unusualwhales.com/news/stock-market-close-software-cable-stocks-fed-2026-12-08",
+    "session": "2026-12-08"
+   },
+   "AVGO": {
+    "why": "Chips rebounded 4.2% two days after results that guided revenue to about $38.7bn.",
+    "source": "Reuters (via Yahoo Finance)",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-inch-lower-104628627.html",
+    "session": "2026-12-11"
+   },
+   "DELL": {
+    "why": "Fell a second day after Nscale's financing pause raised worries over AI-server credit.",
+    "source": "MarketBeat",
+    "url": "https://www.marketbeat.com/instant-alerts/price-dell-technologies-nyse-dell-shares-down-89-heres-why-2026-12-11/",
+    "session": "2026-12-11"
+   },
+   "SAIL": {
+    "why": "Fiscal Q3 revenue rose 17% to $329m, with AI-driven attacks lifting demand.",
+    "source": "The Wall Street Republic",
+    "url": "https://thewallstreetrepublic.substack.com/p/charter-communications-jumps-1148",
+    "session": "2026-12-08"
+   },
+   "RBRK": {
+    "why": "No company news found.",
+    "source": "MarketBeat",
+    "url": "https://www.marketbeat.com/instant-alerts/price-rubrik-nyse-rbrk-stock-price-up-94-heres-why-2026-12-18/",
+    "session": "2026-12-18"
+   },
+   "NTSK": {
+    "why": "No company news found.",
+    "source": "MarketBeat",
+    "url": "https://www.marketbeat.com/instant-alerts/price-netskope-nasdaq-ntsk-shares-gap-down-on-insider-selling-2026-12-09/",
+    "session": "2026-12-09"
+   },
+   "CLS": {
+    "why": "No company news found.",
+    "session": "2026-12-04"
+   },
+   "WSO.B": {
+    "why": "No company news found.",
+    "source": "Livemint",
+    "url": "https://www.livemint.com/market/stock-market-news/micron-shares-crash-6-after-q1-results-but-us-stock-market-rally-extends-to-3rd-day-how-nvidia-amd-performed-11797668605959.html",
+    "session": "2026-12-18"
+   },
+   "BSP": {
+    "why": "No company news found; its post-IPO lock-up ends December 28.",
+    "source": "MarketBeat",
+    "url": "https://www.marketbeat.com/instant-alerts/lockup-bending-spoons-spas-lock-up-period-will-end-on-december-28th-nasdaq-bsp-2026-12-21/",
+    "session": "2026-12-21"
+   },
+   "ANT": {
+    "why": "Rebounded from an 11% two-day fall after joining the Nasdaq-100; Jefferies reiterated Buy.",
+    "source": "Stocks Down Under",
+    "url": "https://stocksdownunder.com/anthropic-stock-surges-ai-stock-rally/",
+    "session": "2026-12-23"
+   },
+   "BIP": {
+    "why": "No company news found.",
+    "session": "2026-12-01"
+   },
+   "CAH": {
+    "why": "No company news found.",
+    "session": "2026-12-01"
+   },
+   "CPRT": {
+    "why": "No company news found.",
+    "session": "2026-12-01"
+   },
+   "UHS": {
+    "why": "No company news found.",
+    "session": "2026-12-01"
+   },
+   "CACI": {
+    "why": "First-quarter revenue rose 8.2% and it raised fiscal 2027 guidance.",
+    "source": "Kalkine",
+    "url": "https://kalkine.com/news/industrials/caci-international-nysecaci-climbs-7-with-340-billion-backlog-and-raised-fiscal-2027-guidance-in-view",
+    "session": "2026-12-02"
+   },
+   "SN": {
+    "why": "Joined the S&P 500 before the open.",
+    "source": "Quiver Quantitative",
+    "url": "https://www.quiverquant.com/news/SharkNinja+rises+as+S&P+500+addition+appears+to+lift+shares",
+    "session": "2026-12-02"
+   },
+   "GH": {
+    "why": "No company news found.",
+    "session": "2026-12-02"
+   },
+   "MDB": {
+    "why": "Revenue growth slowed to 24% despite a beat and a raised outlook.",
+    "source": "TradingView",
+    "url": "https://www.tradingview.com/news/stocktwits:b148e0306094b:0-mongodb-s-unexpected-softness-in-new-customers-signals-wider-software-pressure-citi-says/",
+    "session": "2026-12-02"
+   },
+   "SWKS": {
+    "why": "No company news found.",
+    "session": "2026-12-02"
+   },
+   "F": {
+    "why": "No company news found.",
+    "session": "2026-12-02"
+   },
+   "NTAP": {
+    "why": "No company news found.",
+    "session": "2026-12-02"
+   },
+   "BIIB": {
+    "why": "Litifilimab met its main goal in a Phase 3 cutaneous lupus trial and won an FDA breakthrough designation.",
+    "source": "Yahoo Finance",
+    "url": "https://finance.yahoo.com/healthcare/articles/biogen-stock-gets-fda-breakthrough-002022468.html",
+    "session": "2026-12-03"
+   },
+   "FFIV": {
+    "why": "Agreed after the close to buy Zenity for about $700m and raised its 2027 revenue growth outlook; no reason found for the session's gain itself.",
+    "source": "Benzinga (via TradingView)",
+    "url": "https://www.tradingview.com/news/benzinga:cdd16fdba094b:0-f5-is-trending-after-hours-here-s-what-s-going-on-with-ffiv-stock/",
+    "session": "2026-12-03"
+   },
+   "DXCM": {
+    "why": "Medicare contractors proposed narrower-than-expected glucose-monitor coverage; Baird downgraded it to Neutral.",
+    "source": "TIKR",
+    "url": "https://www.tikr.com/blog/dexcom-sinks-15-as-medicare-proposes-narrower-than-expected-glucose-monitor-coverage",
+    "session": "2026-12-03"
+   },
+   "MSTR": {
+    "why": "Rose with bitcoin, back above $49,000; Strategy holds 855,000 bitcoin.",
+    "source": "Bitcoin.com News",
+    "url": "https://news.bitcoin.com/featured/strategy-hits-855k-btc-after-14-7b-buying-spree-yet-shares-carry-less-bitcoin/",
+    "session": "2026-12-25"
+   },
+   "HRL": {
+    "why": "Fourth-quarter EPS missed and 2027 guidance of $1.32–$1.42 came in far below the $1.57 expected.",
+    "source": "Zacks (via Yahoo Finance)",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/hormel-foods-q4-earnings-miss-150300884.html",
+    "session": "2026-12-03"
+   },
+   "COIN": {
+    "why": "No company news found; it rose with Bitcoin from a 52-week low.",
+    "session": "2026-12-07"
+   },
+   "CRCL": {
+    "why": "Crypto stocks fell as bitcoin hit a two-year low on the quantum-encryption warning.",
+    "source": "MLQ.ai",
+    "url": "https://mlq.ai/news/us-stock-futures-fall-1-as-encryption-fears-sink-crypto-stocks-and-lift-cyber-names/",
+    "session": "2026-12-03"
+   },
+   "S": {
+    "why": "Raised its full-year sales and earnings forecasts.",
+    "source": "Motley Fool (via Yahoo Finance)",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/heres-why-sentinelone-stock-surged-000506782.html",
+    "session": "2026-12-04"
+   },
+   "DOCU": {
+    "why": "Third-quarter beat and raised full-year revenue guidance.",
+    "source": "Yahoo Finance",
+    "url": "https://finance.yahoo.com/markets/stocks/article/docusign-stock-soars-15-to-highest-level-in-18-months-why-one-analyst-thinks-its-a-buy-215523800.html",
+    "session": "2026-12-04"
+   },
+   "FTNT": {
+    "why": "Wedbush raised its target to $170 and Mizuho to $140 as cybersecurity rebounded.",
+    "source": "The Wall Street Republic",
+    "url": "https://thewallstreetrepublic.substack.com/p/charter-communications-jumps-1148",
+    "session": "2026-12-08"
+   },
+   "AKAM": {
+    "why": "No company news found.",
+    "session": "2026-12-04"
+   },
+   "ULTA": {
+    "why": "Raised its full-year revenue and earnings targets with third-quarter results.",
+    "source": "Motley Fool",
+    "url": "https://www.fool.com/investing/2026/12/04/here-is-why-ulta-beauty-stock-popped-on-friday/",
+    "session": "2026-12-04"
+   },
+   "MOD": {
+    "why": "Samsung Electronics agreed to buy it for $14.5bn to expand in data-center cooling.",
+    "source": "Yahoo Finance",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/modexus-solutions-mod-soars-23-003820907.html",
+    "session": "2026-12-09"
+   },
+   "RBLX": {
+    "why": "Oppenheimer raised its price target to $84 from $55 on higher engagement.",
+    "source": "FXLeaders",
+    "url": "https://www.fxleaders.com/news/2026/12/21/roblox-stock-rblx-approaches-100-as-engagement-accelerates-oppenheimer-raises-target/",
+    "session": "2026-12-21"
+   },
+   "DASH": {
+    "why": "Its Wing drone deliveries expand to seven more US cities.",
+    "source": "Financial-News (citing Axios)",
+    "url": "https://www.financial-news.co.uk/doordash-wing-drone-delivery-partnership-expands-to-seven-cities/",
+    "session": "2026-12-07"
+   },
+   "TSLA": {
+    "why": "Ended merger talks with SpaceX over valuation.",
+    "source": "Reuters (via Yahoo Finance)",
+    "url": "https://finance.yahoo.com/news/factbox-tesla-spacex-end-merger-143811620.html",
+    "session": "2026-12-07"
+   },
+   "CHWY": {
+    "why": "Fiscal Q3 sales rose 8.3% to $3.38bn and EPS of $0.39 beat the $0.19 expected; Petco fell 21%.",
+    "source": "MarketBeat",
+    "url": "https://www.marketbeat.com/instant-alerts/options-chewy-sees-unusually-high-options-volume-nyse-chwy-2026-12-09/",
+    "session": "2026-12-09"
+   },
+   "FROG": {
+    "why": "No company news found; insiders' share sales were reported.",
+    "source": "GuruFocus",
+    "url": "https://www.gurufocus.com/news/9249063/jfrog-frog-ceo-ben-shlomi-sells-55683-shares-as-stock-trades-well-above-gf-value",
+    "session": "2026-12-09"
+   },
+   "RIVN": {
+    "why": "No company news; investors pointed to its autonomy plans and the year-end rally.",
+    "source": "The Motley Fool",
+    "url": "https://www.fool.com/coverage/stock-market-today/2026/12/21/stock-market-today-dec-21-rivian-jumps-amid-autonomy-and-santa-claus-rally-optimism/",
+    "session": "2026-12-21"
+   },
+   "FRHC": {
+    "why": "No company news found.",
+    "session": "2026-12-10"
+   },
+   "APP": {
+    "why": "No company news; rose with an ad-tech rebound (Trade Desk +6%, Unity +5%).",
+    "source": "TIKR",
+    "url": "https://www.tikr.com/blog/applovin-soars-9-trade-desk-up-6-as-zacks-sees-ai-stocks-showing-encouraging-signs-of-life",
+    "session": "2026-12-18"
+   },
+   "AZO": {
+    "why": "Fell despite fiscal Q1 EPS of $37.51 beating forecasts.",
+    "source": "Kalkine",
+    "url": "https://kalkine.com/news/general-news/how-light-trading-volume-shaped-tuesdays-wall-street-rebound",
+    "session": "2026-12-08"
+   },
+   "JKHY": {
+    "why": "Executives flagged margin pressure at an investor conference.",
+    "source": "Kalkine",
+    "url": "https://kalkine.com/news/general-news/how-light-trading-volume-shaped-tuesdays-wall-street-rebound",
+    "session": "2026-12-08"
+   },
+   "PRAX": {
+    "why": "No company news found.",
+    "source": "Unusual Whales",
+    "url": "https://unusualwhales.com/news/stock-market-close-software-cable-stocks-fed-2026-12-08",
+    "session": "2026-12-08"
+   },
+   "TOL": {
+    "why": "Missed estimates and dragged other homebuilders lower.",
+    "source": "Kalkine",
+    "url": "https://kalkine.com/news/general-news/how-light-trading-volume-shaped-tuesdays-wall-street-rebound",
+    "session": "2026-12-08"
+   },
+   "UAL": {
+    "why": "Airlines rallied as Brent fell 6% to a four-month low; no company news.",
+    "source": "TIKR",
+    "url": "https://www.tikr.com/blog/latam-airlines-soars-10-united-up-10-as-sinking-oil-prices-lift-airline-stocks",
+    "session": "2026-12-11"
+   },
+   "SHOP": {
+    "why": "Named one of JPMorgan's top picks for 2027.",
+    "source": "Yahoo Finance",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/shopify-shop-just-scored-major-021909517.html",
+    "session": "2026-12-11"
+   },
+   "LSCC": {
+    "why": "Rose with the 4.2% chip rebound; no company news.",
+    "source": "Reuters (via Yahoo Finance)",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-inch-lower-104628627.html",
+    "session": "2026-12-11"
+   },
+   "GME": {
+    "why": "No company news found.",
+    "source": "TIKR",
+    "url": "https://www.tikr.com/blog/thats-the-amc-playbook-gamestop-is-down-16-in-a-month-on-a-600-million-share-plan-time-to-buy",
+    "session": "2026-12-21"
+   },
+   "PFG": {
+    "why": "Disclosed a cybersecurity incident that locked customers out of retirement accounts.",
+    "source": "MarketBeat",
+    "url": "https://www.marketbeat.com/instant-alerts/options-stock-traders-purchase-large-volume-of-principal-financial-group-put-options-nasdaq-pfg-2026-12-12/",
+    "session": "2026-12-11"
+   },
+   "PR": {
+    "why": "Crude fell 6% and energy shares sold off; no company news.",
+    "source": "Quiver Quantitative",
+    "url": "https://www.quiverquant.com/news/Permian+Resources+slides+as+crude+tumbles+and+energy+stocks+weaken",
+    "session": "2026-12-11"
+   },
+   "APA": {
+    "why": "Crude fell 6% and the energy sector 4.9%; no company news.",
+    "source": "Quiver Quantitative",
+    "url": "https://www.quiverquant.com/news/APA+slides+as+oil+prices+tumble+and+energy+stocks+sell+off",
+    "session": "2026-12-11"
+   },
+   "SKYD": {
+    "why": "No company news found.",
+    "source": "Beinsure",
+    "url": "https://beinsure.com/news/sp-500-and-nasdaq-composite-recorded-strongest-three-day-gains-since-april-2025/",
+    "session": "2026-12-14"
+   },
+   "CIEN": {
+    "why": "No company news found.",
+    "session": "2026-12-10"
+   },
+   "URI": {
+    "why": "No company news found.",
+    "session": "2026-12-10"
+   },
+   "SYM": {
+    "why": "No company news found.",
+    "session": "2026-12-10"
+   },
+   "NKE": {
+    "why": "Quarterly sales fell 11% and Greater China 29%; the shares hit their lowest since 2013.",
+    "source": "Reuters via the Spokesman-Review",
+    "url": "https://www.spokesman.com/stories/2026/dec/18/nike-to-freeze-hiring-cut-back-on-travel-bloomberg/",
+    "session": "2026-12-18"
+   },
+   "DDOG": {
+    "why": "No company news found.",
+    "source": "Beinsure",
+    "url": "https://beinsure.com/news/sp-500-and-nasdaq-composite-recorded-strongest-three-day-gains-since-april-2025/",
+    "session": "2026-12-14"
+   },
+   "PCG": {
+    "why": "No company news found.",
+    "source": "Beinsure",
+    "url": "https://beinsure.com/news/sp-500-and-nasdaq-composite-recorded-strongest-three-day-gains-since-april-2025/",
+    "session": "2026-12-14"
+   },
+   "INCY": {
+    "why": "No company news found.",
+    "source": "Beinsure",
+    "url": "https://beinsure.com/news/sp-500-and-nasdaq-composite-recorded-strongest-three-day-gains-since-april-2025/",
+    "session": "2026-12-14"
+   },
+   "UTHR": {
+    "why": "No company news found.",
+    "source": "Beinsure",
+    "url": "https://beinsure.com/news/sp-500-and-nasdaq-composite-recorded-strongest-three-day-gains-since-april-2025/",
+    "session": "2026-12-14"
+   },
+   "TTWO": {
+    "why": "No company news found.",
+    "source": "Beinsure",
+    "url": "https://beinsure.com/news/sp-500-and-nasdaq-composite-recorded-strongest-three-day-gains-since-april-2025/",
+    "session": "2026-12-14"
+   },
+   "BMY": {
+    "why": "No company news found.",
+    "source": "Beinsure",
+    "url": "https://beinsure.com/news/sp-500-and-nasdaq-composite-recorded-strongest-three-day-gains-since-april-2025/",
+    "session": "2026-12-14"
+   },
+   "STLA": {
+    "why": "No company news found.",
+    "source": "Beinsure",
+    "url": "https://beinsure.com/news/sp-500-and-nasdaq-composite-recorded-strongest-three-day-gains-since-april-2025/",
+    "session": "2026-12-14"
+   },
+   "ENTG": {
+    "why": "No company news found.",
+    "source": "Beinsure",
+    "url": "https://beinsure.com/news/sp-500-and-nasdaq-composite-recorded-strongest-three-day-gains-since-april-2025/",
+    "session": "2026-12-14"
+   },
+   "LEN": {
+    "why": "Missed fourth-quarter estimates with a soft first-quarter outlook; at least five firms cut their targets.",
+    "source": "Stocktwits",
+    "url": "https://stocktwits.com/news-articles/markets/equity/len-stock-on-track-for-biggest-weekly-loss-in-4-years-after-q4-earnings-miss-spurs-wall-street-cut-price-targets/cNdd8A6Ra5e",
+    "session": "2026-12-17"
+   },
+   "CSGP": {
+    "why": "No company news found.",
+    "source": "Yahoo Finance",
+    "url": "https://finance.yahoo.com/real-estate/articles/costar-group-csgp-gets-major-043057378.html",
+    "session": "2026-12-21"
+   },
+   "U": {
+    "why": "No company news found.",
+    "source": "Yahoo Finance",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/unity-software-u-keeps-climbing-043611455.html",
+    "session": "2026-12-21"
+   },
+   "HAS": {
+    "why": "No company news found.",
+    "source": "AktienCheck",
+    "url": "https://aktiencheck.de/en/artikel/warum-faellt-hasbro-aktie-heute-21-dezember-2026",
+    "session": "2026-12-21"
+   },
+   "SMCI": {
+    "why": "AI hardware rebounded after Tuesday's chip-bill selloff.",
+    "source": "AD HOC NEWS",
+    "url": "https://www.ad-hoc-news.de/boerse/news/unternehmensnachrichten/super-micro-gains-as-chip-stocks-bounce-back-board-seeks-bigger-share-reserve/70698511",
+    "session": "2026-12-23"
+   },
+   "FTAI": {
+    "why": "A Jefferies analyst named SpaceX as a potential customer for its power business.",
+    "source": "Invezz (via TradingView)",
+    "url": "https://www.tradingview.com/news/invezz:b3a54a688094b:0-ftai-aviation-stock-rises-5-as-spacex-link-boosts-power-business-prospects/",
+    "session": "2026-12-23"
+   },
+   "STRD": {
+    "why": "Bitcoin jumped about 6%, past $48,000; Strategy holds bitcoin.",
+    "source": "investingLive",
+    "url": "https://investinglive.com/news/investinglive-americas-fx-news-wrap-22-dec-it-s-a-wrap-ai-stocks-slide-as-bitcoin-and-oil-surge/",
+    "session": "2026-12-22"
+   },
+   "STRK": {
+    "why": "Bitcoin jumped about 6%, past $48,000; Strategy holds bitcoin.",
+    "source": "investingLive",
+    "url": "https://investinglive.com/news/investinglive-americas-fx-news-wrap-22-dec-it-s-a-wrap-ai-stocks-slide-as-bitcoin-and-oil-surge/",
+    "session": "2026-12-22"
+   },
+   "CDNS": {
+    "why": "Worst day since 2008 as the chip export bill sent to Trump reached chipmaking tools and design software.",
+    "source": "The Globe and Mail",
+    "url": "https://www.theglobeandmail.com/investing/markets/stocks/COHR/pressreleases/9414020/cadence-stock-just-had-its-worst-day-since-december-2008/",
+    "session": "2026-12-22"
+   },
+   "SNPS": {
+    "why": "Fell with Cadence as the chip export bill reached chip-design software.",
+    "source": "MLQ",
+    "url": "https://mlq.ai/news/chip-stocks-sink-56-as-export-bill-nears-trump-amd-and-lam-drop-7/",
+    "session": "2026-12-22"
+   },
+   "MAAS": {
+    "why": "No company news found.",
+    "session": "2026-12-25"
+   },
+   "GNRC": {
+    "why": "An Energy Department proposal would let data-center backup generators skip a new review of foreign-made grid equipment.",
+    "source": "Crypto Briefing",
+    "url": "https://cryptobriefing.com/generac-shares-doe-backup-generator-exemption/",
+    "session": "2026-12-25"
+   },
+   "TPR": {
+    "why": "No company news found.",
+    "session": "2026-12-25"
+   }
+  },
+  "week": {
+   "gainers": [
+    {
+     "t": "STRD",
+     "name": "Strategy Inc 10 % Perp Stride Pfd Registered Shs Series A",
+     "price": 65.76,
+     "pct": 18.29
+    },
+    {
+     "t": "STRK",
+     "name": "Strategy Inc 8 % Pfd Registered shs Series A",
+     "price": 64.55,
+     "pct": 15.29
+    },
+    {
+     "t": "LULU",
+     "name": "lululemon athletica inc",
+     "price": 99.08,
+     "pct": 10.63
+    },
+    {
+     "t": "HPQ",
+     "name": "HP",
+     "price": 32.7,
+     "pct": 9.33
+    },
+    {
+     "t": "MSTR",
+     "name": "Strategy",
+     "price": 63.6,
+     "pct": 8.66
+    },
+    {
+     "t": "TLN",
+     "name": "Talen Energy",
+     "price": 444.7,
+     "pct": 8.3
+    },
+    {
+     "t": "BIP",
+     "name": "Brookfield Infrastructure Partners",
+     "price": 51.1,
+     "pct": 8.13
+    },
+    {
+     "t": "FRO",
+     "name": "Frontline Plc",
+     "price": 52.09,
+     "pct": 8.05
+    },
+    {
+     "t": "RBLX",
+     "name": "Roblox",
+     "price": 78.48,
+     "pct": 7.64
+    },
+    {
+     "t": "MCHPP",
+     "name": "Microchip Technology Incorporated Pfd Shs Depositary Shares Repr 1/20th Conv Pfd Shs Series A",
+     "price": 58.88,
+     "pct": 7.58
+    }
+   ],
+   "losers": [
+    {
+     "t": "IONQ",
+     "name": "IonQ",
+     "price": 29.57,
+     "pct": -20.43
+    },
+    {
+     "t": "ASTS",
+     "name": "AST SpaceMobile",
+     "price": 26.5,
+     "pct": -18.59
+    },
+    {
+     "t": "CDNS",
+     "name": "Cadence Design Systems",
+     "price": 278.42,
+     "pct": -14.35
+    },
+    {
+     "t": "COHR",
+     "name": "Coherent",
+     "price": 252,
+     "pct": -14.04
+    },
+    {
+     "t": "RKLB",
+     "name": "Rocket Lab",
+     "price": 54.205,
+     "pct": -13.67
+    },
+    {
+     "t": "SNPS",
+     "name": "Synopsys",
+     "price": 420.43,
+     "pct": -12.86
+    },
+    {
+     "t": "SMTC",
+     "name": "Semtech",
+     "price": 109.57,
+     "pct": -11.92
+    },
+    {
+     "t": "NBIS",
+     "name": "Nebius Group",
+     "price": 93.86,
+     "pct": -11.73
+    },
+    {
+     "t": "QNT",
+     "name": "Quantinuum",
+     "price": 59.36,
+     "pct": -11.62
+    },
+    {
+     "t": "CBRS",
+     "name": "Cerebras Systems",
+     "price": 124.55,
+     "pct": -11.14
+    }
+   ],
+   "count": 846,
+   "basis": "Past week, TradingView",
+   "note": "US companies worth $10bn or more (846)"
+  },
+  "month": {
+   "gainers": [
+    {
+     "t": "SMMT",
+     "name": "Summit Therapeutics",
+     "price": 22.01,
+     "pct": 104.74
+    },
+    {
+     "t": "MAAS",
+     "name": "Maase",
+     "price": 20.33,
+     "pct": 101.69
+    },
+    {
+     "t": "MOD",
+     "name": "Modexus Solutions",
+     "price": 253.75,
+     "pct": 83.78
+    },
+    {
+     "t": "ANT",
+     "name": "Anthropic, PBC",
+     "price": 154.16,
+     "pct": 81.39
+    },
+    {
+     "t": "LSCC",
+     "name": "Lattice Semiconductor",
+     "price": 180.11,
+     "pct": 75.44
+    },
+    {
+     "t": "QNT",
+     "name": "Quantinuum",
+     "price": 59.36,
+     "pct": 74.49
+    },
+    {
+     "t": "NTSK",
+     "name": "Netskope",
+     "price": 40.38,
+     "pct": 50.95
+    },
+    {
+     "t": "FTNT",
+     "name": "Fortinet",
+     "price": 202.79,
+     "pct": 48.61
+    },
+    {
+     "t": "PANW",
+     "name": "Palo Alto Networks",
+     "price": 500.11,
+     "pct": 45.62
+    },
+    {
+     "t": "S",
+     "name": "SentinelOne",
+     "price": 34.83,
+     "pct": 43.48
+    }
+   ],
+   "losers": [
+    {
+     "t": "LEN.B",
+     "name": "Lennar",
+     "price": 61.19,
+     "pct": -27.28
+    },
+    {
+     "t": "LEN",
+     "name": "Lennar",
+     "price": 63.96,
+     "pct": -26.12
+    },
+    {
+     "t": "MSTR",
+     "name": "Strategy",
+     "price": 63.6,
+     "pct": -24.69
+    },
+    {
+     "t": "CRM",
+     "name": "Salesforce",
+     "price": 156.03,
+     "pct": -21.01
+    },
+    {
+     "t": "DKS",
+     "name": "Dick's Sporting Goods",
+     "price": 125.57,
+     "pct": -20.93
+    },
+    {
+     "t": "STLA",
+     "name": "Stellantis",
+     "price": 3.1,
+     "pct": -20.1
+    },
+    {
+     "t": "NVR",
+     "name": "NVR",
+     "price": 4845.34,
+     "pct": -19.58
+    },
+    {
+     "t": "GME",
+     "name": "GameStop",
+     "price": 21.5,
+     "pct": -19.57
+    },
+    {
+     "t": "LYB",
+     "name": "LyondellBasell Industries NV",
+     "price": 47.48,
+     "pct": -17.78
+    },
+    {
+     "t": "HRL",
+     "name": "Hormel Foods",
+     "price": 18.93,
+     "pct": -17.7
+    }
+   ],
+   "count": 847,
+   "basis": "Past month, TradingView",
+   "note": "US companies worth $10bn or more (847)"
+  },
+  "heat": {
+   "session": "2026-12-28",
+   "index": "100 largest",
+   "cur": "$",
+   "rows": [
+    {
+     "t": "AAPL",
+     "name": "Apple",
+     "sector": "Technology",
+     "cap": 5023339422849,
+     "price": 343.76,
+     "vol": 22997829,
+     "d1": -0.55,
+     "w1": 2.25,
+     "m1": -4.03
+    },
+    {
+     "t": "GOOGL",
+     "name": "Alphabet",
+     "sector": "Technology",
+     "cap": 3559733851990,
+     "price": 290.16,
+     "vol": 17077726,
+     "d1": -0.94,
+     "w1": -1.48,
+     "m1": 3.95
+    },
+    {
+     "t": "MSFT",
+     "name": "Microsoft",
+     "sector": "Technology",
+     "cap": 3465285099239,
+     "price": 463.73,
+     "vol": 11063930,
+     "d1": -0.62,
+     "w1": 0.69,
+     "m1": -7.21
+    },
+    {
+     "t": "NVDA",
+     "name": "NVIDIA",
+     "sector": "Technology",
+     "cap": 3403920043945,
+     "price": 141.85,
+     "vol": 141866690,
+     "d1": 0.01,
+     "w1": -2.19,
+     "m1": -6.61
+    },
+    {
+     "t": "AMZN",
+     "name": "Amazon.com,",
+     "sector": "Retail",
+     "cap": 2965070395034,
+     "price": 274.04,
+     "vol": 21317336,
+     "d1": -0.06,
+     "w1": 2.31,
+     "m1": 9.42
+    },
+    {
+     "t": "AVGO",
+     "name": "Broadcom",
+     "sector": "Technology",
+     "cap": 1905840606328,
+     "price": 404.12,
+     "vol": 15929543,
+     "d1": 1.44,
+     "w1": 2.62,
+     "m1": 32.41
+    },
+    {
+     "t": "META",
+     "name": "Meta Platforms",
+     "sector": "Technology",
+     "cap": 1883668507704,
+     "price": 729.11,
+     "vol": 8710984,
+     "d1": -1.06,
+     "w1": 0.56,
+     "m1": 16.03
+    },
+    {
+     "t": "TSLA",
+     "name": "Tesla,",
+     "sector": "Consumer",
+     "cap": 1555489307023,
+     "price": 385.83,
+     "vol": 21963113,
+     "d1": -1.95,
+     "w1": -3.93,
+     "m1": -1.41
+    },
+    {
+     "t": "LLY",
+     "name": "Eli Lilly and",
+     "sector": "Healthcare",
+     "cap": 1266468625000,
+     "price": 1346.24,
+     "vol": 1386972,
+     "d1": -0.26,
+     "w1": 2.22,
+     "m1": -3.01
+    },
+    {
+     "t": "WMT",
+     "name": "Walmart",
+     "sector": "Retail",
+     "cap": 987512413244,
+     "price": 124.33,
+     "vol": 18398977,
+     "d1": -0.3,
+     "w1": 2.22,
+     "m1": -5.72
+    },
+    {
+     "t": "MU",
+     "name": "Micron Technology,",
+     "sector": "Technology",
+     "cap": 859512742278,
+     "price": 746.26,
+     "vol": 24335176,
+     "d1": -1.83,
+     "w1": -7.12,
+     "m1": 18.43
+    },
+    {
+     "t": "V",
+     "name": "Visa",
+     "sector": "Financials",
+     "cap": 828999929476,
+     "price": 447.08,
+     "vol": 3213130,
+     "d1": -0.07,
+     "w1": 4.36,
+     "m1": 5.51
+    },
+    {
+     "t": "JPM",
+     "name": "JPMorgan Chase",
+     "sector": "Financials",
+     "cap": 827222396362,
+     "price": 311.42,
+     "vol": 4118158,
+     "d1": -0.03,
+     "w1": 2.1,
+     "m1": -3.27
+    },
+    {
+     "t": "AMD",
+     "name": "Advanced Micro Devices,",
+     "sector": "Technology",
+     "cap": 789046000550,
+     "price": 484.13,
+     "vol": 14793753,
+     "d1": 0.63,
+     "w1": -4.39,
+     "m1": 15.19
+    },
+    {
+     "t": "XOM",
+     "name": "Exxonmobil",
+     "sector": "Energy",
+     "cap": 653328276462,
+     "price": 161.4,
+     "vol": 10279264,
+     "d1": 0.77,
+     "w1": 4.14,
+     "m1": 1.02
+    },
+    {
+     "t": "JNJ",
+     "name": "Johnson & Johnson",
+     "sector": "Healthcare",
+     "cap": 620508327142,
+     "price": 259.13,
+     "vol": 3901454,
+     "d1": 0.53,
+     "w1": 2.51,
+     "m1": -5.03
+    },
+    {
+     "t": "MA",
+     "name": "Mastercard",
+     "sector": "Financials",
+     "cap": 597182502788,
+     "price": 682.01,
+     "vol": 1398841,
+     "d1": -0.51,
+     "w1": 3.77,
+     "m1": 3.33
+    },
+    {
+     "t": "CSCO",
+     "name": "Cisco Systems,",
+     "sector": "Technology",
+     "cap": 525252362463,
+     "price": 132.2,
+     "vol": 24666569,
+     "d1": -0.77,
+     "w1": 1.36,
+     "m1": 36.48
+    },
+    {
+     "t": "ABBV",
+     "name": "AbbVie,",
+     "sector": "Healthcare",
+     "cap": 517239847014,
+     "price": 293.21,
+     "vol": 3512589,
+     "d1": 0.2,
+     "w1": 3.24,
+     "m1": 0.3
+    },
+    {
+     "t": "PLTR",
+     "name": "Palantir Technologies",
+     "sector": "Technology",
+     "cap": 501560971427,
+     "price": 206.82,
+     "vol": 13040229,
+     "d1": -0.64,
+     "w1": 0.27,
+     "m1": 21.74
+    },
+    {
+     "t": "COST",
+     "name": "Costco Wholesale",
+     "sector": "Retail",
+     "cap": 466765172707,
+     "price": 1053.08,
+     "vol": 1186438,
+     "d1": 0.12,
+     "w1": 1.8,
+     "m1": -3.03
+    },
+    {
+     "t": "CVX",
+     "name": "Chevron",
+     "sector": "Energy",
+     "cap": 412207870243,
+     "price": 213.21,
+     "vol": 6167784,
+     "d1": 1.66,
+     "w1": 5.78,
+     "m1": 0.03
+    },
+    {
+     "t": "PANW",
+     "name": "Palo Alto Networks,",
+     "sector": "Technology",
+     "cap": 411279960022,
+     "price": 500.11,
+     "vol": 3528562,
+     "d1": -0.17,
+     "w1": 0.12,
+     "m1": 45.62
+    },
+    {
+     "t": "PG",
+     "name": "Procter & Gamble",
+     "sector": "Consumer",
+     "cap": 409065570251,
+     "price": 175.35,
+     "vol": 6012772,
+     "d1": -0.65,
+     "w1": 0.75,
+     "m1": 2.08
+    },
+    {
+     "t": "KO",
+     "name": "Coca-Cola",
+     "sector": "Consumer",
+     "cap": 404679952164,
+     "price": 94.86,
+     "vol": 9376806,
+     "d1": 0.84,
+     "w1": 2.0,
+     "m1": -1.99
+    },
+    {
+     "t": "ORCL",
+     "name": "Oracle",
+     "sector": "Technology",
+     "cap": 376859223333,
+     "price": 117.71,
+     "vol": 15627430,
+     "d1": -1.94,
+     "w1": -5.46,
+     "m1": 10.22
+    },
+    {
+     "t": "GE",
+     "name": "GE Aerospace",
+     "sector": "Technology",
+     "cap": 372130691522,
+     "price": 359.23,
+     "vol": 2960573,
+     "d1": -0.25,
+     "w1": 5.2,
+     "m1": 11.44
+    },
+    {
+     "t": "MRK",
+     "name": "Merck",
+     "sector": "Healthcare",
+     "cap": 342324040181,
+     "price": 138.22,
+     "vol": 5242470,
+     "d1": -0.46,
+     "w1": 2.08,
+     "m1": -1.58
+    },
+    {
+     "t": "HD",
+     "name": "Home Depot,",
+     "sector": "Retail",
+     "cap": 331686076454,
+     "price": 331.55,
+     "vol": 2131909,
+     "d1": -0.26,
+     "w1": 0.27,
+     "m1": -7.9
+    },
+    {
+     "t": "BAC",
+     "name": "Bank of America",
+     "sector": "Financials",
+     "cap": 327414921573,
+     "price": 47.23,
+     "vol": 17951510,
+     "d1": -0.46,
+     "w1": 1.35,
+     "m1": -4.08
+    },
+    {
+     "t": "UNH",
+     "name": "UnitedHealth",
+     "sector": "Healthcare",
+     "cap": 313921538809,
+     "price": 355.21,
+     "vol": 3933632,
+     "d1": 1.39,
+     "w1": 2.37,
+     "m1": 1.34
+    },
+    {
+     "t": "INTC",
+     "name": "Intel",
+     "sector": "Technology",
+     "cap": 303327048378,
+     "price": 58.44,
+     "vol": 70843521,
+     "d1": 2.4,
+     "w1": 0.45,
+     "m1": 3.34
+    },
+    {
+     "t": "ANET",
+     "name": "Arista Networks",
+     "sector": "Technology",
+     "cap": 296318377221,
+     "price": 234.69,
+     "vol": 5476968,
+     "d1": 0.06,
+     "w1": 1.87,
+     "m1": 37.95
+    },
+    {
+     "t": "PM",
+     "name": "Philip Morris International",
+     "sector": "Consumer",
+     "cap": 287369332671,
+     "price": 185.7,
+     "vol": 2453609,
+     "d1": 0.72,
+     "w1": 3.04,
+     "m1": 1.13
+    },
+    {
+     "t": "RTX",
+     "name": "RTX",
+     "sector": "Technology",
+     "cap": 285244750420,
+     "price": 210.25,
+     "vol": 2579192,
+     "d1": -0.53,
+     "w1": 4.13,
+     "m1": 5.82
+    },
+    {
+     "t": "TMO",
+     "name": "Thermo Fisher Scientific",
+     "sector": "Healthcare",
+     "cap": 269835599256,
+     "price": 727.25,
+     "vol": 804999,
+     "d1": -0.14,
+     "w1": 2.5,
+     "m1": 5.71
+    },
+    {
+     "t": "CAT",
+     "name": "Caterpillar",
+     "sector": "Industrials",
+     "cap": 269422313085,
+     "price": 586.31,
+     "vol": 1974605,
+     "d1": -0.42,
+     "w1": 1.97,
+     "m1": 4.55
+    },
+    {
+     "t": "NFLX",
+     "name": "Netflix,",
+     "sector": "Technology",
+     "cap": 269333918575,
+     "price": 64.6,
+     "vol": 26725797,
+     "d1": -1.51,
+     "w1": 4.4,
+     "m1": 7.7
+    },
+    {
+     "t": "IBM",
+     "name": "International Business Machines",
+     "sector": "Technology",
+     "cap": 268915216819,
+     "price": 281.79,
+     "vol": 2288818,
+     "d1": -0.96,
+     "w1": 0.37,
+     "m1": 14.73
+    },
+    {
+     "t": "TXN",
+     "name": "Texas Instruments",
+     "sector": "Technology",
+     "cap": 268365208894,
+     "price": 295.19,
+     "vol": 3118427,
+     "d1": 0.51,
+     "w1": -0.78,
+     "m1": 7.48
+    },
+    {
+     "t": "CRWD",
+     "name": "CrowdStrike",
+     "sector": "Technology",
+     "cap": 267584105316,
+     "price": 259.28,
+     "vol": 4863638,
+     "d1": -0.14,
+     "w1": 0.91,
+     "m1": 23.06
+    },
+    {
+     "t": "MS",
+     "name": "Morgan Stanley",
+     "sector": "Financials",
+     "cap": 263622976952,
+     "price": 167.95,
+     "vol": 3233654,
+     "d1": -0.42,
+     "w1": -0.68,
+     "m1": -2.29
+    },
+    {
+     "t": "AMGN",
+     "name": "Amgen",
+     "sector": "Healthcare",
+     "cap": 257711875915,
+     "price": 474.83,
+     "vol": 1578347,
+     "d1": -0.34,
+     "w1": 0.49,
+     "m1": 1.46
+    },
+    {
+     "t": "WFC",
+     "name": "Wells Fargo",
+     "sector": "Financials",
+     "cap": 239667720296,
+     "price": 79.61,
+     "vol": 7273064,
+     "d1": -0.29,
+     "w1": 1.69,
+     "m1": -2.91
+    },
+    {
+     "t": "GS",
+     "name": "Goldman Sachs",
+     "sector": "Financials",
+     "cap": 236282741358,
+     "price": 817.37,
+     "vol": 976384,
+     "d1": -0.22,
+     "w1": -0.69,
+     "m1": -0.15
+    },
+    {
+     "t": "AMAT",
+     "name": "Applied Materials,",
+     "sector": "Industrials",
+     "cap": 234186184038,
+     "price": 303.99,
+     "vol": 6253568,
+     "d1": 2.17,
+     "w1": -6.37,
+     "m1": -6.23
+    },
+    {
+     "t": "LIN",
+     "name": "Linde",
+     "sector": "Materials",
+     "cap": 233329326485,
+     "price": 510.27,
+     "vol": 852787,
+     "d1": 0.4,
+     "w1": 2.88,
+     "m1": -2.81
+    },
+    {
+     "t": "DIS",
+     "name": "Walt Disney",
+     "sector": "Consumer",
+     "cap": 232753209486,
+     "price": 135.3,
+     "vol": 7822546,
+     "d1": -0.71,
+     "w1": 4.62,
+     "m1": 7.85
+    },
+    {
+     "t": "DELL",
+     "name": "Dell Technologies,",
+     "sector": "Technology",
+     "cap": 230526067420,
+     "price": 357.63,
+     "vol": 4315564,
+     "d1": -3.27,
+     "w1": -0.15,
+     "m1": 16.48
+    },
+    {
+     "t": "LRCX",
+     "name": "Lam Research",
+     "sector": "Industrials",
+     "cap": 223664075034,
+     "price": 185.93,
+     "vol": 9453276,
+     "d1": 3.84,
+     "w1": -4.17,
+     "m1": -3.75
+    },
+    {
+     "t": "GEV",
+     "name": "GE Vernova",
+     "sector": "Industrials",
+     "cap": 215378310651,
+     "price": 816.09,
+     "vol": 1451297,
+     "d1": 0.29,
+     "w1": -1.07,
+     "m1": 11.04
+    },
+    {
+     "t": "VZ",
+     "name": "Verizon",
+     "sector": "Telecoms",
+     "cap": 212576442628,
+     "price": 51.33,
+     "vol": 13148048,
+     "d1": 0.08,
+     "w1": 2.87,
+     "m1": 8.8
+    },
+    {
+     "t": "AXP",
+     "name": "American Express",
+     "sector": "Financials",
+     "cap": 205631479375,
+     "price": 306.86,
+     "vol": 2095546,
+     "d1": 0.07,
+     "w1": 0.78,
+     "m1": -2.97
+    },
+    {
+     "t": "GILD",
+     "name": "Gilead Sciences,",
+     "sector": "Healthcare",
+     "cap": 202584509573,
+     "price": 165.6,
+     "vol": 5196435,
+     "d1": 1.39,
+     "w1": 7.36,
+     "m1": -5.19
+    },
+    {
+     "t": "MCD",
+     "name": "McDonald's",
+     "sector": "Consumer",
+     "cap": 202581389904,
+     "price": 287.81,
+     "vol": 2190983,
+     "d1": 0.27,
+     "w1": 2.57,
+     "m1": 2.13
+    },
+    {
+     "t": "WELL",
+     "name": "Welltower",
+     "sector": "Financials",
+     "cap": 195734445831,
+     "price": 265.3,
+     "vol": 2175736,
+     "d1": -0.57,
+     "w1": 4.95,
+     "m1": 7.52
+    },
+    {
+     "t": "APH",
+     "name": "Amphenol",
+     "sector": "Technology",
+     "cap": 193762931769,
+     "price": 79,
+     "vol": 6994421,
+     "d1": 0.68,
+     "w1": -0.75,
+     "m1": 5.07
+    },
+    {
+     "t": "PEP",
+     "name": "PepsiCo,",
+     "sector": "Consumer",
+     "cap": 193413832762,
+     "price": 141.34,
+     "vol": 4193061,
+     "d1": -0.42,
+     "w1": 1.77,
+     "m1": -1.65
+    },
+    {
+     "t": "ABT",
+     "name": "Abbott Laboratories",
+     "sector": "Healthcare",
+     "cap": 187101654378,
+     "price": 107.52,
+     "vol": 3955501,
+     "d1": -0.47,
+     "w1": 2.88,
+     "m1": -0.7
+    },
+    {
+     "t": "C",
+     "name": "Citigroup",
+     "sector": "Financials",
+     "cap": 185747047394,
+     "price": 112.05,
+     "vol": 6795467,
+     "d1": -0.15,
+     "w1": 1.14,
+     "m1": -3.1
+    },
+    {
+     "t": "BLK",
+     "name": "BlackRock,",
+     "sector": "Financials",
+     "cap": 185043517521,
+     "price": 1141.53,
+     "vol": 405805,
+     "d1": -0.04,
+     "w1": 2.68,
+     "m1": -2.17
+    },
+    {
+     "t": "TMUS",
+     "name": "T-Mobile US,",
+     "sector": "Telecoms",
+     "cap": 183137636230,
+     "price": 171.25,
+     "vol": 2248022,
+     "d1": -0.95,
+     "w1": 4.27,
+     "m1": 2.83
+    },
+    {
+     "t": "KLAC",
+     "name": "KLA",
+     "sector": "Technology",
+     "cap": 180590596917,
+     "price": 141.76,
+     "vol": 6248306,
+     "d1": 2.28,
+     "w1": -6.11,
+     "m1": 1.66
+    },
+    {
+     "t": "QCOM",
+     "name": "QUALCOMM",
+     "sector": "Technology",
+     "cap": 176400200653,
+     "price": 164.41,
+     "vol": 4266349,
+     "d1": -0.27,
+     "w1": -1.39,
+     "m1": -5.18
+    },
+    {
+     "t": "NEE",
+     "name": "NextEra Energy,",
+     "sector": "Utilities",
+     "cap": 176068824593,
+     "price": 84.14,
+     "vol": 4422392,
+     "d1": 0.23,
+     "w1": 2.61,
+     "m1": -0.22
+    },
+    {
+     "t": "ADI",
+     "name": "Analog Devices,",
+     "sector": "Technology",
+     "cap": 173435284566,
+     "price": 362.43,
+     "vol": 1840568,
+     "d1": 0.87,
+     "w1": -0.82,
+     "m1": 5.66
+    },
+    {
+     "t": "DE",
+     "name": "Deere",
+     "sector": "Industrials",
+     "cap": 172888168103,
+     "price": 639.28,
+     "vol": 553534,
+     "d1": -0.31,
+     "w1": 2.77,
+     "m1": -1.7
+    },
+    {
+     "t": "UNP",
+     "name": "Union Pacific",
+     "sector": "Industrials",
+     "cap": 172392052571,
+     "price": 292.92,
+     "vol": 1474511,
+     "d1": 0.97,
+     "w1": 4.6,
+     "m1": -2.04
+    },
+    {
+     "t": "DHR",
+     "name": "Danaher",
+     "sector": "Healthcare",
+     "cap": 168488600606,
+     "price": 239.1,
+     "vol": 2156929,
+     "d1": -0.16,
+     "w1": 1.71,
+     "m1": 4.87
+    },
+    {
+     "t": "APP",
+     "name": "AppLovin",
+     "sector": "Technology",
+     "cap": 167533134799,
+     "price": 499.06,
+     "vol": 2317475,
+     "d1": -1.3,
+     "w1": 0.25,
+     "m1": 25.59
+    },
+    {
+     "t": "SCHW",
+     "name": "Charles Schwab",
+     "sector": "Financials",
+     "cap": 164902776324,
+     "price": 95.2,
+     "vol": 3965149,
+     "d1": -0.36,
+     "w1": 2.28,
+     "m1": 0.33
+    },
+    {
+     "t": "T",
+     "name": "AT&T",
+     "sector": "Telecoms",
+     "cap": 164639419184,
+     "price": 24.48,
+     "vol": 20599707,
+     "d1": 0.16,
+     "w1": 3.77,
+     "m1": 6.84
+    },
+    {
+     "t": "COP",
+     "name": "ConocoPhillips",
+     "sector": "Energy",
+     "cap": 161081321573,
+     "price": 137.63,
+     "vol": 3573346,
+     "d1": 1.02,
+     "w1": 5.26,
+     "m1": 0.92
+    },
+    {
+     "t": "TJX",
+     "name": "TJX",
+     "sector": "Retail",
+     "cap": 152720491212,
+     "price": 140.74,
+     "vol": 4204986,
+     "d1": 0.83,
+     "w1": 0.9,
+     "m1": -3.12
+    },
+    {
+     "t": "PFE",
+     "name": "Pfizer",
+     "sector": "Healthcare",
+     "cap": 152243082184,
+     "price": 26.72,
+     "vol": 21150640,
+     "d1": 0.04,
+     "w1": 3.93,
+     "m1": -5.95
+    },
+    {
+     "t": "ISRG",
+     "name": "Intuitive Surgical,",
+     "sector": "Healthcare",
+     "cap": 151927003602,
+     "price": 436.4,
+     "vol": 1110433,
+     "d1": -0.43,
+     "w1": 4.4,
+     "m1": 1.27
+    },
+    {
+     "t": "FTNT",
+     "name": "Fortinet,",
+     "sector": "Technology",
+     "cap": 148514234043,
+     "price": 202.79,
+     "vol": 2744416,
+     "d1": 0.32,
+     "w1": 4.78,
+     "m1": 48.61
+    },
+    {
+     "t": "LMT",
+     "name": "Lockheed Martin",
+     "sector": "Technology",
+     "cap": 144329383120,
+     "price": 623.61,
+     "vol": 583700,
+     "d1": -0.19,
+     "w1": 3.01,
+     "m1": 3.02
+    },
+    {
+     "t": "BX",
+     "name": "Blackstone",
+     "sector": "Financials",
+     "cap": 142779975443,
+     "price": 115.25,
+     "vol": 3136632,
+     "d1": -0.36,
+     "w1": 1.03,
+     "m1": -4.89
+    },
+    {
+     "t": "MRVL",
+     "name": "Marvell Technology,",
+     "sector": "Technology",
+     "cap": 141047704497,
+     "price": 161.91,
+     "vol": 10544737,
+     "d1": 0.81,
+     "w1": -7.29,
+     "m1": 16.1
+    },
+    {
+     "t": "IBKR",
+     "name": "Interactive Brokers",
+     "sector": "Financials",
+     "cap": 139203055178,
+     "price": 81.82,
+     "vol": 2129173,
+     "d1": -1.27,
+     "w1": -0.7,
+     "m1": 5.32
+    },
+    {
+     "t": "CB",
+     "name": "Chubb Limited",
+     "sector": "Financials",
+     "cap": 138687120792,
+     "price": 363.79,
+     "vol": 817620,
+     "d1": 0.22,
+     "w1": 2.64,
+     "m1": -4.23
+    },
+    {
+     "t": "STX",
+     "name": "Seagate Technology",
+     "sector": "Technology",
+     "cap": 137973121540,
+     "price": 606.51,
+     "vol": 2787067,
+     "d1": 0.91,
+     "w1": -0.98,
+     "m1": 23.71
+    },
+    {
+     "t": "SPGI",
+     "name": "S&P Global,",
+     "sector": "Services",
+     "cap": 136296480361,
+     "price": 470.6,
+     "vol": 759689,
+     "d1": 0.1,
+     "w1": 1.68,
+     "m1": 1.86
+    },
+    {
+     "t": "WDC",
+     "name": "Western Digital",
+     "sector": "Technology",
+     "cap": 134670279709,
+     "price": 358.47,
+     "vol": 4311424,
+     "d1": -0.36,
+     "w1": -1.95,
+     "m1": 25.77
+    },
+    {
+     "t": "VRTX",
+     "name": "Vertex Pharmaceuticals",
+     "sector": "Healthcare",
+     "cap": 133211222461,
+     "price": 522.51,
+     "vol": 655408,
+     "d1": -0.55,
+     "w1": -0.14,
+     "m1": 0.99
+    },
+    {
+     "t": "ACN",
+     "name": "Accenture Plc",
+     "sector": "Technology",
+     "cap": 133150830627,
+     "price": 227.42,
+     "vol": 2196077,
+     "d1": 0.74,
+     "w1": 1.35,
+     "m1": -5.24
+    },
+    {
+     "t": "PGR",
+     "name": "Progressive",
+     "sector": "Financials",
+     "cap": 133044559063,
+     "price": 231.1,
+     "vol": 1356612,
+     "d1": 0.28,
+     "w1": 2.08,
+     "m1": -2.59
+    },
+    {
+     "t": "ETN",
+     "name": "Eaton",
+     "sector": "Industrials",
+     "cap": 130256279526,
+     "price": 336.07,
+     "vol": 1450444,
+     "d1": 0.24,
+     "w1": -0.56,
+     "m1": 3.22
+    },
+    {
+     "t": "PLD",
+     "name": "Prologis,",
+     "sector": "Financials",
+     "cap": 128993049795,
+     "price": 133.21,
+     "vol": 1641959,
+     "d1": 0.13,
+     "w1": 3.67,
+     "m1": 4.4
+    },
+    {
+     "t": "MO",
+     "name": "Altria",
+     "sector": "Consumer",
+     "cap": 128783280951,
+     "price": 77.56,
+     "vol": 6071728,
+     "d1": 0.18,
+     "w1": 2.01,
+     "m1": 3.48
+    },
+    {
+     "t": "BA",
+     "name": "Boeing",
+     "sector": "Technology",
+     "cap": 128551232046,
+     "price": 161.74,
+     "vol": 5292215,
+     "d1": -0.3,
+     "w1": 2.92,
+     "m1": -3.44
+    },
+    {
+     "t": "MCK",
+     "name": "McKesson",
+     "sector": "Services",
+     "cap": 126177969263,
+     "price": 1098.5,
+     "vol": 290906,
+     "d1": 0.52,
+     "w1": 3.73,
+     "m1": 2.27
+    },
+    {
+     "t": "UBER",
+     "name": "Uber Technologies,",
+     "sector": "Industrials",
+     "cap": 125923850318,
+     "price": 60.86,
+     "vol": 15447161,
+     "d1": -1.31,
+     "w1": 0.96,
+     "m1": -9.64
+    },
+    {
+     "t": "ADP",
+     "name": "Automatic Data Processing,",
+     "sector": "Technology",
+     "cap": 125371645906,
+     "price": 319.25,
+     "vol": 947659,
+     "d1": 0.52,
+     "w1": 2.84,
+     "m1": 0.8
+    },
+    {
+     "t": "CRM",
+     "name": "Salesforce,",
+     "sector": "Technology",
+     "cap": 124709318542,
+     "price": 156.03,
+     "vol": 6911631,
+     "d1": -0.41,
+     "w1": -2.3,
+     "m1": -21.01
+    },
+    {
+     "t": "LOW",
+     "name": "Lowe's",
+     "sector": "Retail",
+     "cap": 123093908600,
+     "price": 219.73,
+     "vol": 1533549,
+     "d1": 0.15,
+     "w1": 1.3,
+     "m1": -6.43
+    },
+    {
+     "t": "SBUX",
+     "name": "Starbucks",
+     "sector": "Consumer",
+     "cap": 121603067571,
+     "price": 107.89,
+     "vol": 3901697,
+     "d1": 1.15,
+     "w1": 3.69,
+     "m1": 0.02
+    },
+    {
+     "t": "PH",
+     "name": "Parker-Hannifin",
+     "sector": "Industrials",
+     "cap": 120510707688,
+     "price": 958.17,
+     "vol": 284807,
+     "d1": 0.26,
+     "w1": 1.16,
+     "m1": 4.92
+    },
+    {
+     "t": "MDT",
+     "name": "Medtronic Plc",
+     "sector": "Healthcare",
+     "cap": 115600031680,
+     "price": 93.56,
+     "vol": 4355382,
+     "d1": -0.74,
+     "w1": 0.44,
+     "m1": -3.44
+    }
+   ]
+  }
+ }
+}

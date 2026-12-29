@@ -613,6 +613,12 @@
    "sector": "Energy",
    "news": [
     {
+     "date": "2026-12-24",
+     "text": "Helleniq agreed to buy Exxon's 70% of the block southwest of Crete, taking full ownership; no price was given.",
+     "source": "eKathimerini",
+     "url": "https://www.ekathimerini.com/economy/energy/1325711/why-exxonmobil-left-crete/"
+    },
+    {
      "date": "2026-12-17",
      "text": "Exxon and its partners took the final investment decision on the $13.85bn Papua LNG project, 5.6m tonnes a year, with first gas expected by the end of 2031.",
      "source": "JPT",
@@ -2183,6 +2189,12 @@
    },
    "news": [
     {
+     "date": "2026-12-27",
+     "text": "The board's 2027 budget targets net profit of EGP 7.82bn, excluding crane-accident compensation, on revenue of EGP 9.65bn and 1.12m TEU, with about EGP 2.49bn of investment projects.",
+     "source": "Al Borsa News",
+     "url": "https://alborsaanews.com/2026/12/28/2016492"
+    },
+    {
      "date": "2026-11-15",
      "text": "Nine-month net profit after tax rose 15% to EGP 5.72bn from EGP 4.96bn, on revenue of EGP 6.77bn against EGP 6.34bn.",
      "source": "Al Mal",
@@ -2411,6 +2423,12 @@
     ]
    },
    "news": [
+    {
+     "date": "2026-12-28",
+     "text": "Closed unchanged at $141.85 after touching $137.71, as Trump said he would let the chip export bill become law on January 1 without his signature.",
+     "source": "Reuters (via WIXX)",
+     "url": "https://wixx.com/2026/12/28/us-stock-futures-fall-as-cuba-strikes-looming-chip-curbs-sap-risk-appetite/"
+    },
     {
      "date": "2026-12-24",
      "text": "Trump said he will sign the bill tightening China's access to advanced chips and chipmaking tools; Nvidia pared its gain to 0.7% at $141.83.",
@@ -4131,6 +4149,12 @@
    },
    "news": [
     {
+     "date": "2026-12-28",
+     "text": "Fell 1.9% to $117.71 after the FT reported OpenAI missed its internal fourth-quarter targets and burned $13.5bn of cash in the quarter; S&P has estimated OpenAI at about half of Oracle's $638bn backlog.",
+     "source": "TIKR",
+     "url": "https://www.tikr.com/blog/bad-news-for-oracle-openai-must-go-public-next-year-and-it-reportedly-just-missed-its-q4-target"
+    },
+    {
      "date": "2026-12-15",
      "text": "Fiscal second-quarter revenue rose 37.6% to $22.09bn, nearly $1bn above guidance, while net income fell 19.2% to $4.96bn and diluted EPS to $1.58 from $2.10; the order backlog fell to $638bn from $664bn. The stock rose 9.9% on the day.",
      "source": "Oracle (SEC filing)",
@@ -4653,7 +4677,15 @@
     "source": "Youlyou",
     "url": "https://www.youlyou.com/106041",
     "basis": "outlet reports; the filing was not read; one outlet"
-   }
+   },
+   "news": [
+    {
+     "date": "2026-12-28",
+     "text": "The right to the net EGP 0.50-a-share dividend for 2025 ended with Monday's session; it is paid on December 31.",
+     "source": "Pioneers",
+     "url": "https://pioneersmisr.com/126601/"
+    }
+   ]
   },
   "EFID": {
    "sector": "Food",
@@ -4693,6 +4725,12 @@
     ]
    },
    "news": [
+    {
+     "date": "2026-12-27",
+     "text": "Shareholders approved canceling 11.0m treasury shares, cutting issued capital to EGP 416.7m from EGP 418.9m, and ratified an eight-year $25m IFC loan for expansion in Egypt and Iraq.",
+     "source": "Pioneers",
+     "url": "https://pioneersmisr.com/126599/"
+    },
     {
      "date": "2026-12-22",
      "text": "Edita signed a toll manufacturing deal under which Future Foods will make salty snacks for its rusks business; no value was given.",

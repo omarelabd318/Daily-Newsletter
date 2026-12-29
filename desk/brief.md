@@ -3,10 +3,11 @@
 Built by run_data.py. Work for the run, not for publication.
 
 ## Steps
-- **intraday**: FAILED in 420s (GitHub Actions). STOPPED after 420s
+- **intraday**: FAILED in 420s. STOPPED after 420s
+    EGX: 2026-12-28, 22 series
     STOPPED after 420s
 - **rates**: ok in 1s (GitHub Actions). Rates: VIX to 2026-12-28 (15.43); Treasury yields to 2026-12-28 (10-year 5.04%).
-- **valuation**: FAILED in 240s (GitHub Actions). STOPPED after 240s
+- **valuation**: FAILED in 240s. STOPPED after 240s
     STOPPED after 240s
 - **movers**: ok in 132s (GitHub Actions). Market values: 21 of 39 updated
 - **calendar**: ok in 234s (GitHub Actions). 2027-03-11 AVGO results  2027-01-31
@@ -16,7 +17,7 @@ Built by run_data.py. Work for the run, not for publication.
 - **results**: ok in 52s (GitHub Actions). 
 - **news**: ok in 106s (GitHub Actions). 
 - **leads**: ok in 216s (GitHub Actions). 
-- **sources**: english.mubasher.info: 47 failed, 0 needed a retry (fetch_intraday.py, fetch_valuation.py, fetch_movers.py); query2.finance.yahoo.com: 2 failed, 0 needed a retry (fetch_intraday.py); api.nasdaq.com: 29 failed, 0 needed a retry (fetch_intraday.py, fetch_valuation.py, fetch_movers.py); data.sec.gov: 7 failed, 0 needed a retry (results_due.py); news.google.com: 0 failed, 6 needed a retry.
+- **sources**: english.mubasher.info: 43 failed, 0 needed a retry (fetch_intraday.py, fetch_valuation.py); query2.finance.yahoo.com: 2 failed, 0 needed a retry (fetch_intraday.py); api.nasdaq.com: 33 failed, 0 needed a retry (fetch_intraday.py, fetch_valuation.py).
 
 ## Since the last desk (2026-12-27, closes as of 2026-12-24)
 - EGX sessions to cover: 2026-12-27, 2026-12-28. Flows still missing for: 2026-12-27, 2026-12-28 (add each to desk/flows.json, with its links).
@@ -205,7 +206,7 @@ Market values: 21 of 39 updated
     Views: nothing to change.
 
 ## Fair value
-- Changed since the last run: PHAR -3% -> -3% (medium -> low); MHOT new at -21%. Dropped out: TALM, VALU.
+- Changed since the last run: nothing by 10 points or more.
 - Figures to check before trusting (a P/E under 3 or upside above 80%): ENGC (P/E 5.1, +117%), AMOC (P/E 4.2, +93%), MASR (P/E 4.6, +89%).
 - Notes more than a month old: MASR, EXPA, MFPC, ORHD, EGAL, ABUK, COMI, PHDC, FWRY, ALCN, SWDY, EFIH, BTFH, CLHO, RMDA, JUFO, TMGH, ETEL, HRHO, CANA, MOIN.
 - In the ten cheapest or dearest with no note: ENGC, ORWE, EMFD, ARCC, SCEM, PRDC, MTIE, ZMID, MHOT, AMIA, ARAB.
