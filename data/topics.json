@@ -14,8 +14,8 @@
    "drivers": [
     "oil"
    ],
-   "now": "Hopes of US-Iran talks held Brent's March contract near $88.80 on December 28 despite continuing tanker attacks. Iran plans to give defense nearly 13% of next year's budget, and Saudi Arabia intercepted more Houthi drones aimed at Riyadh after missile debris killed two women there on December 26.",
-   "now_date": "2026-12-28"
+   "now": "Iran said on December 28 that a US message proposing direct talks lacks any seriousness and ruled out negotiations unless sanctions are lifted and the naval blockade ends. Attacks on Gulf shipping continue: a drone killed an Indian sailor on the MV Ocean Freedom off the UAE the same day, and Brent's March contract rose to about $88.35 on December 29.",
+   "now_date": "2026-12-29"
   },
   {
    "id": "pound-cbe",
@@ -30,8 +30,8 @@
    "drivers": [
     "egp-rates"
    ],
-   "now": "The central bank's dollar rate stands at EGP 53.82 buying and 53.96 selling, near the pound's strongest level in a year, and policy rates are 20% deposit and 21% lending. The December 27 T-bill auction sold EGP 163.3 billion against a 130 billion target, with the 91-day yield at 24.96%, and the bank sells $750 million of one-year dollar bills on December 28.",
-   "now_date": "2026-12-28"
+   "now": "The central bank's dollar rate stands at EGP 53.82 buying and 53.96 selling, within about 1% of the pound's strongest level in a year, and policy rates are 20% deposit and 21% lending. On December 28 the bank sold $791.6 million of one-year dollar bills at an average 4.8%, above its $750 million target, replacing bills that paid about 3.5%.",
+   "now_date": "2026-12-29"
   },
   {
    "id": "ai-chips",
@@ -46,8 +46,8 @@
    "drivers": [
     "ai-spending"
    ],
-   "now": "President Trump said on December 24 he will sign a bill tightening limits on China's access to advanced chips and chipmaking tools, which passed the House 331-0, and China threatened countermeasures, including possible rare earth curbs. A Barclays survey found nearly three-quarters of investors expect AI infrastructure spending to peak by 2028.",
-   "now_date": "2026-12-25"
+   "now": "Asian chip stocks rebounded on December 29, with Taiwan's Taiex up 2.4% and the Nikkei 1.4%, after the Pentagon removed memory maker CXMT from its list of Chinese military-linked companies. The US law tightening China's access to advanced chips takes effect on January 1.",
+   "now_date": "2026-12-29"
   },
   {
    "id": "us-midterms",
@@ -103,8 +103,8 @@
     ]
    ],
    "drivers": [],
-   "now": "Egypt paid the IMF $2.32 billion between January and November 2026, $1.97 billion of it principal and $346.4 million in charges and interest, Al Mal reported. The government's 2027-2030 economic program, the first medium-term plan after the IMF program, targets 6.8% real growth and 7% inflation by fiscal 2029/30.",
-   "now_date": "2026-12-27"
+   "now": "Egypt owes the IMF about $5.7 billion between 2027 and 2030, roughly $2 billion of it in 2027, Daily News Egypt reported. The IMF arrangement ended on December 15, and the government says it is not seeking a new loan under its 2027-2030 economic program.",
+   "now_date": "2026-12-29"
   },
   {
    "id": "gaza-lebanon",
@@ -112,8 +112,8 @@
    "match": "\\b(Gaza|Hamas|Hezbollah|Lebanon|Lebanese)\\b",
    "related": [],
    "drivers": [],
-   "now": "Israel struck the Bekaa valley more than a dozen times on December 27 after killing Hezbollah's chief of staff, Bilal Abu Issa, and Hezbollah warned of dangerous consequences. In Gaza, Israeli fire killed four people on December 27, and more than 1,800 have been killed since the October 2025 ceasefire.",
-   "now_date": "2026-12-28"
+   "now": "Gaza's Health Ministry said on December 28 that 75,000 people have been killed since October 2023, at least 1,849 of them since the October 2025 ceasefire. In Lebanon, Israel struck the Bekaa valley more than a dozen times on December 27 after killing Hezbollah's chief of staff.",
+   "now_date": "2026-12-29"
   },
   {
    "id": "oil",
@@ -128,8 +128,8 @@
    "drivers": [
     "oil"
    ],
-   "now": "Brent's February contract settled at $90.80 on December 24, and the March contract, now the benchmark, stands at $88.22, about 45% higher this year. Prices eased in the week after President Trump said there was no immediate plan to strike Iran, though attacks on Gulf shipping continue.",
-   "now_date": "2026-12-25"
+   "now": "Brent's March contract, the benchmark, rose to about $88.35 a barrel on December 29 after fresh tanker attacks near Hormuz, about 45% higher this year; the expiring February contract settled at $90.15 on December 28. Dearer oil raises Egypt's fuel import bill.",
+   "now_date": "2026-12-29"
   },
   {
    "id": "saudi-deployment",
@@ -153,13 +153,129 @@
    "id": "sudan-war",
    "name": "Sudan's war",
    "match": "Sudan|Rapid Support Forces|\\bRSF\\b",
-   "now": "Sudan declared Ethiopia an aggressor state after the army said Rapid Support Forces fighters attacked from Ethiopian territory, which Ethiopia denies; nearly 5,000 people fled Gallabat on December 25 and Kassala state declared a general mobilization. Egypt said any external attack on Sudan would be a direct attack on Egypt, ahead of a UN Security Council session on December 28.",
-   "now_date": "2026-12-28",
+   "now": "Fighting along the Sudan-Ethiopia border displaced another 3,550 people in Gedaref state over two days, the IOM said on December 28, and the UN Security Council met behind closed doors. Sudan has declared Ethiopia an aggressor state, which Ethiopia denies, and Egypt says an attack on Sudan would be an attack on Egypt.",
+   "now_date": "2026-12-29",
    "related": [],
    "drivers": []
   }
  ],
  "stories": [
+  {
+   "ed": "2026-12-29",
+   "id": "story-sudan-border",
+   "lead": "Sudan border",
+   "sec": "Regional and Gulf",
+   "text": "Another 3,550 people were displaced in Sudan's Gedaref state over two days as fighting spread along the Ethiopian border, the International Organization for Migration said, and the UN Security Council met behind closed doors on the crisis.",
+   "topics": [
+    "sudan-war"
+   ]
+  },
+  {
+   "ed": "2026-12-29",
+   "id": "story-sailor-killed-off-uae",
+   "lead": "Sailor killed off UAE",
+   "sec": "Regional and Gulf",
+   "text": "A drone hit the Antigua and Barbuda-flagged MV Ocean Freedom off the UAE on Monday, killing one of its 17 Indian crew members, India's shipping minister said. The ship was diverted to Khor Fakkan; no one claimed the attack.",
+   "topics": [
+    "iran-war"
+   ],
+   "added": [
+    "iran-war"
+   ],
+   "removed": []
+  },
+  {
+   "ed": "2026-12-29",
+   "id": "story-iraq-and-iran",
+   "lead": "Iraq and Iran",
+   "sec": "Regional and Gulf",
+   "text": "An Iraqi government committee recommended federal control of the Kurdish region's Erbil and Sulaymaniyah airports to fight smuggling, The National reported, while Tehran warned Baghdad against confronting its allied armed factions.",
+   "topics": [
+    "iran-war"
+   ]
+  },
+  {
+   "ed": "2026-12-29",
+   "id": "story-iran-rebuffs-talks",
+   "lead": "Iran rebuffs talks",
+   "sec": "Regional and Gulf",
+   "text": "Iran said a US message proposing direct talks \"lacks any seriousness about diplomacy,\" and that there would be no negotiations unless sanctions are lifted and the naval blockade ends, foreign ministry spokesman Esmaeil Baghaei said on…",
+   "topics": [
+    "iran-war"
+   ]
+  },
+  {
+   "ed": "2026-12-29",
+   "id": "story-imf-repayments",
+   "lead": "IMF repayments",
+   "sec": "Markets",
+   "text": "Egypt owes the IMF about $5.7 billion between 2027 and 2030 under the government's new economic program, including roughly $2 billion in 2027 alone, Daily News Egypt reported. The IMF arrangement ended on December 15 and the government…",
+   "topics": [
+    "imf"
+   ]
+  },
+  {
+   "ed": "2026-12-29",
+   "id": "story-gold-and-oil",
+   "lead": "Gold and oil",
+   "sec": "Markets",
+   "text": "Spot gold fell 1.4% to about $3,590 an ounce on Monday before recovering to near $3,615, down about 17% in 2026 and on course for its worst year since 2013. Brent's March contract rose to about $88.35 a barrel on Tuesday after fresh tanker…",
+   "topics": [
+    "oil"
+   ],
+   "added": [
+    "oil"
+   ],
+   "removed": []
+  },
+  {
+   "ed": "2026-12-29",
+   "id": "story-gaza-toll",
+   "lead": "Gaza toll",
+   "sec": "Regional and Gulf",
+   "text": "Gaza's Health Ministry said 75,000 people have been killed since October 2023, at least 1,849 of them since the October 2025 ceasefire.",
+   "topics": [
+    "gaza-lebanon"
+   ]
+  },
+  {
+   "ed": "2026-12-29",
+   "id": "story-dollar-bills",
+   "lead": "Dollar bills",
+   "sec": "Markets",
+   "text": "The central bank sold $791.6 million of one-year dollar-denominated bills on Monday, above its $750 million target, from bids of $921.6 million, at an average yield of 4.8%. The issue replaces $817 million of bills that paid about 3.5%, so…",
+   "topics": [
+    "pound-cbe"
+   ]
+  },
+  {
+   "ed": "2026-12-29",
+   "id": "story-cxmt-off-pentagon-list",
+   "lead": "CXMT off Pentagon list",
+   "sec": "In Other News",
+   "text": "The Pentagon removed Chinese memory chipmaker CXMT from its list of companies linked to China's military, though a separate law still bars federal purchases of its chips from December 2027.",
+   "topics": [
+    "ai-chips"
+   ],
+   "added": [
+    "ai-chips"
+   ],
+   "removed": []
+  },
+  {
+   "ed": "2026-12-29",
+   "id": "story-asia-and-europe",
+   "lead": "Asia and Europe",
+   "sec": "Markets",
+   "text": "Asian chip stocks rebounded on Tuesday: Japan's Nikkei rose 1.4% to 60,755.81, South Korea's Kospi 1.9% and Taiwan's Taiex 2.4%. In Europe, the Stoxx 600 gained 0.44% on Monday.",
+   "topics": [
+    "ai-chips"
+   ],
+   "added": [
+    "ai-chips"
+   ],
+   "removed": []
+  },
   {
    "ed": "2026-12-28",
    "id": "story-t-bill-demand",

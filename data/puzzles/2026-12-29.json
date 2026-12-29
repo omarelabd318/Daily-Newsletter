@@ -1,0 +1,622 @@
+{
+ "date": "2026-12-29",
+ "no": 45,
+ "crossword": {
+  "size": 11,
+  "grid": [
+   "ATE####SPUN",
+   "GENTS#GEESE",
+   "ENTER#RENEW",
+   "##RAISED###",
+   "AGO##LESSON",
+   "MAP#SEN#TWO",
+   "PSYCHE##ALT",
+   "###RAPTOR##",
+   "AFTER#AIRES",
+   "CEASE#BLEAK",
+   "TEXT####DRY"
+  ],
+  "clues": {
+   "across": [
+    {
+     "n": 1,
+     "row": 0,
+     "col": 0,
+     "len": 3,
+     "answer": "ATE",
+     "clue": "Put away a meal"
+    },
+    {
+     "n": 4,
+     "row": 0,
+     "col": 7,
+     "len": 4,
+     "answer": "SPUN",
+     "clue": "Gave a story a favourable twist, perhaps"
+    },
+    {
+     "n": 8,
+     "row": 1,
+     "col": 0,
+     "len": 5,
+     "answer": "GENTS",
+     "clue": "Door sign opposite the Ladies"
+    },
+    {
+     "n": 11,
+     "row": 1,
+     "col": 6,
+     "len": 5,
+     "answer": "GEESE",
+     "clue": "They fly south in a V"
+    },
+    {
+     "n": 12,
+     "row": 2,
+     "col": 0,
+     "len": 5,
+     "answer": "ENTER",
+     "clue": "The key that sends it on its way"
+    },
+    {
+     "n": 13,
+     "row": 2,
+     "col": 6,
+     "len": 5,
+     "answer": "RENEW",
+     "clue": "Keep a passport from lapsing"
+    },
+    {
+     "n": 14,
+     "row": 3,
+     "col": 2,
+     "len": 6,
+     "answer": "RAISED",
+     "clue": "Like an eyebrow that doubts you"
+    },
+    {
+     "n": 16,
+     "row": 4,
+     "col": 0,
+     "len": 3,
+     "answer": "AGO",
+     "clue": "Word that puts a long time behind us"
+    },
+    {
+     "n": 18,
+     "row": 4,
+     "col": 5,
+     "len": 6,
+     "answer": "LESSON",
+     "clue": "Something learned the hard way"
+    },
+    {
+     "n": 22,
+     "row": 5,
+     "col": 0,
+     "len": 3,
+     "answer": "MAP",
+     "clue": "It shrinks a country to fit your lap"
+    },
+    {
+     "n": 23,
+     "row": 5,
+     "col": 4,
+     "len": 3,
+     "answer": "SEN",
+     "clue": "Hundredth of a yen"
+    },
+    {
+     "n": 24,
+     "row": 5,
+     "col": 8,
+     "len": 3,
+     "answer": "TWO",
+     "clue": "The only even prime"
+    },
+    {
+     "n": 25,
+     "row": 6,
+     "col": 0,
+     "len": 6,
+     "answer": "PSYCHE",
+     "clue": "Mind, or the mortal Cupid loved"
+    },
+    {
+     "n": 27,
+     "row": 6,
+     "col": 8,
+     "len": 3,
+     "answer": "ALT",
+     "clue": "Key that teams up with Tab to switch windows"
+    },
+    {
+     "n": 28,
+     "row": 7,
+     "col": 3,
+     "len": 6,
+     "answer": "RAPTOR",
+     "clue": "Hawk or falcon, for one"
+    },
+    {
+     "n": 31,
+     "row": 8,
+     "col": 0,
+     "len": 5,
+     "answer": "AFTER",
+     "clue": "Word before math or noon"
+    },
+    {
+     "n": 34,
+     "row": 8,
+     "col": 6,
+     "len": 5,
+     "answer": "AIRES",
+     "clue": "Buenos ___"
+    },
+    {
+     "n": 37,
+     "row": 9,
+     "col": 0,
+     "len": 5,
+     "answer": "CEASE",
+     "clue": "First half of a truce's name"
+    },
+    {
+     "n": 38,
+     "row": 9,
+     "col": 6,
+     "len": 5,
+     "answer": "BLEAK",
+     "clue": "Offering little hope, like a winter moor"
+    },
+    {
+     "n": 39,
+     "row": 10,
+     "col": 0,
+     "len": 4,
+     "answer": "TEXT",
+     "clue": "Message sent by thumbs"
+    },
+    {
+     "n": 40,
+     "row": 10,
+     "col": 8,
+     "len": 3,
+     "answer": "DRY",
+     "clue": "Like humour delivered with a straight face"
+    }
+   ],
+   "down": [
+    {
+     "n": 1,
+     "row": 0,
+     "col": 0,
+     "len": 3,
+     "answer": "AGE",
+     "clue": "It's just a number, they say"
+    },
+    {
+     "n": 2,
+     "row": 0,
+     "col": 1,
+     "len": 3,
+     "answer": "TEN",
+     "clue": "Perfect score from a diving judge"
+    },
+    {
+     "n": 3,
+     "row": 0,
+     "col": 2,
+     "len": 7,
+     "answer": "ENTROPY",
+     "clue": "Physicists' measure of disorder, which tends to grow"
+    },
+    {
+     "n": 4,
+     "row": 0,
+     "col": 7,
+     "len": 5,
+     "answer": "SEEDS",
+     "clue": "Top-ranked players in a tournament draw"
+    },
+    {
+     "n": 5,
+     "row": 0,
+     "col": 8,
+     "len": 3,
+     "answer": "PEN",
+     "clue": "Mightier-than-the-sword item"
+    },
+    {
+     "n": 6,
+     "row": 0,
+     "col": 9,
+     "len": 3,
+     "answer": "USE",
+     "clue": "Put to work"
+    },
+    {
+     "n": 7,
+     "row": 0,
+     "col": 10,
+     "len": 3,
+     "answer": "NEW",
+     "clue": "Fresh from the box"
+    },
+    {
+     "n": 9,
+     "row": 1,
+     "col": 3,
+     "len": 3,
+     "answer": "TEA",
+     "clue": "Leaves in hot water"
+    },
+    {
+     "n": 10,
+     "row": 1,
+     "col": 4,
+     "len": 3,
+     "answer": "SRI",
+     "clue": "___ Lanka"
+    },
+    {
+     "n": 11,
+     "row": 1,
+     "col": 6,
+     "len": 5,
+     "answer": "GREEN",
+     "clue": "Envious, or inexperienced"
+    },
+    {
+     "n": 15,
+     "row": 3,
+     "col": 5,
+     "len": 5,
+     "answer": "SLEEP",
+     "clue": "What a night owl puts off"
+    },
+    {
+     "n": 16,
+     "row": 4,
+     "col": 0,
+     "len": 3,
+     "answer": "AMP",
+     "clue": "Guitarist's box for more volume"
+    },
+    {
+     "n": 17,
+     "row": 4,
+     "col": 1,
+     "len": 3,
+     "answer": "GAS",
+     "clue": "It has no fixed shape or volume"
+    },
+    {
+     "n": 19,
+     "row": 4,
+     "col": 8,
+     "len": 7,
+     "answer": "STARRED",
+     "clue": "Had the leading role"
+    },
+    {
+     "n": 20,
+     "row": 4,
+     "col": 9,
+     "len": 3,
+     "answer": "OWL",
+     "clue": "Bird that was Athena's companion"
+    },
+    {
+     "n": 21,
+     "row": 4,
+     "col": 10,
+     "len": 3,
+     "answer": "NOT",
+     "clue": "Logic gate that flips true to false"
+    },
+    {
+     "n": 23,
+     "row": 5,
+     "col": 4,
+     "len": 5,
+     "answer": "SHARE",
+     "clue": "Slice of a company you can buy"
+    },
+    {
+     "n": 26,
+     "row": 6,
+     "col": 3,
+     "len": 5,
+     "answer": "CREST",
+     "clue": "Top of a wave"
+    },
+    {
+     "n": 29,
+     "row": 7,
+     "col": 6,
+     "len": 3,
+     "answer": "TAB",
+     "clue": "Running bill at a cafe"
+    },
+    {
+     "n": 30,
+     "row": 7,
+     "col": 7,
+     "len": 3,
+     "answer": "OIL",
+     "clue": "Brent's March contract for it rose to about $88.35 a barrel on Tuesday"
+    },
+    {
+     "n": 31,
+     "row": 8,
+     "col": 0,
+     "len": 3,
+     "answer": "ACT",
+     "clue": "Part of a play"
+    },
+    {
+     "n": 32,
+     "row": 8,
+     "col": 1,
+     "len": 3,
+     "answer": "FEE",
+     "clue": "Charge for a service"
+    },
+    {
+     "n": 33,
+     "row": 8,
+     "col": 2,
+     "len": 3,
+     "answer": "TAX",
+     "clue": "One of Franklin's two certainties"
+    },
+    {
+     "n": 35,
+     "row": 8,
+     "col": 9,
+     "len": 3,
+     "answer": "EAR",
+     "clue": "Home of the body's smallest bones"
+    },
+    {
+     "n": 36,
+     "row": 8,
+     "col": 10,
+     "len": 3,
+     "answer": "SKY",
+     "clue": "It's the limit, so they say"
+    }
+   ]
+  },
+  "news": []
+ },
+ "killer": {
+  "level": 2,
+  "solution": "749862531512973648836451297387296415961345782425718963193627854678534129254189376",
+  "cages": [
+   {
+    "sum": 12,
+    "cells": [
+     60,
+     69,
+     78
+    ]
+   },
+   {
+    "sum": 18,
+    "cells": [
+     61,
+     62,
+     71
+    ]
+   },
+   {
+    "sum": 16,
+    "cells": [
+     42,
+     51
+    ]
+   },
+   {
+    "sum": 22,
+    "cells": [
+     4,
+     12,
+     13
+    ]
+   },
+   {
+    "sum": 26,
+    "cells": [
+     18,
+     27,
+     36,
+     37
+    ]
+   },
+   {
+    "sum": 9,
+    "cells": [
+     34,
+     43
+    ]
+   },
+   {
+    "sum": 8,
+    "cells": [
+     47,
+     56
+    ]
+   },
+   {
+    "sum": 20,
+    "cells": [
+     17,
+     26,
+     35
+    ]
+   },
+   {
+    "sum": 12,
+    "cells": [
+     67,
+     75,
+     76
+    ]
+   },
+   {
+    "sum": 6,
+    "cells": [
+     24,
+     33
+    ]
+   },
+   {
+    "sum": 20,
+    "cells": [
+     59,
+     68,
+     77
+    ]
+   },
+   {
+    "sum": 17,
+    "cells": [
+     0,
+     1,
+     9,
+     10
+    ]
+   },
+   {
+    "sum": 15,
+    "cells": [
+     70,
+     79,
+     80
+    ]
+   },
+   {
+    "sum": 19,
+    "cells": [
+     65,
+     72,
+     73,
+     74
+    ]
+   },
+   {
+    "sum": 10,
+    "cells": [
+     48,
+     49,
+     58
+    ]
+   },
+   {
+    "sum": 26,
+    "cells": [
+     31,
+     40,
+     41,
+     50
+    ]
+   },
+   {
+    "sum": 15,
+    "cells": [
+     45,
+     46,
+     55
+    ]
+   },
+   {
+    "sum": 16,
+    "cells": [
+     28,
+     29,
+     38
+    ]
+   },
+   {
+    "sum": 5,
+    "cells": [
+     30,
+     39
+    ]
+   },
+   {
+    "sum": 12,
+    "cells": [
+     22,
+     23,
+     32
+    ]
+   },
+   {
+    "sum": 19,
+    "cells": [
+     2,
+     3,
+     11
+    ]
+   },
+   {
+    "sum": 13,
+    "cells": [
+     19,
+     20,
+     21
+    ]
+   },
+   {
+    "sum": 19,
+    "cells": [
+     15,
+     16,
+     25
+    ]
+   },
+   {
+    "sum": 9,
+    "cells": [
+     6,
+     7,
+     8
+    ]
+   },
+   {
+    "sum": 11,
+    "cells": [
+     57,
+     66
+    ]
+   },
+   {
+    "sum": 14,
+    "cells": [
+     54,
+     63,
+     64
+    ]
+   },
+   {
+    "sum": 5,
+    "cells": [
+     5,
+     14
+    ]
+   },
+   {
+    "sum": 11,
+    "cells": [
+     44,
+     52,
+     53
+    ]
+   }
+  ]
+ }
+}
