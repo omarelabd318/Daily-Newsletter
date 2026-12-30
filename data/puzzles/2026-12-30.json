@@ -1,0 +1,585 @@
+{
+ "date": "2026-12-30",
+ "no": 46,
+ "crossword": {
+  "size": 11,
+  "grid": [
+   "#BABA##MOTH",
+   "COMIC#BOWIE",
+   "ONION#INNER",
+   "SUN#EASTER#",
+   "#SON#ROAR##",
+   "###AMONG###",
+   "##STEM#EGG#",
+   "#GUITAR#AIM",
+   "NAIVE#OLIVE",
+   "ALTER#LINEN",
+   "PASS##LESS#"
+  ],
+  "clues": {
+   "across": [
+    {
+     "n": 1,
+     "row": 0,
+     "col": 1,
+     "len": 4,
+     "answer": "BABA",
+     "clue": "Ali of the forty thieves, or a rum-soaked cake"
+    },
+    {
+     "n": 5,
+     "row": 0,
+     "col": 7,
+     "len": 4,
+     "answer": "MOTH",
+     "clue": "Night flyer with a weakness for lamps and woollens"
+    },
+    {
+     "n": 9,
+     "row": 1,
+     "col": 0,
+     "len": 5,
+     "answer": "COMIC",
+     "clue": "Stand-up performer, or a book of panels"
+    },
+    {
+     "n": 10,
+     "row": 1,
+     "col": 6,
+     "len": 5,
+     "answer": "BOWIE",
+     "clue": "Kind of hunting knife with a clipped point"
+    },
+    {
+     "n": 11,
+     "row": 2,
+     "col": 0,
+     "len": 5,
+     "answer": "ONION",
+     "clue": "Koshari topping, fried until crisp"
+    },
+    {
+     "n": 12,
+     "row": 2,
+     "col": 6,
+     "len": 5,
+     "answer": "INNER",
+     "clue": "Kind of tube hidden inside a tyre"
+    },
+    {
+     "n": 13,
+     "row": 3,
+     "col": 0,
+     "len": 3,
+     "answer": "SUN",
+     "clue": "Star that keeps office hours"
+    },
+    {
+     "n": 14,
+     "row": 3,
+     "col": 4,
+     "len": 6,
+     "answer": "EASTER",
+     "clue": "Holiday when eggs go into hiding"
+    },
+    {
+     "n": 16,
+     "row": 4,
+     "col": 1,
+     "len": 3,
+     "answer": "SON",
+     "clue": "He takes after his father, perhaps"
+    },
+    {
+     "n": 18,
+     "row": 4,
+     "col": 5,
+     "len": 4,
+     "answer": "ROAR",
+     "clue": "Lion's announcement"
+    },
+    {
+     "n": 19,
+     "row": 5,
+     "col": 3,
+     "len": 5,
+     "answer": "AMONG",
+     "clue": "In the middle of the crowd"
+    },
+    {
+     "n": 21,
+     "row": 6,
+     "col": 2,
+     "len": 4,
+     "answer": "STEM",
+     "clue": "Flower's support, or to stop a flow"
+    },
+    {
+     "n": 22,
+     "row": 6,
+     "col": 7,
+     "len": 3,
+     "answer": "EGG",
+     "clue": "It has to be broken before it can be beaten"
+    },
+    {
+     "n": 25,
+     "row": 7,
+     "col": 1,
+     "len": 6,
+     "answer": "GUITAR",
+     "clue": "Six strings and a sound hole"
+    },
+    {
+     "n": 27,
+     "row": 7,
+     "col": 8,
+     "len": 3,
+     "answer": "AIM",
+     "clue": "Luke Littler will need a steady one against Rob Cross on Thursday"
+    },
+    {
+     "n": 29,
+     "row": 8,
+     "col": 0,
+     "len": 5,
+     "answer": "NAIVE",
+     "clue": "Too ready to believe"
+    },
+    {
+     "n": 30,
+     "row": 8,
+     "col": 6,
+     "len": 5,
+     "answer": "OLIVE",
+     "clue": "Its branch is offered to make peace"
+    },
+    {
+     "n": 32,
+     "row": 9,
+     "col": 0,
+     "len": 5,
+     "answer": "ALTER",
+     "clue": "Take in the trousers, say"
+    },
+    {
+     "n": 33,
+     "row": 9,
+     "col": 6,
+     "len": 5,
+     "answer": "LINEN",
+     "clue": "Cloth woven from flax"
+    },
+    {
+     "n": 34,
+     "row": 10,
+     "col": 0,
+     "len": 4,
+     "answer": "PASS",
+     "clue": "Get through the exam, or decline a turn"
+    },
+    {
+     "n": 35,
+     "row": 10,
+     "col": 6,
+     "len": 4,
+     "answer": "LESS",
+     "clue": "Under new EU values, Egyptian steel exporters should pay this much in carbon tax"
+    }
+   ],
+   "down": [
+    {
+     "n": 1,
+     "row": 0,
+     "col": 1,
+     "len": 5,
+     "answer": "BONUS",
+     "clue": "Welcome extra in a December pay packet"
+    },
+    {
+     "n": 2,
+     "row": 0,
+     "col": 2,
+     "len": 5,
+     "answer": "AMINO",
+     "clue": "Kind of acid that builds proteins"
+    },
+    {
+     "n": 3,
+     "row": 0,
+     "col": 3,
+     "len": 3,
+     "answer": "BIO",
+     "clue": "Short life story on a profile"
+    },
+    {
+     "n": 4,
+     "row": 0,
+     "col": 4,
+     "len": 4,
+     "answer": "ACNE",
+     "clue": "Teenager's spotty trouble"
+    },
+    {
+     "n": 5,
+     "row": 0,
+     "col": 7,
+     "len": 7,
+     "answer": "MONTAGE",
+     "clue": "Film sequence that fits months of training into a minute"
+    },
+    {
+     "n": 6,
+     "row": 0,
+     "col": 8,
+     "len": 5,
+     "answer": "OWNER",
+     "clue": "One holding the deeds"
+    },
+    {
+     "n": 7,
+     "row": 0,
+     "col": 9,
+     "len": 4,
+     "answer": "TIER",
+     "clue": "One layer of a wedding cake"
+    },
+    {
+     "n": 8,
+     "row": 0,
+     "col": 10,
+     "len": 3,
+     "answer": "HER",
+     "clue": "Pronoun for a ship, traditionally"
+    },
+    {
+     "n": 9,
+     "row": 1,
+     "col": 0,
+     "len": 3,
+     "answer": "COS",
+     "clue": "Crisp lettuce in a Caesar salad"
+    },
+    {
+     "n": 10,
+     "row": 1,
+     "col": 6,
+     "len": 5,
+     "answer": "BISON",
+     "clue": "Shaggy grazer of the American plains"
+    },
+    {
+     "n": 15,
+     "row": 3,
+     "col": 5,
+     "len": 5,
+     "answer": "AROMA",
+     "clue": "What draws you into a coffee shop"
+    },
+    {
+     "n": 17,
+     "row": 4,
+     "col": 3,
+     "len": 7,
+     "answer": "NATIVES",
+     "clue": "Locals by birth"
+    },
+    {
+     "n": 20,
+     "row": 5,
+     "col": 4,
+     "len": 5,
+     "answer": "METER",
+     "clue": "It ticks up in a taxi"
+    },
+    {
+     "n": 21,
+     "row": 6,
+     "col": 2,
+     "len": 5,
+     "answer": "SUITS",
+     "clue": "Hearts and spades, or office wear"
+    },
+    {
+     "n": 23,
+     "row": 6,
+     "col": 8,
+     "len": 5,
+     "answer": "GAINS",
+     "clue": "What investors like to lock in"
+    },
+    {
+     "n": 24,
+     "row": 6,
+     "col": 9,
+     "len": 5,
+     "answer": "GIVES",
+     "clue": "Yields under pressure"
+    },
+    {
+     "n": 25,
+     "row": 7,
+     "col": 1,
+     "len": 4,
+     "answer": "GALA",
+     "clue": "Festive evening, or a kind of apple"
+    },
+    {
+     "n": 26,
+     "row": 7,
+     "col": 6,
+     "len": 4,
+     "answer": "ROLL",
+     "clue": "What dice and drums both do"
+    },
+    {
+     "n": 28,
+     "row": 7,
+     "col": 10,
+     "len": 3,
+     "answer": "MEN",
+     "clue": "Chess pieces, collectively"
+    },
+    {
+     "n": 29,
+     "row": 8,
+     "col": 0,
+     "len": 3,
+     "answer": "NAP",
+     "clue": "Short afternoon shut-eye"
+    },
+    {
+     "n": 31,
+     "row": 8,
+     "col": 7,
+     "len": 3,
+     "answer": "LIE",
+     "clue": "Tell a fib, or stretch out"
+    }
+   ]
+  },
+  "news": []
+ },
+ "killer": {
+  "level": 3,
+  "solution": "961453728534872916728961543693247185485196372172538469257619834819324657346785291",
+  "cages": [
+   {
+    "sum": 30,
+    "cells": [
+     18,
+     27,
+     36,
+     37,
+     38
+    ]
+   },
+   {
+    "sum": 15,
+    "cells": [
+     68,
+     69,
+     77
+    ]
+   },
+   {
+    "sum": 15,
+    "cells": [
+     39,
+     48,
+     49,
+     57
+    ]
+   },
+   {
+    "sum": 20,
+    "cells": [
+     20,
+     28,
+     29
+    ]
+   },
+   {
+    "sum": 7,
+    "cells": [
+     61,
+     62
+    ]
+   },
+   {
+    "sum": 18,
+    "cells": [
+     4,
+     5,
+     6,
+     14,
+     23
+    ]
+   },
+   {
+    "sum": 21,
+    "cells": [
+     25,
+     34,
+     43,
+     44
+    ]
+   },
+   {
+    "sum": 29,
+    "cells": [
+     65,
+     72,
+     73,
+     74,
+     75
+    ]
+   },
+   {
+    "sum": 14,
+    "cells": [
+     58,
+     66,
+     67,
+     76
+    ]
+   },
+   {
+    "sum": 5,
+    "cells": [
+     10,
+     19
+    ]
+   },
+   {
+    "sum": 19,
+    "cells": [
+     51,
+     52,
+     53
+    ]
+   },
+   {
+    "sum": 8,
+    "cells": [
+     26,
+     35
+    ]
+   },
+   {
+    "sum": 17,
+    "cells": [
+     13,
+     22,
+     31
+    ]
+   },
+   {
+    "sum": 13,
+    "cells": [
+     70,
+     71,
+     80
+    ]
+   },
+   {
+    "sum": 11,
+    "cells": [
+     54,
+     63,
+     64
+    ]
+   },
+   {
+    "sum": 22,
+    "cells": [
+     15,
+     24,
+     32,
+     33
+    ]
+   },
+   {
+    "sum": 11,
+    "cells": [
+     78,
+     79
+    ]
+   },
+   {
+    "sum": 15,
+    "cells": [
+     45,
+     46,
+     47,
+     55
+    ]
+   },
+   {
+    "sum": 13,
+    "cells": [
+     2,
+     11,
+     12
+    ]
+   },
+   {
+    "sum": 10,
+    "cells": [
+     7,
+     8
+    ]
+   },
+   {
+    "sum": 7,
+    "cells": [
+     16,
+     17
+    ]
+   },
+   {
+    "sum": 20,
+    "cells": [
+     0,
+     1,
+     9
+    ]
+   },
+   {
+    "sum": 26,
+    "cells": [
+     40,
+     41,
+     42,
+     50
+    ]
+   },
+   {
+    "sum": 7,
+    "cells": [
+     56
+    ]
+   },
+   {
+    "sum": 4,
+    "cells": [
+     3
+    ]
+   },
+   {
+    "sum": 17,
+    "cells": [
+     59,
+     60
+    ]
+   },
+   {
+    "sum": 11,
+    "cells": [
+     21,
+     30
+    ]
+   }
+  ]
+ }
+}

@@ -14,8 +14,8 @@
    "drivers": [
     "oil"
    ],
-   "now": "Iran said on December 28 that a US message proposing direct talks lacks any seriousness and ruled out negotiations unless sanctions are lifted and the naval blockade ends. Attacks on Gulf shipping continue: a drone killed an Indian sailor on the MV Ocean Freedom off the UAE the same day, and Brent's March contract rose to about $88.35 on December 29.",
-   "now_date": "2026-12-29"
+   "now": "Attacks on Gulf shipping continue: Nakilat's Bu Samra became the fourth Qatari gas carrier hit near Hormuz this month, and Yemen's Houthis claimed strikes on Saudi energy sites on December 29 and told seven Saudi Red Sea ports to evacuate. Trump said on December 30 that Iran is desperate to make a deal; Tehran still rules out talks unless sanctions and the naval blockade end.",
+   "now_date": "2026-12-30"
   },
   {
    "id": "pound-cbe",
@@ -30,8 +30,8 @@
    "drivers": [
     "egp-rates"
    ],
-   "now": "The central bank's dollar rate stands at EGP 53.82 buying and 53.96 selling, within about 1% of the pound's strongest level in a year, and policy rates are 20% deposit and 21% lending. On December 28 the bank sold $791.6 million of one-year dollar bills at an average 4.8%, above its $750 million target, replacing bills that paid about 3.5%.",
-   "now_date": "2026-12-29"
+   "now": "The central bank's dollar rate stood at EGP 53.74 buying and 53.88 selling on December 29, within 1% of the pound's strongest level in a year, with policy rates at 20% deposit and 21% lending. On December 28 the bank widened its EGP 30 billion subsidized credit scheme for industry to all industrial activities, at rates starting at 15%.",
+   "now_date": "2026-12-30"
   },
   {
    "id": "ai-chips",
@@ -46,8 +46,8 @@
    "drivers": [
     "ai-spending"
    ],
-   "now": "Asian chip stocks rebounded on December 29, with Taiwan's Taiex up 2.4% and the Nikkei 1.4%, after the Pentagon removed memory maker CXMT from its list of Chinese military-linked companies. The US law tightening China's access to advanced chips takes effect on January 1.",
-   "now_date": "2026-12-29"
+   "now": "Tech shares kept falling on December 29: Alphabet lost 1.6% and Nvidia 1.2%, and Oracle 2.1% on reports it can borrow up to $15.7 billion to buy AI chips. The US law tightening China's access to advanced chips takes effect on January 1.",
+   "now_date": "2026-12-30"
   },
   {
    "id": "us-midterms",
@@ -112,8 +112,8 @@
    "match": "\\b(Gaza|Hamas|Hezbollah|Lebanon|Lebanese)\\b",
    "related": [],
    "drivers": [],
-   "now": "Gaza's Health Ministry said on December 28 that 75,000 people have been killed since October 2023, at least 1,849 of them since the October 2025 ceasefire. In Lebanon, Israel struck the Bekaa valley more than a dozen times on December 27 after killing Hezbollah's chief of staff.",
-   "now_date": "2026-12-29"
+   "now": "Trump supports Israel resuming the Gaza war if Hamas does not disarm, Haaretz reported on December 30, with Israeli media citing an April 15 deadline for disarming Hamas's Rafah brigade. Gaza's Health Ministry put the death toll at 75,000 on December 28, and Israeli strikes on Lebanon continue.",
+   "now_date": "2026-12-30"
   },
   {
    "id": "oil",
@@ -128,8 +128,8 @@
    "drivers": [
     "oil"
    ],
-   "now": "Brent's March contract, the benchmark, rose to about $88.35 a barrel on December 29 after fresh tanker attacks near Hormuz, about 45% higher this year; the expiring February contract settled at $90.15 on December 28. Dearer oil raises Egypt's fuel import bill.",
-   "now_date": "2026-12-29"
+   "now": "Brent's March contract settled at $87.18 a barrel on December 29 and eased to about $86.20 on December 30, despite Houthi claims of strikes on Saudi energy sites, leaving it about 43% higher this year. Dearer oil raises Egypt's fuel import bill.",
+   "now_date": "2026-12-30"
   },
   {
    "id": "saudi-deployment",
@@ -153,13 +153,107 @@
    "id": "sudan-war",
    "name": "Sudan's war",
    "match": "Sudan|Rapid Support Forces|\\bRSF\\b",
-   "now": "Fighting along the Sudan-Ethiopia border displaced another 3,550 people in Gedaref state over two days, the IOM said on December 28, and the UN Security Council met behind closed doors. Sudan has declared Ethiopia an aggressor state, which Ethiopia denies, and Egypt says an attack on Sudan would be an attack on Egypt.",
-   "now_date": "2026-12-29",
+   "now": "Witnesses told Middle East Eye that Ethiopian soldiers joined Rapid Support Forces attacks in Sudan's Gedaref state, which Ethiopia denies; the UN says about 6,000 people fled around al-Galabat in two days. Egypt says an attack on Sudan would be an attack on Egypt.",
+   "now_date": "2026-12-30",
    "related": [],
    "drivers": []
   }
  ],
  "stories": [
+  {
+   "ed": "2026-12-30",
+   "id": "story-the-pound",
+   "lead": "The pound",
+   "sec": "Markets",
+   "text": "The central bank's dollar rate firmed to EGP 53.74 buying and 53.88 selling, within 1% of the pound's strongest level in a year, and the euro fell to its lowest against the pound since August.",
+   "topics": [
+    "pound-cbe"
+   ]
+  },
+  {
+   "ed": "2026-12-30",
+   "id": "story-sudan-border",
+   "lead": "Sudan border",
+   "sec": "Regional and Gulf",
+   "text": "Witnesses told Middle East Eye that Ethiopian soldiers joined Rapid Support Forces attacks on villages in Sudan's Gedaref state, which Ethiopia denies; the UN says about 6,000 people fled around al-Galabat in two days.",
+   "topics": [
+    "sudan-war"
+   ]
+  },
+  {
+   "ed": "2026-12-30",
+   "id": "story-oracle-loan",
+   "lead": "Oracle loan",
+   "sec": "Markets",
+   "text": "Oracle fell 2.1% after reports it can borrow up to $15.7 billion at 5.5% from a chip supplier to buy AI chips, a deal critics call circular financing.",
+   "topics": [
+    "ai-chips"
+   ],
+   "added": [
+    "ai-chips"
+   ],
+   "removed": []
+  },
+  {
+   "ed": "2026-12-30",
+   "id": "story-oil-and-gold",
+   "lead": "Oil and gold",
+   "sec": "Markets",
+   "text": "Brent's March contract settled at $87.18 on Tuesday and eased to about $86.20 on Wednesday despite the attacks on Saudi energy sites. Gold traded near $3,560, down about 18% this year and close to its 52-week low.",
+   "topics": [
+    "oil"
+   ],
+   "added": [
+    "oil"
+   ],
+   "removed": []
+  },
+  {
+   "ed": "2026-12-30",
+   "id": "story-houthi-attacks",
+   "lead": "Houthi attacks",
+   "sec": "Regional and Gulf",
+   "text": "Yemen's Houthis claimed four attacks on Saudi targets on Tuesday, including a pumping station at Yanbu, sites in Najran and Jazan, and Abha airport, and told seven Saudi Red Sea ports to evacuate as a \"theatre of military operations,\" Al…",
+   "topics": [
+    "iran-war"
+   ],
+   "added": [
+    "iran-war"
+   ],
+   "removed": []
+  },
+  {
+   "ed": "2026-12-30",
+   "id": "story-hormuz-shipping",
+   "lead": "Hormuz shipping",
+   "sec": "Regional and Gulf",
+   "text": "A fourth Qatari gas carrier owned by Nakilat, the Bu Samra, was hit in the Strait of Hormuz this month, without injuries, and Iran's Revolutionary Guards said several tankers struck mines. The UAE's foreign minister, Sheikh Abdullah bin…",
+   "topics": [
+    "iran-war"
+   ]
+  },
+  {
+   "ed": "2026-12-30",
+   "id": "story-gemini-code-stolen",
+   "lead": "Gemini code stolen",
+   "sec": "In Other News",
+   "text": "Google said a hacker used an employee's credentials on December 24-25 to steal code for two of its Gemini 4 models, and the FBI is investigating. It is not yet known whether model weights were taken.",
+   "topics": [],
+   "added": [],
+   "removed": [
+    "ai-chips"
+   ]
+  },
+  {
+   "ed": "2026-12-30",
+   "id": "story-gaza-pressure",
+   "lead": "Gaza pressure",
+   "sec": "Regional and Gulf",
+   "text": "Trump supports Israel resuming the Gaza war if Hamas does not disarm, Haaretz reported, as Israeli media say the government has set an April 15 deadline for disarming Hamas's Rafah brigade.",
+   "topics": [
+    "gaza-lebanon"
+   ]
+  },
   {
    "ed": "2026-12-29",
    "id": "story-sudan-border",
