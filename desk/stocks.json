@@ -311,6 +311,12 @@
    "sector": "Fertilizers",
    "news": [
     {
+     "date": "2026-12-30",
+     "text": "Naeem said a merger with MOPCO could create a larger integrated nitrogen producer, with shareholder valuation and the two companies' different gas prices deciding the terms; exports were 78.4% of Abu Qir's nine-month revenue. The petroleum minister expects 2027 gas output of 3.5 to 4 billion cubic feet a day, short of a 6.6 billion plan (Al Mal). Analyst view, one source.",
+     "source": "Amwal Al Ghad",
+     "url": "https://amwalalghad.com/2026/12/30/النعيم-عدالة-تقييم-المساهمين-واختلاف/"
+    },
+    {
      "date": "2026-12-23",
      "text": "The board approved a 2027 budget with revenue of EGP 33.239bn, expenses of EGP 26.590bn and profit before tax of EGP 6.649bn, and named a new auditor.",
      "source": "Mubasher",
@@ -855,6 +861,12 @@
    "sector": "Internet",
    "news": [
     {
+     "date": "2026-12-30",
+     "text": "A federal judge refused to block California's youth social media law, rejecting a challenge by Google, Meta and TikTok; restrictions for users under 16 start January 1. Google also said a hacker copied code from two Gemini models.",
+     "source": "Seeking Alpha",
+     "url": "https://seekingalpha.com/news/4687766-google-meta-and-tiktok-lose-bid-to-block-californias-youth-social-media-law"
+    },
+    {
      "date": "2026-12-21",
      "text": "Rose 2.7% to $290.16, leading Monday's gains in the S&P 500 and Nasdaq with Microsoft, as money rotated into megacaps that lagged the chip rally.",
      "source": "Eurasia Business News",
@@ -975,6 +987,12 @@
   "AVGO": {
    "sector": "Semiconductors",
    "news": [
+    {
+     "date": "2026-12-30",
+     "text": "Oracle can borrow up to $15.7bn from Broadcom to buy chips, The Information reported; neither company has confirmed it. Broadcom fell 1.1% to $393.69 on Wednesday. One source.",
+     "source": "Gotrade (The Information)",
+     "url": "https://www.heygotrade.com/en/news/broadcom-avgo-stock-news-december-31-2026/"
+    },
     {
      "date": "2026-12-23",
      "text": "Broadcom rose 2.8% to $399.65 in the chip rebound, after falling 2.7% on Tuesday on the export bill.",
@@ -1207,6 +1225,12 @@
     ]
    },
    "news": [
+    {
+     "date": "2026-12-30",
+     "text": "Rose 2.8% to EGP 147.99 on Wednesday, within 2% of its 52-week high and up 125% this year, with no company news.",
+     "source": "Daily Newsletter",
+     "url": "https://daily-newsletter-eg.vercel.app/editions/2026-12-31/"
+    },
     {
      "date": "2026-12-10",
      "text": "The board named Karim Eid deputy chief executive for retail commercial affairs and Mohamed Ahmed Sami deputy chief executive for human resources, and replaced its 2026 auditor; the stock rose 2.4% to EGP 137.99 on December 9.",
@@ -2189,6 +2213,12 @@
    },
    "news": [
     {
+     "date": "2026-12-29",
+     "text": "Rose 4.1% on Tuesday after its 2027 budget: EGP 7.821bn of net profit excluding crane-accident compensation, EGP 9.653bn of revenue on 1.12m TEU and a EGP 2.49bn investment plan.",
+     "source": "El Bashayer",
+     "url": "https://elbashayer.com/الإسكندرية-لتداول-الحاويات-تستهدف-اس/"
+    },
+    {
      "date": "2026-12-27",
      "text": "The board's 2027 budget targets net profit of EGP 7.82bn, excluding crane-accident compensation, on revenue of EGP 9.65bn and 1.12m TEU, with about EGP 2.49bn of investment projects.",
      "source": "Al Borsa News",
@@ -2423,6 +2453,12 @@
     ]
    },
    "news": [
+    {
+     "date": "2026-12-30",
+     "text": "Fell 2.5% to $136.67 on Wednesday as the Fed's minutes showed almost all officials expect more hikes; down 26.7% this year.",
+     "source": "Livemint",
+     "url": "https://www.livemint.com/market/stock-market-news/us-markets-today-nvidia-apple-to-meta-how-magnificent-seven-stocks-reacted-to-wall-streets-latest-selloff-11798683364943.html"
+    },
     {
      "date": "2026-12-28",
      "text": "Closed unchanged at $141.85 after touching $137.71, as Trump said he would let the chip export bill become law on January 1 without his signature.",
@@ -2874,6 +2910,12 @@
    },
    "news": [
     {
+     "date": "2026-12-30",
+     "text": "AI chief Alexandr Wang apologized on December 29 for leaked remarks about humans, and Rep. Ro Khanna called for his removal; a judge also refused to block California's youth social media law, which takes effect January 1. Shares fell 2.3% to $705.19 on Wednesday as the Fed's minutes hit tech.",
+     "source": "CNN",
+     "url": "https://www.cnn.com/2026/12/30/business/meta-ai-chief-alexandr-wang-apology-hnk"
+    },
+    {
      "date": "2026-12-24",
      "text": "An Amsterdam court ordered an immediate halt to sales of Meta's smart glasses in the Netherlands over covert recording, with fines of €100,000 a day, up to €10m, from January 18.",
      "source": "CNN",
@@ -3006,6 +3048,12 @@
     ]
    },
    "news": [
+    {
+     "date": "2026-12-30",
+     "text": "The company-compiled analyst mean for fourth-quarter deliveries is 481,871 from 28 analysts, against 483,901 needed for a record quarter; shares rose 0.9% to $387.54 on Wednesday.",
+     "source": "Tesla North",
+     "url": "https://teslanorth.com/2026/12/30/tesla-q4-2026-delivery-consensus-annual-record/"
+    },
     {
      "date": "2026-12-23",
      "text": "Tesla delivered its first Cybercab, a two-seat robotaxi priced at $29,990 plus $299 a month, to a private buyer in Austin; shares rose 0.5% to $394.02.",
@@ -3416,6 +3464,12 @@
     ]
    },
    "news": [
+    {
+     "date": "2026-12-30",
+     "text": "Naeem said a merger with Abu Qir could create a larger integrated nitrogen producer, with valuation fairness and differing gas prices deciding the terms; exports were 79.7% of MOPCO's nine-month revenue. Analyst view, one source.",
+     "source": "Amwal Al Ghad",
+     "url": "https://amwalalghad.com/2026/12/30/النعيم-عدالة-تقييم-المساهمين-واختلاف/"
+    },
     {
      "date": "2026-12-24",
      "text": "Mopco rose 3.0% to EGP 36.29 alongside Abu Qir's 2.7% gain, with no company news found.",
@@ -4549,6 +4603,12 @@
     ]
    },
    "news": [
+    {
+     "date": "2026-12-30",
+     "text": "The board's 2027 budget targets net profit after tax of EGP 2.554bn, 22% above the EGP 2.099bn budgeted for 2026, on net sales of EGP 50.8bn and about EGP 788m of capital spending; that is below the EGP 3.47bn consolidated profit already earned in the first nine months of 2026.",
+     "source": "Al-Masry Al-Youm",
+     "url": "https://www.almasryalyoum.com/news/details/4453267"
+    },
     {
      "date": "2026-11-15",
      "text": "Nine-month consolidated net profit rose to EGP 3.47bn from EGP 1.37bn (standalone EGP 3.00bn from 1.03bn), The Edge reported from its EGX disclosure; one source. The stock rose 4.8% to EGP 13.67.",

@@ -993,6 +993,60 @@
      "url": "https://www.zawya.com/en/capital-markets/the-egyptian-exchange-closes-monday-in-red-zone-shariah-index-up-3298798"
     }
    ]
+  },
+  {
+   "date": "2026-12-29",
+   "confirmed": true,
+   "rows": {
+    "Egyptian investors": 0.0598,
+    "Arab investors": 0.0009,
+    "Foreign investors": -0.0607
+   },
+   "sources": [
+    "Al Osboa",
+    "About Msr"
+   ],
+   "turnover": 4.9,
+   "note": "Foreigners the only net sellers. No institution/individual split found. Egypt Telegraph and Amwal Al Ghad carry a different set (Arabs +61.9m, Egyptians +2.2m, foreigners -64.1m on 4.6bn), probably another basis; both agree foreigners sold.",
+   "links": [
+    {
+     "source": "Al Osboa",
+     "url": "https://www.elaosboa.com/3070731/"
+    },
+    {
+     "source": "About Msr",
+     "url": "https://aboutmsr.com/البورصة-المصرية-تربح-13-مليار-جنيه-رغم-م/"
+    },
+    {
+     "source": "Alam Al Mal (turnover)",
+     "url": "https://alamalmal.net/article/946953/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "confirmed": true,
+   "rows": {
+    "Egyptian investors": -0.1082,
+    "Arab investors": 0.0402,
+    "Foreign investors": 0.0681
+   },
+   "sources": [
+    "Hapi Journal",
+    "Al Mal"
+   ],
+   "turnover": 4.68,
+   "note": "Institutions bought (foreign EGP 75.1m, Arab 44.7m, Egyptian 218.6m); Egyptian individuals sold EGP 326.9m. The same day Arab and foreign investors bought a net $3.2bn of government debt. Institution/individual split from Hapi only.",
+   "links": [
+    {
+     "source": "Hapi Journal",
+     "url": "https://hapijournal.com/2026/12/30/البورصة-تتجاوز-مستوى-51-ألف-نقطة-بارتفا-2/"
+    },
+    {
+     "source": "Al Mal",
+     "url": "https://almalnews.com/2157430/"
+    }
+   ]
   }
  ]
 }

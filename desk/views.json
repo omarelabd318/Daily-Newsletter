@@ -2,6 +2,62 @@
  "note": "Every view and projection the Markets Desk has made, newest first, with the news that bears on each, until it is right, wrong or closed. Never delete an entry: a wrong call stays on the record, marked wrong.",
  "views": [
   {
+   "id": "2026-12-31-egx30-above-48000",
+   "opened": "2026-12-31",
+   "market": "egx",
+   "kind": "view",
+   "title": "The EGX30 holds above 48,000 through January 31",
+   "confidence": "medium",
+   "detail": "Arab and foreign investors bought a net $3.2bn of government debt on December 30 and more than $3.81bn from Monday to Wednesday, and foreigners and Arabs turned net buyers of EGX stocks that day as the index closed at 51,034.90, up 22.0% in 2026. Goldman expects inflation to average 11.1% in 2027 and Fitch Solutions forecasts 500 basis points of cuts, which favors equities over bills later in the year. A harder Fed (a January hike is about 85% priced, the 10-year at 5.06%) and a widening Red Sea war are the case against; 48,000 is about 6% below the start.",
+   "wrong": "The EGX30 closes below 48,000 by January 31.",
+   "due": "2027-01-31",
+   "track": {
+    "key": "egx30",
+    "label": "EGX30",
+    "start": 51034.9,
+    "good": "up"
+   },
+   "tickers": [],
+   "status": "open",
+   "wrongIf": [
+    {
+     "key": "egx30",
+     "op": "<",
+     "level": 48000
+    }
+   ],
+   "driver": "egp-rates",
+   "updates": []
+  },
+  {
+   "id": "2026-12-31-sp500-below-7600",
+   "opened": "2026-12-31",
+   "market": "us",
+   "kind": "view",
+   "title": "The S&P 500 stays below 7,600 through January 27",
+   "confidence": "low",
+   "detail": "Minutes of the Fed's December meeting showed almost all officials expect further rate rises and most see inflation progress as stalled, with core PCE at 3.4% in November; a January 27 hike is about 85% priced and the 10-year yield is 5.06%. The S&P 500 fell three straight sessions to 7,331.44 on December 30 and formed a death cross on December 29. A soft jobs report or CPI before the meeting is the case against.",
+   "wrong": "The S&P 500 closes above 7,600 before January 27.",
+   "due": "2027-01-27",
+   "track": {
+    "key": "sp500",
+    "label": "S&P 500",
+    "start": 7331.44,
+    "good": "down"
+   },
+   "tickers": [],
+   "status": "open",
+   "wrongIf": [
+    {
+     "key": "sp500",
+     "op": ">",
+     "level": 7600
+    }
+   ],
+   "driver": "fed-hikes",
+   "updates": []
+  },
+  {
    "id": "2026-12-19-dollar-below-55-50",
    "opened": "2026-12-19",
    "market": "egp",
@@ -69,6 +125,14 @@
      "source": "Economy Plus",
      "url": "https://economyplusme.com/ar/news/35145",
      "effect": "supports"
+    },
+    {
+     "date": "2026-12-31",
+     "text": "Arab and foreign investors bought a net $3.2bn of Egyptian government debt on December 30, more than $3.81bn from Monday to Wednesday against $701.8m the week before, and the dollar fell to 53.55, within 0.3% of the pound's strongest in a year: the inflows the view rests on, at record pace.",
+     "source": "Misr Al-An",
+     "url": "https://misrelaan.com/article/148954/",
+     "effect": "supports",
+     "confidence": "high"
     }
    ]
   },
@@ -169,6 +233,13 @@
      "source": "Reuters (via Yahoo Finance)",
      "url": "https://finance.yahoo.com/energy/articles/oil-edges-hormuz-attacks-stoke-014404443.html",
      "effect": "against"
+    },
+    {
+     "date": "2026-12-31",
+     "text": "Brent's March contract settled at $84.32 on December 30, its lowest close since August, then rose 4.3% to about $87.96 on December 31 on reports Washington is weighing new Iran strikes, still well below $100 on the last day.",
+     "source": "Reuters (via Zawya)",
+     "url": "https://www.zawya.com/en/business/oil-prices-up-nearly-4-following-report-that-us-is-weighing-new-iran-strikes-3380890",
+     "effect": "supports"
     }
    ]
   },
@@ -263,6 +334,13 @@
      "source": "CBS News",
      "url": "https://www.cbsnews.com/news/stock-market-today-cuba-strikes-chip-stocks/",
      "effect": "supports"
+    },
+    {
+     "date": "2026-12-31",
+     "text": "On December 30 the Nasdaq fell 0.83% and the Dow 0.98% after the Fed's minutes; since the view opened the Nasdaq is up about 2.2% and the Dow down about 1.6%, with one session left.",
+     "source": "Reuters (via Global Banking & Finance)",
+     "url": "https://www.globalbankingandfinance.com/stocks-dip-dollar-stands-tall-ai-worries-loom-over-2027/",
+     "effect": "against"
     }
    ]
   },
@@ -393,6 +471,13 @@
      "source": "Al-Boslah",
      "url": "https://www.alboslanews.com/أسواق-مال/14-يناير-عمومية-بالم-هيلز-تناقش-تخفيض-رأس-المال-إلى-56-مليار-جنيه-عبر-إعدام-أسهم-الخزينة-432843",
      "effect": "neutral"
+    },
+    {
+     "date": "2026-12-31",
+     "text": "Palm Hills closed at EGP 11.05 on December 30, so a 2.3% fall is needed in the year's last session to reach the range; meanwhile record debt inflows and forecasts of 500 basis points of cuts in 2027 work against the rates case.",
+     "source": "Zawya",
+     "url": "https://www.zawya.com/en/economy/goldman-sachs-fitch-solutions-expect-egypts-inflation-to-ease-in-2027-idsc-3298797",
+     "effect": "against"
     }
    ]
   },
