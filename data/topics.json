@@ -14,8 +14,8 @@
    "drivers": [
     "oil"
    ],
-   "now": "Attacks on Gulf shipping continue: Nakilat's Bu Samra became the fourth Qatari gas carrier hit near Hormuz this month, and Yemen's Houthis claimed strikes on Saudi energy sites on December 29 and told seven Saudi Red Sea ports to evacuate. Trump said on December 30 that Iran is desperate to make a deal; Tehran still rules out talks unless sanctions and the naval blockade end.",
-   "now_date": "2026-12-30"
+   "now": "Yemen's Houthis fired a ballistic missile toward Riyadh on December 31, which Saudi air defenses intercepted without damage, after claiming strikes on Saudi ports, an airport and a power station. A US official told Axios that Trump is weighing new strikes on Iran to push it back to talks; Tehran rules out negotiations while sanctions and the naval blockade remain.",
+   "now_date": "2026-12-31"
   },
   {
    "id": "pound-cbe",
@@ -30,8 +30,8 @@
    "drivers": [
     "egp-rates"
    ],
-   "now": "The central bank's dollar rate stood at EGP 53.74 buying and 53.88 selling on December 29, within 1% of the pound's strongest level in a year, with policy rates at 20% deposit and 21% lending. On December 28 the bank widened its EGP 30 billion subsidized credit scheme for industry to all industrial activities, at rates starting at 15%.",
-   "now_date": "2026-12-30"
+   "now": "The central bank's dollar rate fell to EGP 53.41 buying and 53.55 selling on December 30, within 0.3% of the pound's strongest level in a year, as Arab and foreign investors bought Egyptian government debt. Policy rates stand at 20% deposit and 21% lending.",
+   "now_date": "2026-12-31"
   },
   {
    "id": "ai-chips",
@@ -128,8 +128,8 @@
    "drivers": [
     "oil"
    ],
-   "now": "Brent's March contract settled at $87.18 a barrel on December 29 and eased to about $86.20 on December 30, despite Houthi claims of strikes on Saudi energy sites, leaving it about 43% higher this year. Dearer oil raises Egypt's fuel import bill.",
-   "now_date": "2026-12-30"
+   "now": "Brent's March contract fell 3.3% to $84.32 a barrel on December 30, its lowest close since August, then jumped more than 4% to about $87.96 on December 31 on reports that the US is weighing new strikes on Iran. Brent is up about 39% in 2026, keeping Egypt's fuel import bill high.",
+   "now_date": "2026-12-31"
   },
   {
    "id": "saudi-deployment",
@@ -144,8 +144,8 @@
    "id": "misr-life",
    "name": "Misr Life Insurance listing",
    "match": "Misr Life",
-   "now": "Misr Life Insurance closed at EGP 12.64 on December 8, below its EGP 12.80 IPO price, after debuting at EGP 13.06. State social insurance funds now hold more than a third of the shares sold in the offering.",
-   "now_date": "2026-12-09",
+   "now": "Holders of Misr Life Insurance shares bought in its EGP 12.80 IPO have until January 3 to sell to the price-stabilization account, which covers up to 750 million shares.",
+   "now_date": "2026-12-31",
    "related": [],
    "drivers": []
   },
@@ -153,13 +153,99 @@
    "id": "sudan-war",
    "name": "Sudan's war",
    "match": "Sudan|Rapid Support Forces|\\bRSF\\b",
-   "now": "Witnesses told Middle East Eye that Ethiopian soldiers joined Rapid Support Forces attacks in Sudan's Gedaref state, which Ethiopia denies; the UN says about 6,000 people fled around al-Galabat in two days. Egypt says an attack on Sudan would be an attack on Egypt.",
-   "now_date": "2026-12-30",
+   "now": "A drone strike on a hotel in Gedaref killed Al Jazeera cameraman Eltayib Hassan and two other civilians on December 31. Britain urged a halt to the RSF offensive into Gedaref from Ethiopian territory, which Ethiopia denies, and the UN migration agency says more than 10,000 people have fled the area since December 5.",
+   "now_date": "2026-12-31",
    "related": [],
    "drivers": []
   }
  ],
  "stories": [
+  {
+   "ed": "2026-12-31",
+   "id": "story-the-pound",
+   "lead": "The pound",
+   "sec": "Markets",
+   "text": "The central bank's dollar rate fell about 33 piasters to EGP 53.41 buying and 53.55 selling at Wednesday's close, within 0.3% of the pound's strongest level in a year, and the euro slipped to its lowest against the pound since July. Arab…",
+   "topics": [
+    "pound-cbe"
+   ]
+  },
+  {
+   "ed": "2026-12-31",
+   "id": "story-sudan-ethiopia-border",
+   "lead": "Sudan-Ethiopia border",
+   "sec": "Regional and Gulf",
+   "text": "Britain's foreign secretary said he was \"deeply concerned\" by the RSF offensive into Gedaref \"from Ethiopian territory,\" which Ethiopia denies. More than 10,000 people have fled the area since December 5, the UN migration agency said,…",
+   "topics": [
+    "sudan-war"
+   ]
+  },
+  {
+   "ed": "2026-12-31",
+   "id": "story-oil-jumps",
+   "lead": "Oil jumps",
+   "sec": "Markets",
+   "text": "Brent's March contract fell 3.3% to $84.32 on Wednesday, its lowest close since August, then jumped more than 4% to about $87.96 on Thursday morning after the report that Washington is weighing new Iran strikes. Brent is still up about 39%…",
+   "topics": [
+    "oil"
+   ]
+  },
+  {
+   "ed": "2026-12-31",
+   "id": "story-missile-at-riyadh",
+   "lead": "Missile at Riyadh",
+   "sec": "Regional and Gulf",
+   "text": "Saudi air defenses intercepted a ballistic missile fired by Yemen's Houthis toward Riyadh early on December 31, with no damage reported, coalition spokesman Turki al-Maliki said, after the group threatened to hit a commercial tower in the…",
+   "topics": [
+    "iran-war"
+   ],
+   "added": [
+    "iran-war"
+   ],
+   "removed": []
+  },
+  {
+   "ed": "2026-12-31",
+   "id": "story-misr-life-deadline",
+   "lead": "Misr Life deadline",
+   "sec": "Markets",
+   "text": "Holders of Misr Life Insurance shares bought in its EGP 12.80 IPO have until Sunday, January 3, to sell to the price-stabilization account, Al Borsa News reported.",
+   "topics": [
+    "misr-life"
+   ]
+  },
+  {
+   "ed": "2026-12-31",
+   "id": "story-journalist-killed-in-sudan",
+   "lead": "Journalist killed in Sudan",
+   "sec": "Regional and Gulf",
+   "text": "Al Jazeera cameraman Eltayib Hassan was among three civilians killed and 18 wounded when drones struck a hotel in Gedaref, eastern Sudan, on December 31, according to the Sudan Doctors Network. Army sources blamed the Rapid Support Forces.",
+   "topics": [
+    "sudan-war"
+   ]
+  },
+  {
+   "ed": "2026-12-31",
+   "id": "story-iran-strikes-weighed",
+   "lead": "Iran strikes weighed",
+   "sec": "Regional and Gulf",
+   "text": "Trump is weighing new strikes on Iran \"to try and get the Iranians back to the negotiating table,\" a US official told Axios after a security meeting on December 30, though no decision was made, The Guardian reported. Tehran rules out talks…",
+   "topics": [
+    "iran-war"
+   ]
+  },
+  {
+   "ed": "2026-12-31",
+   "id": "story-hiam-abbass-in-gaza-sci-fi",
+   "lead": "Hiam Abbass in Gaza sci-fi",
+   "sec": "In Other News",
+   "text": "Hiam Abbass will star in \"Song of the Birds,\" a science fiction short set in Gaza in 2048, directed by Naaman Azhari and due in 2027.",
+   "topics": [],
+   "removed": [
+    "gaza-lebanon"
+   ],
+   "added": []
+  },
   {
    "ed": "2026-12-30",
    "id": "story-the-pound",
