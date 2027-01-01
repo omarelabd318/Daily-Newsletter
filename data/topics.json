@@ -14,8 +14,8 @@
    "drivers": [
     "oil"
    ],
-   "now": "Yemen's Houthis fired a ballistic missile toward Riyadh on December 31, which Saudi air defenses intercepted without damage, after claiming strikes on Saudi ports, an airport and a power station. A US official told Axios that Trump is weighing new strikes on Iran to push it back to talks; Tehran rules out negotiations while sanctions and the naval blockade remain.",
-   "now_date": "2026-12-31"
+   "now": "Blasts were reported in Bandar Abbas, Qeshm and near Isfahan early on January 1, but US Central Command denied carrying out strikes, and Trump said nothing was imminent. Iran says it will host the foreign ministers of Turkey, Pakistan, Egypt, Saudi Arabia and Qatar for security talks, and the Saudi-led coalition says the Houthis have laid mines in the southern Red Sea.",
+   "now_date": "2027-01-01"
   },
   {
    "id": "pound-cbe",
@@ -30,8 +30,8 @@
    "drivers": [
     "egp-rates"
    ],
-   "now": "The central bank's dollar rate fell to EGP 53.41 buying and 53.55 selling on December 30, within 0.3% of the pound's strongest level in a year, as Arab and foreign investors bought Egyptian government debt. Policy rates stand at 20% deposit and 21% lending.",
-   "now_date": "2026-12-31"
+   "now": "The central bank's dollar rate fell to EGP 53.25 buying and 53.38 selling at the December 31 close, the pound's strongest in a year. The one-year T-bill yield eased to 26.38% at the December 31 auction, and the overnight deposit rate stands at 20% ahead of the first 2027 meeting on January 28.",
+   "now_date": "2027-01-01"
   },
   {
    "id": "ai-chips",
@@ -112,8 +112,8 @@
    "match": "\\b(Gaza|Hamas|Hezbollah|Lebanon|Lebanese)\\b",
    "related": [],
    "drivers": [],
-   "now": "Trump supports Israel resuming the Gaza war if Hamas does not disarm, Haaretz reported on December 30, with Israeli media citing an April 15 deadline for disarming Hamas's Rafah brigade. Gaza's Health Ministry put the death toll at 75,000 on December 28, and Israeli strikes on Lebanon continue.",
-   "now_date": "2026-12-30"
+   "now": "Israeli strikes killed at least 13 people in Gaza on New Year's Day, and Israel's defense minister said it will have a free hand after the April 15 deadline for Hamas to disarm. In Beirut, Hezbollah supporters clashed with the Lebanese army on New Year's Eve in protests against the group's disarmament.",
+   "now_date": "2027-01-01"
   },
   {
    "id": "oil",
@@ -128,8 +128,8 @@
    "drivers": [
     "oil"
    ],
-   "now": "Brent's March contract fell 3.3% to $84.32 a barrel on December 30, its lowest close since August, then jumped more than 4% to about $87.96 on December 31 on reports that the US is weighing new strikes on Iran. Brent is up about 39% in 2026, keeping Egypt's fuel import bill high.",
-   "now_date": "2026-12-31"
+   "now": "Brent's March contract jumped 7.1% to $90.33 a barrel on December 31 as Trump weighed new strikes on Iran, ending 2026 up about 48%, its biggest annual gain in five years. Dearer oil keeps Egypt's fuel import bill high.",
+   "now_date": "2027-01-01"
   },
   {
    "id": "saudi-deployment",
@@ -153,13 +153,97 @@
    "id": "sudan-war",
    "name": "Sudan's war",
    "match": "Sudan|Rapid Support Forces|\\bRSF\\b",
-   "now": "A drone strike on a hotel in Gedaref killed Al Jazeera cameraman Eltayib Hassan and two other civilians on December 31. Britain urged a halt to the RSF offensive into Gedaref from Ethiopian territory, which Ethiopia denies, and the UN migration agency says more than 10,000 people have fled the area since December 5.",
-   "now_date": "2026-12-31",
+   "now": "Egypt's Foreign Ministry accused Ethiopia of trying to drag Egypt into its dispute with Sudan, as Sudan says Rapid Support Forces attacks on Gedaref are launched from Ethiopian territory, which Ethiopia denies. A drone strike on a Gedaref hotel killed three civilians, including an Al Jazeera cameraman, on December 31.",
+   "now_date": "2027-01-01",
    "related": [],
    "drivers": []
   }
  ],
  "stories": [
+  {
+   "ed": "2027-01-01",
+   "id": "story-treasury-bills",
+   "lead": "Treasury bills",
+   "sec": "Markets",
+   "text": "The Finance Ministry raised EGP 163.96 billion in its last bill auctions of 2026 on December 31, above its EGP 150 billion target. The one-year yield eased to 26.38% from 26.52% a week earlier, still near its 52-week high, keeping…",
+   "topics": [
+    "pound-cbe"
+   ]
+  },
+  {
+   "ed": "2027-01-01",
+   "id": "story-the-pound",
+   "lead": "The pound",
+   "sec": "Markets",
+   "text": "The central bank's dollar rate fell about 17 piasters to EGP 53.25 buying and 53.38 selling at Thursday's close, the pound's strongest level in a year, as foreign money kept flowing into Egyptian debt. The euro and sterling have weakened…",
+   "topics": [
+    "pound-cbe"
+   ]
+  },
+  {
+   "ed": "2027-01-01",
+   "id": "story-tehran-talks",
+   "lead": "Tehran talks",
+   "sec": "Regional and Gulf",
+   "text": "Iran said it will host the foreign ministers of Turkey, Pakistan, Egypt, Saudi Arabia and Qatar for regional security talks, which Axios reported for Sunday, calling the meeting a sign of \"seriousness and good faith.\" Cairo has not…",
+   "topics": [
+    "iran-war"
+   ]
+  },
+  {
+   "ed": "2027-01-01",
+   "id": "story-oil-surges",
+   "lead": "Oil surges",
+   "sec": "Markets",
+   "text": "Brent's March contract jumped 7.1% to $90.33 a barrel on Thursday as Trump weighed new strikes on Iran, ending 2026 up about 48%, its biggest annual gain in five years, according to The National. Dearer oil raises Egypt's fuel import bill.",
+   "topics": [
+    "oil"
+   ],
+   "added": [
+    "oil"
+   ],
+   "removed": []
+  },
+  {
+   "ed": "2027-01-01",
+   "id": "story-gaza-strikes",
+   "lead": "Gaza strikes",
+   "sec": "Regional and Gulf",
+   "text": "Israeli strikes killed at least 13 people in Gaza on New Year's Day, including two children, according to AFP, with other tolls ranging from 12 to 14. Al Jazeera puts the number killed since the October 2025 truce at 1,866, and Israel's…",
+   "topics": [
+    "gaza-lebanon"
+   ]
+  },
+  {
+   "ed": "2027-01-01",
+   "id": "story-ethiopia-row",
+   "lead": "Ethiopia row",
+   "sec": "Egypt News",
+   "text": "Egypt's Foreign Ministry spokesman Nader Zaki accused Ethiopia of trying to drag Egypt into its dispute with Sudan to \"distract\" Ethiopians from domestic crises, telling Asharq Al-Awsat that Addis Ababa's policy creates \"100 percent…",
+   "topics": [
+    "sudan-war"
+   ]
+  },
+  {
+   "ed": "2027-01-01",
+   "id": "story-blasts-in-iran",
+   "lead": "Blasts in Iran",
+   "sec": "Regional and Gulf",
+   "text": "Explosions were reported early on January 1 in Bandar Abbas, on Qeshm island and near an air base outside Isfahan, but their cause is unclear and US Central Command said there were no American strikes. Trump said on December 31 there was…",
+   "topics": [
+    "iran-war"
+   ]
+  },
+  {
+   "ed": "2027-01-01",
+   "id": "story-beirut-clashes",
+   "lead": "Beirut clashes",
+   "sec": "Regional and Gulf",
+   "text": "Hezbollah supporters blocked roads at about ten points in Beirut on New Year's Eve and clashed with the Lebanese army, wounding soldiers with an explosive; Iraqi agency NINA reported one protester killed. Supporters have rallied since…",
+   "topics": [
+    "gaza-lebanon"
+   ]
+  },
   {
    "ed": "2026-12-31",
    "id": "story-the-pound",
