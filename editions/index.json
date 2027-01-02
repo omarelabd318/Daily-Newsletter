@@ -1,6 +1,12 @@
 {
   "editions": [
     {
+      "date": "2027-01-02",
+      "id": "2027-01-02-recap",
+      "label": "Weekly Recap",
+      "summary": "Strikes on Iran resume, 4.9% growth, a firmer pound and a higher minimum wage close the year's first week."
+    },
+    {
       "date": "2027-01-01",
       "summary": "GDP grows 4.9% on a Suez Canal rebound, EGP 8,500 minimum wage starts, EGX30 ends 2026 up 22.7%, Brent hits $90"
     },

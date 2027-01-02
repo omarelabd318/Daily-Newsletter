@@ -1,0 +1,580 @@
+{
+ "date": "2027-01-02",
+ "no": 49,
+ "crossword": {
+  "size": 11,
+  "grid": [
+   "#CANAL##OIL",
+   "MORALE##ARE",
+   "ADOPTED#SEA",
+   "GEM###RAINS",
+   "#SAW#SUNSET",
+   "###ALIGN###",
+   "RANGER#AND#",
+   "ALIEN###AID",
+   "BIN#STAMINA",
+   "BAT##OLIVES",
+   "ISH##ELDER#"
+  ],
+  "clues": {
+   "across": [
+    {
+     "n": 1,
+     "row": 0,
+     "col": 1,
+     "len": 5,
+     "answer": "CANAL",
+     "clue": "Suez waterway whose authority will raise surcharges on 12 ship classes from March 15"
+    },
+    {
+     "n": 6,
+     "row": 0,
+     "col": 8,
+     "len": 3,
+     "answer": "OIL",
+     "clue": "Brent is a benchmark for it, and analysts expect a sharp price rise"
+    },
+    {
+     "n": 9,
+     "row": 1,
+     "col": 0,
+     "len": 6,
+     "answer": "MORALE",
+     "clue": "It rises with a win and sinks with a long losing run"
+    },
+    {
+     "n": 10,
+     "row": 1,
+     "col": 8,
+     "len": 3,
+     "answer": "ARE",
+     "clue": "\"We ___ what we repeatedly do\""
+    },
+    {
+     "n": 11,
+     "row": 2,
+     "col": 0,
+     "len": 7,
+     "answer": "ADOPTED",
+     "clue": "Took in as one's own, or formally passed, as a resolution"
+    },
+    {
+     "n": 13,
+     "row": 2,
+     "col": 8,
+     "len": 3,
+     "answer": "SEA",
+     "clue": "The Red one lies between Africa and Arabia"
+    },
+    {
+     "n": 14,
+     "row": 3,
+     "col": 0,
+     "len": 3,
+     "answer": "GEM",
+     "clue": "Cutter's prize, or a person you'd hate to lose"
+    },
+    {
+     "n": 15,
+     "row": 3,
+     "col": 6,
+     "len": 5,
+     "answer": "RAINS",
+     "clue": "Pours from the clouds"
+    },
+    {
+     "n": 17,
+     "row": 4,
+     "col": 1,
+     "len": 3,
+     "answer": "SAW",
+     "clue": "It has teeth but never chews"
+    },
+    {
+     "n": 19,
+     "row": 4,
+     "col": 5,
+     "len": 6,
+     "answer": "SUNSET",
+     "clue": "The moment a Ramadan fast is broken"
+    },
+    {
+     "n": 20,
+     "row": 5,
+     "col": 3,
+     "len": 5,
+     "answer": "ALIGN",
+     "clue": "Bring the wheels or the margins into line"
+    },
+    {
+     "n": 22,
+     "row": 6,
+     "col": 0,
+     "len": 6,
+     "answer": "RANGER",
+     "clue": "Keeper of a national park"
+    },
+    {
+     "n": 25,
+     "row": 6,
+     "col": 7,
+     "len": 3,
+     "answer": "AND",
+     "clue": "Word that joins bread to butter"
+    },
+    {
+     "n": 28,
+     "row": 7,
+     "col": 0,
+     "len": 5,
+     "answer": "ALIEN",
+     "clue": "Visitor who may need more than a visa to explain where home is"
+    },
+    {
+     "n": 29,
+     "row": 7,
+     "col": 8,
+     "len": 3,
+     "answer": "AID",
+     "clue": "It crosses borders in convoys when disaster strikes"
+    },
+    {
+     "n": 31,
+     "row": 8,
+     "col": 0,
+     "len": 3,
+     "answer": "BIN",
+     "clue": "Where a crumpled draft ends up"
+    },
+    {
+     "n": 32,
+     "row": 8,
+     "col": 4,
+     "len": 7,
+     "answer": "STAMINA",
+     "clue": "What a marathon runner needs more of than speed"
+    },
+    {
+     "n": 36,
+     "row": 9,
+     "col": 0,
+     "len": 3,
+     "answer": "BAT",
+     "clue": "The only mammal that truly flies"
+    },
+    {
+     "n": 37,
+     "row": 9,
+     "col": 5,
+     "len": 6,
+     "answer": "OLIVES",
+     "clue": "They are pressed on the farm before dipping your bread"
+    },
+    {
+     "n": 38,
+     "row": 10,
+     "col": 0,
+     "len": 3,
+     "answer": "ISH",
+     "clue": "Suffix that makes seven o'clock only roughly so"
+    },
+    {
+     "n": 39,
+     "row": 10,
+     "col": 5,
+     "len": 5,
+     "answer": "ELDER",
+     "clue": "The first-born of two siblings, compared with the other"
+    }
+   ],
+   "down": [
+    {
+     "n": 1,
+     "row": 0,
+     "col": 1,
+     "len": 5,
+     "answer": "CODES",
+     "clue": "Morse and Enigma dealt in them"
+    },
+    {
+     "n": 2,
+     "row": 0,
+     "col": 2,
+     "len": 5,
+     "answer": "AROMA",
+     "clue": "It reaches you from the coffee pot before the cup does"
+    },
+    {
+     "n": 3,
+     "row": 0,
+     "col": 3,
+     "len": 3,
+     "answer": "NAP",
+     "clue": "Forty winks"
+    },
+    {
+     "n": 4,
+     "row": 0,
+     "col": 4,
+     "len": 3,
+     "answer": "ALT",
+     "clue": "Key held with Tab to switch windows"
+    },
+    {
+     "n": 5,
+     "row": 0,
+     "col": 5,
+     "len": 3,
+     "answer": "LEE",
+     "clue": "The sheltered side, away from the wind"
+    },
+    {
+     "n": 6,
+     "row": 0,
+     "col": 8,
+     "len": 5,
+     "answer": "OASIS",
+     "clue": "Siwa is a famous one"
+    },
+    {
+     "n": 7,
+     "row": 0,
+     "col": 9,
+     "len": 5,
+     "answer": "IRENE",
+     "clue": "Adler who outwitted Sherlock Holmes"
+    },
+    {
+     "n": 8,
+     "row": 0,
+     "col": 10,
+     "len": 5,
+     "answer": "LEAST",
+     "clue": "The smallest amount of all"
+    },
+    {
+     "n": 9,
+     "row": 1,
+     "col": 0,
+     "len": 3,
+     "answer": "MAG",
+     "clue": "Glossy read, for short"
+    },
+    {
+     "n": 12,
+     "row": 2,
+     "col": 6,
+     "len": 4,
+     "answer": "DRUG",
+     "clue": "It must pass trials before a pharmacy can sell it"
+    },
+    {
+     "n": 16,
+     "row": 3,
+     "col": 7,
+     "len": 4,
+     "answer": "ANNA",
+     "clue": "Tolstoy's Karenina"
+    },
+    {
+     "n": 18,
+     "row": 4,
+     "col": 3,
+     "len": 4,
+     "answer": "WAGE",
+     "clue": "Its private-sector minimum rose to EGP 8,500 a month on January 1"
+    },
+    {
+     "n": 19,
+     "row": 4,
+     "col": 5,
+     "len": 3,
+     "answer": "SIR",
+     "clue": "Title that comes with a British knighthood"
+    },
+    {
+     "n": 21,
+     "row": 5,
+     "col": 4,
+     "len": 4,
+     "answer": "LENS",
+     "clue": "Part of both your eye and your camera"
+    },
+    {
+     "n": 22,
+     "row": 6,
+     "col": 0,
+     "len": 5,
+     "answer": "RABBI",
+     "clue": "Leader of a synagogue"
+    },
+    {
+     "n": 23,
+     "row": 6,
+     "col": 1,
+     "len": 5,
+     "answer": "ALIAS",
+     "clue": "Name a person goes by to hide the real one"
+    },
+    {
+     "n": 24,
+     "row": 6,
+     "col": 2,
+     "len": 5,
+     "answer": "NINTH",
+     "clue": "September's place among the months"
+    },
+    {
+     "n": 26,
+     "row": 6,
+     "col": 8,
+     "len": 5,
+     "answer": "NAIVE",
+     "clue": "Too ready to believe what the salesman says"
+    },
+    {
+     "n": 27,
+     "row": 6,
+     "col": 9,
+     "len": 5,
+     "answer": "DINER",
+     "clue": "Restaurant guest, or an American roadside eatery"
+    },
+    {
+     "n": 30,
+     "row": 7,
+     "col": 10,
+     "len": 3,
+     "answer": "DAS",
+     "clue": "German article before \"Auto\" in an old Volkswagen slogan"
+    },
+    {
+     "n": 33,
+     "row": 8,
+     "col": 5,
+     "len": 3,
+     "answer": "TOE",
+     "clue": "It gets stubbed in the dark"
+    },
+    {
+     "n": 34,
+     "row": 8,
+     "col": 6,
+     "len": 3,
+     "answer": "ALL",
+     "clue": "\"___ for one and one for ___\""
+    },
+    {
+     "n": 35,
+     "row": 8,
+     "col": 7,
+     "len": 3,
+     "answer": "MID",
+     "clue": "Prefix before night or summer"
+    }
+   ]
+  },
+  "news": [
+   "OIL",
+   "WAGE",
+   "CANAL"
+  ]
+ },
+ "killer": {
+  "level": 6,
+  "solution": "685491237149327865273856941716283594324975186598164372961548723432719658857632419",
+  "cages": [
+   {
+    "sum": 21,
+    "cells": [
+     9,
+     18,
+     19,
+     20,
+     21
+    ]
+   },
+   {
+    "sum": 21,
+    "cells": [
+     7,
+     8,
+     16,
+     17
+    ]
+   },
+   {
+    "sum": 21,
+    "cells": [
+     38,
+     47,
+     55,
+     56,
+     65
+    ]
+   },
+   {
+    "sum": 14,
+    "cells": [
+     2,
+     3,
+     12,
+     13
+    ]
+   },
+   {
+    "sum": 20,
+    "cells": [
+     26,
+     34,
+     35,
+     44
+    ]
+   },
+   {
+    "sum": 18,
+    "cells": [
+     40,
+     41,
+     49
+    ]
+   },
+   {
+    "sum": 21,
+    "cells": [
+     50,
+     59,
+     68
+    ]
+   },
+   {
+    "sum": 19,
+    "cells": [
+     39,
+     48,
+     57,
+     58
+    ]
+   },
+   {
+    "sum": 25,
+    "cells": [
+     62,
+     70,
+     71,
+     80
+    ]
+   },
+   {
+    "sum": 27,
+    "cells": [
+     0,
+     1,
+     10,
+     11
+    ]
+   },
+   {
+    "sum": 6,
+    "cells": [
+     67,
+     76,
+     77
+    ]
+   },
+   {
+    "sum": 27,
+    "cells": [
+     4,
+     5,
+     6,
+     14,
+     15
+    ]
+   },
+   {
+    "sum": 27,
+    "cells": [
+     63,
+     64,
+     72,
+     73,
+     74
+    ]
+   },
+   {
+    "sum": 22,
+    "cells": [
+     27,
+     28,
+     36,
+     37,
+     46
+    ]
+   },
+   {
+    "sum": 14,
+    "cells": [
+     45,
+     54
+    ]
+   },
+   {
+    "sum": 22,
+    "cells": [
+     23,
+     24,
+     25,
+     32
+    ]
+   },
+   {
+    "sum": 21,
+    "cells": [
+     22,
+     29,
+     30,
+     31
+    ]
+   },
+   {
+    "sum": 20,
+    "cells": [
+     43,
+     51,
+     52,
+     53
+    ]
+   },
+   {
+    "sum": 15,
+    "cells": [
+     60,
+     61,
+     69
+    ]
+   },
+   {
+    "sum": 5,
+    "cells": [
+     78,
+     79
+    ]
+   },
+   {
+    "sum": 13,
+    "cells": [
+     66,
+     75
+    ]
+   },
+   {
+    "sum": 6,
+    "cells": [
+     33,
+     42
+    ]
+   }
+  ]
+ }
+}

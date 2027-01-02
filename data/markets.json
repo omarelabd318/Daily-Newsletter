@@ -141542,6 +141542,33 @@
    "tbill_364": 26.376,
    "tbill_182": 25.659,
    "egx_turnover": 5.2
+  },
+  {
+   "date": "2027-01-02",
+   "egx": {},
+   "us": {},
+   "usd_egp": 53.38,
+   "cbe_usd_buy": 53.25,
+   "cbe_usd_sell": 53.38,
+   "eur_egp": 56.3343,
+   "sar_egp": 14.224,
+   "aed_egp": 14.5242,
+   "kwd_egp": 170.8808,
+   "qar_egp": 14.6538,
+   "gbp_egp": 67.6846,
+   "gold24_egp": 6425.0,
+   "gold21_egp": 5620.0,
+   "gold18_egp": 4815.0,
+   "goldpound_egp": 44960.0,
+   "btc": 47018.0,
+   "cbe_deposit": 20.0,
+   "cbe_lending": 21.0,
+   "sp500": 7265.61,
+   "nasdaq": 24493.17,
+   "dow": 49520.78,
+   "brent": 90.33,
+   "dxy": 107.44,
+   "gold_usd": 3596.7
   }
  ]
 }

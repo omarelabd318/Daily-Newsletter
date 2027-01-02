@@ -14,8 +14,8 @@
    "drivers": [
     "oil"
    ],
-   "now": "Blasts were reported in Bandar Abbas, Qeshm and near Isfahan early on January 1, but US Central Command denied carrying out strikes, and Trump said nothing was imminent. Iran says it will host the foreign ministers of Turkey, Pakistan, Egypt, Saudi Arabia and Qatar for security talks, and the Saudi-led coalition says the Houthis have laid mines in the southern Red Sea.",
-   "now_date": "2027-01-01"
+   "now": "The United States and Israel resumed strikes on Iran early on January 2, hitting Tehran, Qom, Isfahan and other cities, and Iran fired missiles at Israel and six Arab states, including Saudi Arabia, the UAE and Qatar. The fate of Supreme Leader Mojtaba Khamenei was unknown, and it was unclear whether Egypt's foreign minister would go to Tehran for a planned six-minister meeting on January 3.",
+   "now_date": "2027-01-02"
   },
   {
    "id": "pound-cbe",
@@ -128,8 +128,8 @@
    "drivers": [
     "oil"
    ],
-   "now": "Brent's March contract jumped 7.1% to $90.33 a barrel on December 31 as Trump weighed new strikes on Iran, ending 2026 up about 48%, its biggest annual gain in five years. Dearer oil keeps Egypt's fuel import bill high.",
-   "now_date": "2027-01-01"
+   "now": "Brent ended 2026 at $90.33 a barrel, up about 48% for the year, after a 7.1% jump on December 31. Analysts expect a sharp rise when trading resumes on January 4 after the US and Israeli strikes on Iran, with Brent seen near $95 and above $100 if Gulf export routes are hit.",
+   "now_date": "2027-01-02"
   },
   {
    "id": "saudi-deployment",
@@ -160,6 +160,106 @@
   }
  ],
  "stories": [
+  {
+   "ed": "2027-01-02-recap",
+   "id": "story-what-to-watch-today",
+   "lead": "What to watch today",
+   "sec": "Since Friday",
+   "text": "Whether Abdelatty's Tehran visit and Sunday's six-minister meeting go ahead; Iran's request for an emergency Security Council session; in the Premier League, Brighton vs Manchester United at 2:30pm, then Arsenal vs Ipswich and Liverpool vs…",
+   "topics": [
+    "iran-war"
+   ]
+  },
+  {
+   "ed": "2027-01-02-recap",
+   "id": "story-warnings-on-sudan-talks-in-damascus",
+   "lead": "Warnings on Sudan, talks in Damascus",
+   "sec": "Egypt This Week",
+   "text": "Egypt said on December 27 that any attack on Sudan would be treated as an attack on Egypt, after Sudan accused Ethiopia of hosting Rapid Support Forces attacks on Gedaref. Ethiopia's Prime Minister Abiy Ahmed replied on January 1 that…",
+   "topics": [
+    "sudan-war"
+   ]
+  },
+  {
+   "ed": "2027-01-02-recap",
+   "id": "story-un-security-council-on-sudan",
+   "lead": "UN Security Council on Sudan",
+   "sec": "How It Played Out",
+   "text": "Expected to discuss the fighting on the Ethiopian border; it met privately on December 28 with no public decision.",
+   "topics": [
+    "sudan-war"
+   ]
+  },
+  {
+   "ed": "2027-01-02-recap",
+   "id": "story-tehran-meeting",
+   "lead": "Tehran meeting",
+   "sec": "How It Played Out",
+   "text": "Iran said it would host the Egyptian, Saudi, Turkish, Qatari and Pakistani foreign ministers on January 3; after Saturday's strikes, no decision yet on whether it goes ahead.",
+   "topics": [
+    "iran-war"
+   ]
+  },
+  {
+   "ed": "2027-01-02-recap",
+   "id": "story-sudan-and-ethiopia",
+   "lead": "Sudan and Ethiopia",
+   "sec": "Region and World",
+   "text": "Sudan declared Ethiopia an \"aggressor state\" on December 27, and the UN Security Council met privately on Sudan the next day, Radio Dabanga and AP reported. More than 10,000 people have fled fighting around Gallabat, according to AP,…",
+   "topics": [
+    "sudan-war"
+   ]
+  },
+  {
+   "ed": "2027-01-02-recap",
+   "id": "story-strikes-on-iran-resume",
+   "lead": "Strikes on Iran resume",
+   "sec": "Since Friday",
+   "text": "The United States and Israel launched a new wave of missile, air and drone strikes on Iran early on Saturday, with explosions reported in Tehran, Qom, Isfahan, Karaj and other cities, Egyptian Streets reported. President Trump told The New…",
+   "topics": [
+    "iran-war"
+   ]
+  },
+  {
+   "ed": "2027-01-02-recap",
+   "id": "story-oil-braces-for-monday",
+   "lead": "Oil braces for Monday",
+   "sec": "Since Friday",
+   "text": "Brent ended 2026 at $90.33 a barrel after a 7.1% jump on December 31, and analysts expect a sharp rise when trading resumes, The National reported. Umud Shokri of George Mason University expects Brent \"to approach $95 a barrel in the…",
+   "topics": [
+    "oil"
+   ]
+  },
+  {
+   "ed": "2027-01-02-recap",
+   "id": "story-lebanon",
+   "lead": "Lebanon",
+   "sec": "Region and World",
+   "text": "Israel killed Hezbollah's chief of staff, Bilal Abu Issa, in a strike near Beirut on December 26, Al Jazeera and DW reported. On New Year's Eve, Hezbollah supporters protesting the group's disarmament clashed with the army, wounding 24…",
+   "topics": [
+    "gaza-lebanon"
+   ]
+  },
+  {
+   "ed": "2027-01-02-recap",
+   "id": "story-iran-fires-back-across-the-gulf",
+   "lead": "Iran fires back across the Gulf",
+   "sec": "Since Friday",
+   "text": "Iran launched missiles at Israel, Saudi Arabia, the UAE, Qatar, Bahrain, Kuwait and Jordan, Anadolu reported, and debris from an interception killed an Indian national in Dubai. Iran, Iraq and Israel closed their airspace, Britain advised…",
+   "topics": [
+    "iran-war"
+   ]
+  },
+  {
+   "ed": "2027-01-02-recap",
+   "id": "story-gaza",
+   "lead": "Gaza",
+   "sec": "Region and World",
+   "text": "Israeli strikes killed at least 13 people in Gaza on New Year's Day, including two children, Al Jazeera reported, with later counts from medics reaching 20. Israel's defense minister said Israel will have \"a free hand\" after the April 15…",
+   "topics": [
+    "gaza-lebanon"
+   ]
+  },
   {
    "ed": "2027-01-01",
    "id": "story-treasury-bills",
