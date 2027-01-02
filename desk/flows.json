@@ -1047,6 +1047,35 @@
      "url": "https://almalnews.com/2157430/"
     }
    ]
+  },
+  {
+   "date": "2026-12-31",
+   "confirmed": true,
+   "rows": {
+    "Egyptian investors": -0.4482,
+    "Arab investors": -0.0378,
+    "Foreign investors": 0.486
+   },
+   "sources": [
+    "Hapi Journal",
+    "Masrawy"
+   ],
+   "turnover": 5.198,
+   "note": "Foreign institutions bought EGP 485.1m and foreign individuals EGP 1.0m; Arab institutions bought EGP 14.6m and Arab individuals sold EGP 52.4m; Egyptian institutions sold EGP 167.5m and individuals EGP 280.8m. Excluding block deals foreigners bought only EGP 70.5m (Vetogate, citing the EGX): a day carried by a deal. Institution/individual split from Hapi only.",
+   "links": [
+    {
+     "source": "Hapi Journal",
+     "url": "https://hapijournal.com/2026/12/31/تباين-أداء-مؤشرات-البورصة-المصرية-ختا-2/"
+    },
+    {
+     "source": "Masrawy",
+     "url": "https://www.masrawy.com/news/news_economy/details/2026/12/31/3102024/"
+    },
+    {
+     "source": "Vetogate",
+     "url": "https://www.vetogate.com/5802918"
+    }
+   ]
   }
  ]
 }

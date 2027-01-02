@@ -1,0 +1,1100 @@
+{
+ "date": "2027-01-02",
+ "asOf": "2026-12-31",
+ "fetched": "Sat, Jan 2, 12:37 Cairo",
+ "egypt": {
+  "finding": "New US and Israeli strikes on Iran early on Saturday test Egypt's strong year-end before the EGX reopens on Sunday. The EGX30 closed 2026 at 51,328.80, up 22.7%, and the dollar at 53.38, the pound's strongest in a year; Brent's 7.1% jump to $90.33 raises the fuel bill.",
+  "next": "The EGX's first session since the Iran strikes on Sunday, January 3; oil futures reopen Sunday evening New York time.",
+  "close": {
+   "title": "Thursday's close",
+   "groups": [
+    {
+     "name": "Egypt",
+     "rows": [
+      {
+       "label": "EGX30",
+       "value": "51,328.80",
+       "change": 0.58,
+       "lead": true
+      },
+      {
+       "label": "EGX70 EWI",
+       "value": "16,942.30",
+       "change": -0.16
+      },
+      {
+       "label": "USD/EGP (central bank, sell)",
+       "value": "53.38",
+       "change": -0.32
+      },
+      {
+       "label": "Gold 24K, per gram",
+       "value": "6,425",
+       "change": 0.39
+      }
+     ]
+    },
+    {
+     "name": "Global",
+     "rows": [
+      {
+       "label": "Brent, $ per barrel (March contract)",
+       "value": "90.33",
+       "change": 7.13
+      },
+      {
+       "label": "Gold, $ per ounce",
+       "value": "3,596.70",
+       "change": 2.02
+      },
+      {
+       "label": "Dollar index",
+       "value": "107.44",
+       "change": 0.41
+      },
+      {
+       "label": "Bitcoin, $",
+       "value": "47,018",
+       "change": -5.05
+      }
+     ]
+    }
+   ],
+   "note": "The EGX30 and EGX70 EWI are Thursday's closes, December 31, the year's last session, against Wednesday's (51,034.90 and 16,970.00); the EGX was shut on Friday and Saturday. The dollar is the central bank's selling rate at Thursday's close (53.25 buy, 53.38 sell), against 53.55 on Wednesday. Gold 24K is Saturday morning's retail price, against Friday's EGP 6,400. Brent, gold in dollars and the dollar index are Thursday's closes, against Wednesday's, as world markets were shut on New Year's Day; Bitcoin is Saturday morning's price, against Friday morning's."
+  },
+  "board": {
+   "horizon": "EGX sectors · next 1–4 weeks",
+   "helped": [
+    {
+     "name": "Banks: CIB, Banque du Caire",
+     "why": "Bill auctions drew EGP 163.96bn against EGP 150bn on December 31 at a 26.38% one-year yield, and a January Fed hike is about 85% priced, keeping Egyptian rates high. CIB rose 1.1% to EGP 128.60 on Thursday.",
+     "confidence": "medium"
+    },
+    {
+     "name": "Healthcare: Cleopatra Hospital",
+     "why": "Cleopatra rose a ninth straight session on December 31 to EGP 13.80, up 7.1% on the week, the desk's best; momentum with no company news, so low.",
+     "confidence": "low"
+    }
+   ],
+   "hurt": [
+    {
+     "name": "Brokerage: EFG Holding",
+     "why": "EFG works in Egypt, the UAE, Saudi Arabia, Kuwait and Bahrain, all within range of Saturday's Iranian fire, and its staff incentive plan adds up to 3% new shares; it fell 4.0% on the week to EGP 24.50.",
+     "confidence": "medium"
+    },
+    {
+     "name": "Real estate: Palm Hills, Talaat Moustafa",
+     "why": "Rates held at 20%, one-year bills at 26.38% and a Fed still hiking leave little room for the cuts developers need; Palm Hills closed at EGP 11.01 and Talaat Moustafa at EGP 86.42.",
+     "confidence": "low"
+    }
+   ]
+  },
+  "stocksNote": "<b>Cleopatra Hospital rose 1.0% to EGP 13.80 on Thursday, December 31, its ninth straight gain</b>, and 7.1% on the week, the desk's best, with no company news. EFG Holding fell 1.6% to EGP 24.50, down 4.0% on the week, after it set a staff incentive plan of up to 3% new shares; CIB gained 1.1% to EGP 128.60, and Fawry won the regulator's clearance to disclose a 2.2% incentive plan.",
+  "week": [
+   {
+    "day": "Sun, Jan 3",
+    "event": "The EGX's first session since the strikes on Iran; Egyptian Electrical Cables' EGP 650m rights issue opens",
+    "impact": "high",
+    "why": "The first read on how far the Gulf fighting hits Egyptian shares and the flows behind the pound."
+   },
+   {
+    "day": "Mon, Jan 4",
+    "event": "Oil's first full day since the strikes; December reserves (expected)",
+    "impact": "high",
+    "why": "Analysts see Brent near $95 to $100; every $10 widens Egypt's fuel import bill."
+   },
+   {
+    "day": "Tue, Jan 5",
+    "event": "Egypt's December PMI, 7:15am",
+    "impact": "medium",
+    "why": "The first read on private-sector demand after the rate hold."
+   },
+   {
+    "day": "Thu, Jan 7",
+    "event": "Coptic Christmas, an expected EGX and bank holiday",
+    "impact": "low",
+    "why": "Not yet formally announced; with the weekend the market would be shut Thursday to Saturday."
+   },
+   {
+    "day": "Fri, Jan 8",
+    "event": "US December jobs report, 3:30pm Cairo",
+    "impact": "high",
+    "why": "Decides how sure a January Fed hike is, now about 85% priced, which sets the pull on money leaving emerging markets."
+   },
+   {
+    "day": "Sun, Jan 10",
+    "event": "Egypt's December inflation (expected)",
+    "impact": "high",
+    "why": "November's 14.3% urban rate kept cuts off; dearer oil adds to the risk."
+   },
+   {
+    "day": "Thu, Jan 14",
+    "event": "Palm Hills shareholders vote on canceling treasury shares",
+    "impact": "low",
+    "why": "About 0.6% of capital."
+   },
+   {
+    "day": "Thu, Jan 28",
+    "event": "The central bank's first rate meeting of 2027",
+    "impact": "high",
+    "why": "The overnight deposit rate is 20%; oil and a hiking Fed argue for a hold."
+   }
+  ],
+  "calls": [
+   {
+    "headline": "Strikes on Iran test the pound's year-end strength before Sunday",
+    "body": "The United States and Israel launched a new wave of strikes on Iran early on Saturday, January 2, and Iran fired missiles at Israel, Saudi Arabia, the UAE, Qatar, Bahrain, Kuwait and Jordan (Egyptian Streets; Anadolu). Brent had already jumped 7.1% to $90.33 on Thursday, and analysts expect a sharp rise when oil trades again on Sunday evening New York time: Eurasia Group sees a likely spike to $100 or more, and a George Mason fellow sees Brent near $95 (Reuters via Global Banking and Finance; The National). The dollar ended 2026 at 53.38, the pound's strongest in a year.",
+    "view": "The first hit lands on Sunday's EGX session and on Monday's oil price, not on the pound: foreign money in 26% bills is paid to sit through a spike, and a $5–10 rise in Brent widens the fuel bill without reversing a year of inflows. The desk expects the EGX30 to open lower and the dollar to stay below EGP 55.50; a wider Gulf war that shuts Hormuz exports for weeks would change that.",
+    "wrong": "The dollar closes above EGP 55.50 by January 31.",
+    "confidence": "medium",
+    "affects": [
+     {
+      "kind": "sector",
+      "dir": "down",
+      "name": "Importers"
+     },
+     {
+      "kind": "sector",
+      "dir": "down",
+      "name": "Brokerage"
+     },
+     {
+      "kind": "stock",
+      "dir": "down",
+      "t": "HRHO"
+     },
+     {
+      "kind": "market",
+      "dir": "down",
+      "name": "EGX30"
+     },
+     {
+      "kind": "market",
+      "dir": "down",
+      "name": "Pound"
+     },
+     {
+      "kind": "market",
+      "dir": "up",
+      "name": "Brent"
+     }
+    ]
+   },
+   {
+    "headline": "EGX30 ends 2026 up 22.7%; foreign buying mostly one block",
+    "line": "Foreigners bought a net EGP 486m on Thursday, but only EGP 70.5m of it outside block deals.",
+    "body": "The EGX30 rose 0.58% to 51,328.80 on Thursday, December 31, its sixth straight annual gain, while the EGX70 EWI slipped 0.16% but rose 29.1% over the year; market capitalization reached EGP 4.08tn, up about 36% in 2026 (Hapi Journal; Amwal Al Ghad). Foreigners were net buyers of EGP 486.0m on EGP 5.2bn of turnover, Arabs sold EGP 37.8m and Egyptians EGP 448.2m; excluding block deals, foreigners bought only EGP 70.5m and held 6.2% of trading (Vetogate, citing the EGX).",
+    "view": "The year closed on a firm index but thin foreign demand for shares: foreigners were net sellers of about EGP 8.2bn of listed shares in 2026 outside deals, while they poured money into bills. The desk expects the EGX30 to hold above 48,000 into January, carried by local institutions and banks, not by a foreign return to equities.",
+    "wrong": "The EGX30 closes below 48,000 by January 31.",
+    "confidence": "medium",
+    "affects": [
+     {
+      "kind": "sector",
+      "dir": "up",
+      "name": "Banks"
+     },
+     {
+      "kind": "stock",
+      "dir": "up",
+      "t": "COMI",
+      "chg": 1.1
+     },
+     {
+      "kind": "stock",
+      "dir": "up",
+      "t": "ETEL",
+      "chg": 0.8
+     },
+     {
+      "kind": "market",
+      "dir": "up",
+      "name": "EGX30",
+      "chg": 0.58
+     }
+    ]
+   },
+   {
+    "headline": "Dearer oil and Red Sea mines threaten the Suez rebound behind 4.9% growth",
+    "line": "Suez Canal activity rose 47.5% in July-September; the Houthis have now laid mines in the southern Red Sea.",
+    "body": "Real GDP grew 4.9% in July-September, the first quarter of fiscal 2026/27, with Suez Canal activity up 47.5% and oil refining up 19.6%, the Planning Ministry said on December 31 (Business Today Egypt; Sada Elbalad). The Saudi-led coalition said the Houthis have laid naval mines in the southern Red Sea and that 26 drifting mines were removed (The National; Middle East Eye). Brent ended 2026 up about 48% at $90.33, and Kpler puts Hormuz flows at 10.9m barrels a day against 17.1m before the war (The National).",
+    "view": "The canal's recovery is the part of the growth figure most exposed to Saturday's strikes: mines and missiles push shippers back around the Cape, and dearer oil raises the import bill at the same time. The desk expects the Suez rebound to stall in January and Brent to stay above $80, which weighs on shipping and the current account more than on the index.",
+    "wrong": "Brent settles below $80 by January 31.",
+    "confidence": "medium",
+    "affects": [
+     {
+      "kind": "sector",
+      "dir": "down",
+      "name": "Shipping and ports"
+     },
+     {
+      "kind": "stock",
+      "dir": "down",
+      "t": "ALCN"
+     },
+     {
+      "kind": "market",
+      "dir": "up",
+      "name": "Brent"
+     },
+     {
+      "kind": "market",
+      "dir": "down",
+      "name": "Pound"
+     }
+    ]
+   },
+   {
+    "headline": "Bill buyers take EGP 164bn as a Fed hike nears 85%",
+    "line": "The one-year yield eased to 26.38% at the year's last auction, still near its 52-week high.",
+    "body": "The Finance Ministry raised EGP 163.96bn in its last bill auctions of 2026 on December 31, against an EGP 150bn target, and the one-year yield eased to 26.38% from 26.52% a week earlier (EconomyPlus; Hapi Journal). The central bank had sold $791.6m of one-year dollar bills at 4.8% on December 28 against a $750m target. Across the Atlantic, CME FedWatch priced an 85% chance of a January 27 Fed hike on December 31, and the US 10-year yield ended the year at 5.21%.",
+    "view": "Demand at 26% keeps the pound firm and banks' bill income high, but a Fed that is still hiking with the 10-year above 5% leaves the central bank little room to cut on January 28. The desk expects a hold at 20% and bill yields to ease only slowly.",
+    "wrong": "The one-year bill yield falls below 25% by January 28.",
+    "confidence": "medium",
+    "affects": [
+     {
+      "kind": "sector",
+      "dir": "up",
+      "name": "Banks"
+     },
+     {
+      "kind": "stock",
+      "dir": "up",
+      "t": "COMI"
+     },
+     {
+      "kind": "stock",
+      "dir": "up",
+      "t": "BQDC"
+     },
+     {
+      "kind": "market",
+      "dir": "mixed",
+      "name": "T-bill yields"
+     },
+     {
+      "kind": "market",
+      "dir": "down",
+      "name": "Rate-cut odds"
+     }
+    ]
+   }
+  ],
+  "flows": {
+   "title": "Who bought and who sold",
+   "sub": "Net EGX equity flows, Thu, Dec 31, EGP bn · Hapi Journal; Masrawy agrees",
+   "confirmed": true,
+   "rows": [
+    {
+     "who": "Egyptian investors",
+     "net": -0.4482
+    },
+    {
+     "who": "Arab investors",
+     "net": -0.0378
+    },
+    {
+     "who": "Foreign investors",
+     "net": 0.486
+    }
+   ],
+   "read": "Foreign institutions bought EGP 485.1m on Thursday, but excluding block deals foreigners bought only EGP 70.5m (Vetogate, citing the EGX), so a single deal carried the day; Egyptian individuals sold EGP 280.8m and institutions EGP 167.5m on turnover of EGP 5.2bn. Read it as year-end positioning, not a foreign vote on shares."
+  },
+  "views": [
+   {
+    "call": "The dollar stays below EGP 55.50 through January 31",
+    "status": "on track",
+    "note": "From 54.22. Thursday: 53.38, the pound's strongest in a year; Saturday's Iran strikes are the test. Wrong if it closes above EGP 55.50."
+   },
+   {
+    "call": "The EGX30 holds above 48,000 through January 31",
+    "status": "on track",
+    "note": "From 51,034.90. Thursday: 51,328.80, up 22.7% for 2026. Wrong if it closes below 48,000."
+   },
+   {
+    "call": "Brent stays above $80 through January 31",
+    "status": "open",
+    "note": "New today, from $90.33, after the strikes on Iran. Wrong if Brent settles below $80."
+   },
+   {
+    "call": "Brent stays below $100 through December 31",
+    "status": "right",
+    "note": "From $91.63. Brent's highest settle in the period was $93.90 on December 23, and it ended the year at $90.33."
+   },
+   {
+    "call": "Palm Hills eases to EGP 10.20–10.80 by end of December",
+    "status": "wrong",
+    "note": "From EGP 11.47. It ended at EGP 11.01: down 4.0%, short of the range."
+   },
+   {
+    "call": "The desk's five cheapest Egyptian stocks beat its five dearest over three months",
+    "status": "on track",
+    "note": "Opened November 11, judged February 11."
+   }
+  ]
+ },
+ "global": {
+  "finding": "Wall Street closed 2026 with a fourth straight loss on Thursday, December 31, the S&P 500 down 0.90% to 7,265.61, and Saturday's strikes on Iran point to a risk-off open on Monday, January 4. Copper miners were the exception: a 15% tariff on refined copper imports lifted Freeport-McMoRan 12.5%.",
+  "next": "Oil futures reopen Sunday evening New York time; ISM manufacturing and job openings on Tuesday, the jobs report on Friday.",
+  "close": {
+   "title": "Thursday's close",
+   "groups": [
+    {
+     "name": "USA",
+     "rows": [
+      {
+       "label": "S&P 500",
+       "value": "7,265.61",
+       "change": -0.9,
+       "lead": true
+      },
+      {
+       "label": "Nasdaq",
+       "value": "24,493.17",
+       "change": -0.96
+      },
+      {
+       "label": "Dow Jones",
+       "value": "49,520.78",
+       "change": -0.88
+      }
+     ]
+    },
+    {
+     "name": "Global",
+     "rows": [
+      {
+       "label": "Brent, $ per barrel (March contract)",
+       "value": "90.33",
+       "change": 7.13
+      },
+      {
+       "label": "Gold, $ per ounce",
+       "value": "3,596.70",
+       "change": 2.02
+      },
+      {
+       "label": "Dollar index",
+       "value": "107.44",
+       "change": 0.41
+      },
+      {
+       "label": "Bitcoin, $",
+       "value": "47,018",
+       "change": -5.05
+      }
+     ]
+    }
+   ],
+   "note": "Thursday's closes, December 31, the year's last session, against Wednesday's; US markets were shut on Friday for New Year's Day. Brent is the March contract's settlement; gold and the dollar index are Thursday's closes; Bitcoin is Saturday morning's price, against Friday morning's."
+  },
+  "board": {
+   "horizon": "US sectors · next 1–4 weeks",
+   "helped": [
+    {
+     "name": "Energy: Exxon Mobil",
+     "why": "Brent jumped 7.1% to $90.33 on December 31 before Saturday's strikes on Iran, with analysts seeing $95 to $100 next; Exxon rose 1.2% to $163.73.",
+     "confidence": "medium"
+    },
+    {
+     "name": "Banks: JPMorgan Chase",
+     "why": "A January hike is about 85% priced and the 10-year is at 5.21%, keeping lending margins wide into JPMorgan's January 14 results; it closed at $305.29.",
+     "confidence": "medium"
+    }
+   ],
+   "hurt": [
+    {
+     "name": "Airlines: United Airlines",
+     "why": "Fuel is the largest cost after labor and Gulf airspace is closed; United fell 4.2% on December 31 as Brent jumped 7.1%.",
+     "confidence": "medium"
+    },
+    {
+     "name": "AI chips: Nvidia, Broadcom",
+     "why": "A 5.21% 10-year yield weighs on the richest multiples; Nvidia fell 1.3% to $134.85 and Broadcom 1.7% to $386.85 on Thursday, and Nvidia ended 2026 down about 27%.",
+     "confidence": "medium"
+    }
+   ]
+  },
+  "stocksNote": "<b>Exxon Mobil rose 1.2% to $163.73 on Thursday, December 31, as Brent jumped 7.1%</b>, and Tesla gained 0.6% ahead of its fourth-quarter deliveries, which analysts put near 482,000; Broadcom fell 1.7% and Nvidia 1.3%. Oracle has up to $15.7bn of Broadcom financing for OpenAI chips, none drawn at November 30.",
+  "week": [
+   {
+    "day": "Sun, Jan 3",
+    "event": "Oil futures reopen in the evening, New York time, after the strikes on Iran",
+    "impact": "high",
+    "why": "Analysts see Brent near $95 to $100; sets the tone for Monday's open."
+   },
+   {
+    "day": "Tue, Jan 5",
+    "event": "ISM manufacturing and November job openings, 5pm Cairo",
+    "impact": "medium",
+    "why": "Factories at 55.4 in November; a firm read backs a January hike."
+   },
+   {
+    "day": "Wed, Jan 6",
+    "event": "ADP jobs, 3:15pm Cairo; JPMorgan trades without its $1.65 dividend; CES opens",
+    "impact": "low",
+    "why": "CES is a showcase for AI hardware."
+   },
+   {
+    "day": "Thu, Jan 7",
+    "event": "ISM services, 5pm Cairo; jobless claims",
+    "impact": "medium",
+    "why": "Services are most of the economy and most of the inflation."
+   },
+   {
+    "day": "Fri, Jan 8",
+    "event": "December jobs report, 3:30pm Cairo",
+    "impact": "high",
+    "why": "Forecasts of 70,000 to 75,000 jobs; sets the odds of a January 27 hike, now about 85%."
+   },
+   {
+    "day": "Wed, Jan 13",
+    "event": "December CPI, 3:30pm Cairo",
+    "impact": "high",
+    "why": "The minutes said progress on inflation had stalled; oil adds to it."
+   },
+   {
+    "day": "Thu, Jan 14",
+    "event": "JPMorgan results (expected)",
+    "impact": "high",
+    "why": "Opens bank earnings with margins at their widest in years."
+   },
+   {
+    "day": "Tue, Jan 26",
+    "event": "Fed meeting, to January 27",
+    "impact": "high",
+    "why": "A quarter-point hike is about 85% priced."
+   }
+  ],
+  "calls": [
+   {
+    "headline": "Strikes on Iran set up an oil spike and a risk-off Monday",
+    "body": "The United States and Israel struck Iran again early on Saturday, January 2, and Iran fired missiles at Israel and six Arab states, after Brent jumped 7.1% to $90.33 on Thursday (Anadolu; The National). Iran's Revolutionary Guards barred tankers from docking at Gulf and Gulf of Oman terminals from Saturday afternoon, and analysts see Brent near $95 to $100 when futures reopen on Sunday evening (Reuters via Global Banking and Finance; Daily Sabah). Exxon Mobil rose 1.2% to $163.73 on Thursday while the S&P 500 fell 0.90%.",
+    "view": "Oil carries the shock: energy gains while airlines, consumer names and long-duration tech give ground, on top of a Fed that is still hiking. The desk expects the S&P 500 to stay below 7,600 into the January 27 decision, with Exxon outperforming.",
+    "wrong": "The S&P 500 closes above 7,600 before January 27.",
+    "confidence": "medium",
+    "affects": [
+     {
+      "kind": "sector",
+      "dir": "up",
+      "name": "Energy"
+     },
+     {
+      "kind": "stock",
+      "dir": "up",
+      "t": "XOM",
+      "chg": 1.2
+     },
+     {
+      "kind": "sector",
+      "dir": "down",
+      "name": "Airlines"
+     },
+     {
+      "kind": "stock",
+      "dir": "down",
+      "t": "UAL",
+      "name": "United Airlines",
+      "chg": -4.2
+     },
+     {
+      "kind": "market",
+      "dir": "down",
+      "name": "S&P 500"
+     },
+     {
+      "kind": "market",
+      "dir": "up",
+      "name": "Brent"
+     }
+    ]
+   },
+   {
+    "headline": "S&P 500 ends 2026 up 6.1% after a fourth straight fall",
+    "line": "The smallest annual gain since 2022, with the 10-year at 5.21% and a January hike 85% priced.",
+    "body": "The S&P 500 lost 0.90% to 7,265.61 on Thursday, December 31, the Nasdaq 0.96% to 24,493.17 and the Dow 0.88% to 49,520.78, a fourth straight fall for all three; the S&P 500 ended 2026 up 6.1%, the Nasdaq 5.4% and the Dow 3.0% (Reuters via Yahoo Finance; Coinpaper). The 10-year Treasury yield ended the year at 5.21% from 4.19%, and CME FedWatch priced an 85% chance of a January 27 hike (US Treasury; Reuters).",
+    "view": "A market that fell four days into year-end on rate fears now adds a war premium; with the 10-year above 5% the desk sees no room for a rerating of the richest stocks before the Fed meets. Banks and energy hold up best.",
+    "wrong": "The 10-year Treasury yield closes below 4.90% by January 27.",
+    "confidence": "medium",
+    "affects": [
+     {
+      "kind": "sector",
+      "dir": "down",
+      "name": "Tech"
+     },
+     {
+      "kind": "stock",
+      "dir": "down",
+      "t": "NVDA",
+      "chg": -1.3
+     },
+     {
+      "kind": "stock",
+      "dir": "down",
+      "t": "AVGO",
+      "chg": -1.7
+     },
+     {
+      "kind": "sector",
+      "dir": "up",
+      "name": "Banks"
+     },
+     {
+      "kind": "stock",
+      "dir": "up",
+      "t": "JPM"
+     },
+     {
+      "kind": "market",
+      "dir": "down",
+      "name": "Nasdaq"
+     }
+    ]
+   },
+   {
+    "headline": "A 15% refined-copper tariff lifts Freeport-McMoRan 12.5%",
+    "line": "The duty took effect on January 1 and doubles to 30% in 2028.",
+    "body": "President Trump signed a Section 232 proclamation on December 30 putting a 15% tariff on refined copper imports from January 1, 2027, rising to 30% on January 1, 2028; ores, concentrates and scrap are exempt (Reuters via Yahoo Finance; ACHR News). US copper futures rose more than 10% to about $6.04 a pound on December 31, and Freeport-McMoRan, the largest US producer, jumped 12.5% to $56.30, with Southern Copper up 4.5% (Mining.com; Motley Fool via Yahoo Finance).",
+    "view": "The tariff gives US producers a price premium over London for at least two years, a real earnings gain for Freeport, but a one-day jump of this size already prices much of it, and talks can pause the duty for countries that strike a deal. Medium for Freeport holding most of the gain; copper users such as builders and electrical-equipment makers carry the cost.",
+    "wrong": "Freeport-McMoRan closes below $50, its pre-tariff level, by January 31.",
+    "confidence": "medium",
+    "affects": [
+     {
+      "kind": "sector",
+      "dir": "up",
+      "name": "Copper miners"
+     },
+     {
+      "kind": "stock",
+      "dir": "up",
+      "t": "FCX",
+      "name": "Freeport-McMoRan",
+      "chg": 12.5
+     },
+     {
+      "kind": "stock",
+      "dir": "up",
+      "t": "SCCO",
+      "name": "Southern Copper",
+      "chg": 4.5
+     },
+     {
+      "kind": "market",
+      "dir": "up",
+      "name": "Copper"
+     }
+    ]
+   },
+   {
+    "headline": "Anthropic falls 5.7% on a report SpaceX used Claude for Grok",
+    "line": "The shares had gained 36% since November 30 before Thursday's drop.",
+    "body": "Anthropic fell 5.65% to $144.70 on Thursday, December 31, after a New York Times report that SpaceX engineers used its Claude model to help train xAI's Grok, and Elon Musk posted that he had cut off access himself; the shares had risen 36% from the November 30 close (Financial Express; Coinpaper). A lockup on insider shares is reported to end on Tuesday, January 5; one source, not confirmed, and the view does not rely on it.",
+    "view": "A fall after a 36% run is profit-taking on a headline, not a change in the business; with the stock near $1.9tn of market value and a Fed still hiking, the desk sees more room for the AI software names to give back gains than to set new highs this month. Low.",
+    "wrong": "Anthropic closes above $161.87, its 52-week high, by January 31.",
+    "confidence": "low",
+    "affects": [
+     {
+      "kind": "sector",
+      "dir": "down",
+      "name": "AI software"
+     },
+     {
+      "kind": "stock",
+      "dir": "down",
+      "t": "ANT",
+      "name": "Anthropic",
+      "chg": -5.7
+     },
+     {
+      "kind": "market",
+      "dir": "down",
+      "name": "Nasdaq"
+     }
+    ]
+   }
+  ],
+  "views": [
+   {
+    "call": "The S&P 500 stays below 7,600 through January 27",
+    "status": "on track",
+    "note": "From 7,331.44. Thursday: 7,265.61, a fourth straight fall. Wrong if it closes above 7,600."
+   },
+   {
+    "call": "Brent stays above $80 through January 31",
+    "status": "open",
+    "note": "New today, from $90.33, after the strikes on Iran. Wrong if Brent settles below $80."
+   },
+   {
+    "call": "The Nasdaq trails the Dow through December 31",
+    "status": "wrong",
+    "note": "From 24,186.78 against 50,760.79. The Nasdaq ended up 1.3%, the Dow down 2.4%."
+   }
+  ]
+ },
+ "pages": {
+  "egx": {
+   "finding": "The EGX30 rose 0.58% to 51,328.80 on Thursday, December 31, ending 2026 up 22.7%, its sixth straight annual gain; Sunday's session is the first since Saturday's strikes on Iran.",
+   "session": {
+    "turnover": 5.198,
+    "vs90": null,
+    "breadth": null
+   },
+   "outlook": {
+    "bull": {
+     "sectors": [
+      {
+       "name": "Banks",
+       "confidence": "medium",
+       "why": "Bill auctions drew EGP 163.96bn against EGP 150bn on December 31 at a 26.38% one-year yield, and Banque Misr's nine-month profit rose 20.5% to EGP 82.3bn on bill income. CIB closed Thursday at EGP 128.60."
+      },
+      {
+       "name": "Ports",
+       "confidence": "low",
+       "why": "Alexandria Containers targets EGP 7.82bn of 2027 net profit on 1.12m TEU, but Houthi mines in the southern Red Sea and Saturday's strikes put the Suez recovery at risk; it closed at EGP 29.95."
+      }
+     ],
+     "stocks": []
+    },
+    "bear": {
+     "sectors": [
+      {
+       "name": "Brokerage",
+       "confidence": "medium",
+       "why": "EFG Holding's five main markets are all within range of Iran's missiles, and its incentive plan adds up to 3% new shares; it fell 4.0% on the week to EGP 24.50."
+      },
+      {
+       "name": "Real estate developers",
+       "confidence": "low",
+       "why": "Rates held at 20% with one-year bills at 26.38% and the Fed still hiking; Palm Hills closed at EGP 11.01 and Talaat Moustafa at EGP 86.42."
+      }
+     ],
+     "stocks": []
+    }
+   },
+   "news": [
+    {
+     "headline": "EGX30 ends 2026 up 22.7% with a 0.58% last-day gain",
+     "text": "The EGX30 rose 0.58% to 51,328.80 on Thursday, December 31, on EGP 5.2bn of turnover; 85 stocks rose and 125 fell, and market value reached EGP 4.08tn.",
+     "source": "Hapi Journal",
+     "url": "https://hapijournal.com/2026/12/31/تباين-أداء-مؤشرات-البورصة-المصرية-ختا-2/",
+     "impact": "bullish",
+     "affects": [
+      {
+       "kind": "market",
+       "dir": "up",
+       "name": "EGX30",
+       "chg": 0.58
+      }
+     ]
+    },
+    {
+     "headline": "Foreigners buy EGP 486m, but only EGP 70.5m outside deals",
+     "text": "Foreigners were net buyers of EGP 486.0m on December 31, but EGP 70.5m excluding block deals; they sold a net EGP 8.2bn of listed shares over 2026 outside deals.",
+     "source": "Vetogate",
+     "url": "https://www.vetogate.com/5802918",
+     "impact": "mixed",
+     "affects": [
+      {
+       "kind": "market",
+       "dir": "mixed",
+       "name": "EGX30"
+      }
+     ]
+    },
+    {
+     "headline": "EFG Holding sets staff plan of up to 3% new shares",
+     "text": "EFG Holding will issue 258.03m new shares to staff and executives at 5 piasters each, vesting over up to three years, after the regulator cleared disclosure.",
+     "source": "Al Borsa News",
+     "url": "https://alborsaanews.com/2026/12/31/2017274",
+     "impact": "bearish",
+     "affects": [
+      {
+       "kind": "stock",
+       "dir": "down",
+       "t": "HRHO"
+      }
+     ]
+    },
+    {
+     "headline": "Fawry cleared to disclose a 2.2% staff incentive plan",
+     "text": "The regulator cleared Fawry on December 31 to disclose a plan covering 2.2% of its shares, half sold at a 50% discount and half granted free; it needs an extraordinary assembly.",
+     "source": "Cairo24",
+     "url": "https://www.cairo24.com/2557234",
+     "impact": "bearish",
+     "affects": [
+      {
+       "kind": "stock",
+       "dir": "down",
+       "t": "FWRY"
+      }
+     ]
+    }
+   ]
+  },
+  "egp": {
+   "finding": "The central bank's dollar rate fell to 53.38 on Thursday, December 31, the pound's strongest in a year, and bill buyers took EGP 163.96bn; Saturday's strikes on Iran and a jump in oil are the test for January.",
+   "rates": [
+    {
+     "label": "Dollar, central bank (Thursday close)",
+     "value": "53.25 buy / 53.38 sell"
+    },
+    {
+     "label": "Euro (central bank, Thursday)",
+     "value": "56.52, lowest since July"
+    },
+    {
+     "label": "Treasury bills (December 31 auctions)",
+     "value": "EGP 163.96bn sold against EGP 150bn; one-year 26.38%, from 26.52%"
+    },
+    {
+     "label": "One-year dollar T-bill (December 28)",
+     "value": "$791.6m sold at 4.8% against a $750m target"
+    },
+    {
+     "label": "Bank certificates",
+     "value": "23% first year on three-year step-down certificates (Banque Misr, NBE)"
+    },
+    {
+     "label": "Urban inflation, November",
+     "value": "14.3%, from 12.7% in October; core 14.3%"
+    },
+    {
+     "label": "Overnight deposit / lending",
+     "value": "20% / 21%, held December 17"
+    }
+   ],
+   "drivers": [
+    {
+     "name": "Debt inflows",
+     "confidence": "high",
+     "why": "Arab and foreign buyers took a net $3.2bn of government debt on December 30 and the dollar fell to 53.38 on December 31, the pound's strongest in a year."
+    },
+    {
+     "name": "Bill demand",
+     "confidence": "high",
+     "why": "December 31's auctions drew EGP 163.96bn against an EGP 150bn target, with the one-year yield at 26.38%."
+    },
+    {
+     "name": "Oil and the Gulf war",
+     "confidence": "medium",
+     "why": "Brent jumped 7.1% to $90.33 on December 31 before Saturday's strikes on Iran, with analysts seeing $95 to $100; Egypt imports fuel and LNG."
+    },
+    {
+     "name": "US rates",
+     "confidence": "medium",
+     "why": "A January Fed hike is about 85% priced and the 10-year ended 2026 at 5.21%: the main pull on money leaving emerging markets."
+    },
+    {
+     "name": "Suez and the Red Sea",
+     "confidence": "medium",
+     "why": "Canal activity rose 47.5% in July-September, but the Houthis have laid mines in the southern Red Sea and the Gulf fighting has widened."
+    },
+    {
+     "name": "Rate-cut expectations",
+     "confidence": "medium",
+     "why": "Buyers lock in 26% yields before the cuts forecast for 2027; dearer oil may push those cuts back."
+    }
+   ],
+   "view": {
+    "headline": "The Iran strikes test, but should not break, the pound below EGP 55.50",
+    "confidence": "medium",
+    "body": "The pound ended 2026 at 53.38, its strongest in a year, on record debt inflows and EGP 164bn of bill demand at about 26%. Saturday's strikes on Iran and a likely jump in oil are the first real test of that money; the carry still pays for a spike, and the desk sees the dollar below EGP 55.50 through January, with a long closure of Gulf exports the risk that would change it.",
+    "wrong": "The dollar closes above EGP 55.50 by January 31.",
+    "affects": [
+     {
+      "kind": "sector",
+      "dir": "mixed",
+      "name": "Banks"
+     },
+     {
+      "kind": "sector",
+      "dir": "down",
+      "name": "Importers"
+     },
+     {
+      "kind": "market",
+      "dir": "mixed",
+      "name": "Pound"
+     },
+     {
+      "kind": "market",
+      "dir": "mixed",
+      "name": "T-bill yields"
+     }
+    ]
+   },
+   "news": [
+    {
+     "headline": "Dollar falls 17 piasters to 53.38, a one-year low",
+     "text": "The central bank's dollar rate fell to EGP 53.25 buying and 53.38 selling at Thursday's close, December 31, the pound's strongest in a year.",
+     "source": "Bloom Gate",
+     "url": "https://bloom-gate.com/أسواق/الدولار-يتراجع-17-قرِشًا-إلى-53-25-جنيه-بختام/",
+     "impact": "bullish",
+     "affects": [
+      {
+       "kind": "market",
+       "dir": "up",
+       "name": "Pound"
+      }
+     ]
+    },
+    {
+     "headline": "Bill buyers take EGP 164bn; one-year yield eases to 26.38%",
+     "text": "The Finance Ministry sold EGP 163.96bn of bills on December 31 against an EGP 150bn target; the one-year yield eased from 26.52%.",
+     "source": "EconomyPlus",
+     "url": "https://economyplusme.com/ar/news/35237",
+     "impact": "bullish",
+     "affects": [
+      {
+       "kind": "market",
+       "dir": "down",
+       "name": "T-bill yields"
+      }
+     ]
+    },
+    {
+     "headline": "Economy grows 4.9% as Suez activity jumps 47.5%",
+     "text": "Real GDP grew 4.9% in July-September, with Suez Canal activity up 47.5%, communications up 16.1% and refining up 19.6%, the Planning Ministry said on December 31.",
+     "source": "Business Today Egypt",
+     "url": "https://www.businesstodayegypt.com/Article/1/8246/Egypt’s-economy-grows-by-4-9-in-Q1-FY2026-2027",
+     "impact": "bullish",
+     "affects": [
+      {
+       "kind": "market",
+       "dir": "up",
+       "name": "Pound"
+      }
+     ]
+    },
+    {
+     "headline": "Strikes on Iran set up a jump in Egypt's oil bill",
+     "text": "Brent ended 2026 at $90.33 after a 7.1% jump on December 31, and analysts expect it near $95 or higher after Saturday's strikes; Egypt imports fuel and LNG.",
+     "source": "The National",
+     "url": "https://www.thenationalnews.com/business/energy/2027/01/02/oil-prices-expected-to-surge-further-after-latest-strikes-on-iran/",
+     "impact": "bearish",
+     "affects": [
+      {
+       "kind": "market",
+       "dir": "down",
+       "name": "Pound"
+      },
+      {
+       "kind": "market",
+       "dir": "up",
+       "name": "Brent"
+      }
+     ]
+    }
+   ]
+  },
+  "us": {
+   "finding": "The S&P 500 fell 0.90% to 7,265.61 on Thursday, December 31, a fourth straight loss, ending 2026 up 6.1%; Saturday's strikes on Iran point to a risk-off open on Monday, January 4.",
+   "rates": [
+    {
+     "label": "Fed odds (December 31)",
+     "value": "About 85% chance of a quarter-point rise on January 27 (CME FedWatch, via Reuters)"
+    },
+    {
+     "label": "Fed minutes (December 30)",
+     "value": "Nearly all officials see further rises as likely appropriate; split between two and three more"
+    },
+    {
+     "label": "Next data",
+     "value": "ISM manufacturing and job openings Tuesday, January 5, 5pm Cairo; jobs report Friday, January 8"
+    }
+   ],
+   "afterBell": [],
+   "outlook": {
+    "bull": {
+     "sectors": [
+      {
+       "name": "Energy",
+       "confidence": "medium",
+       "why": "Brent jumped 7.1% to $90.33 on December 31 before Saturday's strikes on Iran, and analysts see $95 to $100 next; Exxon closed at $163.73."
+      },
+      {
+       "name": "Banks",
+       "confidence": "medium",
+       "why": "A January hike is about 85% priced and the 10-year is at 5.21%, keeping margins wide into JPMorgan's January 14 results; it closed at $305.29."
+      }
+     ],
+     "stocks": []
+    },
+    "bear": {
+     "sectors": [
+      {
+       "name": "AI infrastructure",
+       "confidence": "medium",
+       "why": "A 5.21% 10-year yield hits the richest multiples: Nvidia closed 2026 at $134.85, down about 27% on the year, and Oracle carries up to $15.7bn of Broadcom chip financing."
+      },
+      {
+       "name": "Airlines",
+       "confidence": "medium",
+       "why": "Fuel costs rise with Brent and Gulf airspace is shut after the strikes on Iran; United fell 4.2% on December 31."
+      }
+     ],
+     "stocks": []
+    }
+   },
+   "news": [
+    {
+     "headline": "S&P 500 ends 2026 up 6.1% after a fourth straight loss",
+     "text": "The S&P 500 fell 0.90% to 7,265.61 on Thursday, December 31, the Nasdaq 0.96% and the Dow 0.88%; the Nasdaq ended the year up 5.4% and the Dow 3.0%.",
+     "source": "Reuters (via Yahoo Finance)",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/stocks-slide-end-bumpy-2026-215406862.html",
+     "impact": "bearish",
+     "affects": [
+      {
+       "kind": "market",
+       "dir": "down",
+       "name": "S&P 500",
+       "chg": -0.9
+      }
+     ]
+    },
+    {
+     "headline": "15% refined-copper tariff lifts Freeport-McMoRan 12.5%",
+     "text": "A 15% US tariff on refined copper imports took effect on January 1, rising to 30% in 2028; Freeport-McMoRan jumped 12.5% to $56.30 on December 31.",
+     "source": "Reuters (via Yahoo Finance)",
+     "url": "https://ca.finance.yahoo.com/news/trump-signs-proclamation-imposing-15-025544123.html",
+     "impact": "bullish",
+     "affects": [
+      {
+       "kind": "sector",
+       "dir": "up",
+       "name": "Copper miners"
+      },
+      {
+       "kind": "stock",
+       "dir": "up",
+       "t": "FCX",
+       "name": "Freeport-McMoRan",
+       "chg": 12.5
+      }
+     ]
+    },
+    {
+     "headline": "Anthropic falls 5.7% on a report SpaceX used Claude for Grok",
+     "text": "Anthropic fell 5.65% to $144.70 on December 31 after a New York Times report that SpaceX engineers used Claude to help train Grok.",
+     "source": "Financial Express",
+     "url": "https://www.financialexpress.com/market/global-markets/why-are-anthropic-shares-falling-spacex-grok-controversy-hacking-fears-weigh-on-ai-firm/4423354/",
+     "impact": "bearish",
+     "affects": [
+      {
+       "kind": "stock",
+       "dir": "down",
+       "t": "ANT",
+       "name": "Anthropic",
+       "chg": -5.7
+      }
+     ]
+    },
+    {
+     "headline": "Oracle has up to $15.7bn of Broadcom financing for OpenAI chips",
+     "text": "Oracle can draw up to $15.7bn from Broadcom at a fixed 5.5% through March 2029 to pay for chips for OpenAI; nothing was drawn at November 30.",
+     "source": "Yahoo Finance",
+     "url": "https://finance.yahoo.com/technology/ai/articles/oracle-broadcom-line-15-7-183237547.html",
+     "impact": "mixed",
+     "affects": [
+      {
+       "kind": "stock",
+       "dir": "mixed",
+       "t": "ORCL"
+      },
+      {
+       "kind": "stock",
+       "dir": "mixed",
+       "t": "AVGO"
+      }
+     ]
+    }
+   ]
+  },
+  "global": {
+   "finding": "Brent's March contract jumped 7.1% to $90.33 on Thursday, December 31, ending 2026 up about 48%, and Saturday's strikes on Iran point to a higher open on Sunday evening; gold had its worst year since 2013 and the dollar its best since 2015.",
+   "notes": {
+    "brent": "Egypt imports fuel and LNG: the March contract settled at $90.33 on December 31, up 7.1% on the day and about 48% on the year; analysts see $95 to $100 after Saturday's strikes.",
+    "gold_usd": "Sets the base for Egyptian gold: $3,596.70 at Thursday's close, up 2.0% on the day but down about 17.7% in 2026; the 24K gram is EGP 6,425.",
+    "dxy": "107.44 at Thursday's close, its highest since March 2025, after its best year since 2015.",
+    "btc": "A gauge of risk appetite: about $47,018 on Saturday morning, down about 5% in a day as the strikes began, and about 43% lower over 2026."
+   },
+   "news": [
+    {
+     "headline": "US and Israel strike Iran; Iran fires at seven countries",
+     "text": "New US and Israeli strikes hit Iran early on January 2, and Iran fired missiles at Israel, Saudi Arabia, the UAE, Qatar, Bahrain, Kuwait and Jordan.",
+     "source": "Anadolu",
+     "url": "https://aa.com.tr/en/middle-east/iran-targets-at-least-7-countries-in-retaliation-for-renewed-us-israeli-strikes/4179189",
+     "impact": "bearish",
+     "affects": [
+      {
+       "kind": "market",
+       "dir": "up",
+       "name": "Brent"
+      },
+      {
+       "kind": "market",
+       "dir": "down",
+       "name": "Gulf stocks"
+      }
+     ]
+    },
+    {
+     "headline": "Oil seen near $95 to $100 when trading resumes",
+     "text": "Brent settled at $90.33 on December 31; Eurasia Group sees a likely spike to $100 or more, and Hormuz flows are about 10.9m barrels a day against 17.1m before the war.",
+     "source": "The National",
+     "url": "https://www.thenationalnews.com/business/energy/2027/01/02/oil-prices-expected-to-surge-further-after-latest-strikes-on-iran/",
+     "impact": "bearish",
+     "affects": [
+      {
+       "kind": "market",
+       "dir": "up",
+       "name": "Brent"
+      }
+     ]
+    },
+    {
+     "headline": "Brent ends 2026 up 48%, its best year in five",
+     "text": "Brent's March contract jumped 7.1% to $90.33 on December 31 as Trump weighed new strikes on Iran, ending the year up about 48%.",
+     "source": "The National",
+     "url": "https://www.thenationalnews.com/business/energy/2027/01/01/brent-posts-biggest-annual-gain-in-five-years-as-iran-looms-over-2027/",
+     "impact": "bullish",
+     "affects": [
+      {
+       "kind": "market",
+       "dir": "up",
+       "name": "Brent",
+       "chg": 7.1
+      }
+     ]
+    },
+    {
+     "headline": "Gold ends its worst year since 2013, down 17.7%",
+     "text": "Gold rose about 1.5% on December 31 but fell about 17.7% in 2026 as rate-hike bets hurt non-yielding assets.",
+     "source": "BullionVault",
+     "url": "https://www.bullionvault.com/gold-news/gold-price-news/gold-silver-price-2026-123120261",
+     "impact": "bearish",
+     "affects": [
+      {
+       "kind": "market",
+       "dir": "down",
+       "name": "Gold"
+      }
+     ]
+    },
+    {
+     "headline": "Houthis lay naval mines in the southern Red Sea",
+     "text": "The Saudi-led coalition said the Houthis have laid naval mines in the southern Red Sea and that 26 drifting mines were found and removed.",
+     "source": "The National",
+     "url": "https://www.thenationalnews.com/news/mena/2026/12/31/saudi-led-coalition-says-houthis-have-positioned-naval-mines-in-red-sea/",
+     "impact": "bearish",
+     "affects": [
+      {
+       "kind": "market",
+       "dir": "up",
+       "name": "Shipping rates"
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

@@ -2,6 +2,36 @@
  "note": "Every view and projection the Markets Desk has made, newest first, with the news that bears on each, until it is right, wrong or closed. Never delete an entry: a wrong call stays on the record, marked wrong.",
  "views": [
   {
+   "id": "2027-01-02-brent-above-80",
+   "opened": "2027-01-02",
+   "market": "global",
+   "kind": "view",
+   "title": "Brent stays above $80 through January 31",
+   "confidence": "medium",
+   "detail": "Brent's March contract jumped 7.1% to $90.33 on December 31, and the US and Israel struck Iran again on January 2, with Iran firing at six Arab states and its Revolutionary Guards barring tankers from Gulf terminals. Hormuz flows were about 10.9m barrels a day against 17.1m before the war (Kpler via The National), and analysts see $95 to $100 next. The desk expects the war premium to keep Brent above $80 for the month; a ceasefire or a fast recovery in Hormuz flows is the risk.",
+   "wrong": "Brent settles below $80 by January 31.",
+   "due": "2027-01-31",
+   "track": {
+    "key": "brent",
+    "label": "Brent",
+    "start": 90.33,
+    "good": "up"
+   },
+   "tickers": [
+    "XOM"
+   ],
+   "status": "open",
+   "wrongIf": [
+    {
+     "key": "brent",
+     "op": "<",
+     "level": 80
+    }
+   ],
+   "driver": "oil",
+   "updates": []
+  },
+  {
    "id": "2026-12-31-egx30-above-48000",
    "opened": "2026-12-31",
    "market": "egx",
@@ -27,7 +57,15 @@
     }
    ],
    "driver": "egp-rates",
-   "updates": []
+   "updates": [
+    {
+     "date": "2027-01-02",
+     "text": "The EGX30 rose 0.58% to 51,328.80 on December 31, ending 2026 up 22.7%, though foreigners bought only EGP 70.5m outside block deals; Saturday's strikes on Iran come before Sunday's session.",
+     "source": "Hapi Journal",
+     "url": "https://hapijournal.com/2026/12/31/تباين-أداء-مؤشرات-البورصة-المصرية-ختا-2/",
+     "effect": "neutral"
+    }
+   ]
   },
   {
    "id": "2026-12-31-sp500-below-7600",
@@ -55,7 +93,16 @@
     }
    ],
    "driver": "fed-hikes",
-   "updates": []
+   "updates": [
+    {
+     "date": "2027-01-02",
+     "text": "The S&P 500 fell 0.90% to 7,265.61 on December 31, a fourth straight loss, with a January hike about 85% priced; Saturday's strikes on Iran add an oil shock.",
+     "source": "Reuters (via Yahoo Finance)",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/stocks-slide-end-bumpy-2026-215406862.html",
+     "effect": "supports",
+     "confidence": "medium"
+    }
+   ]
   },
   {
    "id": "2026-12-19-dollar-below-55-50",
@@ -133,6 +180,13 @@
      "url": "https://misrelaan.com/article/148954/",
      "effect": "supports",
      "confidence": "high"
+    },
+    {
+     "date": "2027-01-02",
+     "text": "The dollar fell to 53.38 on December 31, the pound's strongest in a year, and bill auctions drew EGP 163.96bn against EGP 150bn; the new US and Israeli strikes on Iran on January 2 are the first test of the inflows.",
+     "source": "Bloom Gate",
+     "url": "https://bloom-gate.com/أسواق/الدولار-يتراجع-17-قرِشًا-إلى-53-25-جنيه-بختام/",
+     "effect": "supports"
     }
    ]
   },
@@ -162,7 +216,7 @@
    "tickers": [
     "AMOC"
    ],
-   "status": "open",
+   "status": "right",
    "updates": [
     {
      "date": "2026-12-08",
@@ -241,7 +295,16 @@
      "url": "https://www.zawya.com/en/business/oil-prices-up-nearly-4-following-report-that-us-is-weighing-new-iran-strikes-3380890",
      "effect": "supports"
     }
-   ]
+   ],
+   "result": {
+    "date": "2027-01-02",
+    "text": "Judged by hand on its date: Brent's highest settle from December 6 to 31 was $93.90 on December 23, and it ended at $90.33, 1.4% below its $91.63 start and never above $100."
+   },
+   "lesson": {
+    "date": "2027-01-02",
+    "text": "Brent peaked at $93.90 on December 23 and ended the year at $90.33, below $100 throughout, as Hormuz flows of about 10.9m barrels a day kept supply moving and the new Iran strikes came only after the due date. The call was right for its stated reason, but its track had no direction and could not be judged by the script, so every 'stays below' or 'stays above' view now carries a `good` direction.",
+    "tag": "reasoning-held"
+   }
   },
   {
    "id": "2026-12-05-nasdaq-lags-dow",
@@ -346,6 +409,11 @@
    "result": {
     "date": "2027-01-01",
     "text": "Judged on its date: Nasdaq +1.3% against the Dow -2.4% since 2026-12-05."
+   },
+   "lesson": {
+    "date": "2027-01-02",
+    "text": "The Nasdaq ended December 31 at 24,493.17, up 1.3% from its start, while the Dow fell 2.4% to 49,520.78: the AI-spending selloff the call rested on stalled after early December, and the late-month rate scare hit both indices, the Dow harder. A relative call needs a driver that splits the two series, so the desk will not pit two indices on a theme that moves both the same way.",
+    "tag": "relative-no-split"
    }
   },
   {
@@ -487,6 +555,11 @@
    "result": {
     "date": "2027-01-01",
     "text": "Judged on its date: Palm Hills closed at 11.01 against the 10.20–10.80 range."
+   },
+   "lesson": {
+    "date": "2027-01-02",
+    "text": "Palm Hills fell 4.0% from EGP 11.47 to 11.01 by December 31, the way the call expected, but short of its 10.20–10.80 range, as rates held at 20% while the EGX30 rose and lifted the sector. The range asked for a 6–11% fall in a month against a rising market; the desk will set a projection's range nearer to what its driver can do within the horizon.",
+    "tag": "range-too-far"
    }
   },
   {
